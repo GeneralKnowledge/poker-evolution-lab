@@ -12,7 +12,7 @@ import time
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from compression import pcm  # noqa: E402
+from compression_core.packing import pcm1 as pcm  # noqa: E402
 from poker.agents.neural import forward  # noqa: E402
 from training.bc import load_masks, targets  # noqa: E402
 

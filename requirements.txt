@@ -4,3 +4,5 @@ open_spiel==2.0.2
 phevaluator==0.6.0
 numpy
 pytest
+# Shared compression library (PCM1 container, policy divergence). Pinned to a commit until v0.1.0 is tagged.
+compression-core @ git+https://github.com/GeneralKnowledge/compression-core@edce5c2daa3d9b52a6dd98c2854493fc2f2682e4

@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from compression import pcm
+from compression_core.packing import pcm1 as pcm
 
 
 def test_pcm1_round_trip_exact_and_checksummed():

@@ -7,6 +7,17 @@ population of strategies, self-play and opponent intelligence. Plan and charter:
 Play money only. No bot ever runs on a public poker site. Human games come at M9, only
 on a private PokerTH server, and only with the owner's go.
 
+## Install
+
+```bash
+pip install -r requirements.txt   # PokerKit, OpenSpiel, phevaluator, numpy, compression-core
+python -m pytest -q tests          # torch is optional; the PPO test skips without it
+```
+
+This lab moved here from GeneralKnowledge/1060 (`poker-evolution-lab/`) with its history; see
+[PROVENANCE.md](PROVENANCE.md). The PCM1 container and the policy-divergence metric come from
+[compression-core](https://github.com/GeneralKnowledge/compression-core).
+
 ## Layout
 
 | Path | What |
