@@ -1,7 +1,7 @@
 # Provenance
 
 Moved out of GeneralKnowledge/1060 (`poker-evolution-lab/`, PR #59) with `git subtree split`, so the history
-below is the original history with the directory prefix removed. Source commit: `81237aaa091171f7cf344dcd36a5a53865b46fa6`.
+below is the original history with the directory prefix removed. Source commit: `2f89fce4419f7a8dbab52b1939591ff1274199e7`.
 The original directory stays in 1060 until this repository's gates pass and the lab's thread switches over.
 
 ## What changed in the move (Stage 5 commit)
@@ -20,11 +20,11 @@ zero-width interval and the core returns none, so that switch is a separate, rev
 
 ## Gates (run before and after the switch, cloud CPU)
 
-Latest sync: 1060 jiim6c 81237aa (router fallback confirmed, 10-round M3 overhead, PPO s48 held-out 507-509; before that a57fc7e: 48-sample alignment, router, pre-registration). First move: 11c61a7.
+Latest sync: 1060 jiim6c 2f89fce (label corrections, ABR exploitability round 1, PPO s48 vs router comparison; before that 81237aa: router confirmed, 10-round M3 overhead, PPO s48 held-out; a57fc7e: 48-sample alignment, router, pre-registration). First move: 11c61a7.
 
-| Gate | Before (1060 at 81237aa) | After (this repo) |
+| Gate | Before (1060 at 2f89fce) | After (this repo) |
 |---|---|---|
-| Lab tests | 31 passed, 3 skipped | 33 passed, 3 skipped (+ 2 PCM1 gate tests; the 3 skips need a local sharingan-serve) |
+| Lab tests | 35 passed, 3 skipped | 37 passed, 3 skipped (+ 2 PCM1 gate tests; the 3 skips need a local sharingan-serve) |
 | E1-A fingerprint | 5cabe30562e51f0f | 5cabe30562e51f0f |
 | E1 short session, seeds 1-3 (250 decks, 4 workers) | reference | identical JSON except the wall-clock `minutes` field (also identical to 11c61a7) |
 | Existing PCM1 checkpoints through compression-core | n/a | equal tensors and dtypes, byte-identical re-pack |
@@ -63,10 +63,17 @@ SHARINGAN weights are not included.
 | 2f908df | ? | 2026-12-19 | Sync from 1060 a57fc7e: PROVENANCE history map, checksums and gates |
 | 2d0b21d | dfb6af2 | 2026-12-19 | M3 at 48 samples: 10-round interleaved overhead (median 6.2% compute, 8.5% stored; per-rou... |
 | f33d806 | 81237aa | 2026-12-19 | Router fallback CONFIRMED under the pre-registered rule: +38.4 [21.0, 55.8] bb/100 vs E1-A... |
+| e85406d | 366613d | 2026-12-19 | Evaluation tools: approximate best-response exploiter (research/exploit_abr.py) and paired... |
+| 87b1e1d | ? | 2026-12-19 | Sync from 1060 81237aa: PROVENANCE history map, checksums and gates |
+| 890f07e | bebbc9d | 2026-12-19 | Pre-register PPO s48 vs router comparison and ABR exploitability runs |
+| d264cd9 | 5cc50c9 | 2026-12-19 | PPO s48 vs router fallback (pre-registered, confirm seeds 460-464/480-484): PPO s48 better... |
+| 606734c | 8f5d2ff | 2026-12-19 | ABR exploitability at the pre-registered budget (about 23K training hands per target): E1-... |
+| 05a3b84 | f79635b | 2026-12-19 | Pre-register ABR round 2 (576K hands per target + untrained control) |
+| 12b8046 | 2f89fce | 2026-12-19 | Label corrections: fallback confirmation note says confirmation seeds 450-454/470-474; con... |
 
 ## Checksums at extraction (results, seeds, checkpoints)
 
-SHA-256 of every result, reference, checkpoint and seed file as it was at `81237aa`.
+SHA-256 of every result, reference, checkpoint and seed file as it was at `2f89fce`.
 `sha256sum -c` against this block (paths relative to the repo root) shows whether any have changed.
 
 ```
@@ -74,11 +81,17 @@ SHA-256 of every result, reference, checkpoint and seed file as it was at `81237
 8b122f03918e7648b8019ff1695008b9471a4245be73f2095fba166003714ede  compression/reference/bc_outputs.npz
 6a12f29c3be50fb2b97c5fb538fa6c3d287fc6dc834221d65ab4df6f66c6e7de  compression/reference/ppo_cloud_it115.pcm
 d2c9a1da7ecfb30645dcf6a66a126d607b4415d44b36408b1d83863b795af57b  compression/reference/ppo_cloud_it115_outputs.npz
-cee8b14e6e70b0416cc71672846f4164b12890e0228eaeca2282501df1b7863f  experience/seeds.py
+76c29f5e007f0788cc48dcdc0c68576bcdce3b89626cc257d1eb7480ac20b94d  experience/seeds.py
 9136d72ba5f3754441e60c7043f33f3a88c1521b2bacf7a0d626ba319ca80ab5  experiments/e1_six_max.json
+52888bfc93ccd7baee5b37a70d308e1d07725fa1a2aeff93aa81017629516bfc  results/abr_fallback.json
+f3fd660a4556a7586069935320e978348014f11c20a410fe2c11481f2884bd4e  results/abr_mathematical.json
+a5d529197e8ab4ba3c040cbcbe7bc866ad0d2effc1656807268c7e2dd58ebf97  results/abr_ppo_s48.json
 9f8ff73ba6535ea9db5639fd287b0ba860e0d697319e1e8a702378c9b129babc  results/c0_decisions.npz
 3dc797cdacc77a9704ae66e8c1e0e41a480f1d606d1d4507db3e17271353c154  results/c1_features.json
 ececbac885224be11da1cc09fc834d9b3f2cdf176cddc8caf18c41bc668272b2  results/c1_features.md
+1f967a033279cec398803aa0d29a6578f3590269c370cdbfae267db1efd0e5c3  results/challengers_compare.json
+e541a60a7932451c1f59e90610bfaa1b1fe4a5c348979ad1209559b411568480  results/challengers_compare.log
+fbec68468dfd1efc2e21172ac1530247afbbb96364acd53fddbd1842a289021d  results/challengers_prereg.json
 ba309d8f9ed5d86550f07fe0543ba21fdb299dcfbb8c257531e517ee06d485dc  results/e1_gate_seed1.json
 a113ccb4dcfab41f7d308cff07a6c46b6c22284aff36ab71109cc43eed04fef7  results/e1_gate_seed1_control.json
 776db6db4182a59ae2d8b80345ba353e951d8a82313ebd7e920c49a5692398d7  results/e1_gate_seed1_subject.json
@@ -89,7 +102,7 @@ a113ccb4dcfab41f7d308cff07a6c46b6c22284aff36ab71109cc43eed04fef7  results/e1_gat
 b7dc50ad507b69f63e2841f23a4029e5e7992ca3f4cf1ca17812c520615309f1  results/e1_gate_seed3_control.json
 401f76c82681c789721c1c47ccb49d7d7741ab1f5ea4f9f5782fa78133809307  results/e1_gate_seed3_subject.json
 136ad3d398381bad3b1a189e36f71fc3480db25213d7b9d88115b3cbe993e510  results/e1_gate_summary.md
-1afda1cd793c3b4e62dab67411ff56c4200bd1e2445274645266b3235bb6bc80  results/fallback_confirm.json
+ff660c291edece346025e910c49ae51825122a0b73d8b47773d8f1fd9b290386  results/fallback_confirm.json
 aade91545b41e67bbde3ba0d5a64f1b1ea99cf2c8ec6777af38673fe93f527fd  results/fallback_confirm.log
 32af53506ff2ec403a64f306f69c81e58d830fcc7f10983761ecbdadc95bd490  results/fallback_confirm_prereg.json
 c9454287ac7ecc259d7633ddeafd4b6a58fb4672876f8da8a3b8d80fa44b0bfd  results/fallback_confirm_summary.json
@@ -109,7 +122,7 @@ d81bf6fb07d2acdb2a3fae3dafff2a9da8e79cea023045dd525fda1b4bd5c443  results/m2_lea
 9456f6f76011daf6942a513345ea90595d8474db1862128dd0e1ec77454b11b2  results/m3_overhead_modes.json
 c52016ca749c41018c7b2f904f8d142086a2e2eb82b8f731598e723b25dbf6c7  results/m3a_gate.json
 47213b101f1a4f344880d64b26230fc7d83d22745b3be5582cb9bf499bbb06ca  results/m3b_gate.json
-d4918982005aaed3440d4fd48edc1bd3ee390b834fea40a1622b7e28489f1b8c  results/m3b_overhead.json
+34a3d6274b25e4125c937bb8942c61ca85deb1c478eb0cf18dd584445378afb2  results/m3b_overhead.json
 f02fffe432945cb34b4b75ccff684aef395b2b74b4892838ad61a0a7a55c7d58  results/m5_ppo_cloud.md
 afd5f81a67d541a84d916f4df7c5f71d1a6d3e5439925d6ba6c96ac35027c849  results/m5_ppo_cloud_confirm.json
 a9ddbbf86ebb38b39b2c355370c8bb4d32b11ee37b09fb60347371a116b5991e  results/m5_ppo_cloud_heldout.json
