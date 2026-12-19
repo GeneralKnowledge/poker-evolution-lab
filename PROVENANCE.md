@@ -1,7 +1,7 @@
 # Provenance
 
 Moved out of GeneralKnowledge/1060 (`poker-evolution-lab/`, PR #59) with `git subtree split`, so the history
-below is the original history with the directory prefix removed. Source commit: `a57fc7eeeaebf7dbfcc868e742cc9d8a1642afc4`.
+below is the original history with the directory prefix removed. Source commit: `81237aaa091171f7cf344dcd36a5a53865b46fa6`.
 The original directory stays in 1060 until this repository's gates pass and the lab's thread switches over.
 
 ## What changed in the move (Stage 5 commit)
@@ -20,9 +20,9 @@ zero-width interval and the core returns none, so that switch is a separate, rev
 
 ## Gates (run before and after the switch, cloud CPU)
 
-Latest sync: 1060 jiim6c a57fc7e (48-sample feature alignment, selective fallback router, confirmation pre-registration). First move: 11c61a7.
+Latest sync: 1060 jiim6c 81237aa (router fallback confirmed, 10-round M3 overhead, PPO s48 held-out 507-509; before that a57fc7e: 48-sample alignment, router, pre-registration). First move: 11c61a7.
 
-| Gate | Before (1060 at a57fc7e) | After (this repo) |
+| Gate | Before (1060 at 81237aa) | After (this repo) |
 |---|---|---|
 | Lab tests | 31 passed, 3 skipped | 33 passed, 3 skipped (+ 2 PCM1 gate tests; the 3 skips need a local sharingan-serve) |
 | E1-A fingerprint | 5cabe30562e51f0f | 5cabe30562e51f0f |
@@ -60,10 +60,13 @@ SHARINGAN weights are not included.
 | 57dba62 | 86a42e3 | 2026-12-19 | Versioned equity-sample features (default 48), neural feature reuse in the recorder, 48-vs... |
 | a158bf2 | a0e8bfc | 2026-12-19 | Selective fallback: router fit, exploratory evaluation on monitor seeds 6000-6104, pooled ... |
 | ae6704e | a57fc7e | 2026-12-19 | Fallback router: training labels (train seeds 10400-10601, train opponents) and pre-regist... |
+| 2f908df | ? | 2026-12-19 | Sync from 1060 a57fc7e: PROVENANCE history map, checksums and gates |
+| 2d0b21d | dfb6af2 | 2026-12-19 | M3 at 48 samples: 10-round interleaved overhead (median 6.2% compute, 8.5% stored; per-rou... |
+| f33d806 | 81237aa | 2026-12-19 | Router fallback CONFIRMED under the pre-registered rule: +38.4 [21.0, 55.8] bb/100 vs E1-A... |
 
 ## Checksums at extraction (results, seeds, checkpoints)
 
-SHA-256 of every result, reference, checkpoint and seed file as it was at `a57fc7e`.
+SHA-256 of every result, reference, checkpoint and seed file as it was at `81237aa`.
 `sha256sum -c` against this block (paths relative to the repo root) shows whether any have changed.
 
 ```
@@ -86,7 +89,10 @@ a113ccb4dcfab41f7d308cff07a6c46b6c22284aff36ab71109cc43eed04fef7  results/e1_gat
 b7dc50ad507b69f63e2841f23a4029e5e7992ca3f4cf1ca17812c520615309f1  results/e1_gate_seed3_control.json
 401f76c82681c789721c1c47ccb49d7d7741ab1f5ea4f9f5782fa78133809307  results/e1_gate_seed3_subject.json
 136ad3d398381bad3b1a189e36f71fc3480db25213d7b9d88115b3cbe993e510  results/e1_gate_summary.md
+1afda1cd793c3b4e62dab67411ff56c4200bd1e2445274645266b3235bb6bc80  results/fallback_confirm.json
+aade91545b41e67bbde3ba0d5a64f1b1ea99cf2c8ec6777af38673fe93f527fd  results/fallback_confirm.log
 32af53506ff2ec403a64f306f69c81e58d830fcc7f10983761ecbdadc95bd490  results/fallback_confirm_prereg.json
+c9454287ac7ecc259d7633ddeafd4b6a58fb4672876f8da8a3b8d80fa44b0bfd  results/fallback_confirm_summary.json
 b2d079abdeb41ca9de032fec9b17fbab5eadca234504d7bfe256a462f55b9e4c  results/fallback_eval.json
 ca534070b207f014092d0e84e9b8f9f0235a78fce7fc36199fd1ae04851c2293  results/fallback_eval.log
 8551fd519594a9238254a17b60bab3220000c53a89d0c8c8ddb97827a34c8845  results/fallback_eval_summary.json
@@ -100,9 +106,9 @@ ca534070b207f014092d0e84e9b8f9f0235a78fce7fc36199fd1ae04851c2293  results/fallba
 9fc569809a34fc2ef6068d780171912d8b0a874552cf5924488e9ff14500c13f  results/m2_confirm_style_aggressive.json
 1bf4d3f61fbd85915934f1d3853dd71d105c5b281088cb08af0527c029d2371b  results/m2_leaderboards.json
 d81bf6fb07d2acdb2a3fae3dafff2a9da8e79cea023045dd525fda1b4bd5c443  results/m2_leaderboards.md
-b2c063c73b59b1932f5b21f7e08eeb183506e9c0412f4371532cc4dfb70e5965  results/m3_overhead_modes.json
-134ba5ca2b0ff85e7668c3313f16f861148b57b700501330cbff65c8086b35de  results/m3a_gate.json
-d36c1d949a6b89b6fd8125e5a87cfebfa2718c40719de5f4560061313d2592d8  results/m3b_gate.json
+9456f6f76011daf6942a513345ea90595d8474db1862128dd0e1ec77454b11b2  results/m3_overhead_modes.json
+c52016ca749c41018c7b2f904f8d142086a2e2eb82b8f731598e723b25dbf6c7  results/m3a_gate.json
+47213b101f1a4f344880d64b26230fc7d83d22745b3be5582cb9bf499bbb06ca  results/m3b_gate.json
 d4918982005aaed3440d4fd48edc1bd3ee390b834fea40a1622b7e28489f1b8c  results/m3b_overhead.json
 f02fffe432945cb34b4b75ccff684aef395b2b74b4892838ad61a0a7a55c7d58  results/m5_ppo_cloud.md
 afd5f81a67d541a84d916f4df7c5f71d1a6d3e5439925d6ba6c96ac35027c849  results/m5_ppo_cloud_confirm.json
@@ -116,6 +122,8 @@ ed5a52ea24e2aaf99e0b12a2db5aaeb75a9ea2dffe7c1eb33c6c947cc15a52f6  results/phh_au
 0f66eb7ce620a4a902da1e96dfe49374d83d55b6ccaaae7d2852fd4e96d30c03  results/phh_zenodo_manifest.md
 91a789aa8ead42d0193d7e55501b2f88642c1aca1683b1b21f017023e7b368af  results/phh_zenodo_sample.json
 2cb1ae3d034ae9ce3bc1f86f1fe3e75588eddee83fb1b3abb3519c33bb23e02b  results/ppo_s48_heldout_507.json
+3ca89f20d344ca7501ca71173e8d85e82b2d1ef98c4c762ce4839cf2f39b3519  results/ppo_s48_heldout_508.json
+596cdbf9a1270f79beaad5324c2a509828d0ee052e40cd968057307e2b5a957a  results/ppo_s48_heldout_509.json
 9aedbeea44435e4f2a0e423bbd1ad590c613b104db53c0c35fc3fe3e8955b245  results/sharingan_hybrid_screen.json
 99df2d5cb55070047aca54832e8af17ca37fd54f1ee1c086101d87ecd8254fbc  results/sharingan_hybrid_screen.log
 e24590c08084cb014909f229446e9ee024766267b5430a1806ac45162570065b  results/sharingan_screen_8090.json
