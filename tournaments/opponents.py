@@ -6,6 +6,7 @@
   icm0, icm0_chips [:push_bb=10,...]             SNG-ICM0 (tournament equity) and its chip-EV twin
   style:<name>                                   a starting style of the M2 genome (poker/agents/genome.py)
   genome:looseness=1.2,aggression=0.5,...        any genome (missing genes default to 'mathematical')
+  sngnet:<path.npz>                              a trained tournament policy (SNG-T1, greedy)
   neural:<path.npz>[,samples=N]                  a trained neural policy (greedy), e.g. a checkpoint;
                                                  N only for old checkpoints that don't record it
   heldout:<name>                                 a held-out benchmark opponent; only allowed when the
@@ -48,6 +49,10 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         from poker.agents.neural import NeuralAgent, load
         path, _, opt = args.partition(",samples=")
         return NeuralAgent(seed, load(path), greedy=True, equity_samples=int(opt) if opt else None)
+    if base == "sngnet":
+        from poker.agents.neural import load
+        from poker.agents.sng_neural import SNGNeuralAgent
+        return SNGNeuralAgent(seed, load(args), greedy=True)
     if base == "sharingan":  # "sharingan:<local port>[,search]" -> frozen external blueprint (local server)
         from poker.agents.sharingan import SharinganAgent
         port, _, opt = args.partition(",")
