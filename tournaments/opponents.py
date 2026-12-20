@@ -19,6 +19,14 @@ REGISTRY["mathematical"] = MathematicalAgent
 REGISTRY["mathematical_frozen"] = lambda seed=0: MathematicalAgent(seed, adapt=False)
 
 
+def _calibrated(seed=0):
+    from poker.agents.calibrated import CalibratedMathematicalAgent
+    return CalibratedMathematicalAgent(seed)
+
+
+REGISTRY["mathematical_cal"] = _calibrated  # experimental: E1-A + post-flop equity calibration layer
+
+
 class HeldoutAccessError(RuntimeError):
     pass
 
