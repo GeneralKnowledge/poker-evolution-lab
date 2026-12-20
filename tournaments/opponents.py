@@ -59,6 +59,10 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base in ("baitswitch", "showbluffer"):  # dev-pool adversaries for adaptive agents
         from poker.agents.adversaries import BaitSwitch, ShowBluffer
         return {"baitswitch": BaitSwitch, "showbluffer": ShowBluffer}[base](seed)
+    if base == "bounded":  # "bounded:<port>[,<gate.json>]" experiment D: router base + gated s48 exploit layer
+        from poker.agents.bounded import BoundedExploitAgent
+        port, _, gate = args.partition(",")
+        return BoundedExploitAgent(seed, int(port), **({"gate": gate} if gate else {}))
     if base == "style":
         return GenomeAgent(seed, STARTING_STYLES[args])
     if base == "genome":
