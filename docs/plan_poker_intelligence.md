@@ -45,6 +45,14 @@ The router is the robustness benchmark and PPO s48 the raw-strength benchmark. T
   the external opponent until the smallest useful larger checkpoint has been identified on paper.
 - Play money only. No bot on any real-money site.
 
+## Common experiment record
+
+P1, P2, P3 and the training system share one record (details in `docs/spec_poker_evolution_training_v1.md`,
+section 5): agent and checkpoint identity, opponent identity and version, seed and deal identity, the information
+available to the acting agent, action and outcome, training or evaluation designation, exploratory or
+confirmatory. Hidden cards live in an evaluation-only table that training loaders cannot read. Built in PR P2
+(first to need it) on the M3 store.
+
 ## Milestones and PRs
 
 Each PR is reviewable on its own. P1, P2 and P3 start together; P4-P6 depend on them.
@@ -80,9 +88,12 @@ Reuses: M3 experience store, `poker/agents/opponent_model.py` (Beta posteriors w
   - optional small learned model (same inputs), only if the Bayesian one leaves measurable error.
 - P2.2 Range reasoning: per-opponent distribution over 1326 holdings, updated by the action likelihoods from P2.1.
 
-Metrics (pre-registered): next-action log-loss and Brier vs hands observed (20, 100, 500, 2000, 20000); calibration
-error; parameter-recovery error for known parameters; hands needed to detect a switch; showdown-hand
-log-likelihood under the inferred range vs population range.
+Three headline measurements, each reported on its own (user, 02:23Z): next-action prediction on unseen
+opponents (log-loss and Brier vs hands observed: 20, 100, 500, 2000, 20000); calibration (a predicted 70% action
+happens about 70% of the time; reliability curve and calibration error); and switch-detection delay in hands after
+an opponent changes style, per switcher type. Also: parameter-recovery error for known parameters; showdown-hand
+log-likelihood under the inferred range vs the population range; and whether the model sees the router's
+switching between E1-A and SHARINGAN as a change of behaviour rather than noise.
 
 Accept when: the individual model beats the population baseline in log-loss from 200 hands on (CI excludes 0) and
 is no worse at 20 hands; calibration error below 0.03; switch detected within a pre-registered number of hands;
@@ -122,6 +133,11 @@ Accept when: profit against known-leak opponents rises over the base (paired, co
 gains no more than a pre-registered margin over its gain against the base; no large loss against deceptive
 opponents (BaitSwitch, switchers).
 
+Central ablation (user, 02:23Z), on fresh opponents including mid-session switchers: game-theoretic baseline
+alone; opponent model alone where defined; baseline + controlled exploitation; all three against switchers. The
+combined system counts as useful only if it beats both components without a fresh exploiter gaining more than a
+pre-registered margin.
+
 ### P6 Confirmation tournament (PR P6)
 
 E1-A, SHARINGAN B-local, PPO s48, router, best R1 arm, the CFR-based policy, the adaptive P5 agent and the PSRO
@@ -133,5 +149,8 @@ robustness (fresh ABR), external (vs SHARINGAN), population tournament, opponent
 1. Finish R1 (held-out evaluation running now) and report it against the frozen rule.
 2. Start P1.1, P2.0/P2.1 and P3.1 together, as three PRs. CPU is shared (4 cores), so runs queue; P3.1 is cheap.
 3. P2 and P3 results decide P5's design; P4 starts once P3.2 passes.
+
+The training system these milestones run in (personalities with measurable fingerprints, data format, self-play
+scheduler, learning, gates, first experiments X1-X4) is specified in `docs/spec_poker_evolution_training_v1.md`.
 
 GPU: not before profiling shows a need; MCCFR is memory- and CPU-bound.
