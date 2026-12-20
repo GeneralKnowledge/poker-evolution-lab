@@ -164,3 +164,61 @@ P5/P6 ablation (from the user's 02:23Z review), on fresh opponents including swi
 
 The architecture counts as useful only if (3) beats (1) and (2) on fresh opponents without a fresh exploiter
 gaining more than the pre-registered margin over (1).
+
+## 11. Workstream D: deliberation and tools (added 2026-12-20 02:29Z, user direction)
+
+A parallel architectural workstream; it does not delay P1-P3. The agent becomes
+**policy + opponent model + tool system + deliberation controller + game-theoretic safety baseline.**
+The research question: does an agent that chooses what to retrieve, what to compute and when to think longer beat
+an otherwise identical agent with fixed computation, at equal average compute?
+
+**Modes.** Fast mode (default, the learned policy, few or no tool calls) and thinking mode (bounded deliberation
+for high-impact or unusual spots). Thinking mode is a computational process with logged, measurable outputs, not
+a longer language-model chain.
+
+**Tools (first set).** Opponent statistics (P2 counts), opponent beliefs (P2 ranges and action probabilities with
+confidence), equity vs ranges (exists: `strategy/ranges.equity_vs_ranges`), action analyser (EV of each legal
+action from sampled rollouts against the believed ranges), similar situations (experience-store retrieval, train
+records only), strategy checker (baseline policy / CFR regrets from P3, deviation size). ICM is a separate
+tournament-track tool. Each call is charged its **measured** CPU time (microseconds, logged), not assigned units;
+the agent's budget per decision and per hand is set per experiment.
+
+**Information boundary, enforced in the API.** Tools receive only the acting player's observation (`Obs`, already
+tested to carry no hidden fields) plus the reader's public-information beliefs. Sampling tools draw unknown cards
+from the cards the player cannot see, never from the real deck order or seed. A test asserts that every tool's
+output is invariant to opponents' hole cards and the future board (the router's boundary test, extended).
+
+**What already exists.** E1-A already calls two of these internally on every decision: range equity (150
+samples) and opponent statistics (the `exploit` parameter). So "E1-A plus tools" would mostly measure E1-A
+again. The first experiment therefore starts from a stripped baseline.
+
+**D1 (first experiment, small).** All on paired deals, fresh opponents including switchers, dev/monitor seeds,
+exploratory:
+1. E1-A-lite: exploit = 0, equity against random hands, fixed samples;
+2. + opponent statistics;
+3. + range equity (= E1-A as it is today, fixed 150 samples);
+4. + bounded thinking: same average sample budget as (3), but spent adaptively (few samples on routine spots,
+   more plus an action-analyser rollout on large-pot or close spots), triggered by a simple rule first.
+
+(4) vs (3) at equal measured average compute is the core test. Report bb/100, compute per decision, and the share
+of decisions that entered thinking mode.
+
+**D2.** A learned meta-controller (when to think, which tool, when to stop) trained on the D1 logs, against the
+rule-based trigger.
+
+**Shared vs specialised tools (the user's open question).** Recommendation: every agent gets the same toolbox and
+the same budget rules; tool use is part of the evolvable genome (thinking trigger thresholds, budget split per
+tool, stop rule). Specialisation is then measured, not designed: each personality's fingerprint gains a
+tool-use profile (calls per tool per 100 decisions, thinking-mode rate, by street), and we test whether
+distinct tool-use strategies emerge and whether they pay. A control arm with hand-designed specialists (for
+example a range-reader and a simulator) checks whether designed specialisation does better than evolved. Reasons:
+a shared toolbox keeps comparisons fair (no personality wins by having a tool others lack), and it matches how
+the population evolves everything else. This needs D1 to show that tools help at all before it is worth running.
+
+**Workspace.** Each thinking-mode decision writes a structured, inspectable record (state, opponent profiles,
+ranges, tool results, candidates with values, confidence, final action) into the decision row of the common
+experiment record, so the decision analyst (section 7) and later learning can use it.
+
+**Fit with P1-P6.** P1 benchmarks at fixed compute budgets; P2 and P3 expose their models as tools; P4 lets
+population agents carry different tool-use genes; P5 trains exploitation with tool-assisted decisions; P6 compares
+fast and thinking modes under identical conditions.

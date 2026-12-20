@@ -144,6 +144,13 @@ E1-A, SHARINGAN B-local, PPO s48, router, best R1 arm, the CFR-based policy, the
 population on fresh held-out seeds (513+), duplicate decks, seat rotation. Separate boards: raw strength,
 robustness (fresh ABR), external (vs SHARINGAN), population tournament, opponent prediction.
 
+### Workstream D: deliberation and tools (parallel, does not delay P1-P3)
+
+Fast and thinking modes, a costed tool interface (opponent statistics, beliefs, equity, action analyser, similar
+situations, strategy checker) with the information boundary enforced in the API, and a deliberation controller.
+First experiment D1: stripped E1-A, then + opponent statistics, + range equity, + adaptive thinking at equal
+average compute. Details, and the recommendation on shared vs specialised tools, in the spec, section 11.
+
 ## Order and first experiments
 
 1. Finish R1 (held-out evaluation running now) and report it against the frozen rule.
