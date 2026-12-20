@@ -1,0 +1,129 @@
+{
+ "PPO s48": {
+  "soft": {
+   "facing_states": 2595,
+   "p_continue_tight_base_loose": [
+    0.3510706805310038,
+    0.5124786436672615,
+    0.6045028547560778
+   ],
+   "loose_minus_tight": 0.253432174225074,
+   "share_right_direction(>+0.01)": 0.6100192678227361,
+   "share_wrong_direction(<-0.01)": 0.0,
+   "bet_states": 1852,
+   "p_bet_foldlow_base_foldhigh": [
+    0.5204052381856342,
+    0.5190497068934289,
+    0.5620191044343352
+   ],
+   "foldhigh_minus_foldlow": 0.041613866248701004,
+   "share_right_direction_bet(>+0.01)": 0.4314254859611231,
+   "share_wrong_direction_bet(<-0.01)": 0.29265658747300216,
+   "low_equity_bet_states": 869,
+   "low_equity_foldhigh_minus_foldlow": 0.17188020299339135
+  },
+  "styles": {
+   "facing_states": 2352,
+   "p_continue_tight_base_loose": [
+    0.40891349378998587,
+    0.4820964406592911,
+    0.6031402265589659
+   ],
+   "loose_minus_tight": 0.19422673276898,
+   "share_right_direction(>+0.01)": 0.6020408163265306,
+   "share_wrong_direction(<-0.01)": 0.0,
+   "bet_states": 1135,
+   "p_bet_foldlow_base_foldhigh": [
+    0.6135434445064314,
+    0.6235458410394251,
+    0.6963451411581233
+   ],
+   "foldhigh_minus_foldlow": 0.08280169665169188,
+   "share_right_direction_bet(>+0.01)": 0.43083700440528633,
+   "share_wrong_direction_bet(<-0.01)": 0.32863436123348017,
+   "low_equity_bet_states": 346,
+   "low_equity_foldhigh_minus_foldlow": 0.2392884592591565
+  },
+  "5xE1-A": {
+   "facing_states": 2329,
+   "p_continue_tight_base_loose": [
+    0.4038608548670892,
+    0.4795335871869272,
+    0.5993026746808843
+   ],
+   "loose_minus_tight": 0.19544181981379508,
+   "share_right_direction(>+0.01)": 0.6071275225418634,
+   "share_wrong_direction(<-0.01)": 0.0,
+   "bet_states": 1208,
+   "p_bet_foldlow_base_foldhigh": [
+    0.6026354585825621,
+    0.6066227848763363,
+    0.6823198196037246
+   ],
+   "foldhigh_minus_foldlow": 0.07968436102116254,
+   "share_right_direction_bet(>+0.01)": 0.44039735099337746,
+   "share_wrong_direction_bet(<-0.01)": 0.32450331125827814,
+   "low_equity_bet_states": 395,
+   "low_equity_foldhigh_minus_foldlow": 0.23452568834091617
+  }
+ },
+ "E1-A": {
+  "soft": {
+   "states": 1198,
+   "base_replay_identical_to_real": 1.0,
+   "equity_monotone": 0.66110183639399,
+   "action_monotone": 0.9841402337228714,
+   "action_changes": 0.11686143572621036,
+   "action_wrong_direction": 0.005008347245409015,
+   "mean_eq_tight_base_wide": [
+    0.19692487479131887,
+    0.22269115191986644,
+    0.24554590984974958
+   ],
+   "by_street_action_changes": {
+    "0": 0.09958932238193019,
+    "1": 0.20454545454545456,
+    "2": 0.15714285714285714,
+    "3": 0.21212121212121213
+   }
+  },
+  "styles": {
+   "states": 1455,
+   "base_replay_identical_to_real": 1.0,
+   "equity_monotone": 0.7030927835051546,
+   "action_monotone": 0.9608247422680413,
+   "action_changes": 0.22336769759450173,
+   "action_wrong_direction": 0.01168384879725086,
+   "mean_eq_tight_base_wide": [
+    0.2690068728522337,
+    0.30094158075601374,
+    0.3275518900343643
+   ],
+   "by_street_action_changes": {
+    "0": 0.20682926829268292,
+    "1": 0.3063063063063063,
+    "2": 0.23134328358208955,
+    "3": 0.1891891891891892
+   }
+  },
+  "5xE1-A": {
+   "states": 1481,
+   "base_replay_identical_to_real": 1.0,
+   "equity_monotone": 0.6515867656988521,
+   "action_monotone": 0.950708980418636,
+   "action_changes": 0.22282241728561783,
+   "action_wrong_direction": 0.016205266711681297,
+   "mean_eq_tight_base_wide": [
+    0.26044969615124913,
+    0.2908852126941256,
+    0.315575962187711
+   ],
+   "by_street_action_changes": {
+    "0": 0.19491525423728814,
+    "1": 0.3121951219512195,
+    "2": 0.3053435114503817,
+    "3": 0.2289156626506024
+   }
+  }
+ }
+}
