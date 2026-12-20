@@ -96,3 +96,16 @@ ABR values are lower bounds, so a small value is never reported as "unexploitabl
 About 1 s per iteration: 2000-iteration arm about 35 min; R1-C adds 8 exploiter refreshes of about 500
 iterations (about 70 min). Each evaluation ABR about 1 h, five targets (s48, A, B, C, later D). Held-out
 evaluation about 20 min per arm. A + C + their evaluation: about 5 h.
+
+## Amendments
+
+1. 2026-12-20 ~00:25Z, during R1-A training, before any evaluation (user review 00:17Z: router = robustness
+   benchmark, s48 = raw-strength benchmark, kept on separate boards; check R1 has not simply become passive or
+   given up too much strength). Added secondary measures only; the decision rule above is unchanged.
+   - Router on the robustness board at the same exploiter budget: a fresh evaluation exploiter against the
+     router fallback, same protocol and seeds 485/486 (exploiter seed base 105,000,000).
+   - Each arm vs the router, paired on the held-out tables at 510-512 (alongside vs s48 and vs E1-A).
+   - Passivity check: VPIP, PFR, fold frequency, fold-to-bet, showdown rate, all-ins and action mix of each arm
+     and of s48 on the same held-out deals. Flagged as "more passive" if pooled VPIP or PFR is more than 25%
+     (relative) below s48's, or fold-to-bet more than 25% above. A flag is reported next to the result; it does
+     not change the decision rule.

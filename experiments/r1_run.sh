@@ -7,6 +7,7 @@ cd "$(dirname "$0")/.."
 PY=${PY:-/home/user/pvenv/bin/python}
 R=${R1_DIR:-/home/user/r1}
 S48=training/checkpoints/ppo_s48.npz
+ROUTER=fallback:8090,router,results/fallback_router.json  # needs the local SHARINGAN server
 ITERS=2000
 ppo() {  # arm seed_base until [league]
   $PY -m training.ppo --init $S48 --run $R/$1 --device cpu --workers 4 --decks 8 --minutes 100000 \
@@ -28,14 +29,15 @@ case $1 in
        fi
        ppo C 50000000 $((250 * (k + 1))) $R/C_league $S48
      done ;;
-  eval-*) a=${1#eval-}; base=$((80000000 + $(echo s48 A B C | tr ' ' '\n' | grep -nx $a | cut -d: -f1) * 5000000))
-     tgt=$S48; [ $a != s48 ] && tgt=$(fin $a)
+  eval-*) a=${1#eval-}; base=$((80000000 + $(echo s48 A B C router | tr ' ' '\n' | grep -nx $a | cut -d: -f1) * 5000000))
+     case $a in s48) tgt=neural:$S48 ;; router) tgt=$ROUTER ;; *) tgt=neural:$(fin $a) ;; esac
      mkdir -p $R/abr_$a
-     $PY research/exploit_abr.py neural:$tgt --iters 3000 --seed-base $base --confirm --eval-seeds 485 486 \
+     $PY research/exploit_abr.py $tgt --iters 3000 --seed-base $base --confirm --eval-seeds 485 486 \
        --eval-decks 1000 --run $R/abr_$a --out results/r1_abr_$a.json >> $R/abr_$a.log 2>&1 ;;
   heldout-*) a=${1#heldout-}
      for s in 510 511 512; do
        [ -f results/r1_heldout_${a}_$s.json ] || $PY research/r1_heldout.py neural:$(fin $a) neural:$S48 $s results/r1_heldout_${a}_$s.json >> $R/heldout_$a.log 2>&1
+       [ -f results/r1_heldout_${a}_router_$s.json ] || $PY research/r1_heldout.py neural:$(fin $a) $ROUTER $s results/r1_heldout_${a}_router_$s.json >> $R/heldout_$a.log 2>&1
        [ -f results/r1_heldout_${a}_e1a_$s.json ] || $PY research/r1_heldout.py neural:$(fin $a) mathematical $s results/r1_heldout_${a}_e1a_$s.json >> $R/heldout_$a.log 2>&1
      done ;;
 esac

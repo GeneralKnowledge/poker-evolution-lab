@@ -22,5 +22,7 @@ for t, opps in TABLES.items():
     a = run_match([spec] + lo, decks, seed, workers=4, allow_heldout=True)
     b = run_match([base] + lo, decks, seed, workers=4, allow_heldout=True)
     out[t] = paired_diff(a, b)
+    keep = ("vpip", "pfr", "fold_freq", "fold_to_bet", "wtsd", "allin_hands", "action_mix", "action_entropy_bits")
+    out[t]["style"] = {"subject": {k: a["agents"][0][k] for k in keep}, "baseline": {k: b["agents"][0][k] for k in keep}}
     print(t, out[t], flush=True)
 json.dump(out, open(out_path, "w"), indent=1)
