@@ -1,7 +1,8 @@
-# R1: robustness training for PPO s48 (pre-registration, DRAFT)
+# R1: robustness training for PPO s48 (pre-registration, FROZEN)
 
-Status: DRAFT. Nothing in this file has been run. The router's ABR round-2 result is in (2026-12-20), so both
-thresholds below are now proposed; they wait for the user's confirmation. Once the open items are filled the file is frozen in a commit and only then does any R1 run start.
+Status: FROZEN 2026-12-20 ~00:15Z, before any R1 run. The user confirmed both thresholds on 2026-12-20 00:09Z
+(decision card: "Confirm: -100 exploit, -25 win rate"). Runner: `experiments/r1_run.sh`. Any later change to
+this file is an amendment, dated, and listed at the end; results never change the rule.
 
 ## Question
 
@@ -55,23 +56,40 @@ An arm meets the criterion only if both hold:
 
 - **Exploitability down:** its fresh-exploiter edge is below s48's fresh-exploiter edge, difference larger
   than 1.96 x combined standard error on the pooled confirmation seeds, and lower on each seed.
-  Minimum effect size (PROPOSED, awaiting the user's confirmation): the pooled reduction is at least
+  Minimum effect size (confirmed by the user): the pooled reduction is at least
   100 bb/100, about a third of s48's round-2 exploiter edge (+303 / +391). Context from round 2 (exploratory,
   equal budget): the router fallback's trained exploiter reached only +20 / -15 bb/100, so an edge far below
   s48's is reachable by some policy at this exploiter budget.
 - **Win rate kept:** pooled held-out (arm - s48) lower 95% bound above -M bb/100, with no Holm-significant
-  loss on any held-out table. M: proposed 25 bb/100 (about a tenth of s48's held-out edge over E1-A); to be
-  confirmed before freezing.
+  loss on any held-out table. M = 25 bb/100 (about a tenth of s48's held-out edge over E1-A; confirmed by the user).
 
 Otherwise "not demonstrated". A failed arm is reported as failed; no retuning on the evaluation seeds;
 ABR values are lower bounds, so a small value is never reported as "unexploitable".
 
-## Seeds to reserve when frozen
+## Seeds (reserved in experience/seeds.py with this commit)
 
-- confirm 485, 486: R1 exploitability evaluation
-- held-out 510, 511, 512: R1 held-out win rate
-- train: R1-A 4,000,000+, R1-B 5,000,000+, R1-C 6,000,000+ (learner); exploiters inside training 7,000,000+;
-  evaluation exploiters 8,000,000+
+- confirm 485, 486: R1 exploitability evaluation (1000 decks each)
+- held-out 510, 511, 512: R1 held-out win rate (1500 decks per table)
+- train, actor seed = base + iteration x 1000 + worker, blocks disjoint:
+  R1-A 30,000,000; R1-B 40,000,000; R1-C 50,000,000; R1-C in-training exploiter k (k = 0..7) 60,000,000 + k x 1,000,000;
+  evaluation exploiters 80,000,000 + i x 5,000,000 (i = 1 s48, 2 A, 3 B, 4 C)
+
+## Implementation details fixed now
+
+- Learner: `training/ppo.py` from `ppo_s48.npz` (exact weight round trip), 4 workers x 8 decks per iteration,
+  lr 3e-4, fresh Adam, iterations 1-2000, checkpoint every 10 iterations, historical stream = last 12 of the
+  arm's own checkpoints; in B and C also always ppo_s48. No in-training evaluation.
+- Exploiter seat: in B and C, when the league is non-empty, one of the four fixture seats goes to an exploiter
+  drawn uniformly from the league each actor job.
+- R1-B league: the three round-2 ABR exploiters (training/checkpoints/r1_league_B, sha256 prefixes
+  2f5a73cd vs E1-A, 4ac10e75 vs s48, 6c4eef38 vs router).
+- R1-C refresh: before iterations 1, 251, ..., 1751 a new exploiter (bc_s48 init, 500 iterations, about 96K
+  hands, table = exploiter + 5 copies of the current checkpoint) is trained and added; none is ever removed.
+- Evaluation exploiters: `research/exploit_abr.py` 3000 iterations against the final checkpoint (it02000),
+  edge = [exploiter + 5 targets] - [target + 5 targets] paired; pooled over 485/486 with combined se.
+- Held-out: `research/r1_heldout.py`, arm vs s48 and (continuity) arm vs E1-A, H1-H3, seeds 510-512.
+- Interrupted steps resume from their last checkpoint (container restarts); a resumed step differs from an
+  uninterrupted one only by CPU float noise (~1e-7 on weights in the ABR test).
 
 ## Estimated cost (cloud CPU, 4 workers, planning only)
 
