@@ -16,37 +16,63 @@ import multiprocessing as mp
 import random
 import statistics
 import sys
+from collections import defaultdict
 
 sys.path.insert(0, ".")
 
 BINS = [(0, 20), (20, 100), (100, 200), (200, 500), (500, 2000), (2000, 10 ** 9)]
 
 
+TUNE_PATTERNS = ("abrupt", "repeated")        # switching patterns seen when tuning
+EVAL_PATTERNS = ("gradual", "abrupt_late", "repeated_fast")  # different patterns for evaluation
+LEARNED = ["mathematical", "baitswitch", "showbluffer", "neural:training/checkpoints/ppo_s48.npz",
+           "fallback:8090,router,results/fallback_router.json"]
+
+
+def _make_switcher(pattern, rng, seed, hands):
+    from poker.intel.opponents import PatternSwitcher, random_genome
+    ga, gb = random_genome(rng), random_genome(rng)
+    if pattern == "abrupt":
+        kw = {"pattern": "abrupt", "at": rng.randint(300, 1500)}
+    elif pattern == "repeated":
+        kw = {"pattern": "repeated", "period": rng.randint(400, 800)}
+    elif pattern == "gradual":
+        kw = {"pattern": "gradual", "at": rng.randint(300, 1500), "ramp": rng.randint(100, 400)}
+    elif pattern == "abrupt_late":
+        kw = {"pattern": "abrupt", "at": rng.randint(1600, 2400)}
+    else:  # repeated_fast
+        kw = {"pattern": "repeated", "period": rng.randint(150, 300)}
+    ag = PatternSwitcher(seed, ga, gb, **kw)
+    return ag, {"type": "switcher", "genome_a": ga, "genome_b": gb, **kw, "pattern": pattern, "mechanism": kw["pattern"],
+                "changes": ag.changes(hands)}
+
+
 def _session(args):
     kind, idx, hands = args
     from poker.agents.genome import GenomeAgent
     from poker.environment.game import play_hand
-    from poker.intel.opponents import Switcher, random_genome
+    from poker.intel.opponents import random_genome
     from poker.intel.reader import decisions
     from tournaments.opponents import make
     from tournaments.runner import deck_for
     from tournaments.seating import rotations
 
-    seed = (20_000_000 if kind == "train" else 7100) + idx
+    seed = (20_100_000 if kind == "train" else 7200) + idx
     rng = random.Random(seed * 7919)
     agents, meta = [], []
     for j in range(6):
         aseed = seed * 100 + j
-        if kind == "train" or j < 2:
+        if j < (3 if kind == "train" else 2):
             g = random_genome(rng)
             agents.append(GenomeAgent(aseed, g))
             meta.append({"type": "genome", "genome": g})
-        elif j < 4:
-            ga, gb, at = random_genome(rng), random_genome(rng), rng.randint(300, 1500)
-            agents.append(Switcher(aseed, ga, gb, at))
-            meta.append({"type": "switcher", "genome_a": ga, "genome_b": gb, "switch_at": at})
+        elif kind == "train" or j < 4:
+            pats = TUNE_PATTERNS if kind == "train" else EVAL_PATTERNS
+            ag, m = _make_switcher(pats[(idx + j) % len(pats)], rng, aseed, hands)
+            agents.append(ag)
+            meta.append(m)
         else:
-            spec = rng.choice(["mathematical", "baitswitch", "showbluffer", "neural:training/checkpoints/ppo_s48.npz"])
+            spec = LEARNED[(idx * 2 + j) % len(LEARNED)]
             agents.append(make(spec, aseed))
             meta.append({"type": spec})
     names = [f"s{idx}p{j}" for j in range(6)]
@@ -56,16 +82,7 @@ def _session(args):
         for i, ag in enumerate(agents):
             ag.rng.seed(seed * 1_000_003 + k * 31 + i)
         for rot in rotations(6):
-            res = []
-            rec_players = [names[a] for a in rot]
-            from poker.environment.observations import PublicResult  # noqa: F401
             captured = {}
-
-            class _Tap:  # captures the PublicResult every agent receives
-                def __init__(self, inner):
-                    self.inner = inner
-
-            # play_hand gives every agent the same PublicResult; wrap end_hand of seat 0's agent to capture it
             first = agents[rot[0]]
             orig = first.end_hand
 
@@ -74,11 +91,10 @@ def _session(args):
                 orig(result)
 
             first.end_hand = grab
-            play_hand([agents[a] for a in rot], deck, players=rec_players, rng=random.Random(seed + k))
+            play_hand([agents[a] for a in rot], deck, players=[names[a] for a in rot], rng=random.Random(seed + k))
             first.end_hand = orig
-            out.append([h, [list(d[0:1]) + [list(d[1]), d[2]] for d in decisions(captured["r"])]])
+            out.append([h, [[d[0], list(d[1]), d[2]] for d in decisions(captured["r"])]])
             h += 1
-            del res
     return {"session": idx, "kind": kind, "seed": seed, "players": dict(zip(names, meta)), "hands": out}
 
 
@@ -131,112 +147,169 @@ def mean_ll(sessions, make_model):
     return tot / n
 
 
+class Frozen:
+    def __init__(self, pop):
+        self.pop = pop
+
+    def predict(self, p, ctx):
+        return self.pop.predict(p, ctx)
+
+    def observe(self, *a):
+        pass
+
+
+def _quiet_hands(meta, h):
+    """True if player behaviour is not changing at hand h (non-switchers always; switchers before the first change)."""
+    ch = meta.get("changes")
+    return not ch or h < ch[0]
+
+
+def _alarm_stats(sessions, make_det, alarm_fn, threshold):
+    """Run a detector online; returns (false alarms per 1000 quiet player-hands, per-change delays by pattern)."""
+    fa, quiet = 0, 0
+    delays = defaultdict(list)
+    missed = defaultdict(int)
+    for s in sessions:
+        det = make_det()
+        pending = {p: list(m.get("changes", [])) for p, m in s["players"].items()}
+        for h, decs in s["hands"]:
+            for player, ctx, a in decs:
+                det.observe(player, tuple(ctx), a)
+            for p, m in s["players"].items():
+                q = _quiet_hands(m, h)
+                quiet += q
+                due = [c for c in pending[p] if c <= h]
+                fired = alarm_fn(det, p) > threshold
+                if fired:
+                    if due:
+                        delays[m["pattern"]].append(h - due[-1])
+                        pending[p] = [c for c in pending[p] if c > h]
+                    elif q:
+                        fa += 1
+                    if hasattr(det, "reset"):
+                        det.reset(p)
+                # a change is missed once the next change arrives first
+                if len(due) > 1:
+                    missed[m["pattern"]] += len(due) - 1
+                    pending[p] = [due[-1]] + [c for c in pending[p] if c > h]
+        for p, m in s["players"].items():
+            if pending[p]:
+                missed[m.get("pattern", "-")] += len(pending[p])
+    return 1000 * fa / max(1, quiet), delays, missed
+
+
 def evaluate(train_path, eval_path, out_path):
-    from poker.intel.reader import IndividualModel, SwitchDetector
+    from poker.intel.reader import ChangePointModel, IndividualModel, SwitchDetector
     train, ev = load(train_path), load(eval_path)
     half = len(train) // 2
-    pop_fit = fit_population(train[:half])  # tune on the other half of train sessions
+    pop_fit = fit_population(train[:half])
     tune = train[half:]
-    k_grid = [2, 5, 10, 20, 50, 100]
-    ks = {k: mean_ll(tune, lambda k=k: IndividualModel(pop_fit, k)) for k in k_grid}
+    ks = {k: mean_ll(tune, lambda k=k: IndividualModel(pop_fit, k)) for k in (5, 10, 20, 50, 100)}
     k_best = min(ks, key=ks.get)
-    d_grid = [1.0, 0.999, 0.998, 0.995, 0.99]
-    ds = {d: mean_ll(tune, lambda d=d: IndividualModel(pop_fit, k_best, d)) for d in d_grid}
+    ds = {d: mean_ll(tune, lambda d=d: IndividualModel(pop_fit, k_best, d)) for d in (1.0, 0.999, 0.998, 0.995, 0.99)}
     d_best = min(ds, key=ds.get)
-    # switch threshold: false-alarm rate on train sessions (no switchers there) <= 1 per 1000 player-hands
-    scores = []
-
-    def on_hand_t(s, h, ms):
-        if h % 10 == 0:
-            for p in s["players"]:
-                scores.append(ms["det"].score(p))
-    _replay(tune, lambda s: {"det": SwitchDetector(pop_fit)}, on_hand=on_hand_t)
-    scores.sort()
-    thr = scores[int(0.99 * len(scores))] if scores else 12.0
+    hs = {h: mean_ll(tune, lambda h=h: ChangePointModel(pop_fit, k_best, h)) for h in (1 / 300, 1 / 1000, 1 / 3000, 1 / 10000)}
+    h_best = min(hs, key=hs.get)
+    # detector thresholds: at most 1 false alarm per 1000 quiet player-hands on the tuning sessions
+    def pick(make_det, fn, grid):
+        for t in grid:
+            fa, _, _ = _alarm_stats(tune, make_det, fn, t)
+            if fa <= 1.0:
+                return t, fa
+        return grid[-1], fa
+    lr_t, lr_fa = pick(lambda: SwitchDetector(pop_fit, k=k_best), lambda d, p: d.score(p), [2, 3, 4, 5, 6, 8, 10, 12, 16, 20])
+    cp_t, cp_fa = pick(lambda: _CPDet(pop_fit, k_best, h_best), lambda d, p: d.m.recent_change(p, 40),
+                       [0.02, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99])
     pop = fit_population(train)
 
-    rows = {}  # (session, player) -> list of (seen hands, ll_pop, ll_ind, ll_dec)
-    calib = {m: [] for m in ("pop", "ind", "dec")}
+    rows = {}
+    calib = {m: [] for m in ("pop", "ind", "dec", "cpd")}
+    post = defaultdict(lambda: defaultdict(list))  # pattern -> model -> log-loss in the 100 hands after a change
 
     def on_pred(s, h, p, ctx, a, preds):
-        rows.setdefault((s["session"], p), []).append(
-            (h, -math.log(preds["pop"][a]), -math.log(preds["ind"][a]), -math.log(preds["dec"][a])))
+        ll = {m: -math.log(preds[m][a]) for m in preds}
+        rows.setdefault((s["session"], p), []).append((h, ll))
         for m in calib:
             for x, q in preds[m].items():
                 calib[m].append((q, 1.0 if x == a else 0.0))
-
-    class Frozen:
-        def __init__(self, pop):
-            self.pop = pop
-
-        def predict(self, p, ctx):
-            return self.pop.predict(p, ctx)
-
-        def observe(self, *a):
-            pass
+        meta = s["players"][p]
+        for c in meta.get("changes", []):
+            if c <= h < c + 100:
+                for m, v in ll.items():
+                    post[meta["pattern"]][m].append(v)
 
     _replay(ev, lambda s: {"pop": Frozen(pop), "ind": IndividualModel(pop, k_best),
-                           "dec": IndividualModel(pop, k_best, d_best)}, on_pred)
-    types = {(s["session"], p): m["type"] for s in ev for p, m in s["players"].items()}
-    out = {"status": "EXPLORATORY: monitor seeds 7100+, P2.0/P2.1 development run",
-           "tuned_on_train": {"k_shrink": k_best, "k_grid_logloss": ks, "decay": d_best, "decay_grid_logloss": ds,
-                              "switch_threshold_nats": thr},
-           "bins": {}, "by_type": {}, "calibration": {}, "switch": {}}
+                           "dec": IndividualModel(pop, k_best, d_best), "cpd": ChangePointModel(pop, k_best, h_best)},
+            on_pred)
+    types = {(s["session"], p): (m.get("pattern") or m["type"]) for s in ev for p, m in s["players"].items()}
+    out = {"status": "EXPLORATORY: monitor seeds 7200+, P2 round 2 (switchers in tuning, change-point model)",
+           "tune_patterns": TUNE_PATTERNS, "eval_patterns": EVAL_PATTERNS,
+           "tuned_on_train": {"k_shrink": k_best, "k_grid": ks, "decay": d_best, "decay_grid": ds,
+                              "hazard": h_best, "hazard_grid": {str(k): v for k, v in hs.items()},
+                              "lr_threshold": lr_t, "lr_false_alarms_tune": lr_fa,
+                              "cpd_threshold": cp_t, "cpd_false_alarms_tune": cp_fa},
+           "bins": {}, "by_type": {}, "after_change_logloss": {}, "calibration": {}, "detection": {}}
+    models = ("pop", "ind", "dec", "cpd")
     for lo, hi in BINS:
-        diffs = {"ind": [], "dec": []}
-        base = []
+        b = {}
+        per = {m: [] for m in models}
         for key, r in rows.items():
             sel = [x for x in r if lo <= x[0] < hi]
             if len(sel) < 5:
                 continue
-            base.append(statistics.fmean(x[1] for x in sel))
-            diffs["ind"].append(statistics.fmean(x[1] - x[2] for x in sel))
-            diffs["dec"].append(statistics.fmean(x[1] - x[3] for x in sel))
-        b = {"opponents": len(base), "pop_logloss": statistics.fmean(base) if base else None}
-        for m, d in diffs.items():
+            for m in models:
+                per[m].append(statistics.fmean(x[1][m] for x in sel))
+        b["opponents"] = len(per["pop"])
+        b["pop_logloss"] = statistics.fmean(per["pop"]) if per["pop"] else None
+        for m in ("ind", "dec", "cpd"):
+            d = [x - y for x, y in zip(per["pop"], per[m])]
             if len(d) > 1:
                 mu, se = statistics.fmean(d), statistics.stdev(d) / math.sqrt(len(d))
                 b[f"{m}_gain_vs_pop"] = {"mean": mu, "ci95": [mu - 1.96 * se, mu + 1.96 * se]}
         out["bins"][f"{lo}-{hi if hi < 10**9 else 'inf'}"] = b
     for t in sorted(set(types.values())):
         sel = [x for key, r in rows.items() if types[key] == t for x in r]
-        out["by_type"][t] = {m: statistics.fmean(x[i] for x in sel) for i, m in ((1, "pop"), (2, "ind"), (3, "dec"))}
+        out["by_type"][t] = {m: statistics.fmean(x[1][m] for x in sel) for m in models}
+    for pat, d in post.items():
+        out["after_change_logloss"][pat] = {m: statistics.fmean(v) for m, v in d.items()}
     for m, pts in calib.items():
         bins = [[] for _ in range(10)]
         for q, y in pts:
             bins[min(9, int(q * 10))].append((q, y))
-        ece = sum(len(b) * abs(statistics.fmean(q for q, _ in b) - statistics.fmean(y for _, y in b))
-                  for b in bins if b) / len(pts)
-        out["calibration"][m] = {"ece": ece, "reliability": [
-            [statistics.fmean(q for q, _ in b), statistics.fmean(y for _, y in b), len(b)] for b in bins if b]}
-    # switch detection on eval sessions
-    delays, false_alarms, player_hands = [], 0, 0
-    first_alarm = {}
-
-    def on_hand_e(s, h, ms):
-        nonlocal false_alarms, player_hands
-        det = ms["det"]
-        for p, m in s["players"].items():
-            player_hands += 1
-            if det.alarm(p):
-                sw = m.get("switch_at")
-                if sw is not None and h >= sw and (s["session"], p) not in first_alarm:
-                    first_alarm[(s["session"], p)] = h - sw
-                elif sw is None or h < sw:
-                    false_alarms += 1
-                det.reset(p)
-    _replay(ev, lambda s: {"det": SwitchDetector(pop, threshold=thr)}, on_hand=on_hand_e)
-    n_sw = sum(1 for s in ev for m in s["players"].values() if m["type"] == "switcher")
-    delays = sorted(first_alarm.values())
-    out["switch"] = {"switchers": n_sw, "detected": len(delays), "delay_hands": delays,
-                     "median_delay": statistics.median(delays) if delays else None,
-                     "false_alarms_per_1000_player_hands": 1000 * false_alarms / max(1, player_hands)}
+        out["calibration"][m] = {"ece": sum(len(b) * abs(statistics.fmean(q for q, _ in b) - statistics.fmean(y for _, y in b))
+                                            for b in bins if b) / len(pts)}
+    for name, make_det, fn, t in (("likelihood_ratio", lambda: SwitchDetector(pop, k=k_best), lambda d, p: d.score(p), lr_t),
+                                  ("change_point", lambda: _CPDet(pop, k_best, h_best), lambda d, p: d.m.recent_change(p, 40), cp_t)):
+        fa, delays, missed = _alarm_stats(ev, make_det, fn, t)
+        per = {}
+        for pat in sorted(set(delays) | set(missed)):
+            dl = sorted(delays.get(pat, []))
+            n = len(dl) + missed.get(pat, 0)
+            per[pat] = {"changes": n, "detected": len(dl), "median_delay": statistics.median(dl) if dl else None,
+                        "within_25": sum(x <= 25 for x in dl), "within_50": sum(x <= 50 for x in dl),
+                        "within_100": sum(x <= 100 for x in dl)}
+        out["detection"][name] = {"false_alarms_per_1000_quiet_player_hands": fa, "by_pattern": per}
     json.dump(out, open(out_path, "w"), indent=1)
-    print(json.dumps({k: out[k] for k in ("tuned_on_train", "switch")}, indent=1))
+    print(json.dumps(out["tuned_on_train"], indent=0))
     for b, v in out["bins"].items():
-        print(b, v)
-    print(out["by_type"])
+        print(b, {k: (round(x["mean"], 3) if isinstance(x, dict) else x) for k, x in v.items()})
+    print(json.dumps(out["after_change_logloss"]))
     print({m: round(v["ece"], 4) for m, v in out["calibration"].items()})
+    print(json.dumps(out["detection"], indent=1))
+
+
+class _CPDet:
+    """Change-point model used as a detector: alarm on a high posterior of a recent change; reset = keep going."""
+
+    def __init__(self, pop, k, h):
+        from poker.intel.reader import ChangePointModel
+        self.m = ChangePointModel(pop, k, h)
+
+    def observe(self, p, ctx, a):
+        self.m.observe(p, ctx, a)
+
+    def reset(self, p):
+        self.m.accept_change(p)
 
 
 if __name__ == "__main__":

@@ -125,3 +125,73 @@ class SwitchDetector:
         self.long.c[player].clear()
         for ctx, a in self.recent[player]:
             self.long.c[player][ctx][a] += 1
+
+
+class ChangePointModel:
+    """Bayesian online change-point model (Adams & MacKay 2007) per player.
+
+    Each hypothesis is a segment start; within a segment the player's actions follow per-context Dirichlet
+    counts shrunk to the population (strength k). A change happens before any observation with probability
+    `hazard`. Hypotheses are pruned to the `keep` most probable. Prediction mixes all segments.
+    `recent_change(player, within)` = posterior probability that the current segment is shorter than `within`
+    observations.
+    """
+
+    def __init__(self, pop: PopulationModel, k: float = 20.0, hazard: float = 1 / 2000, keep: int = 25):
+        self.pop, self.k, self.h, self.keep = pop, k, hazard, keep
+        self.hyp = defaultdict(lambda: [[1.0, 0, defaultdict(lambda: defaultdict(float))]])  # [w, length, counts]
+        self.t = defaultdict(int)  # observations since the start of known history (or the last accepted change)
+
+    def _pred(self, counts, ctx, legal, prior):
+        c = counts[ctx]
+        n = sum(c[a] for a in legal)
+        return {a: (c[a] + self.k * prior[a]) / (n + self.k) for a in legal}
+
+    def predict(self, player, ctx):
+        legal = legal_classes(ctx)
+        prior = self.pop.predict(player, ctx)
+        hs = self.hyp[player]
+        out = {a: 0.0 for a in legal}
+        for w, _, counts in hs:
+            p = self._pred(counts, ctx, legal, prior)
+            for a in legal:
+                out[a] += w * (1 - self.h) * p[a]
+        for a in legal:
+            out[a] += self.h * prior[a]  # a change right now: fresh segment
+        return out
+
+    def observe(self, player, ctx, a):
+        legal = legal_classes(ctx)
+        prior = self.pop.predict(player, ctx)
+        hs = self.hyp[player]
+        grown, cp = [], 0.0
+        for w, n, counts in hs:
+            p = self._pred(counts, ctx, legal, prior)[a]
+            grown.append([w * (1 - self.h) * p, n + 1, counts])
+            cp += w * self.h * prior[a]
+        fresh = defaultdict(lambda: defaultdict(float))
+        grown.append([cp, 1, fresh])
+        z = sum(g[0] for g in grown)
+        for g in grown:
+            g[0] /= z
+            g[2][ctx][a] += 1  # every segment, including the new one, now contains this action
+        grown.sort(key=lambda g: -g[0])
+        grown = grown[: self.keep]
+        z = sum(g[0] for g in grown)
+        for g in grown:
+            g[0] /= z
+        self.hyp[player] = grown
+        self.t[player] += 1
+
+    def recent_change(self, player, within: int = 30) -> float:
+        """Posterior that a change happened within the last `within` observations. The segment that starts at the
+        beginning of known history is not a change, so it never counts (a new opponent is not a switch)."""
+        t = self.t[player]
+        return sum(w for w, n, _ in self.hyp[player] if n < within and n < t)
+
+    def accept_change(self, player):
+        """Collapse to the most probable segment and treat its start as the new beginning of known history,
+        so the same change does not fire again."""
+        best = max(self.hyp[player], key=lambda g: g[0])
+        self.hyp[player] = [[1.0, best[1], best[2]]]
+        self.t[player] = best[1]

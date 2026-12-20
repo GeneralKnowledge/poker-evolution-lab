@@ -1,0 +1,24 @@
+{
+ "likelihood_ratio": {
+  "genome": 0.58,
+  "gradual": 0.4,
+  "abrupt_late": 0.42,
+  "baitswitch": 4.7,
+  "showbluffer": 0.11,
+  "repeated_fast": 0.0,
+  "mathematical": 0.63,
+  "neural:training/checkpoints/ppo_s48.npz": 0.11,
+  "fallback": 0.7
+ },
+ "change_point": {
+  "genome": 1.33,
+  "gradual": 0.23,
+  "abrupt_late": 0.76,
+  "baitswitch": 46.11,
+  "showbluffer": 0.98,
+  "repeated_fast": 0.0,
+  "mathematical": 0.25,
+  "neural:training/checkpoints/ppo_s48.npz": 2.42,
+  "fallback": 1.08
+ }
+}

@@ -3,7 +3,7 @@ import dataclasses
 import random
 
 from poker.environment.observations import PublicResult
-from poker.intel.reader import (IndividualModel, PopulationModel, SwitchDetector, context, decisions,
+from poker.intel.reader import (ChangePointModel, IndividualModel, PopulationModel, SwitchDetector, context, decisions,
                                 legal_classes)
 
 
@@ -49,3 +49,24 @@ def test_switch_detector_fires_after_style_change():
 def test_legal_classes():
     assert legal_classes((0, "blind", "none")) == ("c", "r")
     assert legal_classes((2, "early", "large")) == ("f", "c", "r")
+
+
+def test_change_point_model_new_opponent_is_not_a_change_and_switch_is():
+    pop = PopulationModel()
+    ctx = (1, "late", "none")
+    for a in "cr" * 50:
+        pop.observe("x", ctx, a)
+    m = ChangePointModel(pop, k=20, hazard=1 / 1000)
+    rng = random.Random(1)
+    quiet = []
+    for _ in range(300):
+        m.observe("p", ctx, "c" if rng.random() < 0.9 else "r")
+        quiet.append(m.recent_change("p", 40))
+    # the start of known history never counts as a change; noise moves the posterior only a little
+    assert quiet[0] == 0.0 and max(quiet) < 0.5 and sum(quiet) / len(quiet) < 0.05
+    for _ in range(40):
+        m.observe("p", ctx, "r" if rng.random() < 0.9 else "c")
+    assert m.recent_change("p", 60) > 0.9
+    m.accept_change("p")
+    assert m.recent_change("p", 60) == 0.0
+    assert m.predict("p", ctx)["r"] > 0.6
