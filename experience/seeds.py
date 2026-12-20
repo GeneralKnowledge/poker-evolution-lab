@@ -32,4 +32,7 @@ def purpose_of_seed(seed: int) -> str:
 CONFIRM_SEEDS_USED = {**{s: "router fallback confirmation" for s in [*range(450, 455), *range(470, 475)]},
                       **{s: "PPO s48 vs router comparison" for s in [*range(460, 465), *range(480, 485)]},
                       485: "R1 exploitability evaluation", 486: "R1 exploitability evaluation",
-                      455: "ABR3 stronger-attacker evaluation", 456: "ABR3 stronger-attacker evaluation"}
+                      455: "ABR3 stronger-attacker evaluation", 456: "ABR3 stronger-attacker evaluation",
+                      457: "D bounded exploitation evaluation", 458: "D bounded exploitation evaluation",
+                      459: "D bounded exploitation evaluation", 465: "D bounded exploitation evaluation",
+                      466: "ABR4 router re-measure", 467: "ABR4 router re-measure"}
