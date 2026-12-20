@@ -27,6 +27,14 @@ def _calibrated(seed=0):
 REGISTRY["mathematical_cal"] = _calibrated  # experimental: E1-A + post-flop equity calibration layer
 
 
+def _calibrated_opp(seed=0):
+    from poker.agents.calibrated import CalibratedOpponentAgent
+    return CalibratedOpponentAgent(seed)
+
+
+REGISTRY["mathematical_cal_opp"] = _calibrated_opp  # experiment B1: calibration also conditioned on the reader
+
+
 class HeldoutAccessError(RuntimeError):
     pass
 
