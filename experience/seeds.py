@@ -29,4 +29,7 @@ def purpose_of_seed(seed: int) -> str:
 
 # Confirmation seeds already used (each by a run pre-registered in results/*prereg*.json). Never reuse.
 CONFIRM_SEEDS_USED = {**{s: "router fallback confirmation" for s in [*range(450, 455), *range(470, 475)]},
-                      **{s: "PPO s48 vs router comparison" for s in [*range(460, 465), *range(480, 485)]}}
+                      **{s: "PPO s48 vs router comparison" for s in [*range(460, 465), *range(480, 485)]},
+                      # Other confirmation runs on parallel branches (PRs 3, 6, 7, 12-14) also used 455-459,
+                      # 465-467, 485-497. Decision disagreement analysis (experiments/disagree_prereg.md):
+                      468: "decision disagreement analysis", 469: "decision disagreement analysis"}
