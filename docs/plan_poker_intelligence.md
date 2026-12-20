@@ -29,6 +29,18 @@ not a weakness; and R1 is running, with the exploitability half of R1-C already 
 
 The router is the robustness benchmark and PPO s48 the raw-strength benchmark. They stay on separate boards.
 
+### Update 2026-12-20 ~18Z
+
+| Area | State | Evidence |
+|---|---|---|
+| R1 robustness | closed: both arms NOT DEMONSTRATED | results/r1_report.json (PR 3) |
+| P1 vs SHARINGAN B-local | "no established difference" for E1-A, PPO s48 and router under the frozen rule (all ahead pooled; all lose the 5xSHARINGAN table) | PR 7 |
+| P2 opponent reader | per-opponent model and change-point prediction CONFIRMED; faster switch detection NOT DEMONSTRATED | PR 6 |
+| P3 CFR/CFR+/MCCFR | matches OpenSpiel exploitability on Kuhn/Leduc | PR 5 |
+| Decision reliability | checker v2 + receipts; E1-A post-flop belief over-optimistic (+8 to +16 pts, +20 when it thinks it is ahead); PPO s48 over-folds | PR 8, 9 |
+| E1-A calibration layer | calibration error 0.114 -> 0.016; paired vs E1-A +15.5 [+4.6, +26.4] (exploratory) | PR 11 |
+| Decision thought records | five-stage records, estimate/decide split of E1-A (bit-identical) | PR 10 (thought-process thread) |
+
 ## Fixed rules for every milestone
 
 - PokerKit is the only rules authority. Cash six-max 100 bb and SNG are separate tracks; nothing in one changes
@@ -150,6 +162,43 @@ Fast and thinking modes, a costed tool interface (opponent statistics, beliefs, 
 situations, strategy checker) with the information boundary enforced in the API, and a deliberation controller.
 First experiment D1: stripped E1-A, then + opponent statistics, + range equity, + adaptive thinking at equal
 average compute. Details, and the recommendation on shared vs specialised tools, in the spec, section 11.
+
+## Cooperating specialists: experiments A-E (added 2026-12-20 17:41Z, user direction)
+
+The agent is treated as a team of cooperating processes that produces one accountable decision: state
+understanding -> specialists (ranges, equity/draws, betting, opponent reader, tournament/ICM) -> a decision
+controller that balances strategic quality, bounded exploitation, uncertainty and computation -> action -> a decision
+record. This is a set of questions inside this plan, not a new architecture: every arm is built from components that
+already exist or are planned here, and every specialist design is tested against a single shared-policy baseline at
+equal compute. Complexity is not evidence. Robust strategy first, bounded exploitation second.
+
+Mapping onto existing work: range specialist = E1-A's range estimate + calibration layer (PR 11); equity/draws =
+poker/strategy/equity.py; betting = sizing and fold-equity logic; opponent specialist = the P2 reader (PR 6);
+tournament specialist = ICM in the SNG track only; coordinator = the deliberation controller of workstream D;
+decision record = M3 store + receipts (PR 9) + thought records (PR 10). Hidden cards reach only evaluation and
+training, never a live component; the opponent reader works from observed actions and shown cards only.
+
+| Exp | Question | Arms (equal measured CPU time unless stated) | Builds on | First step |
+|---|---|---|---|---|
+| A | Does specialisation beat one general policy? | shared policy vs hard-routed specialists vs soft-gated specialists; same parameters, data, teacher and inference cost (router counted) | PC2 design (general vs street specialists) | needs training data: after B and C |
+| B | Do specialists that exchange information beat isolated ones? | B1: range specialist with vs without the opponent reader's beliefs (opponent-conditioned calibration, the next step PR 11 points to); later B2: betting specialist with vs without range posterior | PR 6, PR 11 | B1 first (cheap, CPU) |
+| C | Does spending more effort on hard decisions improve results per CPU-second? | fixed effort vs difficulty-allocated effort (more samples, range detail, specialists woken) at equal mean CPU; difficulty from information available at the time (pot/stack at risk, gap between top actions, belief uncertainty, unusual opponent aggression) | D1 in the spec, section 11 | D1 = C, second |
+| D | Can opponent modelling add profit without making the policy exploitable? | robust baseline vs baseline + bounded exploitation (deviation limited by opponent-model confidence) vs unbounded; style switches (abrupt/gradual/repeated) from P2 | P5 ablation, ABR | after P3.2/P4 |
+| E | Can recorded reasoning find mistakes and produce better training examples? | E1: blind diagnosis (an LLM reads E1-A and PPO s48 decision records without results; compared with the measured classifications of PR 8/9/11); E2: training on record-selected examples vs the same number of random examples | PR 9, PR 10 | with the thought-process thread |
+
+Every experiment reports: cash bb/100 and SNG results separately (SNG only through the SNG track; ICM never touches
+cash results); paired CIs over duplicate deals and seat rotation; exploitability (ABR lower bound) where measurable;
+worst-table result (Holm); decision latency and total CPU; unfamiliar opponents and mid-session style switches.
+Screens are exploratory; any promotion needs a pre-registered confirmation on fresh seeds. No new external
+checkpoints or large downloads; Deep CFR stays a technique reference, OpenSpiel the CFR checker (PR 5), PokerKit the
+rules authority.
+
+Self-play populations (PET spec): personalities must emerge from behaviour and be shown distinguishable by the
+opponent reader after enough hands, including on unseen opponents and mid-session switches. P2 shows separation and
+fast prediction gains, but fast switch *detection* is not yet demonstrated, so D and the switching populations start
+with that limit known.
+
+Order: B1 -> C (= D1) -> D (with P5) -> A (with PC2) ; E runs alongside with the thought-process thread.
 
 ## Order and first experiments
 
