@@ -197,11 +197,13 @@ exploratory:
 1. E1-A-lite: exploit = 0, equity against random hands, fixed samples;
 2. + opponent statistics;
 3. + range equity (= E1-A as it is today, fixed 150 samples);
-4. + bounded thinking: same average sample budget as (3), but spent adaptively (few samples on routine spots,
-   more plus an action-analyser rollout on large-pot or close spots), triggered by a simple rule first.
+4. + bounded thinking: the same **measured average CPU time per decision** as (3), but spent adaptively (less on
+   routine spots, more plus an action-analyser rollout on large-pot or close spots), triggered by a simple rule
+   first. The budget is calibrated on dev seeds before the comparison run.
 
-(4) vs (3) at equal measured average compute is the core test. Report bb/100, compute per decision, and the share
-of decisions that entered thinking mode.
+(4) vs (3) at equal measured CPU time is the core test (equality is on CPU time, not sample counts: the action
+analyser costs differ per sample). Report bb/100, CPU time per decision, sample counts separately, and the share of
+decisions that entered thinking mode.
 
 **D2.** A learned meta-controller (when to think, which tool, when to stop) trained on the D1 logs, against the
 rule-based trigger.
