@@ -1,0 +1,23 @@
+{
+ "status": "untrained s48 in the exploiter seat vs 5 routers (iteration 0), confirm seeds",
+ "eval": [
+  {
+   "seed": 455,
+   "diff_bb_per_100": 19.188519074074076,
+   "ci95": [
+    -27.701586813439054,
+    66.07862496158721
+   ],
+   "adjusted": true
+  },
+  {
+   "seed": 456,
+   "diff_bb_per_100": 5.378576666666669,
+   "ci95": [
+    -39.130676778242005,
+    49.88783011157534
+   ],
+   "adjusted": true
+  }
+ ]
+}
