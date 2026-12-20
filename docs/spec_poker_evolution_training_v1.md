@@ -215,6 +215,12 @@ example a range-reader and a simulator) checks whether designed specialisation d
 a shared toolbox keeps comparisons fair (no personality wins by having a tool others lack), and it matches how
 the population evolves everything else. This needs D1 to show that tools help at all before it is worth running.
 
+**Compute report (user, 02:42Z).** A standing output of D1 and later: where the agent spends its compute, broken
+down by street, pot size (in bb buckets), opponent type (personality / fingerprint cluster), action complexity
+(number of legal actions and sizes), estimated decision uncertainty (entropy of the policy and the reader's
+confidence), and the gap between the two best actions' estimated values; together with whether the extra compute
+changed the action and what that change was worth. No further expansion of D before D1 reports.
+
 **Workspace.** Each thinking-mode decision writes a structured, inspectable record (state, opponent profiles,
 ranges, tool results, candidates with values, confidence, final action) into the decision row of the common
 experiment record, so the decision analyst (section 7) and later learning can use it.
