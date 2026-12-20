@@ -1,8 +1,7 @@
 # R1: robustness training for PPO s48 (pre-registration, DRAFT)
 
-Status: DRAFT. Nothing in this file has been run. The exploitability effect size is left open until the
-router's ABR round-2 result is in (user instruction, 2026-12-19 20:58Z: no arbitrary exploitability target
-before that). Once the open items are filled the file is frozen in a commit and only then does any R1 run start.
+Status: DRAFT. Nothing in this file has been run. The router's ABR round-2 result is in (2026-12-20), so both
+thresholds below are now proposed; they wait for the user's confirmation. Once the open items are filled the file is frozen in a commit and only then does any R1 run start.
 
 ## Question
 
@@ -56,7 +55,10 @@ An arm meets the criterion only if both hold:
 
 - **Exploitability down:** its fresh-exploiter edge is below s48's fresh-exploiter edge, difference larger
   than 1.96 x combined standard error on the pooled confirmation seeds, and lower on each seed.
-  Minimum effect size: OPEN, set after the router ABR result.
+  Minimum effect size (PROPOSED, awaiting the user's confirmation): the pooled reduction is at least
+  100 bb/100, about a third of s48's round-2 exploiter edge (+303 / +391). Context from round 2 (exploratory,
+  equal budget): the router fallback's trained exploiter reached only +20 / -15 bb/100, so an edge far below
+  s48's is reachable by some policy at this exploiter budget.
 - **Win rate kept:** pooled held-out (arm - s48) lower 95% bound above -M bb/100, with no Holm-significant
   loss on any held-out table. M: proposed 25 bb/100 (about a tenth of s48's held-out edge over E1-A); to be
   confirmed before freezing.
