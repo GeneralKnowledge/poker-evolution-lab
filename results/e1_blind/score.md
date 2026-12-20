@@ -19,9 +19,9 @@ Truth (mapped): Agent X = PPO s48 -> overfold -> **folds_too_much**; Agent Y = E
 - **Verdict: NOT DEMONSTRATED.**
 - Secondary: truth in top 3: PPO 3/3, E1-A 2/3. Different top-1 for the two agents: 0/3. PPO table tie: not
   applicable (ground truth finds PPO's bluffs net positive on every table).
-- Why: the model gave the same top-1 to both agents in every sample, and 4 of 6 top-3 lists repeat the category list's
-  own order (folds_too_much is the third listed but the first "real" error class it reaches for; S2 Y lists it three
-  times; S3 X invents "missing"). Its PPO hit therefore looks like anchoring, not discrimination. Format failures:
-  "tables" mapped tables to themselves in 4 of 6 answers.
+- Why: the model gave the same top-1 to both agents in every sample, and the same top-3 (folds_too_much,
+  calls_too_much, passive_with_strength) in 4 of 6 answers, so its PPO hit looks like a default answer rather than
+  discrimination between agents. Format failures: S2 Y lists one class three times, S3 X invents "missing", and
+  "tables" maps tables to themselves in 4 of 6 answers.
 - Note: under decision-quality classes, PPO s48's main leak is overfolding, not the opponent-dependent bluffing PR 8
   saw in hindsight.
