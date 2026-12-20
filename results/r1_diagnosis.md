@@ -28,6 +28,18 @@ opponent was used beyond the frozen R1 evaluation; the R1 verdict (both arms not
    fold-to-bet. A looser, stickier policy profits from the training population and is plausibly punished by
    re-raising maniacs and slow-playing trappers.
 
+## Interpretation (as recorded with the user, 2026-12-20 09:48Z)
+
+| Finding | Interpretation |
+|---|---|
+| R1-A and R1-C beat s48 on the training-mix dev tables | Training improves play against represented opponents |
+| No dev table predicted the held-out losses | The validation population was inadequate |
+| H1/H3 contain maniac/trapper types absent from training | Plausible explanation (hypothesis, not demonstrated) |
+| R1 had no independent validation population | Experimental design deficiency |
+| R1-C | Kept as a specialist |
+
+Held-out seeds are not reopened to test the hypothesis.
+
 ## What this means
 
 R1's failure is a generalisation failure of the training population, not of the robustness method: more training

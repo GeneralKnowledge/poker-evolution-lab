@@ -68,6 +68,17 @@ actions with at least 90% accuracy. The population report lists the distinct set
 - External: SHARINGAN B-local (training opponent allowed; never the only teacher; evaluation uses separate seeds).
 - Held-out styles H1-H3 stay out of training entirely, as now.
 
+**Population coverage report (user, 2026-12-20 09:48Z).** Every training and validation population ships with
+a coverage report that measures behavioural diversity, not the number of names: number of distinct archetypes (by
+the classifier test above), pairwise fingerprint distances, the ranges covered on aggression/passivity, trap
+frequency, bluff frequency, style switching, and the share of unusual or adversarial strategies. A population of
+many near-identical personalities scores as narrow. Gaps against the validation population are listed before any
+training run starts.
+
+**Three separate populations for every training experiment** (R1 lesson): training opponents; validation
+opponents (broader PET personalities, absent from training, used for selection and early stopping); fresh
+confirmation opponents and seeds. Validation tests generalisation, not the training mixture.
+
 ## 5. Data format: the common experiment record
 
 Builds on the M3 store (runs, agents, jobs, hands, shards). Adds what the user asked to retain for every
