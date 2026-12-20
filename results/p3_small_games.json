@@ -1,0 +1,577 @@
+{
+ "status": "verification (deterministic except MCCFR, seed 0)",
+ "games": {
+  "kuhn_poker": {
+   "cfr": {
+    "iterations": 10000,
+    "curve": [
+     {
+      "it": 1,
+      "exploitability": 0.4583333333333333,
+      "secs": 0.0
+     },
+     {
+      "it": 2,
+      "exploitability": 0.27083333333333337,
+      "secs": 0.0
+     },
+     {
+      "it": 4,
+      "exploitability": 0.140625,
+      "secs": 0.0
+     },
+     {
+      "it": 8,
+      "exploitability": 0.09045463963098326,
+      "secs": 0.0
+     },
+     {
+      "it": 16,
+      "exploitability": 0.05051169055809111,
+      "secs": 0.0
+     },
+     {
+      "it": 25,
+      "exploitability": 0.029478115290006504,
+      "secs": 0.0
+     },
+     {
+      "it": 40,
+      "exploitability": 0.021732718128024332,
+      "secs": 0.0
+     },
+     {
+      "it": 64,
+      "exploitability": 0.014350716500797209,
+      "secs": 0.0
+     },
+     {
+      "it": 102,
+      "exploitability": 0.0072128508475321484,
+      "secs": 0.0
+     },
+     {
+      "it": 163,
+      "exploitability": 0.004611655024741063,
+      "secs": 0.0
+     },
+     {
+      "it": 260,
+      "exploitability": 0.003472089554467324,
+      "secs": 0.0
+     },
+     {
+      "it": 416,
+      "exploitability": 0.002103409783413765,
+      "secs": 0.1
+     },
+     {
+      "it": 665,
+      "exploitability": 0.001648963426101678,
+      "secs": 0.1
+     },
+     {
+      "it": 1064,
+      "exploitability": 0.0009100162306819107,
+      "secs": 0.2
+     },
+     {
+      "it": 1702,
+      "exploitability": 0.0004429791866224289,
+      "secs": 0.2
+     },
+     {
+      "it": 2723,
+      "exploitability": 0.0004213800671419299,
+      "secs": 0.4
+     },
+     {
+      "it": 4356,
+      "exploitability": 0.0003017504205657523,
+      "secs": 0.6
+     },
+     {
+      "it": 6969,
+      "exploitability": 0.00018162757279743813,
+      "secs": 1.0
+     },
+     {
+      "it": 10000,
+      "exploitability": 0.00011332445786488982,
+      "secs": 1.4
+     }
+    ],
+    "final_exploitability": 0.00011332445786488982,
+    "value_p0": -0.055563518262057576,
+    "openspiel_exploitability_same_policy": 0.00011332445786488288
+   },
+   "cfr+": {
+    "iterations": 10000,
+    "curve": [
+     {
+      "it": 1,
+      "exploitability": 0.4583333333333333,
+      "secs": 0.0
+     },
+     {
+      "it": 2,
+      "exploitability": 0.26388888888888884,
+      "secs": 0.0
+     },
+     {
+      "it": 4,
+      "exploitability": 0.10014430014430016,
+      "secs": 0.0
+     },
+     {
+      "it": 8,
+      "exploitability": 0.027794111052289905,
+      "secs": 0.0
+     },
+     {
+      "it": 16,
+      "exploitability": 0.009371620356748905,
+      "secs": 0.0
+     },
+     {
+      "it": 25,
+      "exploitability": 0.0034105495197462934,
+      "secs": 0.0
+     },
+     {
+      "it": 40,
+      "exploitability": 0.0038451479471880226,
+      "secs": 0.0
+     },
+     {
+      "it": 64,
+      "exploitability": 0.001980344682616826,
+      "secs": 0.0
+     },
+     {
+      "it": 102,
+      "exploitability": 0.001028959670118429,
+      "secs": 0.0
+     },
+     {
+      "it": 163,
+      "exploitability": 0.0008304189888569402,
+      "secs": 0.0
+     },
+     {
+      "it": 260,
+      "exploitability": 0.00022404700556643425,
+      "secs": 0.0
+     },
+     {
+      "it": 416,
+      "exploitability": 0.0002623970177204546,
+      "secs": 0.1
+     },
+     {
+      "it": 665,
+      "exploitability": 0.00014568811552444216,
+      "secs": 0.1
+     },
+     {
+      "it": 1064,
+      "exploitability": 0.00013013440542573168,
+      "secs": 0.2
+     },
+     {
+      "it": 1702,
+      "exploitability": 5.119536383268314e-05,
+      "secs": 0.3
+     },
+     {
+      "it": 2723,
+      "exploitability": 2.3133446009702963e-05,
+      "secs": 0.4
+     },
+     {
+      "it": 4356,
+      "exploitability": 1.398383283069543e-05,
+      "secs": 0.6
+     },
+     {
+      "it": 6969,
+      "exploitability": 1.271768593680278e-05,
+      "secs": 1.0
+     },
+     {
+      "it": 10000,
+      "exploitability": 9.632756981590995e-06,
+      "secs": 1.6
+     }
+    ],
+    "final_exploitability": 9.632756981590995e-06,
+    "value_p0": -0.0555555591111699,
+    "openspiel_exploitability_same_policy": 9.632756981570179e-06
+   },
+   "es-mccfr": {
+    "iterations": 1000000,
+    "curve": [
+     {
+      "it": 100,
+      "exploitability": 0.06698039934074973,
+      "secs": 0.0
+     },
+     {
+      "it": 1000,
+      "exploitability": 0.02844036992418178,
+      "secs": 0.0
+     },
+     {
+      "it": 10000,
+      "exploitability": 0.008320713402710303,
+      "secs": 0.2
+     },
+     {
+      "it": 100000,
+      "exploitability": 0.0023208410492590453,
+      "secs": 2.1
+     },
+     {
+      "it": 1000000,
+      "exploitability": 0.0011369221307378219,
+      "secs": 20.4
+     }
+    ],
+    "final_exploitability": 0.0011369221307378219,
+    "value_p0": -0.05555794993784721,
+    "openspiel_exploitability_same_policy": 0.0011369221307378219
+   },
+   "openspiel_cfr+_curve": [
+    {
+     "it": 1,
+     "exploitability": 0.45833333333333326
+    },
+    {
+     "it": 2,
+     "exploitability": 0.26388888888888884
+    },
+    {
+     "it": 4,
+     "exploitability": 0.10014430014430015
+    },
+    {
+     "it": 8,
+     "exploitability": 0.027794111052289877
+    },
+    {
+     "it": 16,
+     "exploitability": 0.009371620356748822
+    },
+    {
+     "it": 25,
+     "exploitability": 0.0034105495197463143
+    },
+    {
+     "it": 40,
+     "exploitability": 0.003845147947187988
+    },
+    {
+     "it": 64,
+     "exploitability": 0.001980344682616847
+    },
+    {
+     "it": 102,
+     "exploitability": 0.0010289596701184012
+    },
+    {
+     "it": 163,
+     "exploitability": 0.000830418988856968
+    },
+    {
+     "it": 260,
+     "exploitability": 0.00022404700556641344
+    },
+    {
+     "it": 416,
+     "exploitability": 0.00026239701772046153
+    }
+   ]
+  },
+  "leduc_poker": {
+   "cfr": {
+    "iterations": 2000,
+    "curve": [
+     {
+      "it": 1,
+      "exploitability": 2.373611111111111,
+      "secs": 0.3
+     },
+     {
+      "it": 2,
+      "exploitability": 2.0613194444444445,
+      "secs": 0.5
+     },
+     {
+      "it": 4,
+      "exploitability": 1.6590264691929169,
+      "secs": 0.9
+     },
+     {
+      "it": 8,
+      "exploitability": 1.0447752045677785,
+      "secs": 1.4
+     },
+     {
+      "it": 16,
+      "exploitability": 0.598119516684835,
+      "secs": 2.3
+     },
+     {
+      "it": 25,
+      "exploitability": 0.39746051215851946,
+      "secs": 3.2
+     },
+     {
+      "it": 40,
+      "exploitability": 0.23202999042915018,
+      "secs": 4.7
+     },
+     {
+      "it": 64,
+      "exploitability": 0.15541203524566555,
+      "secs": 6.9
+     },
+     {
+      "it": 102,
+      "exploitability": 0.09156075160961699,
+      "secs": 10.3
+     },
+     {
+      "it": 163,
+      "exploitability": 0.05997618784629604,
+      "secs": 15.7
+     },
+     {
+      "it": 260,
+      "exploitability": 0.0426036446607925,
+      "secs": 24.2
+     },
+     {
+      "it": 416,
+      "exploitability": 0.025408693628456824,
+      "secs": 37.7
+     },
+     {
+      "it": 665,
+      "exploitability": 0.01595053504192602,
+      "secs": 59.3
+     },
+     {
+      "it": 1064,
+      "exploitability": 0.011369499437364622,
+      "secs": 94.0
+     },
+     {
+      "it": 1702,
+      "exploitability": 0.007538917955447588,
+      "secs": 149.0
+     },
+     {
+      "it": 2000,
+      "exploitability": 0.007357376603669974,
+      "secs": 174.9
+     }
+    ],
+    "final_exploitability": 0.007357376603669974,
+    "value_p0": -0.08645944362464719,
+    "openspiel_exploitability_same_policy": 0.007357376603669932
+   },
+   "cfr+": {
+    "iterations": 2000,
+    "curve": [
+     {
+      "it": 1,
+      "exploitability": 2.373611111111111,
+      "secs": 0.3
+     },
+     {
+      "it": 2,
+      "exploitability": 2.057916666666667,
+      "secs": 0.5
+     },
+     {
+      "it": 4,
+      "exploitability": 1.609655082121953,
+      "secs": 0.9
+     },
+     {
+      "it": 8,
+      "exploitability": 0.8598451188439123,
+      "secs": 1.4
+     },
+     {
+      "it": 16,
+      "exploitability": 0.27619398626555525,
+      "secs": 2.3
+     },
+     {
+      "it": 25,
+      "exploitability": 0.11935086897250907,
+      "secs": 3.3
+     },
+     {
+      "it": 40,
+      "exploitability": 0.04764517713057259,
+      "secs": 4.8
+     },
+     {
+      "it": 64,
+      "exploitability": 0.02277900743409627,
+      "secs": 7.0
+     },
+     {
+      "it": 102,
+      "exploitability": 0.012973468083473272,
+      "secs": 10.5
+     },
+     {
+      "it": 163,
+      "exploitability": 0.006638221428521537,
+      "secs": 16.0
+     },
+     {
+      "it": 260,
+      "exploitability": 0.0031315071066666395,
+      "secs": 24.6
+     },
+     {
+      "it": 416,
+      "exploitability": 0.001207976158402027,
+      "secs": 38.3
+     },
+     {
+      "it": 665,
+      "exploitability": 0.000519412667048004,
+      "secs": 60.3
+     },
+     {
+      "it": 1064,
+      "exploitability": 0.00022164779677837781,
+      "secs": 95.3
+     },
+     {
+      "it": 1702,
+      "exploitability": 0.00010292056380331593,
+      "secs": 151.0
+     },
+     {
+      "it": 2000,
+      "exploitability": 8.18285200578639e-05,
+      "secs": 177.0
+     }
+    ],
+    "final_exploitability": 8.18285200578639e-05,
+    "value_p0": -0.08560274571481127,
+    "openspiel_exploitability_same_policy": 8.182852005783614e-05
+   },
+   "es-mccfr": {
+    "iterations": 2000000,
+    "curve": [
+     {
+      "it": 100,
+      "exploitability": 2.1983474254191213,
+      "secs": 0.2
+     },
+     {
+      "it": 1000,
+      "exploitability": 0.7364970319417852,
+      "secs": 0.6
+     },
+     {
+      "it": 10000,
+      "exploitability": 0.15968818666741535,
+      "secs": 2.7
+     },
+     {
+      "it": 100000,
+      "exploitability": 0.052417133458782184,
+      "secs": 21.5
+     },
+     {
+      "it": 1000000,
+      "exploitability": 0.01430403391485148,
+      "secs": 209.7
+     },
+     {
+      "it": 2000000,
+      "exploitability": 0.00961055905433035,
+      "secs": 420.0
+     }
+    ],
+    "final_exploitability": 0.00961055905433035,
+    "value_p0": -0.08678787093462464,
+    "openspiel_exploitability_same_policy": 0.009610559054330309
+   },
+   "openspiel_cfr+_curve": [
+    {
+     "it": 1,
+     "exploitability": 2.373611111111111
+    },
+    {
+     "it": 2,
+     "exploitability": 2.057916666666667
+    },
+    {
+     "it": 4,
+     "exploitability": 1.6096550821219533
+    },
+    {
+     "it": 8,
+     "exploitability": 0.859845118843912
+    },
+    {
+     "it": 16,
+     "exploitability": 0.2761939862655559
+    },
+    {
+     "it": 25,
+     "exploitability": 0.11935086897251256
+    },
+    {
+     "it": 40,
+     "exploitability": 0.04764517713057077
+    },
+    {
+     "it": 64,
+     "exploitability": 0.022779007434138437
+    },
+    {
+     "it": 102,
+     "exploitability": 0.012973468086686209
+    },
+    {
+     "it": 163,
+     "exploitability": 0.006567198866357843
+    },
+    {
+     "it": 260,
+     "exploitability": 0.0031683915096735182
+    },
+    {
+     "it": 416,
+     "exploitability": 0.0011955954079487796
+    }
+   ]
+  }
+ },
+ "acceptance": {
+  "kuhn_exploitability_lt_1e-3": {
+   "cfr": true,
+   "cfr+": true,
+   "es-mccfr": false
+  },
+  "kuhn_value_within_1e-3_of_-1/18": {
+   "cfr": true,
+   "cfr+": true,
+   "es-mccfr": true
+  },
+  "leduc_cfr+_lt_0.01": true,
+  "leduc_mccfr_lt_0.01": true,
+  "matches_openspiel": true
+ }
+}
