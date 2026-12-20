@@ -19,3 +19,10 @@ X. Exploitability, `research/exploit_abr.py bounded:8090 --init training/checkpo
 - X1 bounded: pooled exploiter edge vs bounded, upper 95% bound < +100 bb/100.
 - D succeeds only if S1 and X1 are both CONFIRMED; each reported CONFIRMED / NOT DEMONSTRATED. Exploitability is a
   lower bound for this attacker family and budget. No retuning of gate, thresholds or arms after results.
+
+## Amendment 1 (2026-12-20, after the strength run, before any exploiter result)
+In `exploit_abr.py` each actor plays 8 decks (48 hands) with fresh agents, so the gate (>= 50 hands) could never fire
+during exploiter training: the attacker would only ever meet the router. To let the attacker meet the gated agent as
+the evaluation does (run_match chunks of 25 decks = 150 hands, gate active after hand 50), training uses
+`--decks 25 --iters 960` (25 decks x 6 x 4 workers x 960 = 576K hands, the same budget). Everything else unchanged.
+The strength results (seeds 457/458) were already seen when this was written; they do not depend on this setting.
