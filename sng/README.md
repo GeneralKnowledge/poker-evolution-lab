@@ -9,7 +9,8 @@ blueprint). No new agent or neural architecture is part of this milestone.
 | `config.py` | `SNGConfig`: entrants, starting stack, blind/ante levels, hands per level, payouts, buy-in. Presets `standard` (antes from level 5) and `noante` |
 | `engine.py` | `play_tournament`: runs one SNG around PokerKit hands; writes the complete history |
 | `replay.py` | `check_history`: replays a history from the record alone (no agents) and re-derives every tournament decision |
-| `icm.py` | Malmuth-Harville ICM equity |
+| `icm.py` | Re-export of `poker/strategy/icm.py` (Malmuth-Harville ICM equity) |
+| `scenarios.py` | Build single decisions from real PokerKit states (stacks in bb, scripted actions) for decision tests |
 | `runner.py` | `run_sng`: seat rotations, paired seeds, parallel workers, metrics with 95% intervals; `paired` for slot-by-slot comparisons |
 
 ## Rules
@@ -68,3 +69,11 @@ early = 5-6 left with an average stack of 25 bb or more; middle = 5-6 left with 
   for the ante alone is sent as a 1-chip stack (the server refuses 0). Three to five players are played as
   6-max with phantom early folds (the server's own handling); stacks over 150 bb hit its cap guard.
   `research/sng_sharingan_compat.py` counts how often each of these happens.
+
+## Tournament context and ICM0 (SNG-ICM0)
+
+In tournaments every `Obs` carries `tournament`: entrants, players left, prizes, places paid, buy-in, level, hand
+number, hands per level, hands left in the level, next level and total chips (cash games: `None`). `ICM0Agent`
+(`poker/agents/icm0.py`, registry names `icm0` and the chip-EV twin `icm0_chips`) uses it for push/fold and ICM
+calling decisions. The `hu` preset is a 2-entrant winner-take-all game for testing heads-up separately.
+Results: [results/sng/icm0.md](../results/sng/icm0.md).

@@ -48,6 +48,8 @@ class Obs:
     blinds: list[int] | None = None  # chips each seat posted as a blind (short stacks post less)
     antes: list[int] | None = None  # chips each seat posted as ante
     start_stacks: list[int] | None = None  # stacks before antes and blinds
+    # Tournament context (public; None in cash games): entrants, players left, prizes by place, level, ...
+    tournament: dict | None = None
 
     @property
     def n_active(self) -> int:

@@ -30,5 +30,9 @@ def main(paths):
 
 
 if __name__ == "__main__":
-    r = main(sys.argv[1:])
-    json.dump(r, open("results/sng/history_replay_check.json", "w"), indent=1)
+    args = sys.argv[1:]
+    out = "results/sng/history_replay_check.json"
+    if args[:1] == ["--out"]:
+        out, args = args[1], args[2:]
+    r = main(args)
+    json.dump(r, open(out, "w"), indent=1)

@@ -90,7 +90,15 @@ def play_tournament(agents: list, seating: list[int], cfg: SNGConfig, seed: int,
         avg_bb = total / m / lv.bb
         stage = stage_of(m, avg_bb, paid)
         deck = sng_deck(seed, t, h)
+        nl = cfg.level(h + cfg.hands_per_level - h % cfg.hands_per_level)
+        context = {  # public tournament state given to agents (read-only by convention)
+            "entrants": n, "left": m, "prizes": list(prizes), "paid": paid, "buy_in": cfg.buy_in,
+            "level": h // cfg.hands_per_level, "hand_no": h, "hands_per_level": cfg.hands_per_level,
+            "hands_left_in_level": cfg.hands_per_level - h % cfg.hands_per_level,
+            "next_level": [nl.sb, nl.bb, nl.ante], "total_chips": total,
+        }
         rec = play_hand([agents[e] for e in ents], deck, sb=lv.sb, bb=lv.bb, ante=lv.ante, tournament=True,
+                        context=context,
                         stacks=start, players=[names[e] for e in ents], allin_samples=cfg.allin_samples,
                         rng=random.Random(derive("sng-allin/1", seed, t, rotation, h)))
         if sum(rec.payoffs) != 0:

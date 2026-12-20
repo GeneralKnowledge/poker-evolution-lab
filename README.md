@@ -66,6 +66,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```bash
 .venv/bin/python research/sng_baselines.py --port 8090 --blocks 500   # SNG baselines (E1-A, SHARINGAN), dev seeds 31-34
 .venv/bin/python research/sng_sharingan_compat.py --port 8090         # SHARINGAN in tournaments: refusals, repairs, replay
+.venv/bin/python research/sng_icm0_eval.py --port 8090 --blocks 500 --field-blocks 300 --hu-blocks 1000  # SNG-ICM0, dev seeds 35-38
 ```
 
 `tournaments.e1` seats the subject with Random, Calling station, Tight, Aggressive and

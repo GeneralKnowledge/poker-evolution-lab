@@ -36,7 +36,7 @@ def _board(st) -> list[str]:
 def play_hand(agents, deck: list[str], stack: int = 10000, sb: int = 50, bb: int = 100,
               allin_samples: int = 0, rng: random.Random | None = None,
               players: list[str] | None = None, stacks: list[int] | None = None,
-              ante: int = 0, tournament: bool = False) -> HandRecord:
+              ante: int = 0, tournament: bool = False, context: dict | None = None) -> HandRecord:
     """Play one hand. agents[i] sits in PokerKit seat i (0 = small blind, n-1 = button).
 
     Cash games start every hand from equal stacks (no carry-over). Tournaments pass `stacks`,
@@ -121,6 +121,7 @@ def play_hand(agents, deck: list[str], stack: int = 10000, sb: int = 50, bb: int
             if tournament:  # cash-game Obs stay exactly as before (the C0 exact layer encodes those)
                 obs.sb, obs.ante, obs.blinds, obs.antes, obs.start_stacks = \
                     sb, ante, list(blinds_paid), list(antes_paid), list(start)
+                obs.tournament = dict(context) if context is not None else None
             act: Action = agents[i].act(obs)
             street = st.street_index
             if act.kind == FOLD and obs.can_fold:

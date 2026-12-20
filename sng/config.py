@@ -70,6 +70,8 @@ class SNGConfig:
 PRESETS = {
     "standard": SNGConfig(),
     "noante": SNGConfig(name="noante", levels=NOANTE_LEVELS),
+    # Heads-up freezeout: two entrants, winner takes all (ICM = chips), same stack and schedule.
+    "hu": SNGConfig(name="hu", entrants=2, payouts=(1.0,)),
 }
 
 __all__ = ["Level", "SNGConfig", "PRESETS", "STANDARD_LEVELS", "NOANTE_LEVELS"]
