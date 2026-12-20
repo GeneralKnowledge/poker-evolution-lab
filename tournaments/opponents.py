@@ -59,6 +59,9 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base in ("baitswitch", "showbluffer"):  # dev-pool adversaries for adaptive agents
         from poker.agents.adversaries import BaitSwitch, ShowBluffer
         return {"baitswitch": BaitSwitch, "showbluffer": ShowBluffer}[base](seed)
+    if base == "fullhouse":  # Fullhouse Bot v17 (external MIT checkout, FULLHOUSE_DIR); F0 reproduction
+        from poker.agents.fullhouse import FullhouseAgent
+        return FullhouseAgent(seed)
     if base == "style":
         return GenomeAgent(seed, STARTING_STYLES[args])
     if base == "genome":
