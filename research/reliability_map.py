@@ -10,7 +10,9 @@ with decision receipts, and reports:
                average: the held hands are a draw from the true ranges), by table and street
   calls/folds  how often the reference estimate disagrees with the action, the strategic regret it costs, and the
                2x2 split against hindsight (so losing-but-reasonable calls are counted separately)
-  bluffs       raises with reference equity < 0.35: fold-out rate vs the break-even fold rate, by table
+  bluffs       post-flop raises with reference equity < 0.35 (preflop opens are excluded: equity against
+               several random hands is low even for strong starting hands): immediate fold-out rate vs the
+               break-even fold rate, and the net result of those hands (bluffs that are called can still win)
   router       the same measures split by which constituent policy chose the action
 
     python research/reliability_map.py results/reliability_map.json
@@ -140,7 +142,7 @@ def _eval(args):
             if obs.to_call > 0 and a.kind in (CALL, FOLD) and ref_eq is not None:
                 out["facing"].append((a.kind, il["price"], ref_eq, il.get("strategic_regret_bb", 0.0),
                                       h["hindsight_other_action_better"], h["outcome_bb"], choice))
-            if a.kind == RAISE and obs.can_raise and ref_eq is not None and ref_eq < 0.35:
+            if a.kind == RAISE and obs.can_raise and obs.street >= 1 and ref_eq is not None and ref_eq < 0.35:
                 to = min(max(a.amount, obs.min_raise_to), obs.my_bet + obs.my_stack)
                 risk = to - obs.my_bet
                 out["bluffs"].append((_after_raise(rec, seat, obs), risk / (risk + obs.pot), h["outcome_bb"], choice))

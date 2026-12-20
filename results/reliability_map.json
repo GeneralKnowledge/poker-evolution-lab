@@ -77,11 +77,11 @@
       }
      },
      "bluffs": {
-      "n": 996,
-      "per_100_hands": 20.75,
-      "fold_out_rate": 0.040160642570281124,
-      "breakeven_fold_rate": 0.6107823729907811,
-      "net_bb_per_bluff_hand": 14.462076639892905
+      "n": 53,
+      "per_100_hands": 1.1041666666666667,
+      "fold_out_rate": 0.0,
+      "breakeven_fold_rate": 0.43250144966323206,
+      "net_bb_per_bluff_hand": 2.527641509433962
      }
     },
     "soft": {
@@ -154,11 +154,11 @@
       }
      },
      "bluffs": {
-      "n": 747,
-      "per_100_hands": 15.5625,
+      "n": 9,
+      "per_100_hands": 0.1875,
       "fold_out_rate": 0.0,
-      "breakeven_fold_rate": 0.620164701358626,
-      "net_bb_per_bluff_hand": 20.597994823739402
+      "breakeven_fold_rate": 0.47320724980299445,
+      "net_bb_per_bluff_hand": 30.34111111111111
      }
     },
     "styles": {
@@ -231,11 +231,11 @@
       }
      },
      "bluffs": {
-      "n": 798,
-      "per_100_hands": 16.625,
-      "fold_out_rate": 0.20050125313283207,
-      "breakeven_fold_rate": 0.6036139016027421,
-      "net_bb_per_bluff_hand": 1.1683677944862154
+      "n": 64,
+      "per_100_hands": 1.3333333333333333,
+      "fold_out_rate": 0.609375,
+      "breakeven_fold_rate": 0.35418801229508196,
+      "net_bb_per_bluff_hand": 1.665625
      }
     },
     "5xE1-A": {
@@ -308,11 +308,11 @@
       }
      },
      "bluffs": {
-      "n": 739,
-      "per_100_hands": 15.395833333333334,
-      "fold_out_rate": 0.19891745602165087,
-      "breakeven_fold_rate": 0.605883881469279,
-      "net_bb_per_bluff_hand": 0.9174391069012178
+      "n": 55,
+      "per_100_hands": 1.1458333333333333,
+      "fold_out_rate": 0.6181818181818182,
+      "breakeven_fold_rate": 0.36666666666666664,
+      "net_bb_per_bluff_hand": 4.3545454545454545
      }
     }
    },
@@ -516,34 +516,11 @@
       }
      },
      "bluffs": {
-      "n": 1823,
-      "per_100_hands": 37.979166666666664,
-      "fold_out_rate": 0.0010970927043335162,
-      "breakeven_fold_rate": 0.6038452823168778,
-      "net_bb_per_bluff_hand": 18.26069441396965
-     }
-    },
-    "adversarial": {
-     "facing_bet": {
-      "calls": 1357,
-      "folds": 2524,
-      "calls_reference_says_fold": 495,
-      "folds_reference_says_call": 121,
-      "regret_bb_per_100_hands_calls": 17.530165935737593,
-      "regret_bb_per_100_hands_folds": 16.322980822728933,
-      "calls_2x2": {
-       "reference_bad_hindsight_bad": 432,
-       "reference_bad_hindsight_ok": 63,
-       "reference_ok_hindsight_bad": 391,
-       "reference_ok_hindsight_ok": 471
-      }
-     },
-     "bluffs": {
-      "n": 2291,
-      "per_100_hands": 47.729166666666664,
-      "fold_out_rate": 0.032736796158882586,
-      "breakeven_fold_rate": 0.5969828651827,
-      "net_bb_per_bluff_hand": 14.199637894660263
+      "n": 235,
+      "per_100_hands": 4.895833333333333,
+      "fold_out_rate": 0.0,
+      "breakeven_fold_rate": 0.47642226848500413,
+      "net_bb_per_bluff_hand": 14.264659574468086
      }
     },
     "styles": {
@@ -562,11 +539,34 @@
       }
      },
      "bluffs": {
-      "n": 1388,
-      "per_100_hands": 28.916666666666668,
-      "fold_out_rate": 0.22622478386167147,
-      "breakeven_fold_rate": 0.6024017793391876,
-      "net_bb_per_bluff_hand": 1.9614625360230546
+      "n": 159,
+      "per_100_hands": 3.3125,
+      "fold_out_rate": 0.5094339622641509,
+      "breakeven_fold_rate": 0.36263314291064364,
+      "net_bb_per_bluff_hand": 2.3818081761006287
+     }
+    },
+    "adversarial": {
+     "facing_bet": {
+      "calls": 1357,
+      "folds": 2524,
+      "calls_reference_says_fold": 495,
+      "folds_reference_says_call": 121,
+      "regret_bb_per_100_hands_calls": 17.530165935737593,
+      "regret_bb_per_100_hands_folds": 16.322980822728933,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 432,
+       "reference_bad_hindsight_ok": 63,
+       "reference_ok_hindsight_bad": 391,
+       "reference_ok_hindsight_ok": 471
+      }
+     },
+     "bluffs": {
+      "n": 420,
+      "per_100_hands": 8.75,
+      "fold_out_rate": 0.004761904761904762,
+      "breakeven_fold_rate": 0.48318261947029,
+      "net_bb_per_bluff_hand": 6.341285714285714
      }
     },
     "5xE1-A": {
@@ -585,11 +585,11 @@
       }
      },
      "bluffs": {
-      "n": 1344,
-      "per_100_hands": 28.0,
-      "fold_out_rate": 0.2261904761904762,
-      "breakeven_fold_rate": 0.602252664991464,
-      "net_bb_per_bluff_hand": 0.8894029017857144
+      "n": 171,
+      "per_100_hands": 3.5625,
+      "fold_out_rate": 0.4619883040935672,
+      "breakeven_fold_rate": 0.37612845826849267,
+      "net_bb_per_bluff_hand": -0.9746783625730994
      }
     }
    },
@@ -671,25 +671,25 @@
       }
      },
      "bluffs": {
-      "n": 991,
-      "per_100_hands": 20.645833333333332,
+      "n": 163,
+      "per_100_hands": 3.3958333333333335,
       "fold_out_rate": 0.0,
-      "breakeven_fold_rate": 0.5899562621005482,
-      "net_bb_per_bluff_hand": 18.61108560376724
+      "breakeven_fold_rate": 0.41243673150965,
+      "net_bb_per_bluff_hand": -2.4479742331288343
      },
      "by_constituent": {
       "ex": {
        "facing_decisions": 4171,
        "regret_bb_per_100_hands": 18.25366198594471,
        "calls_reference_says_fold": 17,
-       "bluffs": 761,
+       "bluffs": 16,
        "bluff_fold_out_rate": 0.0
       },
       "bp": {
        "facing_decisions": 121,
        "regret_bb_per_100_hands": 3.228294140229506,
        "calls_reference_says_fold": 56,
-       "bluffs": 230,
+       "bluffs": 147,
        "bluff_fold_out_rate": 0.0
       }
      }
@@ -764,26 +764,26 @@
       }
      },
      "bluffs": {
-      "n": 1297,
-      "per_100_hands": 27.020833333333332,
-      "fold_out_rate": 0.03932151117964534,
-      "breakeven_fold_rate": 0.5762948686657374,
-      "net_bb_per_bluff_hand": 11.797823156001028
+      "n": 267,
+      "per_100_hands": 5.5625,
+      "fold_out_rate": 0.018726591760299626,
+      "breakeven_fold_rate": 0.3990067900128937,
+      "net_bb_per_bluff_hand": -2.776279650436954
      },
      "by_constituent": {
       "ex": {
        "facing_decisions": 3793,
        "regret_bb_per_100_hands": 19.944064930464357,
        "calls_reference_says_fold": 61,
-       "bluffs": 993,
-       "bluff_fold_out_rate": 0.041289023162134945
+       "bluffs": 50,
+       "bluff_fold_out_rate": 0.02
       },
       "bp": {
        "facing_decisions": 153,
        "regret_bb_per_100_hands": 2.521609779787445,
        "calls_reference_says_fold": 48,
-       "bluffs": 304,
-       "bluff_fold_out_rate": 0.03289473684210526
+       "bluffs": 217,
+       "bluff_fold_out_rate": 0.018433179723502304
       }
      }
     },
@@ -857,26 +857,26 @@
       }
      },
      "bluffs": {
-      "n": 975,
-      "per_100_hands": 20.3125,
-      "fold_out_rate": 0.25435897435897437,
-      "breakeven_fold_rate": 0.5997144238035218,
-      "net_bb_per_bluff_hand": 0.995248717948718
+      "n": 150,
+      "per_100_hands": 3.125,
+      "fold_out_rate": 0.4666666666666667,
+      "breakeven_fold_rate": 0.43178103292761394,
+      "net_bb_per_bluff_hand": -0.5806666666666668
      },
      "by_constituent": {
       "ex": {
        "facing_decisions": 4276,
        "regret_bb_per_100_hands": 17.76802554434981,
        "calls_reference_says_fold": 67,
-       "bluffs": 780,
-       "bluff_fold_out_rate": 0.20384615384615384
+       "bluffs": 62,
+       "bluff_fold_out_rate": 0.6290322580645161
       },
       "bp": {
        "facing_decisions": 380,
        "regret_bb_per_100_hands": 6.755062956476148,
        "calls_reference_says_fold": 98,
-       "bluffs": 195,
-       "bluff_fold_out_rate": 0.4564102564102564
+       "bluffs": 88,
+       "bluff_fold_out_rate": 0.3522727272727273
       }
      }
     },
@@ -950,26 +950,26 @@
       }
      },
      "bluffs": {
-      "n": 921,
-      "per_100_hands": 19.1875,
-      "fold_out_rate": 0.2269272529858849,
-      "breakeven_fold_rate": 0.6002631868718429,
-      "net_bb_per_bluff_hand": 0.34906623235613465
+      "n": 147,
+      "per_100_hands": 3.0625,
+      "fold_out_rate": 0.3741496598639456,
+      "breakeven_fold_rate": 0.4434320133090255,
+      "net_bb_per_bluff_hand": -3.6567346938775507
      },
      "by_constituent": {
       "ex": {
        "facing_decisions": 4264,
        "regret_bb_per_100_hands": 11.69185230046551,
        "calls_reference_says_fold": 44,
-       "bluffs": 724,
-       "bluff_fold_out_rate": 0.18232044198895028
+       "bluffs": 53,
+       "bluff_fold_out_rate": 0.4716981132075472
       },
       "bp": {
        "facing_decisions": 376,
        "regret_bb_per_100_hands": 5.485401957225197,
        "calls_reference_says_fold": 100,
-       "bluffs": 197,
-       "bluff_fold_out_rate": 0.39086294416243655
+       "bluffs": 94,
+       "bluff_fold_out_rate": 0.3191489361702128
       }
      }
     }
