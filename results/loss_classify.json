@@ -1,0 +1,2026 @@
+{
+ "status": "EXPLORATORY: dev seeds, hindsight oracle (candidate mistakes)",
+ "seeds": [
+  430,
+  431
+ ],
+ "decks": 1000,
+ "margin": 0.1,
+ "flag_order": [
+  "implementation",
+  "range_estimate",
+  "opponent_model",
+  "call_error",
+  "fold_error",
+  "bluff_called",
+  "value_folded"
+ ],
+ "summary": {
+  "E1-A": {
+   "soft": {
+    "hands": 12000,
+    "net_bb_per_100": 500.96300490740725,
+    "lost_bb_per_100": 228.0725416666668,
+    "loss_bb_per_100_by_class": {
+     "range_estimate": 92.67276388888888,
+     "bluff_called": 88.95304166666666,
+     "no flag": 43.904652777777784,
+     "fold_error": 1.64375,
+     "call_error": 0.8983333333333333
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 12.916666666666666,
+     "range_estimate": 4.666666666666667,
+     "fold_error": 4.358333333333333,
+     "call_error": 2.3333333333333335,
+     "value_folded": 0.016666666666666666
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "bluff_called": 44.20249833333333,
+     "fold_error": -9.622916666666667,
+     "range_estimate": -77.34193055555556,
+     "call_error": -68.56109722222224,
+     "value_folded": 0.29583333333333334
+    },
+    "net_bb_per_flagged_hand": {
+     "bluff_called": 4.000226093514328,
+     "fold_error": -2.2079349904397705,
+     "range_estimate": -18.525013306719895,
+     "call_error": -37.913970814132114,
+     "value_folded": 17.75
+    }
+   },
+   "styles": {
+    "hands": 12000,
+    "net_bb_per_100": -18.209062777777778,
+    "lost_bb_per_100": 294.32746111111095,
+    "loss_bb_per_100_by_class": {
+     "range_estimate": 209.12373611111107,
+     "bluff_called": 43.16425000000001,
+     "no flag": 34.10564166666667,
+     "call_error": 6.58175,
+     "fold_error": 0.9083333333333333,
+     "opponent_model": 0.44375
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 12.216666666666667,
+     "range_estimate": 8.866666666666667,
+     "call_error": 7.691666666666666,
+     "fold_error": 2.8833333333333333,
+     "value_folded": 0.675,
+     "opponent_model": 0.16666666666666666
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "bluff_called": -120.61224999999997,
+     "call_error": -179.78587944444436,
+     "range_estimate": -179.26712944444435,
+     "value_folded": 2.3595,
+     "fold_error": -4.852916666666666,
+     "opponent_model": -0.9081666666666668
+    },
+    "net_bb_per_flagged_hand": {
+     "bluff_called": -11.588046437149718,
+     "call_error": -33.92186404612158,
+     "range_estimate": -26.42758665028664,
+     "value_folded": 3.4955555555555553,
+     "fold_error": -1.683092485549133,
+     "opponent_model": -5.449000000000001
+    }
+   },
+   "adversarial": {
+    "hands": 12000,
+    "net_bb_per_100": 556.336611111111,
+    "lost_bb_per_100": 304.19001851851857,
+    "loss_bb_per_100_by_class": {
+     "bluff_called": 137.60200462962962,
+     "range_estimate": 120.586125,
+     "no flag": 43.72447222222222,
+     "fold_error": 1.3166666666666667,
+     "call_error": 0.9607500000000001
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 16.341666666666665,
+     "range_estimate": 4.808333333333334,
+     "fold_error": 4.016666666666667,
+     "call_error": 2.9833333333333334,
+     "value_folded": 0.13333333333333333
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "bluff_called": 13.1169861111111,
+     "fold_error": -8.929416666666667,
+     "range_estimate": -100.84325,
+     "call_error": -94.19125,
+     "value_folded": 0.7458333333333333
+    },
+    "net_bb_per_flagged_hand": {
+     "bluff_called": 0.9807092419522319,
+     "fold_error": -2.2230912863070538,
+     "range_estimate": -23.962752475247527,
+     "call_error": -40.22402135231317,
+     "value_folded": 5.59375
+    }
+   },
+   "5xE1-A": {
+    "hands": 12000,
+    "net_bb_per_100": 9.409250000000002,
+    "lost_bb_per_100": 280.0915694444445,
+    "loss_bb_per_100_by_class": {
+     "range_estimate": 192.4735694444444,
+     "bluff_called": 44.90675000000001,
+     "no flag": 34.24458333333334,
+     "call_error": 6.6375,
+     "opponent_model": 1.0875,
+     "fold_error": 0.7416666666666667
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 11.783333333333333,
+     "range_estimate": 8.375,
+     "call_error": 7.116666666666666,
+     "fold_error": 2.8666666666666667,
+     "value_folded": 0.6583333333333333,
+     "opponent_model": 0.23333333333333334
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "bluff_called": -105.88806944444445,
+     "call_error": -168.66319444444443,
+     "range_estimate": -166.9225277777778,
+     "value_folded": 1.9666666666666666,
+     "fold_error": -5.05625,
+     "opponent_model": -2.587194444444444
+    },
+    "net_bb_per_flagged_hand": {
+     "bluff_called": -10.415219945355192,
+     "call_error": -33.84545707915273,
+     "range_estimate": -25.61471014492754,
+     "value_folded": 2.9873417721518987,
+     "fold_error": -1.7638081395348837,
+     "opponent_model": -11.087976190476189
+    }
+   }
+  },
+  "PPO s48": {
+   "soft": {
+    "hands": 12000,
+    "net_bb_per_100": 989.361232916667,
+    "lost_bb_per_100": 592.5682480555558,
+    "loss_bb_per_100_by_class": {
+     "bluff_called": 340.25181750000024,
+     "call_error": 142.8987283333333,
+     "no flag": 67.77753555555553,
+     "fold_error": 41.64016666666666
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 36.49166666666667,
+     "call_error": 10.291666666666666,
+     "fold_error": 5.558333333333334,
+     "value_folded": 0.041666666666666664
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "call_error": 20.16818222222222,
+     "bluff_called": 111.87231990740737,
+     "fold_error": -45.70991666666666,
+     "value_folded": 1.0671666666666666
+    },
+    "net_bb_per_flagged_hand": {
+     "call_error": 2.030353914988814,
+     "bluff_called": 3.9150418165321916,
+     "fold_error": -8.223673163418288,
+     "value_folded": 25.612000000000002
+    }
+   },
+   "styles": {
+    "hands": 12000,
+    "net_bb_per_100": 109.49268750000002,
+    "lost_bb_per_100": 230.71748611111107,
+    "loss_bb_per_100_by_class": {
+     "bluff_called": 94.3484861111111,
+     "call_error": 76.92618055555555,
+     "no flag": 42.475402777777774,
+     "fold_error": 16.967416666666665
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 22.2,
+     "call_error": 4.808333333333334,
+     "fold_error": 4.166666666666667,
+     "value_folded": 0.775
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "bluff_called": -71.18010416666665,
+     "call_error": -45.017958333333326,
+     "fold_error": -17.422916666666666,
+     "value_folded": 5.072916666666667
+    },
+    "net_bb_per_flagged_hand": {
+     "bluff_called": -3.7332222465034963,
+     "call_error": -9.73361261261261,
+     "fold_error": -4.1815,
+     "value_folded": 6.545698924731183
+    }
+   },
+   "adversarial": {
+    "hands": 12000,
+    "net_bb_per_100": 1203.6249166666669,
+    "lost_bb_per_100": 743.7628333333333,
+    "loss_bb_per_100_by_class": {
+     "bluff_called": 480.8078078703704,
+     "call_error": 173.21855324074073,
+     "no flag": 69.46697222222222,
+     "fold_error": 20.2695
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 44.38333333333333,
+     "call_error": 10.016666666666667,
+     "fold_error": 3.0083333333333333,
+     "value_folded": 0.14166666666666666
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "call_error": -46.20759490740739,
+     "bluff_called": 124.0074976851852,
+     "fold_error": -22.720416666666665,
+     "value_folded": 0.975
+    },
+    "net_bb_per_flagged_hand": {
+     "call_error": -4.868227733879619,
+     "bluff_called": 3.720224930555556,
+     "fold_error": -7.552493074792244,
+     "value_folded": 6.882352941176471
+    }
+   },
+   "5xE1-A": {
+    "hands": 12000,
+    "net_bb_per_100": 130.08704861111107,
+    "lost_bb_per_100": 244.64226388888886,
+    "loss_bb_per_100_by_class": {
+     "bluff_called": 102.18797222222221,
+     "call_error": 84.19522222222221,
+     "no flag": 41.51540277777777,
+     "fold_error": 16.743666666666666
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 21.758333333333333,
+     "call_error": 5.366666666666666,
+     "fold_error": 3.941666666666667,
+     "value_folded": 0.6333333333333333
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "call_error": -47.61122222222222,
+     "bluff_called": -82.17532638888888,
+     "fold_error": -17.341583333333332,
+     "value_folded": 3.516583333333333
+    },
+    "net_bb_per_flagged_hand": {
+     "call_error": -9.27491341991342,
+     "bluff_called": -4.4359150547308435,
+     "fold_error": -4.399556025369979,
+     "value_folded": 5.5525
+    }
+   }
+  },
+  "router": {
+   "soft": {
+    "hands": 12000,
+    "net_bb_per_100": 580.8188064351847,
+    "lost_bb_per_100": 298.6825016203706,
+    "loss_bb_per_100_by_class": {
+     "bluff_called": 142.42721412037037,
+     "call_error": 102.79419027777777,
+     "no flag": 42.378430555555546,
+     "fold_error": 11.082666666666666
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 17.225,
+     "fold_error": 4.233333333333333,
+     "call_error": 2.875,
+     "value_folded": 0.025
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "bluff_called": 23.285099861111114,
+     "fold_error": -11.367666666666667,
+     "call_error": -62.00539027777777,
+     "value_folded": 0.5386666666666666
+    },
+    "net_bb_per_flagged_hand": {
+     "bluff_called": 1.6975771466180642,
+     "fold_error": -2.6852755905511807,
+     "call_error": -25.657402873563214,
+     "value_folded": 21.546666666666667
+    }
+   },
+   "styles": {
+    "hands": 12000,
+    "net_bb_per_100": 41.37580944444448,
+    "lost_bb_per_100": 263.169936111111,
+    "loss_bb_per_100_by_class": {
+     "call_error": 153.13724444444443,
+     "bluff_called": 70.27730277777779,
+     "no flag": 33.14538888888889,
+     "fold_error": 6.61
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 13.925,
+     "call_error": 5.708333333333333,
+     "fold_error": 3.091666666666667,
+     "value_folded": 0.7833333333333333
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "bluff_called": -98.67874166666664,
+     "value_folded": 3.00325,
+     "fold_error": -6.69125,
+     "call_error": -121.7048277777778
+    },
+    "net_bb_per_flagged_hand": {
+     "bluff_called": -8.303961430575033,
+     "value_folded": 3.8339361702127657,
+     "fold_error": -2.1642857142857146,
+     "call_error": -28.085729487179492
+    }
+   },
+   "adversarial": {
+    "hands": 12000,
+    "net_bb_per_100": 603.4199937037037,
+    "lost_bb_per_100": 384.2744744444444,
+    "loss_bb_per_100_by_class": {
+     "bluff_called": 199.5980259259259,
+     "call_error": 132.31414296296296,
+     "no flag": 44.550638888888884,
+     "fold_error": 7.8116666666666665
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 21.575,
+     "fold_error": 3.558333333333333,
+     "call_error": 3.5416666666666665,
+     "value_folded": 0.06666666666666667
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "bluff_called": -23.408802222222235,
+     "fold_error": -7.940833333333333,
+     "call_error": -105.34444851851852,
+     "value_folded": 0.58125
+    },
+    "net_bb_per_flagged_hand": {
+     "bluff_called": -1.4237487413414436,
+     "fold_error": -2.231615925058548,
+     "call_error": -36.96296439246264,
+     "value_folded": 8.71875
+    }
+   },
+   "5xE1-A": {
+    "hands": 12000,
+    "net_bb_per_100": 51.72564333333332,
+    "lost_bb_per_100": 268.95307888888885,
+    "loss_bb_per_100_by_class": {
+     "call_error": 148.66723166666665,
+     "bluff_called": 76.52477777777779,
+     "no flag": 36.729819444444445,
+     "fold_error": 7.03125
+    },
+    "flags_per_100_hands": {
+     "bluff_called": 14.133333333333333,
+     "call_error": 5.341666666666667,
+     "fold_error": 2.9,
+     "value_folded": 0.7416666666666667
+    },
+    "net_bb_per_100_in_flagged_hands": {
+     "bluff_called": -91.78653722222221,
+     "call_error": -118.54228722222223,
+     "fold_error": -7.127083333333333,
+     "value_folded": 2.96875
+    },
+    "net_bb_per_flagged_hand": {
+     "bluff_called": -7.707756799626779,
+     "call_error": -29.209598494182067,
+     "fold_error": -2.4576149425287355,
+     "value_folded": 4.002808988764045
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "subject": "E1-A",
+   "table": "soft",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 10374,
+   "net_bb": 31458.34254444442,
+   "lost_bb": 12887.356666666676,
+   "loss_by_class": {
+    "no flag": 2587.438333333333,
+    "range_estimate": 4844.608333333332,
+    "bluff_called": 5356.06,
+    "fold_error": 95.25,
+    "call_error": 4.0
+   },
+   "losing_hands_by_class": {
+    "no flag": 1649,
+    "range_estimate": 228,
+    "bluff_called": 401,
+    "fold_error": 106,
+    "call_error": 1
+   },
+   "flags": {
+    "bluff_called": 755,
+    "fold_error": 254,
+    "range_estimate": 271,
+    "call_error": 129,
+    "value_folded": 2
+   },
+   "net_by_flag": {
+    "bluff_called": 4192.184066666666,
+    "fold_error": -563.9,
+    "range_estimate": -3656.4383333333335,
+    "call_error": -2987.788333333334,
+    "value_folded": 35.5
+   },
+   "hands_with_flag": {
+    "bluff_called": 649,
+    "fold_error": 254,
+    "range_estimate": 245,
+    "call_error": 101,
+    "value_folded": 2
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 554,
+     "1": 83,
+     "2": 59,
+     "3": 59
+    },
+    "fold_error": {
+     "3": 12,
+     "0": 196,
+     "1": 23,
+     "2": 23
+    },
+    "range_estimate": {
+     "3": 50,
+     "1": 58,
+     "0": 105,
+     "2": 58
+    },
+    "call_error": {
+     "1": 37,
+     "3": 38,
+     "2": 35,
+     "0": 19
+    },
+    "value_folded": {
+     "0": 2
+    }
+   }
+  },
+  {
+   "subject": "E1-A",
+   "table": "soft",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 10347,
+   "net_bb": 28657.21804444445,
+   "lost_bb": 14481.348333333344,
+   "loss_by_class": {
+    "no flag": 2681.1200000000003,
+    "bluff_called": 5318.304999999999,
+    "range_estimate": 6276.123333333333,
+    "call_error": 103.8,
+    "fold_error": 102.0
+   },
+   "losing_hands_by_class": {
+    "no flag": 1650,
+    "bluff_called": 406,
+    "range_estimate": 243,
+    "call_error": 3,
+    "fold_error": 126
+   },
+   "flags": {
+    "bluff_called": 795,
+    "fold_error": 269,
+    "range_estimate": 289,
+    "call_error": 151
+   },
+   "net_by_flag": {
+    "bluff_called": 1112.1157333333338,
+    "fold_error": -590.8499999999999,
+    "range_estimate": -5624.593333333334,
+    "call_error": -5239.543333333335
+   },
+   "hands_with_flag": {
+    "bluff_called": 677,
+    "fold_error": 269,
+    "range_estimate": 256,
+    "call_error": 116
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 579,
+     "2": 88,
+     "3": 55,
+     "1": 73
+    },
+    "fold_error": {
+     "0": 210,
+     "1": 26,
+     "2": 23,
+     "3": 10
+    },
+    "range_estimate": {
+     "0": 91,
+     "1": 77,
+     "2": 75,
+     "3": 46
+    },
+    "call_error": {
+     "1": 51,
+     "2": 55,
+     "3": 39,
+     "0": 6
+    }
+   }
+  },
+  {
+   "subject": "E1-A",
+   "table": "styles",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 9948,
+   "net_bb": -456.0420000000002,
+   "lost_bb": 18145.393666666663,
+   "loss_by_class": {
+    "no flag": 1993.018666666667,
+    "bluff_called": 2523.34,
+    "range_estimate": 13039.994999999997,
+    "call_error": 501.29,
+    "fold_error": 57.0,
+    "opponent_model": 30.75
+   },
+   "losing_hands_by_class": {
+    "no flag": 1358,
+    "bluff_called": 192,
+    "range_estimate": 352,
+    "call_error": 22,
+    "fold_error": 57,
+    "opponent_model": 3
+   },
+   "flags": {
+    "bluff_called": 746,
+    "call_error": 450,
+    "range_estimate": 505,
+    "value_folded": 41,
+    "fold_error": 159,
+    "opponent_model": 15
+   },
+   "net_by_flag": {
+    "bluff_called": -7732.621666666663,
+    "call_error": -11332.661666666661,
+    "range_estimate": -11228.70166666666,
+    "value_folded": 131.0,
+    "fold_error": -318.72,
+    "opponent_model": -96.23000000000002
+   },
+   "hands_with_flag": {
+    "bluff_called": 637,
+    "call_error": 311,
+    "range_estimate": 387,
+    "value_folded": 41,
+    "fold_error": 159,
+    "opponent_model": 15
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 514,
+     "2": 94,
+     "1": 104,
+     "3": 34
+    },
+    "call_error": {
+     "2": 158,
+     "0": 58,
+     "3": 62,
+     "1": 172
+    },
+    "range_estimate": {
+     "2": 148,
+     "0": 122,
+     "3": 70,
+     "1": 165
+    },
+    "value_folded": {
+     "0": 39,
+     "1": 2
+    },
+    "fold_error": {
+     "0": 122,
+     "2": 9,
+     "1": 19,
+     "3": 9
+    },
+    "opponent_model": {
+     "0": 15
+    }
+   }
+  },
+  {
+   "subject": "E1-A",
+   "table": "styles",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 10017,
+   "net_bb": -1729.045533333333,
+   "lost_bb": 17173.901666666654,
+   "loss_by_class": {
+    "no flag": 2099.6583333333338,
+    "bluff_called": 2656.3700000000003,
+    "range_estimate": 12054.853333333334,
+    "fold_error": 52.0,
+    "call_error": 288.5199999999999,
+    "opponent_model": 22.5
+   },
+   "losing_hands_by_class": {
+    "no flag": 1335,
+    "bluff_called": 190,
+    "range_estimate": 381,
+    "fold_error": 59,
+    "call_error": 18,
+    "opponent_model": 3
+   },
+   "flags": {
+    "bluff_called": 720,
+    "value_folded": 40,
+    "call_error": 473,
+    "range_estimate": 559,
+    "fold_error": 187,
+    "opponent_model": 5
+   },
+   "net_by_flag": {
+    "bluff_called": -6740.848333333335,
+    "value_folded": 152.14,
+    "call_error": -10241.643866666664,
+    "range_estimate": -10283.353866666666,
+    "fold_error": -263.63,
+    "opponent_model": -12.75
+   },
+   "hands_with_flag": {
+    "bluff_called": 612,
+    "value_folded": 40,
+    "call_error": 325,
+    "range_estimate": 427,
+    "fold_error": 187,
+    "opponent_model": 5
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 505,
+     "1": 105,
+     "3": 41,
+     "2": 69
+    },
+    "value_folded": {
+     "0": 35,
+     "2": 1,
+     "1": 4
+    },
+    "call_error": {
+     "2": 151,
+     "1": 177,
+     "3": 78,
+     "0": 67
+    },
+    "range_estimate": {
+     "2": 143,
+     "3": 83,
+     "1": 183,
+     "0": 150
+    },
+    "fold_error": {
+     "3": 5,
+     "0": 147,
+     "1": 22,
+     "2": 13
+    },
+    "opponent_model": {
+     "0": 5
+    }
+   }
+  },
+  {
+   "subject": "E1-A",
+   "table": "adversarial",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 11285,
+   "net_bb": 32897.48833333331,
+   "lost_bb": 18180.980555555554,
+   "loss_by_class": {
+    "no flag": 2741.096666666667,
+    "bluff_called": 8491.502222222223,
+    "range_estimate": 6757.591666666667,
+    "fold_error": 78.5,
+    "call_error": 112.29000000000002
+   },
+   "losing_hands_by_class": {
+    "no flag": 1519,
+    "bluff_called": 478,
+    "range_estimate": 240,
+    "fold_error": 133,
+    "call_error": 7
+   },
+   "flags": {
+    "bluff_called": 965,
+    "fold_error": 250,
+    "range_estimate": 291,
+    "call_error": 188,
+    "value_folded": 8
+   },
+   "net_by_flag": {
+    "bluff_called": 2007.1016666666665,
+    "fold_error": -625.35,
+    "range_estimate": -4999.116666666666,
+    "call_error": -4564.556666666666,
+    "value_folded": 72.5
+   },
+   "hands_with_flag": {
+    "bluff_called": 801,
+    "fold_error": 250,
+    "range_estimate": 258,
+    "call_error": 151,
+    "value_folded": 8
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 654,
+     "2": 103,
+     "3": 97,
+     "1": 111
+    },
+    "fold_error": {
+     "0": 212,
+     "3": 12,
+     "1": 17,
+     "2": 9
+    },
+    "range_estimate": {
+     "0": 102,
+     "3": 54,
+     "1": 72,
+     "2": 63
+    },
+    "call_error": {
+     "3": 43,
+     "0": 26,
+     "1": 61,
+     "2": 58
+    },
+    "value_folded": {
+     "0": 8
+    }
+   }
+  },
+  {
+   "subject": "E1-A",
+   "table": "adversarial",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 11162,
+   "net_bb": 33862.905,
+   "lost_bb": 18321.821666666674,
+   "loss_by_class": {
+    "no flag": 2505.84,
+    "bluff_called": 8020.738333333334,
+    "range_estimate": 7712.743333333334,
+    "call_error": 3.0,
+    "fold_error": 79.5
+   },
+   "losing_hands_by_class": {
+    "no flag": 1533,
+    "bluff_called": 512,
+    "range_estimate": 238,
+    "call_error": 1,
+    "fold_error": 114
+   },
+   "flags": {
+    "bluff_called": 996,
+    "fold_error": 232,
+    "range_estimate": 286,
+    "call_error": 170,
+    "value_folded": 8
+   },
+   "net_by_flag": {
+    "bluff_called": -433.0633333333345,
+    "fold_error": -446.18,
+    "range_estimate": -7102.073333333335,
+    "call_error": -6738.393333333334,
+    "value_folded": 17.0
+   },
+   "hands_with_flag": {
+    "bluff_called": 804,
+    "fold_error": 232,
+    "range_estimate": 247,
+    "call_error": 130,
+    "value_folded": 8
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 669,
+     "1": 126,
+     "2": 112,
+     "3": 89
+    },
+    "fold_error": {
+     "2": 14,
+     "0": 194,
+     "3": 9,
+     "1": 15
+    },
+    "range_estimate": {
+     "2": 74,
+     "0": 99,
+     "3": 50,
+     "1": 63
+    },
+    "call_error": {
+     "2": 61,
+     "3": 43,
+     "0": 18,
+     "1": 48
+    },
+    "value_folded": {
+     "0": 8
+    }
+   }
+  },
+  {
+   "subject": "E1-A",
+   "table": "5xE1-A",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 9895,
+   "net_bb": 951.9283333333335,
+   "lost_bb": 17019.44,
+   "loss_by_class": {
+    "no flag": 1945.25,
+    "range_estimate": 11661.374999999995,
+    "bluff_called": 2723.8150000000005,
+    "opponent_model": 123.0,
+    "fold_error": 42.5,
+    "call_error": 523.5
+   },
+   "losing_hands_by_class": {
+    "no flag": 1340,
+    "range_estimate": 363,
+    "bluff_called": 185,
+    "opponent_model": 4,
+    "fold_error": 47,
+    "call_error": 27
+   },
+   "flags": {
+    "bluff_called": 715,
+    "call_error": 430,
+    "range_estimate": 500,
+    "value_folded": 43,
+    "fold_error": 165,
+    "opponent_model": 21
+   },
+   "net_by_flag": {
+    "bluff_called": -6694.210000000001,
+    "call_error": -10104.951666666664,
+    "range_estimate": -9865.701666666666,
+    "value_folded": 110.75,
+    "fold_error": -304.25,
+    "opponent_model": -148.9633333333333
+   },
+   "hands_with_flag": {
+    "bluff_called": 622,
+    "call_error": 310,
+    "range_estimate": 398,
+    "value_folded": 43,
+    "fold_error": 165,
+    "opponent_model": 21
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 514,
+     "2": 80,
+     "3": 38,
+     "1": 83
+    },
+    "call_error": {
+     "0": 51,
+     "3": 61,
+     "1": 168,
+     "2": 150
+    },
+    "range_estimate": {
+     "0": 138,
+     "3": 65,
+     "1": 161,
+     "2": 136
+    },
+    "value_folded": {
+     "0": 42,
+     "1": 1
+    },
+    "fold_error": {
+     "0": 135,
+     "2": 9,
+     "1": 14,
+     "3": 7
+    },
+    "opponent_model": {
+     "0": 21
+    }
+   }
+  },
+  {
+   "subject": "E1-A",
+   "table": "5xE1-A",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 9961,
+   "net_bb": 177.18166666666667,
+   "lost_bb": 16591.548333333336,
+   "loss_by_class": {
+    "no flag": 2164.1,
+    "bluff_called": 2664.9950000000003,
+    "range_estimate": 11435.453333333333,
+    "call_error": 273.0,
+    "fold_error": 46.5,
+    "opponent_model": 7.5
+   },
+   "losing_hands_by_class": {
+    "no flag": 1331,
+    "bluff_called": 186,
+    "range_estimate": 351,
+    "call_error": 20,
+    "fold_error": 59,
+    "opponent_model": 1
+   },
+   "flags": {
+    "bluff_called": 699,
+    "call_error": 424,
+    "range_estimate": 505,
+    "fold_error": 179,
+    "value_folded": 36,
+    "opponent_model": 7
+   },
+   "net_by_flag": {
+    "bluff_called": -6012.358333333334,
+    "call_error": -10134.631666666668,
+    "range_estimate": -10165.001666666669,
+    "fold_error": -302.5,
+    "value_folded": 125.25,
+    "opponent_model": -161.5
+   },
+   "hands_with_flag": {
+    "bluff_called": 598,
+    "call_error": 288,
+    "range_estimate": 384,
+    "fold_error": 179,
+    "value_folded": 36,
+    "opponent_model": 7
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 495,
+     "2": 78,
+     "1": 93,
+     "3": 33
+    },
+    "call_error": {
+     "2": 137,
+     "1": 169,
+     "3": 69,
+     "0": 49
+    },
+    "range_estimate": {
+     "2": 128,
+     "1": 162,
+     "3": 75,
+     "0": 140
+    },
+    "fold_error": {
+     "0": 153,
+     "3": 10,
+     "2": 8,
+     "1": 8
+    },
+    "value_folded": {
+     "0": 35,
+     "2": 1
+    },
+    "opponent_model": {
+     "0": 7
+    }
+   }
+  },
+  {
+   "subject": "PPO s48",
+   "table": "soft",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 15247,
+   "net_bb": 56363.27666666666,
+   "lost_bb": 36572.5690666667,
+   "loss_by_class": {
+    "call_error": 9460.015733333334,
+    "fold_error": 2481.309999999999,
+    "no flag": 4336.226666666665,
+    "bluff_called": 20295.01666666668
+   },
+   "losing_hands_by_class": {
+    "call_error": 519,
+    "fold_error": 301,
+    "no flag": 1383,
+    "bluff_called": 1126
+   },
+   "flags": {
+    "call_error": 626,
+    "bluff_called": 2175,
+    "fold_error": 339,
+    "value_folded": 1
+   },
+   "net_by_flag": {
+    "call_error": -69.05020000000115,
+    "bluff_called": 7360.075111111111,
+    "fold_error": -2725.3199999999993,
+    "value_folded": 33.0
+   },
+   "hands_with_flag": {
+    "call_error": 598,
+    "bluff_called": 1720,
+    "fold_error": 339,
+    "value_folded": 1
+   },
+   "flags_by_street": {
+    "call_error": {
+     "0": 541,
+     "2": 23,
+     "1": 36,
+     "3": 26
+    },
+    "bluff_called": {
+     "0": 1441,
+     "2": 208,
+     "3": 197,
+     "1": 329
+    },
+    "fold_error": {
+     "3": 40,
+     "1": 157,
+     "2": 63,
+     "0": 79
+    },
+    "value_folded": {
+     "0": 1
+    }
+   }
+  },
+  {
+   "subject": "PPO s48",
+   "table": "soft",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 15052,
+   "net_bb": 62360.07128333338,
+   "lost_bb": 34535.62070000001,
+   "loss_by_class": {
+    "call_error": 7687.831666666665,
+    "no flag": 3797.0775999999996,
+    "bluff_called": 20535.20143333335,
+    "fold_error": 2515.5099999999998
+   },
+   "losing_hands_by_class": {
+    "call_error": 505,
+    "no flag": 1383,
+    "bluff_called": 1103,
+    "fold_error": 299
+   },
+   "flags": {
+    "call_error": 609,
+    "bluff_called": 2204,
+    "fold_error": 328,
+    "value_folded": 4
+   },
+   "net_by_flag": {
+    "bluff_called": 6064.603277777775,
+    "call_error": 2489.2320666666674,
+    "fold_error": -2759.8699999999994,
+    "value_folded": 95.06
+   },
+   "hands_with_flag": {
+    "bluff_called": 1709,
+    "call_error": 594,
+    "fold_error": 328,
+    "value_folded": 4
+   },
+   "flags_by_street": {
+    "call_error": {
+     "0": 557,
+     "1": 22,
+     "3": 15,
+     "2": 15
+    },
+    "bluff_called": {
+     "1": 341,
+     "2": 241,
+     "3": 178,
+     "0": 1444
+    },
+    "fold_error": {
+     "1": 180,
+     "2": 46,
+     "0": 77,
+     "3": 25
+    },
+    "value_folded": {
+     "0": 3,
+     "2": 1
+    }
+   }
+  },
+  {
+   "subject": "PPO s48",
+   "table": "styles",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 11532,
+   "net_bb": 8174.4208333333345,
+   "lost_bb": 12872.139999999996,
+   "loss_by_class": {
+    "call_error": 4111.076666666667,
+    "bluff_called": 5342.618333333334,
+    "fold_error": 957.85,
+    "no flag": 2460.5950000000003
+   },
+   "losing_hands_by_class": {
+    "call_error": 221,
+    "bluff_called": 605,
+    "fold_error": 239,
+    "no flag": 1311
+   },
+   "flags": {
+    "bluff_called": 1333,
+    "call_error": 283,
+    "fold_error": 244,
+    "value_folded": 52
+   },
+   "net_by_flag": {
+    "bluff_called": -3288.6775000000007,
+    "call_error": -2383.638333333333,
+    "fold_error": -982.01,
+    "value_folded": 346.5
+   },
+   "hands_with_flag": {
+    "bluff_called": 1136,
+    "call_error": 275,
+    "fold_error": 244,
+    "value_folded": 52
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "1": 230,
+     "2": 116,
+     "3": 47,
+     "0": 940
+    },
+    "call_error": {
+     "3": 15,
+     "0": 251,
+     "1": 6,
+     "2": 11
+    },
+    "fold_error": {
+     "3": 11,
+     "1": 175,
+     "2": 40,
+     "0": 18
+    },
+    "value_folded": {
+     "0": 34,
+     "1": 11,
+     "2": 7
+    }
+   }
+  },
+  {
+   "subject": "PPO s48",
+   "table": "styles",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 11722,
+   "net_bb": 4964.701666666669,
+   "lost_bb": 14813.958333333334,
+   "loss_by_class": {
+    "call_error": 5120.065,
+    "no flag": 2636.453333333333,
+    "bluff_called": 5979.2,
+    "fold_error": 1078.24
+   },
+   "losing_hands_by_class": {
+    "call_error": 219,
+    "no flag": 1302,
+    "bluff_called": 589,
+    "fold_error": 250
+   },
+   "flags": {
+    "call_error": 294,
+    "bluff_called": 1331,
+    "fold_error": 256,
+    "value_folded": 41
+   },
+   "net_by_flag": {
+    "call_error": -3018.5166666666664,
+    "bluff_called": -5252.9349999999995,
+    "fold_error": -1108.7399999999998,
+    "value_folded": 262.25
+   },
+   "hands_with_flag": {
+    "call_error": 280,
+    "bluff_called": 1152,
+    "fold_error": 256,
+    "value_folded": 41
+   },
+   "flags_by_street": {
+    "call_error": {
+     "0": 246,
+     "1": 11,
+     "3": 26,
+     "2": 11
+    },
+    "bluff_called": {
+     "0": 936,
+     "1": 223,
+     "2": 117,
+     "3": 55
+    },
+    "fold_error": {
+     "1": 164,
+     "3": 12,
+     "2": 48,
+     "0": 32
+    },
+    "value_folded": {
+     "0": 30,
+     "1": 5,
+     "2": 6
+    }
+   }
+  },
+  {
+   "subject": "PPO s48",
+   "table": "adversarial",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 16640,
+   "net_bb": 71176.13444444445,
+   "lost_bb": 44570.51750000003,
+   "loss_by_class": {
+    "call_error": 10667.996388888889,
+    "fold_error": 1217.8,
+    "no flag": 4086.3133333333335,
+    "bluff_called": 28598.407777777782
+   },
+   "losing_hands_by_class": {
+    "call_error": 478,
+    "fold_error": 157,
+    "no flag": 1216,
+    "bluff_called": 1325
+   },
+   "flags": {
+    "call_error": 585,
+    "bluff_called": 2656,
+    "fold_error": 183,
+    "value_folded": 9
+   },
+   "net_by_flag": {
+    "call_error": -3876.4213888888876,
+    "bluff_called": 7431.466944444446,
+    "fold_error": -1364.6599999999999,
+    "value_folded": 33.5
+   },
+   "hands_with_flag": {
+    "call_error": 545,
+    "bluff_called": 1997,
+    "fold_error": 183,
+    "value_folded": 9
+   },
+   "flags_by_street": {
+    "call_error": {
+     "0": 482,
+     "3": 27,
+     "1": 43,
+     "2": 33
+    },
+    "bluff_called": {
+     "0": 1610,
+     "2": 308,
+     "1": 466,
+     "3": 272
+    },
+    "fold_error": {
+     "2": 41,
+     "1": 89,
+     "3": 15,
+     "0": 38
+    },
+    "value_folded": {
+     "0": 9
+    }
+   }
+  },
+  {
+   "subject": "PPO s48",
+   "table": "adversarial",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 16568,
+   "net_bb": 73258.85555555556,
+   "lost_bb": 44681.022499999985,
+   "loss_by_class": {
+    "call_error": 10118.23,
+    "no flag": 4249.723333333333,
+    "bluff_called": 29098.52916666667,
+    "fold_error": 1214.54
+   },
+   "losing_hands_by_class": {
+    "call_error": 506,
+    "no flag": 1184,
+    "bluff_called": 1302,
+    "fold_error": 158
+   },
+   "flags": {
+    "call_error": 617,
+    "bluff_called": 2670,
+    "fold_error": 178,
+    "value_folded": 8
+   },
+   "net_by_flag": {
+    "bluff_called": 7449.432777777778,
+    "call_error": -1668.4899999999996,
+    "fold_error": -1361.79,
+    "value_folded": 83.5
+   },
+   "hands_with_flag": {
+    "bluff_called": 2003,
+    "call_error": 594,
+    "fold_error": 178,
+    "value_folded": 8
+   },
+   "flags_by_street": {
+    "call_error": {
+     "0": 536,
+     "3": 27,
+     "2": 23,
+     "1": 31
+    },
+    "bluff_called": {
+     "1": 463,
+     "3": 286,
+     "0": 1627,
+     "2": 294
+    },
+    "fold_error": {
+     "1": 84,
+     "2": 36,
+     "0": 45,
+     "3": 13
+    },
+    "value_folded": {
+     "0": 8
+    }
+   }
+  },
+  {
+   "subject": "PPO s48",
+   "table": "5xE1-A",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 11772,
+   "net_bb": 6914.641666666666,
+   "lost_bb": 15344.349999999999,
+   "loss_by_class": {
+    "call_error": 5664.045,
+    "fold_error": 1015.24,
+    "bluff_called": 6208.051666666665,
+    "no flag": 2457.0133333333333
+   },
+   "losing_hands_by_class": {
+    "call_error": 257,
+    "fold_error": 230,
+    "bluff_called": 571,
+    "no flag": 1262
+   },
+   "flags": {
+    "call_error": 330,
+    "bluff_called": 1316,
+    "fold_error": 235,
+    "value_folded": 35
+   },
+   "net_by_flag": {
+    "call_error": -3486.48,
+    "bluff_called": -5619.099999999999,
+    "fold_error": -1037.74,
+    "value_folded": 201.74
+   },
+   "hands_with_flag": {
+    "call_error": 311,
+    "bluff_called": 1113,
+    "fold_error": 235,
+    "value_folded": 35
+   },
+   "flags_by_street": {
+    "call_error": {
+     "0": 277,
+     "1": 12,
+     "3": 26,
+     "2": 15
+    },
+    "bluff_called": {
+     "0": 903,
+     "1": 228,
+     "2": 122,
+     "3": 63
+    },
+    "fold_error": {
+     "2": 43,
+     "1": 147,
+     "0": 30,
+     "3": 15
+    },
+    "value_folded": {
+     "1": 7,
+     "0": 25,
+     "2": 3
+    }
+   }
+  },
+  {
+   "subject": "PPO s48",
+   "table": "5xE1-A",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 11597,
+   "net_bb": 8695.804166666665,
+   "lost_bb": 14012.721666666665,
+   "loss_by_class": {
+    "call_error": 4439.381666666667,
+    "no flag": 2524.835,
+    "bluff_called": 6054.505,
+    "fold_error": 994.0
+   },
+   "losing_hands_by_class": {
+    "call_error": 234,
+    "no flag": 1293,
+    "bluff_called": 601,
+    "fold_error": 227
+   },
+   "flags": {
+    "bluff_called": 1295,
+    "call_error": 314,
+    "fold_error": 238,
+    "value_folded": 41
+   },
+   "net_by_flag": {
+    "bluff_called": -4241.939166666667,
+    "call_error": -2226.866666666667,
+    "fold_error": -1043.25,
+    "value_folded": 220.25
+   },
+   "hands_with_flag": {
+    "bluff_called": 1110,
+    "call_error": 305,
+    "fold_error": 238,
+    "value_folded": 41
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "1": 208,
+     "2": 117,
+     "3": 51,
+     "0": 919
+    },
+    "call_error": {
+     "3": 12,
+     "0": 280,
+     "2": 17,
+     "1": 5
+    },
+    "fold_error": {
+     "1": 156,
+     "3": 16,
+     "2": 35,
+     "0": 31
+    },
+    "value_folded": {
+     "0": 32,
+     "2": 3,
+     "1": 6
+    }
+   }
+  },
+  {
+   "subject": "router",
+   "table": "soft",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 10806,
+   "net_bb": 37960.5387833333,
+   "lost_bb": 16933.658194444455,
+   "loss_by_class": {
+    "no flag": 2529.0183333333325,
+    "fold_error": 679.6199999999999,
+    "bluff_called": 7877.741527777778,
+    "call_error": 5847.278333333333
+   },
+   "losing_hands_by_class": {
+    "no flag": 1597,
+    "fold_error": 240,
+    "bluff_called": 509,
+    "call_error": 113
+   },
+   "flags": {
+    "bluff_called": 1022,
+    "fold_error": 244,
+    "call_error": 159,
+    "value_folded": 1
+   },
+   "net_by_flag": {
+    "bluff_called": 5104.371938888889,
+    "fold_error": -687.8199999999998,
+    "call_error": -2717.7983333333336,
+    "value_folded": 28.89
+   },
+   "hands_with_flag": {
+    "bluff_called": 820,
+    "fold_error": 244,
+    "call_error": 134,
+    "value_folded": 1
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 603,
+     "1": 132,
+     "2": 143,
+     "3": 144
+    },
+    "fold_error": {
+     "3": 16,
+     "0": 167,
+     "1": 34,
+     "2": 27
+    },
+    "call_error": {
+     "0": 56,
+     "3": 31,
+     "2": 31,
+     "1": 41
+    },
+    "value_folded": {
+     "1": 1
+    }
+   }
+  },
+  {
+   "subject": "router",
+   "table": "soft",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 10749,
+   "net_bb": 31737.71798888886,
+   "lost_bb": 18908.242000000013,
+   "loss_by_class": {
+    "no flag": 2556.3933333333334,
+    "bluff_called": 9213.524166666664,
+    "fold_error": 650.3000000000001,
+    "call_error": 6488.024499999998
+   },
+   "losing_hands_by_class": {
+    "no flag": 1600,
+    "bluff_called": 536,
+    "fold_error": 256,
+    "call_error": 141
+   },
+   "flags": {
+    "bluff_called": 1045,
+    "fold_error": 264,
+    "call_error": 186,
+    "value_folded": 2
+   },
+   "net_by_flag": {
+    "bluff_called": -2310.159955555556,
+    "fold_error": -676.3000000000001,
+    "call_error": -4722.848499999999,
+    "value_folded": 35.75
+   },
+   "hands_with_flag": {
+    "bluff_called": 826,
+    "fold_error": 264,
+    "call_error": 156,
+    "value_folded": 2
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 618,
+     "2": 178,
+     "1": 132,
+     "3": 117
+    },
+    "fold_error": {
+     "0": 188,
+     "1": 39,
+     "2": 23,
+     "3": 14
+    },
+    "call_error": {
+     "0": 66,
+     "2": 45,
+     "1": 45,
+     "3": 30
+    },
+    "value_folded": {
+     "0": 2
+    }
+   }
+  },
+  {
+   "subject": "router",
+   "table": "styles",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 10056,
+   "net_bb": 2021.511133333335,
+   "lost_bb": 15968.93499999999,
+   "loss_by_class": {
+    "no flag": 2120.3066666666664,
+    "bluff_called": 4413.406666666668,
+    "fold_error": 369.49,
+    "call_error": 9065.731666666668
+   },
+   "losing_hands_by_class": {
+    "no flag": 1320,
+    "bluff_called": 300,
+    "fold_error": 187,
+    "call_error": 219
+   },
+   "flags": {
+    "bluff_called": 841,
+    "value_folded": 42,
+    "fold_error": 193,
+    "call_error": 340
+   },
+   "net_by_flag": {
+    "bluff_called": -5918.154999999998,
+    "value_folded": 145.39,
+    "fold_error": -373.49,
+    "call_error": -7101.931666666667
+   },
+   "hands_with_flag": {
+    "bluff_called": 707,
+    "value_folded": 42,
+    "fold_error": 193,
+    "call_error": 261
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 568,
+     "1": 129,
+     "2": 101,
+     "3": 43
+    },
+    "value_folded": {
+     "0": 38,
+     "1": 4
+    },
+    "fold_error": {
+     "1": 56,
+     "0": 115,
+     "2": 15,
+     "3": 7
+    },
+    "call_error": {
+     "2": 74,
+     "0": 123,
+     "1": 101,
+     "3": 42
+    }
+   }
+  },
+  {
+   "subject": "router",
+   "table": "styles",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 9861,
+   "net_bb": 2943.5860000000025,
+   "lost_bb": 15611.457333333326,
+   "loss_by_class": {
+    "no flag": 1857.1400000000003,
+    "bluff_called": 4019.8696666666674,
+    "call_error": 9310.737666666666,
+    "fold_error": 423.71000000000004
+   },
+   "losing_hands_by_class": {
+    "no flag": 1331,
+    "bluff_called": 285,
+    "call_error": 219,
+    "fold_error": 177
+   },
+   "flags": {
+    "bluff_called": 830,
+    "call_error": 345,
+    "value_folded": 52,
+    "fold_error": 178
+   },
+   "net_by_flag": {
+    "bluff_called": -5923.293999999999,
+    "call_error": -7502.647666666668,
+    "value_folded": 215.0,
+    "fold_error": -429.46000000000004
+   },
+   "hands_with_flag": {
+    "bluff_called": 719,
+    "call_error": 259,
+    "value_folded": 52,
+    "fold_error": 178
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 582,
+     "1": 124,
+     "2": 94,
+     "3": 30
+    },
+    "call_error": {
+     "0": 127,
+     "2": 82,
+     "3": 44,
+     "1": 92
+    },
+    "value_folded": {
+     "1": 3,
+     "0": 46,
+     "2": 2,
+     "3": 1
+    },
+    "fold_error": {
+     "2": 20,
+     "0": 106,
+     "1": 45,
+     "3": 7
+    }
+   }
+  },
+  {
+   "subject": "router",
+   "table": "adversarial",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 11766,
+   "net_bb": 35044.29395555556,
+   "lost_bb": 23010.32137777778,
+   "loss_by_class": {
+    "no flag": 2663.396666666667,
+    "bluff_called": 12120.725888888888,
+    "fold_error": 437.01,
+    "call_error": 7789.188822222222
+   },
+   "losing_hands_by_class": {
+    "no flag": 1445,
+    "bluff_called": 623,
+    "fold_error": 212,
+    "call_error": 156
+   },
+   "flags": {
+    "bluff_called": 1308,
+    "fold_error": 217,
+    "call_error": 215,
+    "value_folded": 3
+   },
+   "net_by_flag": {
+    "bluff_called": -517.8313777777778,
+    "fold_error": -452.51,
+    "call_error": -5783.41548888889,
+    "value_folded": 55.75
+   },
+   "hands_with_flag": {
+    "bluff_called": 1000,
+    "fold_error": 217,
+    "call_error": 178,
+    "value_folded": 3
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 729,
+     "1": 185,
+     "2": 213,
+     "3": 181
+    },
+    "fold_error": {
+     "0": 182,
+     "3": 7,
+     "2": 10,
+     "1": 18
+    },
+    "call_error": {
+     "0": 66,
+     "3": 41,
+     "2": 55,
+     "1": 53
+    },
+    "value_folded": {
+     "0": 2,
+     "3": 1
+    }
+   }
+  },
+  {
+   "subject": "router",
+   "table": "adversarial",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 11640,
+   "net_bb": 37366.10528888889,
+   "lost_bb": 23102.615555555556,
+   "loss_by_class": {
+    "no flag": 2682.68,
+    "bluff_called": 11831.03722222222,
+    "call_error": 8088.508333333332,
+    "fold_error": 500.39
+   },
+   "losing_hands_by_class": {
+    "no flag": 1467,
+    "bluff_called": 628,
+    "call_error": 146,
+    "fold_error": 210
+   },
+   "flags": {
+    "bluff_called": 1281,
+    "call_error": 210,
+    "fold_error": 210,
+    "value_folded": 5
+   },
+   "net_by_flag": {
+    "bluff_called": -2291.2248888888907,
+    "call_error": -6857.918333333332,
+    "fold_error": -500.39,
+    "value_folded": 14.0
+   },
+   "hands_with_flag": {
+    "bluff_called": 973,
+    "call_error": 164,
+    "fold_error": 210,
+    "value_folded": 5
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 723,
+     "1": 184,
+     "2": 211,
+     "3": 163
+    },
+    "call_error": {
+     "0": 67,
+     "3": 39,
+     "2": 60,
+     "1": 44
+    },
+    "fold_error": {
+     "1": 22,
+     "2": 16,
+     "0": 163,
+     "3": 9
+    },
+    "value_folded": {
+     "0": 5
+    }
+   }
+  },
+  {
+   "subject": "router",
+   "table": "5xE1-A",
+   "seed": 430,
+   "hands": 6000,
+   "decisions": 10036,
+   "net_bb": 3220.254999999999,
+   "lost_bb": 15867.130000000001,
+   "loss_by_class": {
+    "no flag": 2219.0150000000003,
+    "bluff_called": 4710.755,
+    "fold_error": 476.0,
+    "call_error": 8461.36
+   },
+   "losing_hands_by_class": {
+    "no flag": 1298,
+    "bluff_called": 312,
+    "fold_error": 187,
+    "call_error": 197
+   },
+   "flags": {
+    "bluff_called": 848,
+    "call_error": 314,
+    "fold_error": 194,
+    "value_folded": 40
+   },
+   "net_by_flag": {
+    "bluff_called": -5756.638333333333,
+    "call_error": -6827.03,
+    "fold_error": -481.0,
+    "value_folded": 167.75
+   },
+   "hands_with_flag": {
+    "bluff_called": 708,
+    "call_error": 234,
+    "fold_error": 194,
+    "value_folded": 40
+   },
+   "flags_by_street": {
+    "bluff_called": {
+     "0": 560,
+     "3": 53,
+     "1": 130,
+     "2": 105
+    },
+    "call_error": {
+     "2": 67,
+     "0": 118,
+     "1": 86,
+     "3": 43
+    },
+    "fold_error": {
+     "3": 16,
+     "0": 110,
+     "2": 17,
+     "1": 51
+    },
+    "value_folded": {
+     "0": 36,
+     "1": 1,
+     "3": 1,
+     "2": 2
+    }
+   }
+  },
+  {
+   "subject": "router",
+   "table": "5xE1-A",
+   "seed": 431,
+   "hands": 6000,
+   "decisions": 9872,
+   "net_bb": 2986.8221999999996,
+   "lost_bb": 16407.239466666662,
+   "loss_by_class": {
+    "no flag": 2188.5633333333335,
+    "call_error": 9378.707799999998,
+    "bluff_called": 4472.218333333333,
+    "fold_error": 367.75
+   },
+   "losing_hands_by_class": {
+    "no flag": 1341,
+    "call_error": 214,
+    "bluff_called": 291,
+    "fold_error": 152
+   },
+   "flags": {
+    "call_error": 327,
+    "bluff_called": 848,
+    "fold_error": 154,
+    "value_folded": 49
+   },
+   "net_by_flag": {
+    "call_error": -7398.044466666667,
+    "bluff_called": -5257.746133333332,
+    "fold_error": -374.25,
+    "value_folded": 188.5
+   },
+   "hands_with_flag": {
+    "call_error": 253,
+    "bluff_called": 721,
+    "fold_error": 154,
+    "value_folded": 49
+   },
+   "flags_by_street": {
+    "call_error": {
+     "0": 123,
+     "2": 73,
+     "3": 48,
+     "1": 83
+    },
+    "bluff_called": {
+     "0": 578,
+     "1": 132,
+     "2": 104,
+     "3": 34
+    },
+    "fold_error": {
+     "1": 45,
+     "3": 9,
+     "0": 88,
+     "2": 12
+    },
+    "value_folded": {
+     "0": 43,
+     "1": 4,
+     "3": 2
+    }
+   }
+  }
+ ]
+}
