@@ -63,6 +63,10 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         from poker.agents.bounded import BoundedExploitAgent
         port, _, gate = args.partition(",")
         return BoundedExploitAgent(seed, int(port), **({"gate": gate} if gate else {}))
+    if base == "bounded2":  # "bounded2:<port>,<stop_bb>" experiment D2: bounded + stop-loss back to the router
+        from poker.agents.bounded import BoundedExploitAgent
+        port, stop = args.split(",")
+        return BoundedExploitAgent(seed, int(port), stop_bb=float(stop))
     if base == "style":
         return GenomeAgent(seed, STARTING_STYLES[args])
     if base == "genome":
