@@ -23,6 +23,8 @@ sys.path.insert(0, ".")
 BINS = [(0, 20), (20, 100), (100, 200), (200, 500), (500, 2000), (2000, 10 ** 9)]
 
 
+NONSTATIONARY_BY_DESIGN = ("baitswitch",)
+CONFIRM_SEEDS = tuple(range(490, 498))  # recorded in experience/seeds.py
 TUNE_PATTERNS = ("abrupt", "repeated")        # switching patterns seen when tuning
 EVAL_PATTERNS = ("gradual", "abrupt_late", "repeated_fast")  # different patterns for evaluation
 LEARNED = ["mathematical", "baitswitch", "showbluffer", "neural:training/checkpoints/ppo_s48.npz",
@@ -57,30 +59,35 @@ def _session(args):
     from tournaments.runner import deck_for
     from tournaments.seating import rotations
 
-    seed = (20_100_000 if kind == "train" else 7200) + idx
-    rng = random.Random(seed * 7919)
+    deck_off = 0
+    if kind == "confirm":  # confirm seeds 490-497, 12 sub-sessions each (decks offset per sub-session)
+        seed, deck_off = CONFIRM_SEEDS[idx // 12], (idx % 12) * 10_000
+        rng = random.Random(f"p2-confirm-{seed}-{idx % 12}")
+    else:
+        seed = {"train": 20_100_000, "train3": 20_200_000, "eval": 7200}[kind] + idx
+        rng = random.Random(seed * 7919)
     agents, meta = [], []
     for j in range(6):
-        aseed = seed * 100 + j
+        aseed = seed * 100 + j + deck_off
         if j < (3 if kind == "train" else 2):
             g = random_genome(rng)
             agents.append(GenomeAgent(aseed, g))
             meta.append({"type": "genome", "genome": g})
         elif kind == "train" or j < 4:
-            pats = TUNE_PATTERNS if kind == "train" else EVAL_PATTERNS
+            pats = TUNE_PATTERNS if kind.startswith("train") else EVAL_PATTERNS
             ag, m = _make_switcher(pats[(idx + j) % len(pats)], rng, aseed, hands)
             agents.append(ag)
             meta.append(m)
         else:
-            spec = LEARNED[(idx * 2 + j) % len(LEARNED)]
+            spec = LEARNED[(idx * 2 + j + (1 if kind == "train3" else 0)) % len(LEARNED)]
             agents.append(make(spec, aseed))
             meta.append({"type": spec})
     names = [f"s{idx}p{j}" for j in range(6)]
     out, h = [], 0
     for k in range(hands // 6):
-        deck = deck_for(seed, k)
+        deck = deck_for(seed, k + deck_off)
         for i, ag in enumerate(agents):
-            ag.rng.seed(seed * 1_000_003 + k * 31 + i)
+            ag.rng.seed(seed * 1_000_003 + (k + deck_off) * 31 + i)
         for rot in rotations(6):
             captured = {}
             first = agents[rot[0]]
@@ -91,7 +98,7 @@ def _session(args):
                 orig(result)
 
             first.end_hand = grab
-            play_hand([agents[a] for a in rot], deck, players=[names[a] for a in rot], rng=random.Random(seed + k))
+            play_hand([agents[a] for a in rot], deck, players=[names[a] for a in rot], rng=random.Random(seed + k + deck_off))
             first.end_hand = orig
             out.append([h, [[d[0], list(d[1]), d[2]] for d in decisions(captured["r"])]])
             h += 1
@@ -160,6 +167,8 @@ class Frozen:
 
 def _quiet_hands(meta, h):
     """True if player behaviour is not changing at hand h (non-switchers always; switchers before the first change)."""
+    if meta.get("type") in NONSTATIONARY_BY_DESIGN:
+        return False  # changes strategy by design with no ground-truth change times: neither quiet nor a scored change
     ch = meta.get("changes")
     return not ch or h < ch[0]
 
@@ -169,6 +178,7 @@ def _alarm_stats(sessions, make_det, alarm_fn, threshold):
     fa, quiet = 0, 0
     delays = defaultdict(list)
     missed = defaultdict(int)
+    per_change = {}  # (session, player, change hand) -> delay or None
     for s in sessions:
         det = make_det()
         pending = {p: list(m.get("changes", [])) for p, m in s["players"].items()}
@@ -183,6 +193,7 @@ def _alarm_stats(sessions, make_det, alarm_fn, threshold):
                 if fired:
                     if due:
                         delays[m["pattern"]].append(h - due[-1])
+                        per_change[(s["session"], p, due[-1])] = h - due[-1]
                         pending[p] = [c for c in pending[p] if c > h]
                     elif q:
                         fa += 1
@@ -191,10 +202,15 @@ def _alarm_stats(sessions, make_det, alarm_fn, threshold):
                 # a change is missed once the next change arrives first
                 if len(due) > 1:
                     missed[m["pattern"]] += len(due) - 1
+                    for c in due[:-1]:
+                        per_change[(s["session"], p, c)] = None
                     pending[p] = [due[-1]] + [c for c in pending[p] if c > h]
         for p, m in s["players"].items():
             if pending[p]:
                 missed[m.get("pattern", "-")] += len(pending[p])
+                for c in pending[p]:
+                    per_change[(s["session"], p, c)] = None
+    _alarm_stats.per_change = per_change
     return 1000 * fa / max(1, quiet), delays, missed
 
 
@@ -225,6 +241,7 @@ def evaluate(train_path, eval_path, out_path):
     rows = {}
     calib = {m: [] for m in ("pop", "ind", "dec", "cpd")}
     post = defaultdict(lambda: defaultdict(list))  # pattern -> model -> log-loss in the 100 hands after a change
+    post_change = defaultdict(lambda: defaultdict(list))  # (session, player, change) -> model -> log-losses
 
     def on_pred(s, h, p, ctx, a, preds):
         ll = {m: -math.log(preds[m][a]) for m in preds}
@@ -237,6 +254,7 @@ def evaluate(train_path, eval_path, out_path):
             if c <= h < c + 100:
                 for m, v in ll.items():
                     post[meta["pattern"]][m].append(v)
+                    post_change[(s["session"], p, c)][m].append(v)
 
     _replay(ev, lambda s: {"pop": Frozen(pop), "ind": IndividualModel(pop, k_best),
                            "dec": IndividualModel(pop, k_best, d_best), "cpd": ChangePointModel(pop, k_best, h_best)},
@@ -248,7 +266,8 @@ def evaluate(train_path, eval_path, out_path):
                               "hazard": h_best, "hazard_grid": {str(k): v for k, v in hs.items()},
                               "lr_threshold": lr_t, "lr_false_alarms_tune": lr_fa,
                               "cpd_threshold": cp_t, "cpd_false_alarms_tune": cp_fa},
-           "bins": {}, "by_type": {}, "after_change_logloss": {}, "calibration": {}, "detection": {}}
+           "bins": {}, "by_type": {}, "after_change_logloss": {}, "calibration": {}, "detection": {},
+           "per_change": {}}
     models = ("pop", "ind", "dec", "cpd")
     for lo, hi in BINS:
         b = {}
@@ -267,6 +286,14 @@ def evaluate(train_path, eval_path, out_path):
                 mu, se = statistics.fmean(d), statistics.stdev(d) / math.sqrt(len(d))
                 b[f"{m}_gain_vs_pop"] = {"mean": mu, "ci95": [mu - 1.96 * se, mu + 1.96 * se]}
         out["bins"][f"{lo}-{hi if hi < 10**9 else 'inf'}"] = b
+    out["per_opponent"] = []
+    for key, r in sorted(rows.items()):
+        bb = {}
+        for lo, hi in BINS:
+            sel = [x for x in r if lo <= x[0] < hi]
+            if len(sel) >= 5:
+                bb[f"{lo}-{hi if hi < 10**9 else 'inf'}"] = {m: statistics.fmean(x[1][m] for x in sel) for m in models}
+        out["per_opponent"].append([key[0], key[1], types[key], bb])
     for t in sorted(set(types.values())):
         sel = [x for key, r in rows.items() if types[key] == t for x in r]
         out["by_type"][t] = {m: statistics.fmean(x[1][m] for x in sel) for m in models}
@@ -289,6 +316,11 @@ def evaluate(train_path, eval_path, out_path):
                         "within_25": sum(x <= 25 for x in dl), "within_50": sum(x <= 50 for x in dl),
                         "within_100": sum(x <= 100 for x in dl)}
         out["detection"][name] = {"false_alarms_per_1000_quiet_player_hands": fa, "by_pattern": per}
+        pats = {(s["session"], p): m.get("pattern") for s in ev for p, m in s["players"].items()}
+        out["per_change"].setdefault(name, [[k[0], k[1], k[2], pats[(k[0], k[1])], d]
+                                            for k, d in sorted(_alarm_stats.per_change.items())])
+    out["post_change_logloss"] = [[k[0], k[1], k[2], types[(k[0], k[1])], {m: statistics.fmean(v) for m, v in d.items()}]
+                                  for k, d in sorted(post_change.items())]
     json.dump(out, open(out_path, "w"), indent=1)
     print(json.dumps(out["tuned_on_train"], indent=0))
     for b, v in out["bins"].items():
