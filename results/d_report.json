@@ -1,0 +1,48 @@
+{
+ "status": "pre-registered experiments/d_bounded_prereg.md (4a0b346 + amendment 1)",
+ "S1_strength_vs_router": {
+  "pooled": {
+   "mean": 263.2522196111111,
+   "ci95": [
+    225.89990094948524,
+    300.604538272737
+   ]
+  },
+  "styles_loss_not_holm_sig": true,
+  "verdict": "CONFIRMED"
+ },
+ "bounded_minus_s48": {
+  "mean": -178.64195437037037,
+  "ci95": [
+   -217.2636795938012,
+   -140.02022914693953
+  ]
+ },
+ "X1_exploiter_edge": {
+  "pooled": 73.59841664614866,
+  "ci95": [
+   43.39249087353987,
+   103.80434241875746
+  ],
+  "per_seed": [
+   [
+    459,
+    89.49804166666667,
+    [
+     48.62917394639964,
+     130.36690938693368
+    ]
+   ],
+   [
+    465,
+    54.45680361111111,
+    [
+     9.614446716703178,
+     99.29916050551904
+    ]
+   ]
+  ],
+  "verdict": "NOT DEMONSTRATED"
+ },
+ "D": "NOT DEMONSTRATED (needs S1 and X1)"
+}
