@@ -121,3 +121,11 @@ expected value" (E1-A compares equity with price; it never computes EV), one inv
 and one PPO fold explained as value "against the opponent's range" (PPO has no range). Next: a human-rated sample
 against the template explainer (the T2 gate), and a prompt line telling the model that E1-A's call rule is an
 equity-vs-price comparison, not an EV calculation. Raw answers: `results/thought/llm_t2_20261220T1355Z.json`.
+
+## E1 blind diagnosis, first run (exploratory, 2026-12-20): NOT DEMONSTRATED
+
+Bonsai-9B read 720 blinded decisions (E1-A and PPO s48 as Agent X/Y, no results) and named each agent's main
+weakness; scored against the poker lab thread's measured classes under the frozen prereg. It named PPO s48's
+overfolding in 3/3 samples but called E1-A an overfolder too (0/3; truth: over-estimated equity on calls), giving
+both agents the same answer every time, largely in the order the categories were listed. It beat the statistics
+baseline (3/6 vs 2/6) but fails the primary condition. Details: `results/e1_blind/score.md`.
