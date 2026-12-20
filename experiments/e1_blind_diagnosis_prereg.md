@@ -47,3 +47,14 @@ all-in or >1.5x-pot raises with equity > 0.7. Top-1 = the category with the larg
   the LLM tie its bluffing weakness to the competent tables (styles, 5xE1-A) rather than the weak ones.
 - Verdict: "demonstrated" only if primary and baseline conditions hold; otherwise "not demonstrated". Exploratory
   either way (dev seeds, one model).
+
+## Amendment 1 (before any LLM run; ground-truth file not opened)
+
+The poker lab thread's ground truth (`results/ground_truth_e1.json`, branch claude/sanity-checker, e7b2172) uses
+decision-quality classes judged with a reference estimator (dev seeds 434/435), not PR 8's hindsight flags, and covers
+the soft, styles and adversarial tables. Mapping, fixed now from the class names alone:
+range_overestimate -> calls_too_much; overcall -> calls_too_much; overfold -> folds_too_much;
+losing_bluffs -> bluffs_into_callers. Any other class counts as a miss. The 5xE1-A cases (T1) stay in the samples
+(they were drawn before this amendment) but no score depends on T1; the PPO s48 table-tie check uses styles (T2)
+as the competent table. Seed 438 was also the poker lab's E1-A calibration check seed; it is not a ground-truth
+seed, so the overlap does not touch the scoring.
