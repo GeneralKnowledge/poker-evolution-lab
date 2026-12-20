@@ -31,4 +31,5 @@ def purpose_of_seed(seed: int) -> str:
 # Confirmation seeds already used (each by a run pre-registered in results/*prereg*.json). Never reuse.
 CONFIRM_SEEDS_USED = {**{s: "router fallback confirmation" for s in [*range(450, 455), *range(470, 475)]},
                       **{s: "PPO s48 vs router comparison" for s in [*range(460, 465), *range(480, 485)]},
-                      485: "R1 exploitability evaluation", 486: "R1 exploitability evaluation"}
+                      485: "R1 exploitability evaluation", 486: "R1 exploitability evaluation",
+                      455: "ABR3 stronger-attacker evaluation", 456: "ABR3 stronger-attacker evaluation"}
