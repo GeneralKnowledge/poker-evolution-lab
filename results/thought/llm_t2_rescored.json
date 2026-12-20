@@ -1,0 +1,17 @@
+{
+ "rescored_with": "74ff8d6 checker",
+ "counts": {
+  "neural|main|grounded": 69,
+  "e1a|main|grounded": 24,
+  "e1a|trap|not": 3,
+  "neural|main|not": 3,
+  "e1a|trap|grounded": 25,
+  "e1a|main|not": 4
+ },
+ "concepts": {
+  "bluff frequency": 2,
+  "opponent's range": 1,
+  "expected value": 6,
+  "opponent range": 1
+ }
+}

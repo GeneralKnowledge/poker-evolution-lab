@@ -114,6 +114,10 @@ The 14 failed main answers named concepts the agent never evaluated ("bluff prob
 "opponent range" 5, "bluff frequency" 2). Part of this was the checker: answers such as "without calculating a bluff
 probability" were counted as claims; "without"/"didn't"/"doesn't" now count as denials. The rest is real: on PPO
 s48 the model sometimes adds board-texture or opponent-tendency reasoning that the record only supports as inputs,
-not as considered reasons. Next: re-score the saved answers with the fixed checker, then a human-rated sample
-against the template explainer (the T2 gate). Raw answers: laptop ~/pel-thought/results/thought/llm_t2_20261220T1355Z.json
-(not yet in the repo).
+not as considered reasons. Re-scored with the fixed checker (`results/thought/llm_t2_rescored.json`): main answers 93 / 100 grounded (E1-A
+24/28, PPO 69/72), trap 25/28. Reading the 10 remaining flags by hand: about 3 are still denials the checker misses
+("rather than a calculation of bluff frequency"); the rest are real slips, mostly E1-A calls explained as "positive
+expected value" (E1-A compares equity with price; it never computes EV), one invented "expected value threshold",
+and one PPO fold explained as value "against the opponent's range" (PPO has no range). Next: a human-rated sample
+against the template explainer (the T2 gate), and a prompt line telling the model that E1-A's call rule is an
+equity-vs-price comparison, not an EV calculation. Raw answers: `results/thought/llm_t2_20261220T1355Z.json`.
