@@ -1,0 +1,13 @@
+collected 13523 q bands [3785, 4368, 5370]
+collected 13123 q bands [3601, 3962, 5560]
+fit_444 {'raw': {'bias': 0.097, 'calibration_error': 0.1123, 'mse': 0.0921}, 'calibrated (no communication)': {'bias': 0.0018, 'calibration_error': 0.0082, 'mse': 0.0717}, 'calibrated + opponent belief': {'bias': 0.005, 'calibration_error': 0.0096, 'mse': 0.0706}}
+   soft q 0.233 {'raw': 0.0603, 'no_comm': 0.06, 'comm': 0.0693} bias {'raw': 0.022, 'no_comm': -0.055, 'comm': -0.067}
+   styles q 0.475 {'raw': 0.1308, 'no_comm': 0.0219, 'comm': 0.0259} bias {'raw': 0.118, 'no_comm': 0.012, 'comm': 0.022}
+   adversarial q 0.215 {'raw': 0.0996, 'no_comm': 0.0209, 'comm': 0.0203} bias {'raw': 0.09, 'no_comm': 0.016, 'comm': 0.005}
+   5xE1-A q 0.492 {'raw': 0.1316, 'no_comm': 0.0231, 'comm': 0.0308} bias {'raw': 0.121, 'no_comm': 0.016, 'comm': 0.027}
+check_445 {'raw': {'bias': 0.0934, 'calibration_error': 0.1109, 'mse': 0.0899}, 'calibrated (no communication)': {'bias': 0.0006, 'calibration_error': 0.0097, 'mse': 0.07}, 'calibrated + opponent belief': {'bias': 0.0037, 'calibration_error': 0.013, 'mse': 0.0692}}
+   soft q 0.236 {'raw': 0.079, 'no_comm': 0.0565, 'comm': 0.0622} bias {'raw': 0.028, 'no_comm': -0.047, 'comm': -0.058}
+   styles q 0.498 {'raw': 0.1259, 'no_comm': 0.0224, 'comm': 0.0228} bias {'raw': 0.11, 'no_comm': 0.006, 'comm': 0.016}
+   adversarial q 0.215 {'raw': 0.1086, 'no_comm': 0.0243, 'comm': 0.0136} bias {'raw': 0.094, 'no_comm': 0.021, 'comm': 0.01}
+   5xE1-A q 0.515 {'raw': 0.1219, 'no_comm': 0.0181, 'comm': 0.0255} bias {'raw': 0.111, 'no_comm': 0.009, 'comm': 0.021}
+FITDONE

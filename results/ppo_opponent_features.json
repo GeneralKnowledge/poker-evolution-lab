@@ -1,0 +1,282 @@
+{
+ "status": "EXPLORATORY: dev seeds 442 (fit) / 443 (test)",
+ "decks": 150,
+ "report": {
+  "bins": {
+   "0-20": {
+    "decisions_test": 210,
+    "auc_weak_vs_competent": 0.9103636363636364,
+    "per_feature_auc": {
+     "opp_vpip_mean": 0.7581818181818182,
+     "opp_pfr_mean": 0.6356363636363637,
+     "opp_agg_mean": 0.1565909090909091,
+     "opp_fold_to_bet_min": 0.07772727272727273,
+     "opp_fold_to_bet_mean": 0.10109090909090909,
+     "opp_confidence_mean": 0.5009090909090909
+    }
+   },
+   "20-50": {
+    "decisions_test": 313,
+    "auc_weak_vs_competent": 0.9984797297297298,
+    "per_feature_auc": {
+     "opp_vpip_mean": 0.7383868243243243,
+     "opp_pfr_mean": 0.7251900337837838,
+     "opp_agg_mean": 0.06047297297297297,
+     "opp_fold_to_bet_min": 0.06875,
+     "opp_fold_to_bet_mean": 0.005489864864864865,
+     "opp_confidence_mean": 0.4883445945945946
+    }
+   },
+   "50-100": {
+    "decisions_test": 479,
+    "auc_weak_vs_competent": 1.0,
+    "per_feature_auc": {
+     "opp_vpip_mean": 0.8438670166229222,
+     "opp_pfr_mean": 0.6538670166229221,
+     "opp_agg_mean": 0.0030971128608923886,
+     "opp_fold_to_bet_min": 0.12659667541557304,
+     "opp_fold_to_bet_mean": 0.08879265091863517,
+     "opp_confidence_mean": 0.5106124234470691
+    }
+   },
+   "100-200": {
+    "decisions_test": 942,
+    "auc_weak_vs_competent": 1.0,
+    "per_feature_auc": {
+     "opp_vpip_mean": 0.7550721168232689,
+     "opp_pfr_mean": 0.7050230875115667,
+     "opp_agg_mean": 0.0012522040171809756,
+     "opp_fold_to_bet_min": 0.01737202889276622,
+     "opp_fold_to_bet_mean": 0.01126062877214951,
+     "opp_confidence_mean": 0.5229148731452878
+    }
+   },
+   "200-500": {
+    "decisions_test": 2770,
+    "auc_weak_vs_competent": 1.0,
+    "per_feature_auc": {
+     "opp_vpip_mean": 0.7066151368760064,
+     "opp_pfr_mean": 0.7036782071926999,
+     "opp_agg_mean": 0.0001706924315619968,
+     "opp_fold_to_bet_min": 0.007851851851851851,
+     "opp_fold_to_bet_mean": 0.005249597423510467,
+     "opp_confidence_mean": 0.498614063338701
+    }
+   },
+   "500-inf": {
+    "decisions_test": 3766,
+    "auc_weak_vs_competent": 1.0,
+    "per_feature_auc": {
+     "opp_vpip_mean": 0.6990784130186637,
+     "opp_pfr_mean": 0.6676444204168483,
+     "opp_agg_mean": 0.0,
+     "opp_fold_to_bet_min": 0.0005823750017821868,
+     "opp_fold_to_bet_mean": 0.00013515522774310555,
+     "opp_confidence_mean": 0.5108457342013141
+    }
+   }
+  },
+  "means": {
+   "soft": {
+    "0-20": {
+     "opp_vpip_mean": 0.3500890095125545,
+     "opp_pfr_mean": 0.20784048098280575,
+     "opp_agg_mean": 0.4688373250943242,
+     "opp_fold_to_bet_min": 0.34518701989542355,
+     "opp_fold_to_bet_mean": 0.39457915316928516,
+     "opp_confidence_mean": 0.30525381896983494
+    },
+    "20-50": {
+     "opp_vpip_mean": 0.42100990408069483,
+     "opp_pfr_mean": 0.1923192364501429,
+     "opp_agg_mean": 0.46034078480123164,
+     "opp_fold_to_bet_min": 0.318618030665995,
+     "opp_fold_to_bet_mean": 0.36152623282684077,
+     "opp_confidence_mean": 0.6212268271944025
+    },
+    "50-100": {
+     "opp_vpip_mean": 0.45823443029441085,
+     "opp_pfr_mean": 0.19239129725040174,
+     "opp_agg_mean": 0.4665175248594845,
+     "opp_fold_to_bet_min": 0.26101098791056987,
+     "opp_fold_to_bet_mean": 0.31084435967838064,
+     "opp_confidence_mean": 0.7788899227684619
+    },
+    "100-200": {
+     "opp_vpip_mean": 0.4723849662016553,
+     "opp_pfr_mean": 0.19466204349192376,
+     "opp_agg_mean": 0.4707716051276646,
+     "opp_fold_to_bet_min": 0.22909418717310004,
+     "opp_fold_to_bet_mean": 0.2716908368490948,
+     "opp_confidence_mean": 0.8782787140557975
+    },
+    "200-500": {
+     "opp_vpip_mean": 0.48080989416957515,
+     "opp_pfr_mean": 0.19230232154470436,
+     "opp_agg_mean": 0.4703496531151312,
+     "opp_fold_to_bet_min": 0.20808646143366075,
+     "opp_fold_to_bet_mean": 0.2402452315040624,
+     "opp_confidence_mean": 0.942688270174351
+    },
+    "500-inf": {
+     "opp_vpip_mean": 0.4923474937536274,
+     "opp_pfr_mean": 0.195059574660704,
+     "opp_agg_mean": 0.46944557072481874,
+     "opp_fold_to_bet_min": 0.20602107520751428,
+     "opp_fold_to_bet_mean": 0.22825282505910957,
+     "opp_confidence_mean": 0.9714266411169912
+    }
+   },
+   "adversarial": {
+    "0-20": {
+     "opp_vpip_mean": 0.3577876341553916,
+     "opp_pfr_mean": 0.1918976554169064,
+     "opp_agg_mean": 0.42355254635346673,
+     "opp_fold_to_bet_min": 0.32209384362254523,
+     "opp_fold_to_bet_mean": 0.36143991192885205,
+     "opp_confidence_mean": 0.29267360520573843
+    },
+    "20-50": {
+     "opp_vpip_mean": 0.454210978615415,
+     "opp_pfr_mean": 0.17969985768853963,
+     "opp_agg_mean": 0.38226996001961466,
+     "opp_fold_to_bet_min": 0.24394539653599917,
+     "opp_fold_to_bet_mean": 0.27906835095568017,
+     "opp_confidence_mean": 0.6160545440820547
+    },
+    "50-100": {
+     "opp_vpip_mean": 0.5103337468983102,
+     "opp_pfr_mean": 0.19050936430636015,
+     "opp_agg_mean": 0.38324628662700433,
+     "opp_fold_to_bet_min": 0.20816576594182293,
+     "opp_fold_to_bet_mean": 0.236365809866684,
+     "opp_confidence_mean": 0.7804228237373294
+    },
+    "100-200": {
+     "opp_vpip_mean": 0.5004172508359181,
+     "opp_pfr_mean": 0.20797439422847197,
+     "opp_agg_mean": 0.4079180186229141,
+     "opp_fold_to_bet_min": 0.19746077951376081,
+     "opp_fold_to_bet_mean": 0.22655163408456763,
+     "opp_confidence_mean": 0.8790718588476163
+    },
+    "200-500": {
+     "opp_vpip_mean": 0.4647824668219998,
+     "opp_pfr_mean": 0.1885109164457044,
+     "opp_agg_mean": 0.4332028470531801,
+     "opp_fold_to_bet_min": 0.18102503895109745,
+     "opp_fold_to_bet_mean": 0.2017644074091689,
+     "opp_confidence_mean": 0.9424597652011897
+    },
+    "500-inf": {
+     "opp_vpip_mean": 0.45049010959028063,
+     "opp_pfr_mean": 0.18126187876652516,
+     "opp_agg_mean": 0.448728592182504,
+     "opp_fold_to_bet_min": 0.16686241384096567,
+     "opp_fold_to_bet_mean": 0.18425521915239204,
+     "opp_confidence_mean": 0.9714191315137011
+    }
+   },
+   "styles": {
+    "0-20": {
+     "opp_vpip_mean": 0.3232179947343527,
+     "opp_pfr_mean": 0.19912118245573604,
+     "opp_agg_mean": 0.48678774605779085,
+     "opp_fold_to_bet_min": 0.4675588990543403,
+     "opp_fold_to_bet_mean": 0.49267326938171013,
+     "opp_confidence_mean": 0.3020009644256503
+    },
+    "20-50": {
+     "opp_vpip_mean": 0.38667252370670663,
+     "opp_pfr_mean": 0.17500712844862867,
+     "opp_agg_mean": 0.5506764201085959,
+     "opp_fold_to_bet_min": 0.48086534952049825,
+     "opp_fold_to_bet_mean": 0.5437723235852683,
+     "opp_confidence_mean": 0.6229571691199914
+    },
+    "50-100": {
+     "opp_vpip_mean": 0.3968118575522718,
+     "opp_pfr_mean": 0.16888830371434913,
+     "opp_agg_mean": 0.6148117937047385,
+     "opp_fold_to_bet_min": 0.39428427695158885,
+     "opp_fold_to_bet_mean": 0.4791722396564056,
+     "opp_confidence_mean": 0.7805939175088309
+    },
+    "100-200": {
+     "opp_vpip_mean": 0.42201096952697376,
+     "opp_pfr_mean": 0.1674421583060865,
+     "opp_agg_mean": 0.6363000791013976,
+     "opp_fold_to_bet_min": 0.4105278031325635,
+     "opp_fold_to_bet_mean": 0.4807152948997639,
+     "opp_confidence_mean": 0.8767722466845571
+    },
+    "200-500": {
+     "opp_vpip_mean": 0.41276795165361585,
+     "opp_pfr_mean": 0.15051555217596124,
+     "opp_agg_mean": 0.6644504722711202,
+     "opp_fold_to_bet_min": 0.4221577016838096,
+     "opp_fold_to_bet_mean": 0.49095423089189305,
+     "opp_confidence_mean": 0.942403217324534
+    },
+    "500-inf": {
+     "opp_vpip_mean": 0.41070427349961985,
+     "opp_pfr_mean": 0.1496348078079974,
+     "opp_agg_mean": 0.6776653131357017,
+     "opp_fold_to_bet_min": 0.4169009642859998,
+     "opp_fold_to_bet_mean": 0.48825116904018023,
+     "opp_confidence_mean": 0.9712307362510755
+    }
+   },
+   "5xE1-A": {
+    "0-20": {
+     "opp_vpip_mean": 0.32230639602374106,
+     "opp_pfr_mean": 0.198733091933056,
+     "opp_agg_mean": 0.4792058499692713,
+     "opp_fold_to_bet_min": 0.46039235071071144,
+     "opp_fold_to_bet_mean": 0.4857322350867744,
+     "opp_confidence_mean": 0.2953946820089539
+    },
+    "20-50": {
+     "opp_vpip_mean": 0.39042324414018725,
+     "opp_pfr_mean": 0.1785924852688293,
+     "opp_agg_mean": 0.5442757044659287,
+     "opp_fold_to_bet_min": 0.48444680942863716,
+     "opp_fold_to_bet_mean": 0.5477256068929297,
+     "opp_confidence_mean": 0.6186652657438497
+    },
+    "50-100": {
+     "opp_vpip_mean": 0.3834374132000397,
+     "opp_pfr_mean": 0.18133166162558248,
+     "opp_agg_mean": 0.6016326156732078,
+     "opp_fold_to_bet_min": 0.38622380953247304,
+     "opp_fold_to_bet_mean": 0.4659270596142127,
+     "opp_confidence_mean": 0.7806418460106181
+    },
+    "100-200": {
+     "opp_vpip_mean": 0.42325128027197667,
+     "opp_pfr_mean": 0.17808062676103364,
+     "opp_agg_mean": 0.6284957027617302,
+     "opp_fold_to_bet_min": 0.41425246864784765,
+     "opp_fold_to_bet_mean": 0.47216872252884107,
+     "opp_confidence_mean": 0.8763888234097236
+    },
+    "200-500": {
+     "opp_vpip_mean": 0.40843564594080534,
+     "opp_pfr_mean": 0.15101757782273528,
+     "opp_agg_mean": 0.6434167852883347,
+     "opp_fold_to_bet_min": 0.40205573072915085,
+     "opp_fold_to_bet_mean": 0.46416718113502,
+     "opp_confidence_mean": 0.9422442217004519
+    },
+    "500-inf": {
+     "opp_vpip_mean": 0.40206999429935814,
+     "opp_pfr_mean": 0.15073527910078838,
+     "opp_agg_mean": 0.655915464580634,
+     "opp_fold_to_bet_min": 0.38826344536431734,
+     "opp_fold_to_bet_mean": 0.45455966352266514,
+     "opp_confidence_mean": 0.9711724320408616
+    }
+   }
+  }
+ }
+}
