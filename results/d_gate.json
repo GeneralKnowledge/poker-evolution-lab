@@ -1,0 +1,108 @@
+{
+ "status": "EXPLORATORY gate, monitor seeds 4300 fit / 4301 check, s48 decisions after 50 hands",
+ "features": [
+  "opp_vpip_mean",
+  "opp_pfr_mean",
+  "opp_agg_mean",
+  "opp_fold_to_bet_min",
+  "opp_fold_to_bet_mean",
+  "opp_confidence_mean"
+ ],
+ "w": [
+  1.4462430162186597,
+  -1.7217453587756224,
+  0.7949028083507953,
+  -0.05325421314270357,
+  -4.124565326031214,
+  -0.38663076106564315
+ ],
+ "b": 2.2611430482428894,
+ "mu": [
+  0.42402064421651037,
+  0.20095421224654847,
+  0.5472810294754548,
+  0.34953916787149886,
+  0.39962421212474525,
+  0.8897575436874477
+ ],
+ "sd": [
+  0.10414216906242686,
+  0.08752776489627648,
+  0.1086039987998475,
+  0.14346003325791612,
+  0.15242971903120514,
+  0.0571088148835619
+ ],
+ "p_min": 0.9,
+ "min_hands": 50,
+ "share_of_decisions_in_exploit_mode": {
+  "fit_4300": {
+   "soft": {
+    "label": 1,
+    "share_exploit": 1.0
+   },
+   "styles": {
+    "label": 1,
+    "share_exploit": 0.12956810631229235
+   },
+   "adversarial": {
+    "label": 1,
+    "share_exploit": 1.0
+   },
+   "5xE1-A": {
+    "label": 1,
+    "share_exploit": 0.24715447154471545
+   },
+   "mixed": {
+    "label": 1,
+    "share_exploit": 1.0
+   },
+   "5xrouter": {
+    "label": 0,
+    "share_exploit": 0.0
+   },
+   "5xSHARINGAN": {
+    "label": 0,
+    "share_exploit": 0.0
+   },
+   "5xs48-exploiter": {
+    "label": 0,
+    "share_exploit": 0.0
+   }
+  },
+  "check_4301": {
+   "soft": {
+    "label": 1,
+    "share_exploit": 0.9927797833935018
+   },
+   "styles": {
+    "label": 1,
+    "share_exploit": 0.2222222222222222
+   },
+   "adversarial": {
+    "label": 1,
+    "share_exploit": 1.0
+   },
+   "5xE1-A": {
+    "label": 1,
+    "share_exploit": 0.21256038647342995
+   },
+   "mixed": {
+    "label": 1,
+    "share_exploit": 0.9978308026030369
+   },
+   "5xrouter": {
+    "label": 0,
+    "share_exploit": 0.09326424870466321
+   },
+   "5xSHARINGAN": {
+    "label": 0,
+    "share_exploit": 0.017271157167530225
+   },
+   "5xs48-exploiter": {
+    "label": 0,
+    "share_exploit": 0.0
+   }
+  }
+ }
+}
