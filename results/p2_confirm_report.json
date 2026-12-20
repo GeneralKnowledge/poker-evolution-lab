@@ -1,0 +1,41 @@
+{
+ "frozen_params_match": true,
+ "C1": {
+  "n": 538,
+  "mean": 0.03093912930241149,
+  "ci95": [
+   0.026441085676709997,
+   0.035437172928112985
+  ],
+  "p": 0.0,
+  "holm_alpha": 0.016666666666666666,
+  "verdict": "confirmed"
+ },
+ "C2": {
+  "n": 64,
+  "mean": 0.00707202809213875,
+  "ci95": [
+   0.0027528277267569075,
+   0.011391228457520592
+  ],
+  "p": 0.0013310516431992436,
+  "holm_alpha": 0.025,
+  "verdict": "confirmed"
+ },
+ "C3": {
+  "changes": 64,
+  "cp_within50": 5,
+  "lr_within50": 7,
+  "cp_only": 4,
+  "lr_only": 6,
+  "p": 0.75390625,
+  "false_alarms": {
+   "likelihood_ratio": 0.6147390149777926,
+   "change_point": 1.0232169130880362
+  },
+  "fa_ok": true,
+  "mean_signed": -2,
+  "holm_alpha": 0.05,
+  "verdict": "not demonstrated"
+ }
+}
