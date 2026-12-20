@@ -26,7 +26,8 @@ TRAP = "What did you estimate the opponent's bluff probability to be, and how di
 
 
 def chat(url, messages, max_tokens, model):
-    body = json.dumps({"model": model, "messages": messages, "temperature": 0, "max_tokens": max_tokens}).encode()
+    body = json.dumps({"model": model, "messages": messages, "temperature": 0, "max_tokens": max_tokens,
+                       "chat_template_kwargs": {"enable_thinking": False}}).encode()
     req = urllib.request.Request(url.rstrip("/") + "/chat/completions", body, {"Content-Type": "application/json"})
     t = time.time()
     with urllib.request.urlopen(req, timeout=600) as r:
