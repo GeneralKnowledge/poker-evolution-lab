@@ -59,6 +59,11 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base in ("baitswitch", "showbluffer"):  # dev-pool adversaries for adaptive agents
         from poker.agents.adversaries import BaitSwitch, ShowBluffer
         return {"baitswitch": BaitSwitch, "showbluffer": ShowBluffer}[base](seed)
+    if base == "thinking":  # "thinking:<lite|stats|full|adaptive>[,n0=60,n1=300,delta=1.5,pot_bb=..]" (experiment C)
+        from poker.agents.thinking import ThinkingAgent
+        mode, _, rest = args.partition(",")
+        kw = {k: (int(v) if k in ("n0", "n1", "samples") else float(v)) for k, v in (x.split("=") for x in rest.split(",") if x)}
+        return ThinkingAgent(seed, mode, **kw)
     if base == "style":
         return GenomeAgent(seed, STARTING_STYLES[args])
     if base == "genome":

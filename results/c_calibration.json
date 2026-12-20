@@ -1,0 +1,115 @@
+{
+ "status": "EXPLORATORY calibration, monitor seed 4200",
+ "rule": "n0=50, delta=2.0 fixed; n1 chosen so adaptive mean CPU per decision is closest to full",
+ "chosen": "thinking:adaptive,n0=50,n1=200,delta=2.0",
+ "timing": {
+  "thinking:full": {
+   "cpu_ms_per_decision": 0.6921131585157528,
+   "samples_per_decision": 108.66325104797392,
+   "thinking_share_of_equity_calls": 0.0,
+   "per_table_cpu_ms": {
+    "adversarial": 0.687874213411071,
+    "soft": 0.8314334535554172,
+    "styles": 0.5892138182393966,
+    "5xE1-A": 0.6620178675914019
+   },
+   "totals": {
+    "decisions": 6441,
+    "cpu_s": 4.457900853999964,
+    "samples": 699900,
+    "equity_calls": 4666,
+    "thinking": 0
+   }
+  },
+  "thinking:adaptive,n0=50,n1=200,delta=2.0": {
+   "cpu_ms_per_decision": 0.6479654125721392,
+   "samples_per_decision": 91.23381687724223,
+   "thinking_share_of_equity_calls": 0.5077653149266609,
+   "per_table_cpu_ms": {
+    "soft": 0.5404333624117812,
+    "adversarial": 0.612171240255973,
+    "styles": 0.7345994039315187,
+    "5xE1-A": 0.7074453894601512
+   },
+   "totals": {
+    "decisions": 6411,
+    "cpu_s": 4.154106259999985,
+    "samples": 584900,
+    "equity_calls": 4636,
+    "thinking": 2354
+   }
+  },
+  "thinking:adaptive,n0=50,n1=300,delta=2.0": {
+   "cpu_ms_per_decision": 0.8732351641001618,
+   "samples_per_decision": 128.27811479234717,
+   "thinking_share_of_equity_calls": 0.5088096261280619,
+   "per_table_cpu_ms": {
+    "soft": 0.9420384398977021,
+    "styles": 0.8455802906091352,
+    "adversarial": 0.9024153903150275,
+    "5xE1-A": 0.8008293542857013
+   },
+   "totals": {
+    "decisions": 6429,
+    "cpu_s": 5.61402886999994,
+    "samples": 824700,
+    "equity_calls": 4654,
+    "thinking": 2368
+   }
+  },
+  "thinking:adaptive,n0=50,n1=400,delta=2.0": {
+   "cpu_ms_per_decision": 1.0310773052370887,
+   "samples_per_decision": 166.02107220328477,
+   "thinking_share_of_equity_calls": 0.5114340671083565,
+   "per_table_cpu_ms": {
+    "soft": 0.8951066992337672,
+    "adversarial": 0.9563060502630106,
+    "styles": 1.0596685333333806,
+    "5xE1-A": 1.2172168979206084
+   },
+   "totals": {
+    "decisions": 6454,
+    "cpu_s": 6.654572928000171,
+    "samples": 1071500,
+    "equity_calls": 4679,
+    "thinking": 2393
+   }
+  },
+  "thinking:adaptive,n0=50,n1=600,delta=2.0": {
+   "cpu_ms_per_decision": 1.524247939663216,
+   "samples_per_decision": 240.0763953850951,
+   "thinking_share_of_equity_calls": 0.512610476395775,
+   "per_table_cpu_ms": {
+    "soft": 1.6824500134874136,
+    "adversarial": 1.1933667505854608,
+    "styles": 1.4517107110121303,
+    "5xE1-A": 1.7985067661596588
+   },
+   "totals": {
+    "decisions": 6414,
+    "cpu_s": 9.776526284999868,
+    "samples": 1539850,
+    "equity_calls": 4639,
+    "thinking": 2378
+   }
+  },
+  "thinking:adaptive,n0=50,n1=800,delta=2.0": {
+   "cpu_ms_per_decision": 1.954565761214981,
+   "samples_per_decision": 314.3302180685358,
+   "thinking_share_of_equity_calls": 0.5125941872981701,
+   "per_table_cpu_ms": {
+    "soft": 1.8669489270166697,
+    "adversarial": 1.763187115407146,
+    "styles": 2.163177814955622,
+    "5xE1-A": 2.039976455817019
+   },
+   "totals": {
+    "decisions": 6420,
+    "cpu_s": 12.548312187000178,
+    "samples": 2018000,
+    "equity_calls": 4645,
+    "thinking": 2381
+   }
+  }
+ }
+}
