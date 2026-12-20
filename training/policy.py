@@ -40,5 +40,16 @@ class PolicyNet(nn.Module):
         state.setdefault("feature_samples", torch.tensor(0, dtype=torch.int64))
         self.load_state_dict(state)
 
+    def load_npz(self, path: str) -> None:
+        """Load weights written by save_npz / export (the inverse of export)."""
+        d = np.load(path)
+        t = lambda k: torch.from_numpy(np.ascontiguousarray(d[k])).float()
+        with torch.no_grad():
+            self.mu.copy_(t("mu")); self.sd.copy_(t("sd"))
+            for lin, w, b in ((self.l1, "W1", "b1"), (self.l2, "W2", "b2"), (self.pi, "Wp", "bp"), (self.v, "Wv", "bv")):
+                lin.weight.copy_(t(w).T); lin.bias.copy_(t(b))
+            if "feature_samples" in d.files:
+                self.feature_samples.fill_(int(d["feature_samples"]))
+
     def save_npz(self, path: str) -> None:
         np.savez(path, **self.export())

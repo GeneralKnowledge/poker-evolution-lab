@@ -28,7 +28,8 @@ FIXTURES = ["random", "station", "tight", "aggressive", "balanced", "mathematica
 
 
 def _actor(args):
-    weights, seed, decks, history = args
+    weights, seed, decks, history, *rest = args
+    league = rest[0] if rest else []  # R1: trained exploiters; one opponent seat goes to one of them
     from poker.agents.neural import NeuralAgent, load
     from poker.environment.game import play_hand
     from tournaments.opponents import make
@@ -44,6 +45,8 @@ def _actor(args):
     else:
         second = make(rng.choice(FIXTURES), seed + 1)
     others = [make(rng.choice(FIXTURES), seed + 2 + i) for i in range(4)]
+    if league:
+        others[0] = NeuralAgent(seed + 2, load(rng.choice(league)))
     agents = [learner, second] + others
     names = [f"P{i + 1}" for i in range(6)]
     t0 = time.time()
@@ -132,8 +135,13 @@ def main():
     ap.add_argument("--lr", type=float, default=3e-4)
     ap.add_argument("--feature-samples", type=int, default=0, help="only for an --init without the value")
     ap.add_argument("--eval-every", type=int, default=10)
-    ap.add_argument("--eval-decks", type=int, default=400)
+    ap.add_argument("--eval-decks", type=int, default=400, help="0 = no in-training dev evaluation")
+    ap.add_argument("--seed-base", type=int, default=1_000_000, help="actor seed = base + it * 1000 + worker")
+    ap.add_argument("--until-iter", type=int, default=0, help="stop after this iteration (0 = only --minutes)")
+    ap.add_argument("--league", default="", help="directory of exploiter .npz files (R1-B/C), re-read every iteration")
+    ap.add_argument("--history-init", nargs="*", default=[], help="checkpoints always kept in the historical stream (besides the last 12 of this run)")
     a = ap.parse_args()
+    assert a.seed_base >= 10000
     run = Path(a.run)
     run.mkdir(parents=True, exist_ok=True)
     pool = mp.get_context("fork").Pool(a.workers)  # before CUDA is initialised
@@ -152,7 +160,10 @@ def main():
         it, hands_total, history = st["it"], st["hands"], st["history"]
         print(f"resumed at iteration {it}, {hands_total} hands")
     else:
-        net.load_legacy(torch.load(a.init, map_location=device))
+        if a.init.endswith(".npz"):
+            net.load_npz(a.init)
+        else:
+            net.load_legacy(torch.load(a.init, map_location=device))
         if a.feature_samples:
             if int(net.feature_samples) not in (0, a.feature_samples):
                 raise SystemExit(f"--init was trained with {int(net.feature_samples)} samples")
@@ -164,11 +175,12 @@ def main():
             "workers": a.workers, "decks": a.decks, "torch": torch.__version__}
     print(json.dumps(meta), flush=True)
     t_end = time.time() + a.minutes * 60
-    while time.time() < t_end:
+    while time.time() < t_end and not (a.until_iter and it >= a.until_iter):
         it += 1
         w = net.export()
         t0 = time.time()
-        jobs = [(w, 1_000_000 + it * 1000 + j, a.decks, history) for j in range(a.workers)]
+        league = sorted(str(p) for p in Path(a.league).glob("*.npz")) if a.league else []
+        jobs = [(w, a.seed_base + it * 1000 + j, a.decks, list(a.history_init) + history, league) for j in range(a.workers)]
         outs = pool.map(_actor, jobs)
         t_act = time.time() - t0
         data = [np.concatenate([o[i] for o in outs]) for i in range(6)]
@@ -183,14 +195,15 @@ def main():
         row = {"it": it, "hands": hands_total, "decisions": int(len(data[0])), "actor_s": round(t_act, 2),
                "learner_s": round(t_learn, 3), "hands_per_s": round(hands / (t_act + t_learn), 1),
                "train_bb100": round(chips / hands * 100, 1), "pg": round(pg, 4), "vloss": round(vl, 4),
-               "entropy": round(ent, 3)}
+               "entropy": round(ent, 3), "league": len(league)}
         if it % a.eval_every == 0:
             ck = str(run / f"it{it:05d}.npz")
             net.save_npz(ck)
             history = (history + [ck])[-12:]
             torch.save({"net": net.state_dict(), "opt": opt.state_dict(), "it": it, "hands": hands_total,
                         "history": history}, state_path)
-            row["eval"] = dev_eval(pool, ck, a.eval_decks, 3000 + it, a.workers)  # monitor range (experience/seeds.py)
+            if a.eval_decks:
+                row["eval"] = dev_eval(pool, ck, a.eval_decks, 3000 + it, a.workers)  # monitor range (experience/seeds.py)
         print(json.dumps(row), flush=True)
         log.write(json.dumps(row) + "\n")
         log.flush()

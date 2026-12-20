@@ -17,7 +17,8 @@ SEED_RANGES = {
 # Held-out seeds already looked at (selection on them is spent): promotion must use fresh ones.
 HELDOUT_SEEDS_USED = {500: "M2 leaderboard", 501: "M2 leaderboard", 502: "M2 leaderboard (challenger picked)",
                       503: "challenger confirmation", 504: "challenger confirmation",
-                      505: "challenger confirmation", 506: "PPO it115 held-out check", 507: "PPO s48 (feature-aligned) held-out check", 508: "PPO s48 held-out confirmation", 509: "PPO s48 held-out confirmation"}
+                      505: "challenger confirmation", 506: "PPO it115 held-out check", 507: "PPO s48 (feature-aligned) held-out check", 508: "PPO s48 held-out confirmation", 509: "PPO s48 held-out confirmation",
+                      510: "R1 held-out win rate", 511: "R1 held-out win rate", 512: "R1 held-out win rate"}
 
 
 def purpose_of_seed(seed: int) -> str:
@@ -29,4 +30,9 @@ def purpose_of_seed(seed: int) -> str:
 
 # Confirmation seeds already used (each by a run pre-registered in results/*prereg*.json). Never reuse.
 CONFIRM_SEEDS_USED = {**{s: "router fallback confirmation" for s in [*range(450, 455), *range(470, 475)]},
-                      **{s: "PPO s48 vs router comparison" for s in [*range(460, 465), *range(480, 485)]}}
+                      **{s: "PPO s48 vs router comparison" for s in [*range(460, 465), *range(480, 485)]},
+                      485: "R1 exploitability evaluation", 486: "R1 exploitability evaluation",
+                      455: "ABR3 stronger-attacker evaluation", 456: "ABR3 stronger-attacker evaluation",
+                      457: "D bounded exploitation evaluation", 458: "D bounded exploitation evaluation",
+                      459: "D bounded exploitation evaluation", 465: "D bounded exploitation evaluation",
+                      466: "ABR4 router re-measure", 467: "ABR4 router re-measure"}
