@@ -153,6 +153,6 @@ def check(text: str, rec: dict, observer: str = "self") -> dict:
             bad.append(m.group(0).strip())
     low = text.lower()
     ungrounded = [c for c, path in CONCEPTS.items() if c in low and not _has(v, path)
-                  and not re.search(rf"(not|never|no)\b[^.]*{c}", low)]
+                  and not re.search(rf"(not|never|no|without|didn.t|doesn.t)\b[^.]*{c}", low)]
     return {"unsupported_numbers": bad, "ungrounded_concepts": ungrounded,
             "grounded": not bad and not ungrounded}

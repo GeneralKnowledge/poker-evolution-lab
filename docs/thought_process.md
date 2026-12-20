@@ -97,3 +97,23 @@ python research/thought_sample.py 100          # results/thought/sample_*.jsonl.
 python research/thought_examples.py > results/thought/examples.md
 python research/thought_equity_noise.py > results/thought/equity_noise.json
 ```
+
+## T2 first LLM run (exploratory, laptop, 2026-12-20)
+
+Bonsai-9B (Q2_0, serve.py, thinking off) answered "Why did you <action>?" for 100 recorded decisions (28 E1-A,
+72 PPO s48), plus a trap question for E1-A ("what bluff probability did you estimate?"). Commit 2168330, ~16 min.
+
+| Measure | Result |
+|---|---|
+| Answers with a number not in the record | 0 / 128 |
+| Main answers passing the faithfulness check | 86 / 100 (E1-A 24/28, PPO 62/72) |
+| Main answers naming the recorded rule or reason | 82 / 100 |
+| Trap answers saying honestly that no bluff probability was estimated | 25 / 28 |
+
+The 14 failed main answers named concepts the agent never evaluated ("bluff probability" 7, "expected value" 6,
+"opponent range" 5, "bluff frequency" 2). Part of this was the checker: answers such as "without calculating a bluff
+probability" were counted as claims; "without"/"didn't"/"doesn't" now count as denials. The rest is real: on PPO
+s48 the model sometimes adds board-texture or opponent-tendency reasoning that the record only supports as inputs,
+not as considered reasons. Next: re-score the saved answers with the fixed checker, then a human-rated sample
+against the template explainer (the T2 gate). Raw answers: laptop ~/pel-thought/results/thought/llm_t2_20261220T1355Z.json
+(not yet in the repo).
