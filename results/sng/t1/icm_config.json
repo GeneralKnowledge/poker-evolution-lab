@@ -1,0 +1,24 @@
+{
+ "init": "training/runs/sng_bc/bc.pt",
+ "reward": "icm",
+ "lr": 0.0001,
+ "tournaments_per_worker": 12,
+ "workers": 4,
+ "fixtures": [
+  "random",
+  "station",
+  "tight",
+  "aggressive",
+  "balanced",
+  "mathematical",
+  "icm0",
+  "icm0_chips",
+  "style:tight",
+  "style:aggressive",
+  "style:bluffer",
+  "genome:call=-0.08,looseness=2.0"
+ ],
+ "rscale": 1.0,
+ "torch_seed": 0,
+ "seeds": "train 21000000 + it*1000 + worker; monitor 7000 + it"
+}

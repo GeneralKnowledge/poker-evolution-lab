@@ -1,0 +1,449 @@
+{
+ "seed0": 39,
+ "subjects": {
+  "ICM0": "icm0",
+  "BC": "sngnet:training/checkpoints/sng_t1_bc.npz",
+  "PPO-ICM": "sngnet:training/checkpoints/sng_t1_icm.npz",
+  "PPO-payout": "sngnet:training/checkpoints/sng_t1_payout.npz",
+  "E1-A": "mathematical"
+ },
+ "tables": {
+  "e1_table": {
+   "seed": 39,
+   "blocks": 150,
+   "config": "standard",
+   "opponents": [
+    "random",
+    "station",
+    "tight",
+    "aggressive",
+    "balanced"
+   ],
+   "payout_return": {
+    "ICM0": 1.9093,
+    "BC": 1.8267,
+    "PPO-ICM": 1.8953,
+    "PPO-payout": 2.0087,
+    "E1-A": 1.8407
+   },
+   "ci95": {
+    "ICM0": [
+     1.8414,
+     1.9773
+    ],
+    "BC": [
+     1.7483,
+     1.905
+    ],
+    "PPO-ICM": [
+     1.8232,
+     1.9675
+    ],
+    "PPO-payout": [
+     1.9417,
+     2.0757
+    ],
+    "E1-A": [
+     1.7764,
+     1.905
+    ]
+   },
+   "by_stage_equity": {
+    "ICM0": {
+     "early": 0.405,
+     "middle": -0.0001,
+     "late": 0.3919,
+     "heads_up": 0.1126
+    },
+    "BC": {
+     "early": 0.3801,
+     "middle": 0.0,
+     "late": 0.3461,
+     "heads_up": 0.1004
+    },
+    "PPO-ICM": {
+     "early": 0.3743,
+     "middle": -0.0007,
+     "late": 0.3904,
+     "heads_up": 0.1314
+    },
+    "PPO-payout": {
+     "early": 0.3394,
+     "middle": 0.0009,
+     "late": 0.5266,
+     "heads_up": 0.1417
+    },
+    "E1-A": {
+     "early": 0.4047,
+     "middle": -0.0001,
+     "late": 0.3914,
+     "heads_up": 0.0446
+    }
+   },
+   "digests": {
+    "ICM0": "50a7e5828e9bcfdc",
+    "BC": "63ed3a550866be0c",
+    "PPO-ICM": "bbcf5a32aa6755d2",
+    "PPO-payout": "ef8011213dbbbbff",
+    "E1-A": "96c96be2d2c91ba7"
+   },
+   "paired_vs_ICM0": {
+    "BC": {
+     "diff": -0.0827,
+     "ci95": [
+      -0.1673,
+      0.0019
+     ]
+    },
+    "PPO-ICM": {
+     "diff": -0.014,
+     "ci95": [
+      -0.1086,
+      0.0806
+     ]
+    },
+    "PPO-payout": {
+     "diff": 0.0993,
+     "ci95": [
+      0.0179,
+      0.1808
+     ]
+    },
+    "E1-A": {
+     "diff": -0.0687,
+     "ci95": [
+      -0.1274,
+      -0.0099
+     ]
+    }
+   }
+  },
+  "field": {
+   "seed": 40,
+   "blocks": 150,
+   "config": "standard",
+   "opponents": [
+    "mathematical",
+    "icm0",
+    "style:tight",
+    "style:aggressive",
+    "genome:call=-0.08,looseness=2.0"
+   ],
+   "payout_return": {
+    "ICM0": 1.21,
+    "BC": 1.0773,
+    "PPO-ICM": 1.4933,
+    "PPO-payout": 1.5373,
+    "E1-A": 0.9693
+   },
+   "ci95": {
+    "ICM0": [
+     1.1369,
+     1.2831
+    ],
+    "BC": [
+     1.0069,
+     1.1477
+    ],
+    "PPO-ICM": [
+     1.4163,
+     1.5703
+    ],
+    "PPO-payout": [
+     1.4718,
+     1.6028
+    ],
+    "E1-A": [
+     0.9026,
+     1.0361
+    ]
+   },
+   "by_stage_equity": {
+    "ICM0": {
+     "early": 0.0593,
+     "middle": 0.018,
+     "late": 0.1084,
+     "heads_up": 0.0243
+    },
+    "BC": {
+     "early": -0.0016,
+     "middle": 0.0141,
+     "late": 0.0466,
+     "heads_up": 0.0182
+    },
+    "PPO-ICM": {
+     "early": 0.2127,
+     "middle": 0.0217,
+     "late": 0.2073,
+     "heads_up": 0.0516
+    },
+    "PPO-payout": {
+     "early": 0.1282,
+     "middle": 0.0335,
+     "late": 0.2919,
+     "heads_up": 0.0837
+    },
+    "E1-A": {
+     "early": 0.001,
+     "middle": -0.0073,
+     "late": -0.0221,
+     "heads_up": -0.0022
+    }
+   },
+   "digests": {
+    "ICM0": "33c6dbc0fe1e7738",
+    "BC": "88016978461f2ce1",
+    "PPO-ICM": "10c1b92b6a0f495b",
+    "PPO-payout": "26e6b78feb8ea549",
+    "E1-A": "5ef1eb68c8119ba7"
+   },
+   "paired_vs_ICM0": {
+    "BC": {
+     "diff": -0.1327,
+     "ci95": [
+      -0.2255,
+      -0.0399
+     ]
+    },
+    "PPO-ICM": {
+     "diff": 0.2833,
+     "ci95": [
+      0.1784,
+      0.3883
+     ]
+    },
+    "PPO-payout": {
+     "diff": 0.3273,
+     "ci95": [
+      0.2387,
+      0.416
+     ]
+    },
+    "E1-A": {
+     "diff": -0.2407,
+     "ci95": [
+      -0.3051,
+      -0.1763
+     ]
+    }
+   }
+  },
+  "hu": {
+   "seed": 41,
+   "blocks": 300,
+   "config": "hu",
+   "opponents": [
+    "icm0"
+   ],
+   "payout_return": {
+    "ICM0": 1.0233,
+    "BC": 0.9667,
+    "PPO-ICM": 1.1233,
+    "PPO-payout": 1.0233,
+    "E1-A": 0.8533
+   },
+   "ci95": {
+    "ICM0": [
+     0.9683,
+     1.0784
+    ],
+    "BC": [
+     0.9075,
+     1.0258
+    ],
+    "PPO-ICM": [
+     1.0527,
+     1.1939
+    ],
+    "PPO-payout": [
+     0.9563,
+     1.0903
+    ],
+    "E1-A": [
+     0.7867,
+     0.9199
+    ]
+   },
+   "by_stage_equity": {
+    "ICM0": {
+     "early": 0.0,
+     "middle": 0.0,
+     "late": 0.0,
+     "heads_up": 0.0233
+    },
+    "BC": {
+     "early": 0.0,
+     "middle": 0.0,
+     "late": 0.0,
+     "heads_up": -0.0333
+    },
+    "PPO-ICM": {
+     "early": 0.0,
+     "middle": 0.0,
+     "late": 0.0,
+     "heads_up": 0.1233
+    },
+    "PPO-payout": {
+     "early": 0.0,
+     "middle": 0.0,
+     "late": 0.0,
+     "heads_up": 0.0233
+    },
+    "E1-A": {
+     "early": 0.0,
+     "middle": 0.0,
+     "late": 0.0,
+     "heads_up": -0.1467
+    }
+   },
+   "digests": {
+    "ICM0": "5bd338dc8d4943c7",
+    "BC": "0019201772a2bb1e",
+    "PPO-ICM": "4b9e5524519f1dcc",
+    "PPO-payout": "9b45d04c9e0406c1",
+    "E1-A": "4cfa7d72c06bd813"
+   },
+   "paired_vs_ICM0": {
+    "BC": {
+     "diff": -0.0567,
+     "ci95": [
+      -0.1389,
+      0.0256
+     ]
+    },
+    "PPO-ICM": {
+     "diff": 0.1,
+     "ci95": [
+      0.0124,
+      0.1876
+     ]
+    },
+    "PPO-payout": {
+     "diff": 0.0,
+     "ci95": [
+      -0.0823,
+      0.0823
+     ]
+    },
+    "E1-A": {
+     "diff": -0.17,
+     "ci95": [
+      -0.2458,
+      -0.0942
+     ]
+    }
+   }
+  },
+  "unseen_field": {
+   "seed": 42,
+   "blocks": 150,
+   "config": "standard",
+   "opponents": [
+    "style:positional",
+    "style:adaptive",
+    "style:mathematical",
+    "baitswitch",
+    "showbluffer"
+   ],
+   "payout_return": {
+    "ICM0": 1.4853,
+    "BC": 1.4287,
+    "PPO-ICM": 1.7687,
+    "PPO-payout": 1.722,
+    "E1-A": 1.3707
+   },
+   "ci95": {
+    "ICM0": [
+     1.4191,
+     1.5516
+    ],
+    "BC": [
+     1.3545,
+     1.5028
+    ],
+    "PPO-ICM": [
+     1.6967,
+     1.8406
+    ],
+    "PPO-payout": [
+     1.6683,
+     1.7757
+    ],
+    "E1-A": [
+     1.2977,
+     1.4436
+    ]
+   },
+   "by_stage_equity": {
+    "ICM0": {
+     "early": 0.3036,
+     "middle": 0.0021,
+     "late": 0.1625,
+     "heads_up": 0.0171
+    },
+    "BC": {
+     "early": 0.2507,
+     "middle": 0.0049,
+     "late": 0.1595,
+     "heads_up": 0.0136
+    },
+    "PPO-ICM": {
+     "early": 0.3816,
+     "middle": 0.0051,
+     "late": 0.3353,
+     "heads_up": 0.0466
+    },
+    "PPO-payout": {
+     "early": 0.304,
+     "middle": 0.0027,
+     "late": 0.3582,
+     "heads_up": 0.0571
+    },
+    "E1-A": {
+     "early": 0.2971,
+     "middle": 0.0031,
+     "late": 0.0751,
+     "heads_up": -0.0046
+    }
+   },
+   "digests": {
+    "ICM0": "c778afac2ce55068",
+    "BC": "eeca1fc05093393a",
+    "PPO-ICM": "e16aace11d953b0e",
+    "PPO-payout": "620caf14ea1364e8",
+    "E1-A": "76382042fc268c2c"
+   },
+   "paired_vs_ICM0": {
+    "BC": {
+     "diff": -0.0567,
+     "ci95": [
+      -0.1375,
+      0.0241
+     ]
+    },
+    "PPO-ICM": {
+     "diff": 0.2833,
+     "ci95": [
+      0.1903,
+      0.3764
+     ]
+    },
+    "PPO-payout": {
+     "diff": 0.2367,
+     "ci95": [
+      0.1569,
+      0.3164
+     ]
+    },
+    "E1-A": {
+     "diff": -0.1147,
+     "ci95": [
+      -0.1657,
+      -0.0637
+     ]
+    }
+   }
+  }
+ },
+ "unseen_note": "unseen_field opponents are not in the training fixture pool (training/sng_t1.py FIXTURES)"
+}

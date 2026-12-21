@@ -1,0 +1,148 @@
+{
+ "teacher": "icm0",
+ "teacher_provenance": "poker/agents/icm0.py (SNG-ICM0, PR 2)",
+ "features": [
+  "preflop_rank",
+  "equity_random",
+  "hand_category",
+  "flush_draw",
+  "straight_draw",
+  "board_paired",
+  "board_monotone",
+  "street_pre",
+  "street_flop",
+  "street_turn",
+  "street_river",
+  "position",
+  "active_share",
+  "log_pot_bb",
+  "log_to_call_bb",
+  "pot_odds",
+  "log_spr",
+  "log_eff_stack_bb",
+  "facing_bet",
+  "can_raise",
+  "raises_this_street",
+  "raises_preflop",
+  "i_was_pre_aggressor",
+  "my_raises_this_hand",
+  "aggressor_acts_after_me",
+  "opp_vpip_mean",
+  "opp_pfr_mean",
+  "opp_agg_mean",
+  "opp_fold_to_bet_min",
+  "opp_fold_to_bet_mean",
+  "opp_confidence_mean",
+  "aggr_agg",
+  "aggr_fold_to_bet",
+  "aggr_confidence",
+  "t_left_frac",
+  "t_paid_frac",
+  "t_bubble",
+  "t_itm",
+  "t_heads_up",
+  "t_log_my_bb",
+  "t_chip_share",
+  "t_log_avg_bb",
+  "t_log_min_opp_bb",
+  "t_log_max_opp_bb",
+  "t_icm_share",
+  "t_icm_premium",
+  "t_ante_frac",
+  "t_level",
+  "t_hands_left_frac",
+  "t_next_bb_ratio"
+ ],
+ "feature_samples": 48,
+ "decisions": 437081,
+ "action_counts": [
+  197487,
+  126224,
+  57013,
+  33935,
+  25,
+  22397
+ ],
+ "tournament_seeds": [
+  20000000,
+  20000015
+ ],
+ "data_seconds": 158.2,
+ "epochs": [
+  {
+   "epoch": 0,
+   "val_ce": 0.3469,
+   "val_acc": 0.8529
+  },
+  {
+   "epoch": 1,
+   "val_ce": 0.3123,
+   "val_acc": 0.8665
+  },
+  {
+   "epoch": 2,
+   "val_ce": 0.3022,
+   "val_acc": 0.8699
+  },
+  {
+   "epoch": 3,
+   "val_ce": 0.297,
+   "val_acc": 0.8712
+  },
+  {
+   "epoch": 4,
+   "val_ce": 0.2923,
+   "val_acc": 0.872
+  },
+  {
+   "epoch": 5,
+   "val_ce": 0.2813,
+   "val_acc": 0.8771
+  },
+  {
+   "epoch": 6,
+   "val_ce": 0.2801,
+   "val_acc": 0.8771
+  },
+  {
+   "epoch": 7,
+   "val_ce": 0.2779,
+   "val_acc": 0.8778
+  },
+  {
+   "epoch": 8,
+   "val_ce": 0.2761,
+   "val_acc": 0.8779
+  },
+  {
+   "epoch": 9,
+   "val_ce": 0.2721,
+   "val_acc": 0.8796
+  },
+  {
+   "epoch": 10,
+   "val_ce": 0.2677,
+   "val_acc": 0.882
+  },
+  {
+   "epoch": 11,
+   "val_ce": 0.2706,
+   "val_acc": 0.8799
+  },
+  {
+   "epoch": 12,
+   "val_ce": 0.268,
+   "val_acc": 0.8816
+  },
+  {
+   "epoch": 13,
+   "val_ce": 0.2683,
+   "val_acc": 0.8806
+  },
+  {
+   "epoch": 14,
+   "val_ce": 0.2689,
+   "val_acc": 0.8813
+  }
+ ]
+}
