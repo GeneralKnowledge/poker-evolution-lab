@@ -1,0 +1,152 @@
+"""Adversarial gate, layer 1: the Level 1 leak probes on stored SNG histories (plan: Claude Doc
+"Adversarial gate for poker candidates", 21 December 2026; thresholds frozen in the Level 1 contract).
+
+Every decision of the candidate (entrant 0) is rebuilt from the history and checked against PokerKit
+(sng.situations). Hand class = equity against one random hand on the current board (scoring only: hidden
+information never reaches an agent): value >= 0.70, medium 0.45-0.70, weak < 0.45.
+
+P1  size -> hand class: post-flop bets (first bet of the street, to_call == 0) by pot-fraction bin; in bins
+    with >= MIN actions, the largest excess of P(class | bin) over P(class | all bets). Pass: <= 0.10.
+P2  deterministic patterns: cells (street, in/out of position, facing a bet or not, hand class); pure = one
+    action >= 99.5% with >= MIN decisions. Mix intended (reference definition): first to act or checked to
+    (to_call == 0) with weak or medium hands. Pass: 0 pure intended-mix cells.
+P3  over-folding: heads-up pots, facing a bet, by bet size (pot fraction before the bet); fold rate minus
+    (1 - MDF) = fold rate - to_call / pot. Pass: <= 0.15 in buckets with >= MIN.
+P4  mix-frequency audit: needs each randomised choice's intended probability, which histories do not store;
+    reported as not measured.
+
+    PYTHONPATH=. python research/leak_probes.py HIST.jsonl.gz [...] --out results/leak_probes_ref_45.json
+"""
+from __future__ import annotations
+
+import argparse
+import gzip
+import json
+import os
+import random
+from collections import Counter, defaultdict
+from multiprocessing import Pool
+
+from poker.strategy.equity import equity
+from sng.situations import history_decisions
+
+MIN = 200
+SIZE_BINS = [(0.0, 0.4, "<0.4"), (0.4, 0.6, "0.4-0.6"), (0.6, 0.85, "0.6-0.85"), (0.85, 1.15, "0.85-1.15"),
+             (1.15, 1e9, ">1.15")]
+CLASSES = ("weak", "medium", "value")
+
+
+def hand_class(eq: float) -> str:
+    return "value" if eq >= 0.70 else ("medium" if eq >= 0.45 else "weak")
+
+
+def size_bin(f: float) -> str:
+    return next(lab for lo, hi, lab in SIZE_BINS if lo <= f < hi)
+
+
+def one_file(path, samples=150):
+    bets = Counter()                      # (bin, class) -> n   [P1]
+    cells = defaultdict(Counter)          # cell -> action counts [P2]
+    facing = defaultdict(Counter)         # bin -> fold / continue, sum of 1-MDF [P3]
+    with gzip.open(path, "rt") as f:
+        for line in f:
+            hist = json.loads(line)
+            hands = {hd["h"]: hd for hd in hist["hands"]}
+            for h, k, e, obs, sit in history_decisions(hist):
+                if e != 0 or sit.street == 0:
+                    continue
+                street, seat, kind, amt = hands[h]["actions"][k]
+                allin = kind == "r" and amt >= sit.my_stack + sit.my_bet
+                rng = random.Random(hist["t"] * 1_000_003 + hist["rotation"] * 10_007 + h * 101 + k)
+                n_opp = 1  # class = strength against one random hand (same scale heads-up and multiway)
+                cls = hand_class(equity(list(sit.hole), list(sit.board), n_opp, samples, rng))
+                act = "fold" if kind == "f" else ("raise" if kind == "r" else ("check" if sit.to_call == 0 else "call"))
+                cell = (sit.street, "ip" if sit.in_position else "oop", "facing" if sit.to_call else "open", cls)
+                cells[cell][act] += 1
+                if sit.to_call == 0 and kind == "r":
+                    frac = (amt - sit.my_bet) / max(1, sit.pot)
+                    bets[("allin" if allin else size_bin(frac), cls)] += 1
+                if sit.to_call > 0 and sit.n_in_hand == 2:
+                    before = sit.pot - sit.to_call  # pot before the bet we face (our own bet is 0 on a first bet)
+                    b = size_bin(sit.to_call / max(1, before))
+                    facing[b]["n"] += 1
+                    facing[b]["fold"] += act == "fold"
+                    facing[b]["alpha_sum"] += sit.to_call / max(1, sit.pot + sit.to_call)
+    return bets, {str(c): dict(v) for c, v in cells.items()}, {b: dict(v) for b, v in facing.items()}
+
+
+def summarise(bets, cells, facing):
+    out = {}
+    # P1
+    tot = Counter()
+    for (b, c), n in bets.items():
+        tot[c] += n
+    base = {c: tot[c] / max(1, sum(tot.values())) for c in CLASSES}
+    p1 = {}
+    for b in [lab for *_, lab in SIZE_BINS] + ["allin"]:
+        nb = sum(bets.get((b, c), 0) for c in CLASSES)
+        if not nb:
+            continue
+        share = {c: bets.get((b, c), 0) / nb for c in CLASSES}
+        excess = max(share[c] - base[c] for c in CLASSES)
+        p1[b] = {"n": nb, "share": {c: round(v, 3) for c, v in share.items()}, "max_excess": round(excess, 3),
+                 "tested": nb >= MIN, "pass": (excess <= 0.10) if nb >= MIN else None}
+    out["P1"] = {"base": {c: round(v, 3) for c, v in base.items()}, "bins": p1,
+                 "pass": all(v["pass"] for v in p1.values() if v["tested"])}
+    # P2
+    pure, tested = [], 0
+    for cell, acts in cells.items():
+        n = sum(acts.values())
+        street, pos, facing_, cls = eval(cell)  # noqa: S307 (our own tuple repr)
+        intended = facing_ == "open" and cls in ("weak", "medium")
+        if n >= MIN and intended:
+            tested += 1
+            a, m = max(acts.items(), key=lambda kv: kv[1])
+            if m / n >= 0.995:
+                pure.append({"cell": cell, "n": n, "action": a, "share": round(m / n, 4)})
+    out["P2"] = {"intended_mix_cells_tested": tested, "pure": pure, "pass": not pure}
+    # P3
+    p3 = {}
+    for b, v in facing.items():
+        n = v["n"]
+        fold = v["fold"] / n
+        alpha = v["alpha_sum"] / n
+        p3[b] = {"n": n, "fold": round(fold, 3), "one_minus_mdf": round(alpha, 3), "excess": round(fold - alpha, 3),
+                 "tested": n >= MIN, "pass": (fold - alpha <= 0.15) if n >= MIN else None}
+    out["P3"] = {"buckets": p3, "pass": all(v["pass"] for v in p3.values() if v["tested"])}
+    out["P4"] = {"pass": None, "note": "not measured: histories do not store intended probabilities"}
+    return out
+
+
+def merge(parts):
+    bets, cells, facing = Counter(), defaultdict(Counter), defaultdict(Counter)
+    for b, c, f in parts:
+        bets.update(b)
+        for k, v in c.items():
+            cells[k].update(v)
+        for k, v in f.items():
+            facing[k].update(v)
+    return bets, cells, facing
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("hist", nargs="+")
+    ap.add_argument("--out")
+    a = ap.parse_args()
+    with Pool(4) as p:
+        parts = p.map(one_file, a.hist)
+    res = {"pooled": summarise(*merge(parts)), "fields": {}}
+    for path, part in zip(a.hist, parts):
+        res["fields"][os.path.basename(path)] = summarise(*merge([part]))
+    pooled = res["pooled"]
+    print(json.dumps({k: pooled[k]["pass"] for k in ("P1", "P2", "P3", "P4")}))
+    print("P1", json.dumps(pooled["P1"]["base"]), json.dumps({b: (v["n"], v["share"], v["max_excess"]) for b, v in pooled["P1"]["bins"].items()}))
+    print("P2 tested", pooled["P2"]["intended_mix_cells_tested"], "pure", pooled["P2"]["pure"][:8])
+    print("P3", json.dumps({b: (v["n"], v["fold"], v["one_minus_mdf"], v["excess"]) for b, v in pooled["P3"]["buckets"].items()}))
+    if a.out:
+        json.dump(res, open(a.out, "w"), indent=1)
+
+
+if __name__ == "__main__":
+    main()
