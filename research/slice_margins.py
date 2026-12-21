@@ -87,7 +87,7 @@ def slices_of_tournament(h: dict) -> dict:
         opp = live_at_first_action(hd, i) or [p for p in range(n) if p != i]
         eff = [min(st[i], st[p]) / bb for p in opp]
         for key in (("band", band(max(eff))), ("band_min", band(min(eff))),
-                    ("pos", seat_name_fixed(i, n)), ("cause", f"{cause}:{nb}"), ("all", "all")):
+                    ("pos", seat_name_fixed(i, n)), ("cause", f"{cause}:{nb}"), ("left", str(n)), ("all", "all")):
             out[key] += x
             out[("n",) + key] += 1
     return out

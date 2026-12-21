@@ -46,3 +46,11 @@ about strength; 2B is the first step that changes decisions.
 
 All nine fields G1-G3 pass; 2.03M decisions rebuilt with zero errors; cash per-block identical (8,609
 decisions). Overhead of building + verifying every decision: median +17% wall clock (results/s2a_gate_dev_44.json).
+
+## Confirmation result (seed 9904, 600 blocks per field) — PASS
+
+G1-G3 pass on all nine fields; G4 cash per-block identical. 12,094,785 decisions verified against PokerKit
+during play and rebuilt from the stored histories with zero errors; candidate and reference histories
+identical on every field. Overhead (reported only): median +17%; soft +45% and competent -2% are distorted
+by other CPU work and a machine restart (the run stopped at 15:00 after soft and was resumed with --resume;
+the same seed and code, finished fields kept). results/s2a_gate_9904.json.
