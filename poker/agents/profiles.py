@@ -23,6 +23,8 @@ PROFILES = {
     "aggbal": dict(vpip=0.28, pfr=0.20, vthr=0.58, cthr=0.42, bluff=0.40, barrel=0.50, bluff_raise=0.10, size=0.75),
     # high showdown, bluffs ~never
     "station": dict(vpip=0.55, pfr=0.06, vthr=0.80, cthr=0.15, bluff=0.0, barrel=0.0, bluff_raise=0.0, size=0.5),
+    # E2-B open-set probe only (never in a classifier's training set): loose, sticky, medium bluffs
+    "novel": dict(vpip=0.38, pfr=0.26, vthr=0.55, cthr=0.33, bluff=0.25, barrel=0.35, bluff_raise=0.05, size=1.0),
 }
 
 

@@ -36,4 +36,4 @@ CONFIRM_SEEDS_USED = {**{s: "router fallback confirmation" for s in [*range(450,
                       468: "decision disagreement analysis", 469: "decision disagreement analysis",
                       **{s: "E1-B post-flop calling diagnostic" for s in range(475, 479)},
                       498: "E1-B attack test", 499: "E1-B attack test",
-                      479: "E2-A cold start (SNG)"}
+                      479: "E2-A cold start (SNG)", 9900: "E2-B identification", 9901: "E2-B identification"}
