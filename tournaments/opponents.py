@@ -85,6 +85,9 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base == "weak":  # "weak:<station|passive|lag|fitfold|beginner>" Weak Player League profiles
         from poker.agents.weak_league import make_weak
         return make_weak(args, seed)
+    if base == "receipt":  # "receipt:<spec>" -> the same agent with logging-only decision receipts (poker/receipts.py)
+        from poker.receipts import ReceiptAgent
+        return ReceiptAgent(make(args, seed, allow_heldout))
     if base in ("e1a_hu", "e1b_hu"):  # Level 1 reference (E1-B + heads-up seat fix) and the fix alone
         from poker.agents.e1b_hu import E1BHUAgent, HUFixAgent
         return {"e1a_hu": HUFixAgent, "e1b_hu": E1BHUAgent}[base](seed)
