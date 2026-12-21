@@ -83,6 +83,14 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         from poker.agents.coldstart import ColdStartAgent
         d, _, mode = args.partition(",")
         return ColdStartAgent(seed, delta=float(d or 0.4), asym=(mode == "asym"))
+    if base == "weak":  # "weak:<station|passive|lag|fitfold|beginner>" Weak Player League profiles
+        from poker.agents.weak_league import make_weak
+        return make_weak(args, seed)
+    if base in ("e1a_hu", "icm0_hu", "e1b_hu", "e1c"):  # E1-C and its parts (heads-up seat fix, ICM0, E1-B)
+        from poker.agents.e1c import E1BHUAgent, E1CAgent, HUFixAgent, _ICM0HU
+        if base == "icm0_hu" and args:  # "icm0_hu:push_bb=0,commit=9" ICM0 ablations (diagnostics only)
+            return _ICM0HU(seed, params=_kv(args))
+        return {"e1a_hu": HUFixAgent, "icm0_hu": _ICM0HU, "e1b_hu": E1BHUAgent, "e1c": E1CAgent}[base](seed)
     if base == "e1b":  # "e1b:<uniform|conf>,<delta>" E1-B post-flop calling diagnostic arms
         from poker.agents.e1b import E1BAgent
         mode, _, delta = args.partition(",")
