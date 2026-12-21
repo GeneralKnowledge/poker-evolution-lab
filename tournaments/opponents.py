@@ -94,9 +94,21 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base == "adv":  # M5 adversarial population member, "adv:<mistake|tilt|switcher|sizer|randomiser|adapter>"
         from poker.agents.adversarial_pop import make_adv
         return make_adv(args, seed)
+    if base == "evr":  # M4 regime-aware EV candidate (shove reads + sizing interpretation), "evr[:min_hands]"
+        from poker.agents.regime_agent import RegimeEVAgent
+        return RegimeEVAgent(seed, min_hands=int(args) if args else 20)
+    if base == "scn":  # M3/M4/M5 named behaviour scenario, "scn:<kind>[,gradual][,fixed]" (scenario_pop.py)
+        from poker.agents.scenario_pop import make_scn
+        return make_scn(args, seed)
     if base == "human":  # M7 human-like opponent fitted on real hand histories, "human[:<model.json>]"
         from poker.agents.humanlike import HumanLikeAgent
         return HumanLikeAgent(seed, args or "results/humanlike_pluribus_pros.json")
+    if base == "e1b_hu_mix":  # sizing policy 2: two sizes, fixed hand-independent mix
+        from poker.agents.l1_sizing import MixedSizingAgent
+        return MixedSizingAgent(seed)
+    if base == "e1b_hu_opp":  # sizing policy 3: reference sizes only vs read non-observant opponents
+        from poker.agents.l1_sizing import OpponentSizingAgent
+        return OpponentSizingAgent(seed)
     if base == "e1b_hu_bal":  # balanced-sizing candidate: the reference with one bet size for value and bluffs
         from poker.agents.l1_sizing import BalancedSizingAgent
         return BalancedSizingAgent(seed, size=float(args) if args else 0.75)

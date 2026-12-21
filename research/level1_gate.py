@@ -84,14 +84,20 @@ def main():
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--confirm", action="store_true", help="fresh confirm seed (9906+), frozen rule only")
     ap.add_argument("--mix-spec", default="experiments/gate/mix_spec_e1b_hu.json")
+    ap.add_argument("--fieldset", default="l1", choices=["l1", "m5", "lunatic"],
+                    help="l1 = the 9 Level 1 fields (contract); m5 / lunatic = diagnostic fieldsets (research/m5_fields.py)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
+    global FIELDS
+    if a.fieldset != "l1":
+        from research.m5_fields import FIELDS_LUNATIC, FIELDS_M5
+        FIELDS = {"m5": FIELDS_M5, "lunatic": FIELDS_LUNATIC}[a.fieldset]
     if a.confirm:
         assert 9906 <= a.seed <= 9999, "confirm seeds 9906-9999 (9900-9905 used)"
     comp = a.comparator or COMPARATOR[a.mode]
     os.makedirs(a.hist, exist_ok=True)
     C, R = a.cand.replace(":", "_").replace(",", "_"), comp.replace(":", "_").replace(",", "_")  # history names
-    rep = {"mode": a.mode, "cand": a.cand, "comparator": comp, "seed": a.seed, "blocks": a.blocks,
+    rep = {"mode": a.mode, "fieldset": a.fieldset, "cand": a.cand, "comparator": comp, "seed": a.seed, "blocks": a.blocks,
            "margins": MARGIN, "fields": {}, "contract": "Level 1 contract, frozen 21 Dec 13:28; M1 definition 19:27"}
     pooled = {"payout": {}, "chips": {}}
     for field in FIELDS:

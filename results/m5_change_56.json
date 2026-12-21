@@ -1,0 +1,11 @@
+{
+ "spec": "ev:9999",
+ "seed": 56,
+ "blocks": 10,
+ "changes": 142,
+ "detected": 5,
+ "missed": 137,
+ "not_judged_under_30_hands_after": 156,
+ "median_delay_hands": 26,
+ "false_alarms_per_100_hands": 0.03
+}

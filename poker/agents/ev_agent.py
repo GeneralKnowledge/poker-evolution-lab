@@ -61,6 +61,7 @@ class EVAgent(E1BHUAgent):
 
     def _ev_decision(self, obs, o, name):
         r = ranges_for(obs, self.reads)[o]
+        self._adjust_range(obs, o, name, r)
         p = r.probs()
         idx = list(p)
         wts = [p[i] for i in idx]
@@ -107,6 +108,9 @@ class EVAgent(E1BHUAgent):
         if best in ("check", "call"):
             return Action(CALL)
         return Action(FOLD)
+
+    def _adjust_range(self, obs, o, name, r) -> None:
+        """Hook for subclasses (sizing interpretation); the basic EV candidate reads no sizes."""
 
     def _size_to(self, obs) -> int:
         if not obs.can_raise:

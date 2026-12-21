@@ -18,3 +18,10 @@ FIELDS_M5_HELDOUT = {  # confirmation only
     "heldout_a": ["baitswitch", "showbluffer", "adv:tilt", "weak:lag", "profile:switch"],
     "heldout_b": ["profile:value", "adv:drifter", "weak:station", "baitswitch", "adv:mistake"],
 }
+
+# "Four competent players and one lunatic" (user, 21 Dec 20:54): the Level 1 competent field's first four
+# members plus one named behaviour scenario (poker/agents/scenario_pop.py). Development / diagnostic only.
+COMPETENT4 = ["style:tight", "style:aggressive", "style:bluffer", "style:positional"]
+FIELDS_LUNATIC = {f"lunatic_{k.replace(',', '_')}": COMPETENT4 + [f"scn:{k}"] for k in (
+    "premium_jammer", "premium_jammer,gradual", "short_shover", "tilt_spiral", "desperate", "overbettor", "mixer",
+    "switcher3", "switcher3,gradual", "conservative", "targeter")}
