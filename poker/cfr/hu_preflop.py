@@ -35,10 +35,13 @@ class Node:
     name: str = ""
 
 
-def build_tree(stage: str, S: float) -> Node:
-    """Preflop tree for effective stack S big blinds (blinds 0.5 / 1, no ante)."""
+def build_tree(stage: str, S: float, ante: float = 0.0) -> Node:
+    """Preflop tree for effective stack S big blinds (blinds 0.5 / 1, per-player ante `ante` bb, both included
+    in S: a jam puts S in). Investments below exclude the ante, which `term` adds to both players."""
+    S = S - ante
+
     def term(kind, btn_in, bb_in, name):
-        return Node(None, kind=kind, pot=btn_in + bb_in, btn_in=btn_in, name=name)
+        return Node(None, kind=kind, pot=btn_in + bb_in + 2 * ante, btn_in=btn_in + ante, name=name)
 
     def jam_resp(name, btn_in, bb_in, who_jams):
         # the other player faces an all-in for S: fold or call
@@ -67,9 +70,9 @@ def build_tree(stage: str, S: float) -> Node:
 
 
 class HUPreflop:
-    def __init__(self, stage: str, S: float, E: np.ndarray, W: np.ndarray):
-        self.stage, self.S, self.E, self.W = stage, S, E, W
-        self.root = build_tree(stage, S)
+    def __init__(self, stage: str, S: float, E: np.ndarray, W: np.ndarray, ante: float = 0.0):
+        self.stage, self.S, self.E, self.W, self.ante = stage, S, E, W, ante
+        self.root = build_tree(stage, S, ante)
         self.nodes = []
         self._index(self.root)
         self.regret = {n.name: np.zeros((169, len(n.actions))) for n in self.nodes}
