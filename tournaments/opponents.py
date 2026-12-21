@@ -79,6 +79,15 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         if args.startswith("switch"):
             return SwitchProfile(seed, int(args.partition(",")[2] or 100))
         return ProfileAgent(seed, **PROFILES[args])
+    if base == "weak":  # "weak:<station|passive|lag|fitfold|beginner>" Weak Player League profiles
+        from poker.agents.weak_league import make_weak
+        return make_weak(args, seed)
+    if base in ("e1a_hu", "e1b_hu"):  # Level 1 reference (E1-B + heads-up seat fix) and the fix alone
+        from poker.agents.e1b_hu import E1BHUAgent, HUFixAgent
+        return {"e1a_hu": HUFixAgent, "e1b_hu": E1BHUAgent}[base](seed)
+    if base == "e1b_hu_sit":  # Level 1 step 2A: the reference reading the situation object
+        from poker.agents.situated import SituatedE1BHUAgent
+        return SituatedE1BHUAgent(seed, on_error=args or "fallback")
     if base == "e1b":  # "e1b:<uniform|conf>,<delta>" E1-B post-flop calling diagnostic arms
         from poker.agents.e1b import E1BAgent
         mode, _, delta = args.partition(",")
