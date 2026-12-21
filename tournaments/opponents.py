@@ -79,6 +79,12 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         if args.startswith("switch"):
             return SwitchProfile(seed, int(args.partition(",")[2] or 100))
         return ProfileAgent(seed, **PROFILES[args])
+    if base == "e2c":  # "e2c:<scenario|unseen type>" E2-C test opponents (truth in .label, eval only)
+        from poker.agents.e2c_opponents import make_e2c
+        return make_e2c(args, seed)
+    if base == "e2cagent":  # "e2cagent[:<typemodel.json>]" E2-C agent (E1-B + unknown/change detection)
+        from poker.agents.e2c import E2CAgent
+        return E2CAgent(seed, model_path=args or "results/e2c_typemodel_dev.json")
     if base == "cold":  # "cold[:<delta>]" E2-A cold-start agent (table-shrunk model + bluff-evidence calls)
         from poker.agents.coldstart import ColdStartAgent
         d, _, mode = args.partition(",")
