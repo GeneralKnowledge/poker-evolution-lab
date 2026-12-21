@@ -34,4 +34,5 @@ CONFIRM_SEEDS_USED = {**{s: "router fallback confirmation" for s in [*range(450,
                       # 465-467, 485-497. Decision disagreement analysis (experiments/disagree_prereg.md):
                       468: "decision disagreement analysis", 469: "decision disagreement analysis",
                       **{s: "E1-B post-flop calling diagnostic" for s in range(475, 479)},
-                      498: "E1-B attack test", 499: "E1-B attack test"}
+                      498: "E1-B attack test", 499: "E1-B attack test",
+                      479: "E2-A cold start (SNG)"}

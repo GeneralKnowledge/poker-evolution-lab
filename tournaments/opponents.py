@@ -79,6 +79,10 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         if args.startswith("switch"):
             return SwitchProfile(seed, int(args.partition(",")[2] or 100))
         return ProfileAgent(seed, **PROFILES[args])
+    if base == "cold":  # "cold[:<delta>]" E2-A cold-start agent (table-shrunk model + bluff-evidence calls)
+        from poker.agents.coldstart import ColdStartAgent
+        d, _, mode = args.partition(",")
+        return ColdStartAgent(seed, delta=float(d or 0.4), asym=(mode == "asym"))
     if base == "e1b":  # "e1b:<uniform|conf>,<delta>" E1-B post-flop calling diagnostic arms
         from poker.agents.e1b import E1BAgent
         mode, _, delta = args.partition(",")
