@@ -75,7 +75,7 @@ def one_file(path, samples=150):
     return bets, {str(c): dict(v) for c, v in cells.items()}, {b: dict(v) for b, v in facing.items()}
 
 
-def summarise(bets, cells, facing):
+def summarise(bets, cells, facing, mix_cells=None):
     out = {}
     # P1
     tot = Counter()
@@ -98,7 +98,7 @@ def summarise(bets, cells, facing):
     for cell, acts in cells.items():
         n = sum(acts.values())
         street, pos, facing_, cls = eval(cell)  # noqa: S307 (our own tuple repr)
-        intended = facing_ == "open" and cls in ("weak", "medium")
+        intended = cell in mix_cells if mix_cells is not None else (facing_ == "open" and cls in ("weak", "medium"))
         if n >= MIN and intended:
             tested += 1
             a, m = max(acts.items(), key=lambda kv: kv[1])
@@ -133,12 +133,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("hist", nargs="+")
     ap.add_argument("--out")
+    ap.add_argument("--mix-spec", help="frozen intended-mix cells for the candidate (experiments/gate/mix_spec_*.json)")
     a = ap.parse_args()
+    mix = set(json.load(open(a.mix_spec))["cells"]) if a.mix_spec else None
     with Pool(4) as p:
         parts = p.map(one_file, a.hist)
-    res = {"pooled": summarise(*merge(parts)), "fields": {}}
+    res = {"pooled": summarise(*merge(parts), mix_cells=mix), "fields": {}, "mix_spec": a.mix_spec}
     for path, part in zip(a.hist, parts):
-        res["fields"][os.path.basename(path)] = summarise(*merge([part]))
+        res["fields"][os.path.basename(path)] = summarise(*merge([part]), mix_cells=mix)
     pooled = res["pooled"]
     print(json.dumps({k: pooled[k]["pass"] for k in ("P1", "P2", "P3", "P4")}))
     print("P1", json.dumps(pooled["P1"]["base"]), json.dumps({b: (v["n"], v["share"], v["max_excess"]) for b, v in pooled["P1"]["bins"].items()}))

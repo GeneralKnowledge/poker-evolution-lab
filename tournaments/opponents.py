@@ -79,7 +79,7 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         if args.startswith("switch"):
             return SwitchProfile(seed, int(args.partition(",")[2] or 100))
         return ProfileAgent(seed, **PROFILES[args])
-    if base in ("x1", "x2"):  # adversarial gate layer 2: frozen targeted exploiters (poker/agents/exploiters.py)
+    if base in ("x1", "x2", "x3"):  # adversarial gate layer 2: frozen targeted exploiters (poker/agents/exploiters.py)
         from poker.agents.exploiters import EXPLOITERS
         return EXPLOITERS[base](seed, **_kv(args)) if args else EXPLOITERS[base](seed)
     if base == "weak":  # "weak:<station|passive|lag|fitfold|beginner>" Weak Player League profiles

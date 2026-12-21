@@ -1,0 +1,19 @@
+{
+ "candidate": "e1b_hu",
+ "frozen": "2026-12-21",
+ "definition": "post-flop, no bet to call (first to act or checked to), weak or medium hand class (equity vs one random hand < 0.70); betting and checking both available. Strong value hands may bet predominantly; these are the only cells where a mix is required for the reference.",
+ "cells": [
+  "(1, 'ip', 'open', 'weak')",
+  "(1, 'ip', 'open', 'medium')",
+  "(1, 'oop', 'open', 'weak')",
+  "(1, 'oop', 'open', 'medium')",
+  "(2, 'ip', 'open', 'weak')",
+  "(2, 'ip', 'open', 'medium')",
+  "(2, 'oop', 'open', 'weak')",
+  "(2, 'oop', 'open', 'medium')",
+  "(3, 'ip', 'open', 'weak')",
+  "(3, 'ip', 'open', 'medium')",
+  "(3, 'oop', 'open', 'weak')",
+  "(3, 'oop', 'open', 'medium')"
+ ]
+}
