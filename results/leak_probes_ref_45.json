@@ -53,42 +53,42 @@
     "0.85-1.15": {
      "n": 3274,
      "fold": 0.578,
-     "one_minus_mdf": 0.33,
-     "excess": 0.247,
+     "one_minus_mdf": 0.494,
+     "excess": 0.084,
      "tested": true,
-     "pass": false
+     "pass": true
     },
     ">1.15": {
      "n": 6449,
      "fold": 0.693,
-     "one_minus_mdf": 0.359,
-     "excess": 0.333,
+     "one_minus_mdf": 0.563,
+     "excess": 0.13,
      "tested": true,
-     "pass": false
+     "pass": true
     },
     "0.4-0.6": {
      "n": 13250,
      "fold": 0.512,
-     "one_minus_mdf": 0.241,
-     "excess": 0.271,
+     "one_minus_mdf": 0.318,
+     "excess": 0.194,
      "tested": true,
      "pass": false
     },
     "<0.4": {
      "n": 5319,
      "fold": 0.296,
-     "one_minus_mdf": 0.147,
-     "excess": 0.149,
+     "one_minus_mdf": 0.179,
+     "excess": 0.117,
      "tested": true,
      "pass": true
     },
     "0.6-0.85": {
      "n": 5329,
      "fold": 0.532,
-     "one_minus_mdf": 0.296,
-     "excess": 0.235,
+     "one_minus_mdf": 0.421,
+     "excess": 0.11,
      "tested": true,
-     "pass": false
+     "pass": true
     }
    },
    "pass": false
@@ -153,40 +153,40 @@
      "0.85-1.15": {
       "n": 1943,
       "fold": 0.601,
-      "one_minus_mdf": 0.329,
-      "excess": 0.272,
+      "one_minus_mdf": 0.49,
+      "excess": 0.111,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      ">1.15": {
       "n": 664,
       "fold": 0.711,
-      "one_minus_mdf": 0.351,
-      "excess": 0.36,
+      "one_minus_mdf": 0.541,
+      "excess": 0.17,
       "tested": true,
       "pass": false
      },
      "0.4-0.6": {
       "n": 1486,
       "fold": 0.584,
-      "one_minus_mdf": 0.249,
-      "excess": 0.335,
+      "one_minus_mdf": 0.332,
+      "excess": 0.252,
       "tested": true,
       "pass": false
      },
      "<0.4": {
       "n": 631,
       "fold": 0.35,
-      "one_minus_mdf": 0.125,
-      "excess": 0.225,
+      "one_minus_mdf": 0.148,
+      "excess": 0.202,
       "tested": true,
       "pass": false
      },
      "0.6-0.85": {
       "n": 165,
       "fold": 0.485,
-      "one_minus_mdf": 0.294,
-      "excess": 0.191,
+      "one_minus_mdf": 0.416,
+      "excess": 0.068,
       "tested": false,
       "pass": null
      }
@@ -252,37 +252,37 @@
      "0.6-0.85": {
       "n": 2524,
       "fold": 0.546,
-      "one_minus_mdf": 0.299,
-      "excess": 0.247,
+      "one_minus_mdf": 0.426,
+      "excess": 0.12,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      "0.4-0.6": {
       "n": 189,
       "fold": 0.407,
-      "one_minus_mdf": 0.247,
-      "excess": 0.161,
+      "one_minus_mdf": 0.328,
+      "excess": 0.079,
       "tested": false,
       "pass": null
      },
      "<0.4": {
       "n": 474,
       "fold": 0.289,
-      "one_minus_mdf": 0.135,
-      "excess": 0.154,
+      "one_minus_mdf": 0.161,
+      "excess": 0.128,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      "0.85-1.15": {
       "n": 128,
       "fold": 0.398,
-      "one_minus_mdf": 0.333,
-      "excess": 0.066,
+      "one_minus_mdf": 0.499,
+      "excess": -0.1,
       "tested": false,
       "pass": null
      }
     },
-    "pass": false
+    "pass": true
    },
    "P4": {
     "pass": null,
@@ -343,45 +343,45 @@
      "0.6-0.85": {
       "n": 1676,
       "fold": 0.518,
-      "one_minus_mdf": 0.292,
-      "excess": 0.226,
+      "one_minus_mdf": 0.413,
+      "excess": 0.105,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      "0.85-1.15": {
       "n": 398,
       "fold": 0.497,
-      "one_minus_mdf": 0.333,
-      "excess": 0.165,
+      "one_minus_mdf": 0.499,
+      "excess": -0.002,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      "0.4-0.6": {
       "n": 263,
       "fold": 0.422,
-      "one_minus_mdf": 0.248,
-      "excess": 0.174,
+      "one_minus_mdf": 0.33,
+      "excess": 0.092,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      "<0.4": {
       "n": 380,
       "fold": 0.208,
-      "one_minus_mdf": 0.124,
-      "excess": 0.084,
+      "one_minus_mdf": 0.147,
+      "excess": 0.061,
       "tested": true,
       "pass": true
      },
      ">1.15": {
       "n": 22,
       "fold": 0.636,
-      "one_minus_mdf": 0.446,
-      "excess": 0.19,
+      "one_minus_mdf": 0.811,
+      "excess": -0.175,
       "tested": false,
       "pass": null
      }
     },
-    "pass": false
+    "pass": true
    },
    "P4": {
     "pass": null,
@@ -442,42 +442,42 @@
      "<0.4": {
       "n": 1034,
       "fold": 0.294,
-      "one_minus_mdf": 0.172,
-      "excess": 0.122,
+      "one_minus_mdf": 0.212,
+      "excess": 0.082,
       "tested": true,
       "pass": true
      },
      "0.6-0.85": {
       "n": 619,
       "fold": 0.544,
-      "one_minus_mdf": 0.299,
-      "excess": 0.245,
+      "one_minus_mdf": 0.427,
+      "excess": 0.118,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      "0.4-0.6": {
       "n": 813,
       "fold": 0.547,
-      "one_minus_mdf": 0.248,
-      "excess": 0.3,
+      "one_minus_mdf": 0.33,
+      "excess": 0.218,
       "tested": true,
       "pass": false
      },
      ">1.15": {
       "n": 868,
       "fold": 0.72,
-      "one_minus_mdf": 0.393,
-      "excess": 0.327,
+      "one_minus_mdf": 0.651,
+      "excess": 0.069,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      "0.85-1.15": {
       "n": 517,
       "fold": 0.605,
-      "one_minus_mdf": 0.333,
-      "excess": 0.272,
+      "one_minus_mdf": 0.499,
+      "excess": 0.106,
       "tested": true,
-      "pass": false
+      "pass": true
      }
     },
     "pass": false
@@ -541,18 +541,18 @@
      "0.4-0.6": {
       "n": 3500,
       "fold": 0.519,
-      "one_minus_mdf": 0.224,
-      "excess": 0.295,
+      "one_minus_mdf": 0.289,
+      "excess": 0.23,
       "tested": true,
       "pass": false
      },
      "<0.4": {
       "n": 973,
       "fold": 0.35,
-      "one_minus_mdf": 0.164,
-      "excess": 0.186,
+      "one_minus_mdf": 0.204,
+      "excess": 0.147,
       "tested": true,
-      "pass": false
+      "pass": true
      }
     },
     "pass": false
@@ -616,45 +616,45 @@
      ">1.15": {
       "n": 3990,
       "fold": 0.693,
-      "one_minus_mdf": 0.353,
-      "excess": 0.341,
+      "one_minus_mdf": 0.545,
+      "excess": 0.148,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      "0.4-0.6": {
       "n": 179,
       "fold": 0.38,
-      "one_minus_mdf": 0.249,
-      "excess": 0.13,
+      "one_minus_mdf": 0.333,
+      "excess": 0.047,
       "tested": false,
       "pass": null
      },
      "<0.4": {
       "n": 545,
       "fold": 0.251,
-      "one_minus_mdf": 0.13,
-      "excess": 0.121,
+      "one_minus_mdf": 0.155,
+      "excess": 0.096,
       "tested": true,
       "pass": true
      },
      "0.6-0.85": {
       "n": 190,
       "fold": 0.442,
-      "one_minus_mdf": 0.295,
-      "excess": 0.147,
+      "one_minus_mdf": 0.418,
+      "excess": 0.024,
       "tested": false,
       "pass": null
      },
      "0.85-1.15": {
       "n": 160,
       "fold": 0.537,
-      "one_minus_mdf": 0.331,
-      "excess": 0.207,
+      "one_minus_mdf": 0.495,
+      "excess": 0.043,
       "tested": false,
       "pass": null
      }
     },
-    "pass": false
+    "pass": true
    },
    "P4": {
     "pass": null,
@@ -715,40 +715,40 @@
      "0.4-0.6": {
       "n": 2166,
       "fold": 0.537,
-      "one_minus_mdf": 0.239,
-      "excess": 0.298,
+      "one_minus_mdf": 0.315,
+      "excess": 0.223,
       "tested": true,
       "pass": false
      },
      "<0.4": {
       "n": 649,
       "fold": 0.328,
-      "one_minus_mdf": 0.153,
-      "excess": 0.175,
+      "one_minus_mdf": 0.187,
+      "excess": 0.141,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      ">1.15": {
       "n": 905,
       "fold": 0.651,
-      "one_minus_mdf": 0.36,
-      "excess": 0.291,
+      "one_minus_mdf": 0.564,
+      "excess": 0.087,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      "0.6-0.85": {
       "n": 155,
       "fold": 0.568,
-      "one_minus_mdf": 0.297,
-      "excess": 0.271,
+      "one_minus_mdf": 0.423,
+      "excess": 0.145,
       "tested": false,
       "pass": null
      },
      "0.85-1.15": {
       "n": 128,
       "fold": 0.594,
-      "one_minus_mdf": 0.333,
-      "excess": 0.26,
+      "one_minus_mdf": 0.5,
+      "excess": 0.094,
       "tested": false,
       "pass": null
      }
@@ -814,16 +814,16 @@
      "0.4-0.6": {
       "n": 3087,
       "fold": 0.493,
-      "one_minus_mdf": 0.25,
-      "excess": 0.243,
+      "one_minus_mdf": 0.333,
+      "excess": 0.16,
       "tested": true,
       "pass": false
      },
      "<0.4": {
       "n": 422,
       "fold": 0.227,
-      "one_minus_mdf": 0.134,
-      "excess": 0.094,
+      "one_minus_mdf": 0.159,
+      "excess": 0.068,
       "tested": true,
       "pass": true
      }
@@ -889,26 +889,27 @@
      "0.4-0.6": {
       "n": 1567,
       "fold": 0.456,
-      "one_minus_mdf": 0.25,
-      "excess": 0.207,
+      "one_minus_mdf": 0.333,
+      "excess": 0.123,
       "tested": true,
-      "pass": false
+      "pass": true
      },
      "<0.4": {
       "n": 211,
       "fold": 0.218,
-      "one_minus_mdf": 0.141,
-      "excess": 0.077,
+      "one_minus_mdf": 0.169,
+      "excess": 0.049,
       "tested": true,
       "pass": true
      }
     },
-    "pass": false
+    "pass": true
    },
    "P4": {
     "pass": null,
     "note": "not measured: histories do not store intended probabilities"
    }
   }
- }
+ },
+ "mix_spec": "experiments/gate/mix_spec_e1b_hu.json"
 }

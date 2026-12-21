@@ -71,7 +71,10 @@ def one_file(path, samples=150):
                     b = size_bin(sit.to_call / max(1, before))
                     facing[b]["n"] += 1
                     facing[b]["fold"] += act == "fold"
-                    facing[b]["alpha_sum"] += sit.to_call / max(1, sit.pot + sit.to_call)
+                    # 1 - MDF = bet / (pot before the bet + bet) = to_call / pot (sit.pot already holds the bet we
+                    # face). Before 21 Dec 19:3xZ this used to_call / (pot + to_call), the caller's pot odds, which
+                    # is smaller and overstated the excess.
+                    facing[b]["alpha_sum"] += sit.to_call / max(1, sit.pot)
     return bets, {str(c): dict(v) for c, v in cells.items()}, {b: dict(v) for b, v in facing.items()}
 
 
