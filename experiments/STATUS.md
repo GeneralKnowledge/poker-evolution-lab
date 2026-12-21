@@ -15,14 +15,14 @@ seeds, seatings and deals. The larger objective is one strong six-player SNG pla
 | M1 sound vs weak | Level 1 gate runner | research/level1_gate.py | smoke-tested | reference dev 46: strength passes, P1/P3 fail |
 | M2 hard to exploit | probes, exploiters X1-X3, SNG exploiter table, ABR | PR 25 | smoke-tested | reference: X1 costs +0.136 buy-ins (competent); ABR +134/+106 bb/100 cash |
 | M2 | sizing policy 1, single size | e1b_hu_bal | experimentally tested, NEGATIVE | dev 50: P1 passes, pooled payout -0.03..-0.04 |
-| M2 | sizing policies 2, 3 (mixed; opponent-sensitive) | e1b_hu_mix, e1b_hu_opp | smoke-tested | screen dev 65/66 + exploiters 4630 queued |
+| M2 | sizing policies 2, 3 (mixed; opponent-sensitive) | e1b_hu_mix, e1b_hu_opp | experimentally tested (dev) | mixed: payout level with reference, X1 edge removed, chips -4.7 bb; opponent-sensitive: negative (see regimes_stacks_sizing_dev.md) |
 | M3 reads players | player model, styles, change detector | poker/reads/player.py, change.py | smoke-tested | change test 56: 5/142 changes caught, FA 0.03/100 hands |
 | M3 | weighted 1,326 ranges + action model | poker/reads/ranges.py, actions.py | experimentally tested, gate NOT met | bench 51 (L1 fields): holdings -8.7% vs uniform, actions 0.939 vs 0.964, ECE 0.092; unfamiliar fields 57/58: no gain over uniform |
-| M3 | behavioural regimes + sizing read | poker/reads/regime.py | smoke-tested | regime test 62: see results/m5_regime_62.json |
+| M3 | behavioural regimes + sizing read | poker/reads/regime.py | experimentally tested (dev), partial | tilt 29/37 caught (deep), short shoves not flagged; premium jammer, overbettor, switcher mostly missed |
 | M4 uses reads | EV candidate (heads-up post-flop) | ev | experimentally tested, inconclusive | dev 52 x30: every field CI includes 0 |
-| M4 | regime-aware candidate (shove reads, size reads) | evr | smoke-tested | lunatic tables 63 (results/m4_evr_lunatic_63.json) |
+| M4 | regime-aware candidate (shove reads, size reads) | evr | experimentally tested (dev), promising not established | lunatic tables 63: payout +0.085 [-0.004,+0.174], chips +2.6 [+0.9,+4.4] |
 | M4/M6 | Stack- and Tournament-Aware Strategy foundation | poker/stack_geometry.py | smoke-tested | fixtures only |
-| M4/M6 | stack-strategy test suite | research/stack_suite.py | implemented | first run dev 64 |
+| M4/M6 | stack-strategy test suite | research/stack_suite.py | smoke-tested, first run | dev 64: reference regret 0.021, ICM0 0.013; 77 vs short shove is the clearest reference leak |
 | M5 copes with change | adversarial population + fixed twins + held-out mixtures | adversarial_pop.py, m5_fields.py | smoke-tested | |
 | M5 | named behaviour scenarios | scenario_pop.py | smoke-tested | truth logged; fixed twins never change |
 | M6 whole tournament | stage report (ICM, payout, chip EV, places) | research/stage_report.py | smoke-tested | ref vs E1-A dev 46: gain mostly heads-up |
