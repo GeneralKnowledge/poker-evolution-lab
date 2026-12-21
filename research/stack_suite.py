@@ -71,6 +71,20 @@ SCENARIOS = {
     "short_finally_finds_hand": dict(stacks=[25, 30, 18, 22, 30, 7], heroes=[5], hands=["A8o", "KTs", "55"],
                                      pre={}, roots=["f", "a"]),
 }
+DEFAULT_SCENARIOS = list(SCENARIOS)
+# C3 grid (user 22:12: 77-vs-short-shove leak across effective stacks, positions, stages and opponent ranges).
+# Hero 25 bb; shover at CO / BTN / SB with 3-15 bb; shover's true range = push/fold width x range_scale.
+SHOVE_GRID = {}
+for _bb in (3, 6, 10, 15):
+    for _sh, _hero in ((4, 1), (5, 1), (4, 0), (5, 0), (0, 1)):
+        for _scale in (0.6, 1.0, 1.6):
+            _st = [25, 25, 18, 22, 30, 30]
+            _st[_sh] = _bb
+            _st[_hero] = 25
+            SHOVE_GRID[f"shove_{_bb}bb_s{_sh}_h{_hero}_x{_scale}"] = dict(
+                stacks=_st, heroes=[_hero], hands=["22", "55", "77", "99", "A5o", "KTs"],
+                pre={_sh: ("a", None)}, roots=["f", "c"], range_scale=_scale)
+SCENARIOS.update(SHOVE_GRID)
 ANTES = (0.0, 0.125)
 STAGES = ("six_left", "bubble")
 OPPONENTS = ("style:tight", "weak:station", "style:aggressive")
@@ -175,9 +189,9 @@ def deal(n, hero, hole, pre, rng):
     return deck + rest
 
 
-def shove_width_for(stack_bb):
-    from poker.agents.icm0 import shove_width
-    return shove_width(stack_bb)
+def shove_width_for(stack_bb, seat=None, n=6, scale=1.0):
+    from poker.agents.icm0 import position, shove_width
+    return shove_width(stack_bb, position(seat, n) if seat is not None else "BTN", scale)
 
 
 def run_variant(job):
@@ -187,8 +201,9 @@ def run_variant(job):
     if lay is None:
         return None
     stacks_bb, hero, pre, prizes = lay
-    pre = {s: (p, w if w is not None else shove_width_for(stacks_bb[s])) for s, (p, w) in pre.items()}
     n = len(stacks_bb)
+    scale = sc.get("range_scale", 1.0)
+    pre = {s: (p, w if w is not None else shove_width_for(stacks_bb[s], s, n, scale)) for s, (p, w) in pre.items()}
     stacks = [int(x * BB) for x in stacks_bb]
     ctx = {"entrants": 6, "left": n, "prizes": list(prizes), "paid": 3, "buy_in": 1.0, "level": 3, "hand_no": 30,
            "hands_per_level": 10, "hands_left_in_level": 10, "next_level": [BB, 2 * BB, int(ante * 2 * BB)],
@@ -196,7 +211,8 @@ def run_variant(job):
     rng = random.Random(hash((seed, name, hero_seat, cls, ante, stage, opp)) & 0xFFFFFFFF)
     prefix = sc.get("hero_prefix", [])
     icm_start = icm(stacks, list(prizes))[hero]
-    out = {"scenario": name, "hero_seat": hero_seat, "hand": cls, "ante_bb": ante, "stage": stage, "opponents": opp,
+    out = {"scenario": name, "range_scale": scale, "shover_bb": [stacks_bb[s] for s in pre][0] if pre else None,
+           "hero_seat": hero_seat, "hand": cls, "ante_bb": ante, "stage": stage, "opponents": opp,
            "n": n, "agents": {}}
 
     def one(agent_spec, root, r_seed):
@@ -242,18 +258,20 @@ def run_variant(job):
             picks[key] = picks.get(key, 0) + 1
         best_icm = max(vals, key=lambda k: vals[k]["icm"]["mean"])
         best_chips = max(vals, key=lambda k: vals[k]["chips_bb"]["mean"])
-        regret, clear = 0.0, False
+        regret, regret_chips, clear = 0.0, 0.0, False
         for k, c in picks.items():
             if k not in vals:
                 continue
             d = [a - b for a, b in zip(vals[best_icm]["_u"], vals[k]["_u"])]  # independent rollouts: approx
             regret += c / choices * (vals[best_icm]["icm"]["mean"] - vals[k]["icm"]["mean"])
+            regret_chips += c / choices * (vals[best_chips]["chips_bb"]["mean"] - vals[k]["chips_bb"]["mean"])
             m, lo = statistics.mean(d), statistics.mean(d) - 1.96 * statistics.pstdev(vals[best_icm]["_u"] + vals[k]["_u"]) * (2 / len(d)) ** 0.5
             clear |= k != best_icm and lo > 0 and c / choices >= 0.5
         for v in vals.values():
             v.pop("_u")
         out["agents"][spec] = {"values": vals, "choice": picks, "best_icm": best_icm, "best_chips": best_chips,
-                               "regret_icm": round(regret, 4), "clear_mistake": clear}
+                               "regret_icm": round(regret, 4), "regret_chips_bb": round(regret_chips, 3),
+                               "clear_mistake": clear}
     out["geometry"] = {"me_bb": geo["me_bb"], "me_band": geo["me_band"], "chip_leader": geo["chip_leader"],
                        "opponents": {s: {k: v for k, v in o.items() if k in ("eff_bb", "band", "pressure")}
                                      for s, o in geo["opponents"].items()}} if geo else None
@@ -283,7 +301,8 @@ def main():
     ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--rollouts", type=int, default=200)
     ap.add_argument("--choices", type=int, default=20)
-    ap.add_argument("--scenarios", nargs="+", default=list(SCENARIOS))
+    ap.add_argument("--scenarios", nargs="+", default=DEFAULT_SCENARIOS)
+    ap.add_argument("--grid", choices=["shove"], help="run the generated C3 shove-response grid instead")
     ap.add_argument("--opponents", nargs="+", default=list(OPPONENTS))
     ap.add_argument("--antes", nargs="+", type=float, default=list(ANTES))
     ap.add_argument("--stages", nargs="+", default=list(STAGES))
@@ -291,6 +310,8 @@ def main():
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     check_seed(a.seed)
+    if a.grid == "shove":
+        a.scenarios = list(SHOVE_GRID)
     jobs = []
     for name in a.scenarios:
         sc = SCENARIOS[name]

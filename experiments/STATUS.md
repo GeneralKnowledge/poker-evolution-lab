@@ -25,7 +25,7 @@ seeds, seatings and deals. The larger objective is one strong six-player SNG pla
 | M4/M6 | stack-strategy test suite | research/stack_suite.py | smoke-tested, first run | dev 64: reference regret 0.021, ICM0 0.013; 77 vs short shove is the clearest reference leak |
 | M5 copes with change | adversarial population + fixed twins + held-out mixtures | adversarial_pop.py, m5_fields.py | smoke-tested | |
 | M5 | named behaviour scenarios | scenario_pop.py | smoke-tested | truth logged; fixed twins never change |
-| M3/M5 | behavioural archetypes (10 profiles, triggers, truth, twins, shifts) + discovery test | archetypes.py, m3_archetype_discovery.py | smoke-tested | first run after the C2 confirmation |
+| M3/M5 | behavioural archetypes (10 profiles, triggers, truth, twins, shifts) + discovery test | archetypes.py, m3_archetype_discovery.py | experimentally tested (dev 68), discovery weak | pooled precision 0.40 / recall 0.71; one session flags true traits in 16-50% of sessions; style confounds |
 | M6 whole tournament | stage report (ICM, payout, chip EV, places) | research/stage_report.py | smoke-tested | ref vs E1-A dev 46: gain mostly heads-up |
 | M6 | deep six-player structures (150/200/300 bb) | sng/config.py | smoke-tested | deep200 ~118 hands per SNG vs ~60 standard |
 | M7 outside our bots | human-like opponents from real histories, split by player | fit_humanlike.py, humanlike.py | smoke-tested | unseen players log loss 0.595 vs 0.726 strength-blind |

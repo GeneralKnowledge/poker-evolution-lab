@@ -106,6 +106,9 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base == "human":  # M7 human-like opponent fitted on real hand histories, "human[:<model.json>]"
         from poker.agents.humanlike import HumanLikeAgent
         return HumanLikeAgent(seed, args or "results/humanlike_pluribus_pros.json")
+    if base == "e1b_hu_sc":  # candidate C3: stack-aware response to a pre-flop shove (ICM, push/fold range prior)
+        from poker.agents.l1_shovecall import ShoveCallAgent
+        return ShoveCallAgent(seed, scale=float(args) if args else 1.0)
     if base == "e1b_hu_mix":  # sizing policy 2: two sizes, fixed hand-independent mix
         from poker.agents.l1_sizing import MixedSizingAgent
         return MixedSizingAgent(seed)
