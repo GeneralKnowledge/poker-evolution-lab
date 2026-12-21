@@ -1,0 +1,190 @@
+"""Level 1 step 2A: the situation object (poker/situation.py).
+
+Covers the 2A gate's code-level requirements: conventions (bands, positions, action order, effective stacks),
+agreement with PokerKit on every decision of real tournaments, reconstruction of every decision from a stored
+history, fault detection with a legal fallback or controlled stop, no hidden information, and that the
+reference agent plays identically when it reads the situation object.
+"""
+import dataclasses
+import json
+
+import pytest
+
+import poker.environment.game as game
+from poker.environment.observations import Event
+from poker.situation import BANDS, SituationError, action_order, as_record, band, build, seat_name, verify
+from sng.config import PRESETS
+from sng.engine import play_tournament
+from sng.situations import history_decisions
+from tournaments.opponents import make
+
+CFG = PRESETS["standard"]
+FIELD = ["weak:station", "weak:lag", "weak:fitfold", "weak:beginner", "weak:passive"]
+
+
+class Recorder:
+    """Wraps an agent and keeps every observation it was given."""
+
+    def __init__(self, inner):
+        self.inner, self.seen = inner, []
+
+    def __getattr__(self, k):
+        return getattr(self.inner, k)
+
+    def new_hand(self, seat, n):
+        self.inner.new_hand(seat, n)
+
+    def end_hand(self, result):
+        self.inner.end_hand(result)
+
+    def act(self, obs):
+        self.seen.append(obs)
+        return self.inner.act(obs)
+
+
+def _tournament(spec="e1b_hu", seed=4321, t=0, wrap=False):
+    agents = [make(s, 1000 + e) for e, s in enumerate([spec] + FIELD)]
+    if wrap:
+        agents = [Recorder(a) for a in agents]
+    hist = play_tournament(agents, list(range(6)), CFG, seed, t, 0)
+    return hist, agents
+
+
+# ---------------------------------------------------------------- conventions
+def test_bands_do_not_overlap():
+    assert band(0) == "0-5" and band(4.999) == "0-5" and band(5) == "5-10" and band(9.99) == "5-10"
+    assert band(15) == "15-25" and band(25) == "25-40" and band(60) == "60+" and band(500) == "60+"
+    assert len(set(BANDS)) == 7
+
+
+def test_positions_and_order():
+    assert [seat_name(s, 6) for s in range(6)] == ["SB", "BB", "UTG", "HJ", "CO", "BTN"]
+    assert seat_name(1, 2) == "BTN" and seat_name(0, 2) == "BB"
+    assert action_order(2, 0) == (1, 0) and action_order(2, 2) == (0, 1)
+    assert action_order(6, 0) == (2, 3, 4, 5, 0, 1) and action_order(6, 1) == (0, 1, 2, 3, 4, 5)
+    assert [seat_name(s, 4) for s in range(4)] == ["SB", "BB", "CO", "BTN"]
+
+
+def test_effective_stacks_per_opponent():
+    hist, agents = _tournament(wrap=True)
+    n = 0
+    for obs in (o for a in agents for o in a.seen):
+        s = build(obs)
+        for o in s.opponents:
+            assert o.eff == min(obs.stacks[obs.seat], obs.stacks[o.seat])
+            assert o.band == band(o.eff / obs.bb)
+        holding = [o.eff for o in s.opponents if o.in_hand]
+        assert s.eff_largest == max(holding) and s.eff_smallest == min(holding)
+        assert s.multiway == (len(holding) > 1)
+        n += 1
+    assert n > 20
+
+
+# ---------------------------------------------------------------- PokerKit agreement, every decision
+def test_every_decision_agrees_with_pokerkit(monkeypatch):
+    monkeypatch.setattr(game, "CHECK_SITUATION", True)
+    for t in range(3):
+        _tournament(seed=4322, t=t)  # raises SituationError on any disagreement
+
+
+def test_cash_decisions_agree_with_pokerkit(monkeypatch):
+    from tournaments.runner import run_match
+    monkeypatch.setattr(game, "CHECK_SITUATION", True)
+    run_match(["e1b_hu", "station", "tight", "aggressive", "balanced", "random"], 4, 4998, workers=1, chunk=4)
+
+
+# ---------------------------------------------------------------- reconstruction from the stored history
+def test_replayed_observations_equal_what_the_agents_saw():
+    hist, agents = _tournament(seed=4323, wrap=True)
+    seen = {}
+    for e, a in enumerate(agents):
+        for obs in a.seen:
+            seen.setdefault(e, []).append(obs)
+    replayed = {}
+    for _h, _k, e, obs, sit in history_decisions(json.loads(json.dumps(hist))):
+        replayed.setdefault(e, []).append(obs)
+        assert sit == build(obs)
+    assert {e: len(v) for e, v in replayed.items()} == {e: len(v) for e, v in seen.items()}
+    for e in seen:
+        for a, b in zip(seen[e], replayed[e]):
+            assert dataclasses.asdict(a) == dataclasses.asdict(b)
+
+
+# ---------------------------------------------------------------- faults: detected, never guessed
+def _one_obs(street=1):
+    _, agents = _tournament(seed=4324, wrap=True)
+    return next(o for o in agents[0].seen if o.street == street and o.to_call > 0 and len(o.history) > 2)
+
+
+@pytest.mark.parametrize("kind,mutate", [
+    ("actor", lambda o: o.active.__setitem__(o.seat, False)),
+    ("accounting", lambda o: setattr(o, "pot", o.pot - 1)),
+    ("accounting", lambda o: setattr(o, "to_call", o.to_call + 7)),
+    ("allin", lambda o: (o.stacks.__setitem__(o.seat, 0), setattr(o, "my_stack", 0))),
+    ("history", lambda o: o.history.append(Event(o.street, next(s for s in range(o.n_players)
+                                                                  if s != o.seat and o.active[s]), "f", 0, 0, 0))),
+    ("observation", lambda o: setattr(o, "board", o.board[:-1] + ["Zz"])),
+    ("observation", lambda o: setattr(o, "hole", [o.hole[0], o.hole[0]])),
+    ("actor", lambda o: setattr(o, "button", 0)),
+])
+def test_faults_are_detected(kind, mutate):
+    obs = _one_obs()
+    build(obs)  # the untouched observation is fine
+    mutate(obs)
+    with pytest.raises(SituationError) as e:
+        build(obs)
+    assert e.value.kind == kind
+
+
+def test_pokerkit_disagreement_is_detected():
+    class Fake:
+        pass
+    obs = _one_obs()
+    sit = build(obs)
+    st = Fake()
+    st.actor_index, st.street_index, st.total_pot_amount = sit.seat, sit.street, sit.pot + 20
+    st.checking_or_calling_amount, st.stacks, st.bets = sit.to_call, list(obs.stacks), list(obs.bets)
+    st.statuses = list(obs.active)
+    st.can_complete_bet_or_raise_to = lambda: sit.can_raise
+    st.min_completion_betting_or_raising_to_amount = sit.min_raise_to
+    st.max_completion_betting_or_raising_to_amount = sit.max_raise_to
+    with pytest.raises(SituationError, match="pot"):
+        verify(sit, st)
+
+
+def test_fallback_is_legal_and_stop_is_controlled():
+    from poker.agents.situated import SituatedE1BHUAgent
+    obs = _one_obs()
+    obs.pot -= 1
+    a = SituatedE1BHUAgent(1)
+    act = a.act(obs)
+    assert act.kind == "f" and obs.can_fold  # facing a bet: fold is always legal
+    assert a.last["why"] == "situation_error" and a.errors[0][0] == "accounting"
+    obs.to_call = 0  # checking free -> check, never fold
+    obs.can_fold = False
+    assert SituatedE1BHUAgent(1).act(obs).kind == "c"
+    with pytest.raises(SituationError):
+        SituatedE1BHUAgent(1, on_error="stop").act(obs)
+
+
+# ---------------------------------------------------------------- no hidden information
+def test_situation_holds_only_own_cards():
+    import re
+    _, agents = _tournament(seed=4325, wrap=True)
+    card = re.compile(r'"([2-9TJQKA][cdhs])"')
+    n = 0
+    for a in agents:
+        for obs in a.seen:
+            found = set(card.findall(json.dumps(as_record(build(obs)))))
+            assert found <= set(obs.hole) | set(obs.board)
+            n += 1
+    assert n > 50
+
+
+# ---------------------------------------------------------------- reference plays identically
+def test_situated_reference_plays_identically():
+    a, _ = _tournament("e1b_hu", seed=4326)
+    b, agents = _tournament("e1b_hu_sit", seed=4326)
+    strip = lambda h: [x for x in h["hands"]]  # noqa: E731
+    assert strip(a) == strip(b) and a["finish"] == b["finish"]
+    assert agents[0].errors == []
