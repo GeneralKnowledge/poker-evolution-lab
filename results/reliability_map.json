@@ -1,0 +1,980 @@
+{
+ "status": "EXPLORATORY: dev seeds 434 (fit) / 435 (eval)",
+ "decks": 800,
+ "margin": 0.05,
+ "summary": {
+  "E1-A": {
+   "decisions": 33118,
+   "receipts": {},
+   "tables": {
+    "adversarial": {
+     "calibration": {
+      "n": 2683,
+      "mean_belief": 0.24712076034289973,
+      "mean_realised": 0.23464734749658345,
+      "bias_belief_minus_realised": 0.012473412846316312,
+      "by_street_bias": {
+       "0": -0.02075708869106495,
+       "1": 0.07318870056497176,
+       "2": 0.16027210884353743,
+       "3": 0.13195882352941177
+      },
+      "by_belief_decile_realised_minus_belief": {
+       "0.0": [
+        0.018434065934065935,
+        182
+       ],
+       "0.1": [
+        0.016720172201722016,
+        1084
+       ],
+       "0.2": [
+        0.009713598074608904,
+        831
+       ],
+       "0.3": [
+        -0.03222816728167282,
+        271
+       ],
+       "0.4": [
+        -0.09824305555555556,
+        96
+       ],
+       "0.5": [
+        -0.19204566210045662,
+        73
+       ],
+       "0.6": [
+        -0.24738518518518518,
+        45
+       ],
+       "0.7": [
+        -0.23386956521739127,
+        46
+       ],
+       "0.8": [
+        -0.20880645161290323,
+        31
+       ],
+       "0.9": [
+        -0.10291666666666666,
+        24
+       ]
+      }
+     },
+     "facing_bet": {
+      "calls": 399,
+      "folds": 3585,
+      "calls_reference_says_fold": 88,
+      "folds_reference_says_call": 328,
+      "regret_bb_per_100_hands_calls": 14.522220983635917,
+      "regret_bb_per_100_hands_folds": 8.481997168554376,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 64,
+       "reference_bad_hindsight_ok": 24,
+       "reference_ok_hindsight_bad": 110,
+       "reference_ok_hindsight_ok": 201
+      }
+     },
+     "bluffs": {
+      "n": 53,
+      "per_100_hands": 1.1041666666666667,
+      "fold_out_rate": 0.0,
+      "breakeven_fold_rate": 0.43250144966323206,
+      "net_bb_per_bluff_hand": 2.527641509433962
+     }
+    },
+    "soft": {
+     "calibration": {
+      "n": 3216,
+      "mean_belief": 0.2274676616915423,
+      "mean_realised": 0.24720589759535658,
+      "bias_belief_minus_realised": -0.019738235903814263,
+      "by_street_bias": {
+       "0": -0.0275914289385762,
+       "1": -0.019434500648508435,
+       "2": 0.0296026936026936,
+       "3": 0.043277445109780446
+      },
+      "by_belief_decile_realised_minus_belief": {
+       "0.0": [
+        0.03665311004784689,
+        209
+       ],
+       "0.1": [
+        0.025369032118055555,
+        1536
+       ],
+       "0.2": [
+        0.020756747283561167,
+        951
+       ],
+       "0.3": [
+        0.046905947441217156,
+        241
+       ],
+       "0.4": [
+        0.03526875,
+        80
+       ],
+       "0.5": [
+        -0.08517759562841529,
+        61
+       ],
+       "0.6": [
+        -0.11969252873563219,
+        58
+       ],
+       "0.7": [
+        0.028149425287356325,
+        29
+       ],
+       "0.8": [
+        -0.08121874999999999,
+        32
+       ],
+       "0.9": [
+        -0.1628421052631579,
+        19
+       ]
+      }
+     },
+     "facing_bet": {
+      "calls": 411,
+      "folds": 3919,
+      "calls_reference_says_fold": 24,
+      "folds_reference_says_call": 288,
+      "regret_bb_per_100_hands_calls": 2.3482947954185622,
+      "regret_bb_per_100_hands_folds": 16.950078038493,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 12,
+       "reference_bad_hindsight_ok": 12,
+       "reference_ok_hindsight_bad": 85,
+       "reference_ok_hindsight_ok": 302
+      }
+     },
+     "bluffs": {
+      "n": 9,
+      "per_100_hands": 0.1875,
+      "fold_out_rate": 0.0,
+      "breakeven_fold_rate": 0.47320724980299445,
+      "net_bb_per_bluff_hand": 30.34111111111111
+     }
+    },
+    "styles": {
+     "calibration": {
+      "n": 3877,
+      "mean_belief": 0.2965132834665979,
+      "mean_realised": 0.28363266271171866,
+      "bias_belief_minus_realised": 0.012880620754879203,
+      "by_street_bias": {
+       "0": -0.025176488530990727,
+       "1": 0.08060800438596491,
+       "2": 0.14020251937984496,
+       "3": 0.11130051813471503
+      },
+      "by_belief_decile_realised_minus_belief": {
+       "0.0": [
+        0.050894211576846315,
+        167
+       ],
+       "0.1": [
+        0.018644745024875623,
+        1072
+       ],
+       "0.2": [
+        0.013663623188405796,
+        1150
+       ],
+       "0.3": [
+        0.00618738615664845,
+        732
+       ],
+       "0.4": [
+        -0.08930370370370369,
+        315
+       ],
+       "0.5": [
+        -0.16689728682170543,
+        172
+       ],
+       "0.6": [
+        -0.15840116279069769,
+        86
+       ],
+       "0.7": [
+        -0.20612337662337663,
+        77
+       ],
+       "0.8": [
+        -0.1658888888888889,
+        54
+       ],
+       "0.9": [
+        -0.06496153846153849,
+        52
+       ]
+      }
+     },
+     "facing_bet": {
+      "calls": 1161,
+      "folds": 3714,
+      "calls_reference_says_fold": 192,
+      "folds_reference_says_call": 226,
+      "regret_bb_per_100_hands_calls": 24.153388164569037,
+      "regret_bb_per_100_hands_folds": 6.941572264848901,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 158,
+       "reference_bad_hindsight_ok": 34,
+       "reference_ok_hindsight_bad": 237,
+       "reference_ok_hindsight_ok": 732
+      }
+     },
+     "bluffs": {
+      "n": 64,
+      "per_100_hands": 1.3333333333333333,
+      "fold_out_rate": 0.609375,
+      "breakeven_fold_rate": 0.35418801229508196,
+      "net_bb_per_bluff_hand": 1.665625
+     }
+    },
+    "5xE1-A": {
+     "calibration": {
+      "n": 3932,
+      "mean_belief": 0.2923364699898271,
+      "mean_realised": 0.27525347575449305,
+      "bias_belief_minus_realised": 0.01708299423533401,
+      "by_street_bias": {
+       "0": -0.02156686911992378,
+       "1": 0.08958156028368794,
+       "2": 0.13206285714285715,
+       "3": 0.14059360730593606
+      },
+      "by_belief_decile_realised_minus_belief": {
+       "0.0": [
+        0.05029069767441861,
+        172
+       ],
+       "0.1": [
+        0.01744263698630137,
+        1168
+       ],
+       "0.2": [
+        0.012058647516457209,
+        1114
+       ],
+       "0.3": [
+        -0.0035437989857077007,
+        723
+       ],
+       "0.4": [
+        -0.09767303609341825,
+        314
+       ],
+       "0.5": [
+        -0.18027228682170543,
+        172
+       ],
+       "0.6": [
+        -0.15404,
+        100
+       ],
+       "0.7": [
+        -0.21522222222222223,
+        69
+       ],
+       "0.8": [
+        -0.1922857142857143,
+        56
+       ],
+       "0.9": [
+        -0.09922727272727273,
+        44
+       ]
+      }
+     },
+     "facing_bet": {
+      "calls": 1144,
+      "folds": 3713,
+      "calls_reference_says_fold": 167,
+      "folds_reference_says_call": 223,
+      "regret_bb_per_100_hands_calls": 20.268706065173618,
+      "regret_bb_per_100_hands_folds": 5.4444230909845945,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 123,
+       "reference_bad_hindsight_ok": 44,
+       "reference_ok_hindsight_bad": 302,
+       "reference_ok_hindsight_ok": 675
+      }
+     },
+     "bluffs": {
+      "n": 55,
+      "per_100_hands": 1.1458333333333333,
+      "fold_out_rate": 0.6181818181818182,
+      "breakeven_fold_rate": 0.36666666666666664,
+      "net_bb_per_bluff_hand": 4.3545454545454545
+     }
+    }
+   },
+   "checker_per_1000": {}
+  },
+  "PPO s48": {
+   "decisions": 43878,
+   "receipts": {
+    "risk/warning": [
+     {
+      "detail": "raise leaves 1000 behind with a pot of 13500",
+      "explanation": "a stranded remainder below 10% of the pot: committed in practice but not all-in",
+      "receipt": {
+       "price": 0.2,
+       "street": 2,
+       "to_call": 1350,
+       "pot": 5400,
+       "kind": "neural",
+       "policy": [
+        0.4094,
+        0.1039,
+        0.0005,
+        0.4739,
+        0.0,
+        0.0124
+       ],
+       "legal": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+       ],
+       "confidence": 0.4739,
+       "value_bb": 0.29,
+       "equity_random": 0.625,
+       "equity_kind": "reference (vs random hands, not a range belief)"
+      },
+      "action": [
+       "r",
+       8100
+      ]
+     },
+     {
+      "detail": "raise leaves 850 behind with a pot of 13800",
+      "explanation": "a stranded remainder below 10% of the pot: committed in practice but not all-in",
+      "receipt": {
+       "price": 0.0,
+       "street": 2,
+       "to_call": 0,
+       "pot": 6900,
+       "kind": "neural",
+       "policy": [
+        0.0,
+        0.0012,
+        0.0051,
+        0.992,
+        0.0,
+        0.0017
+       ],
+       "legal": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true
+       ],
+       "confidence": 0.992,
+       "value_bb": 1.579,
+       "equity_random": 0.6042,
+       "equity_kind": "reference (vs random hands, not a range belief)"
+      },
+      "action": [
+       "r",
+       6900
+      ]
+     },
+     {
+      "detail": "raise leaves 573 behind with a pot of 12636",
+      "explanation": "a stranded remainder below 10% of the pot: committed in practice but not all-in",
+      "receipt": {
+       "price": 0.0,
+       "street": 2,
+       "to_call": 0,
+       "pot": 6318,
+       "kind": "neural",
+       "policy": [
+        0.0,
+        0.0,
+        0.0004,
+        0.9993,
+        0.0,
+        0.0003
+       ],
+       "legal": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true
+       ],
+       "confidence": 0.9993,
+       "value_bb": 3.137,
+       "equity_random": 0.875,
+       "equity_kind": "reference (vs random hands, not a range belief)"
+      },
+      "action": [
+       "r",
+       6318
+      ]
+     },
+     {
+      "detail": "raise leaves 825 behind with a pot of 12750",
+      "explanation": "a stranded remainder below 10% of the pot: committed in practice but not all-in",
+      "receipt": {
+       "price": 0.0,
+       "street": 2,
+       "to_call": 0,
+       "pot": 6375,
+       "kind": "neural",
+       "policy": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+       ],
+       "legal": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true
+       ],
+       "confidence": 1.0,
+       "value_bb": 3.643,
+       "equity_random": 0.9167,
+       "equity_kind": "reference (vs random hands, not a range belief)"
+      },
+      "action": [
+       "r",
+       6375
+      ]
+     },
+     {
+      "detail": "raise leaves 350 behind with a pot of 17400",
+      "explanation": "a stranded remainder below 10% of the pot: committed in practice but not all-in",
+      "receipt": {
+       "price": 0.0,
+       "street": 3,
+       "to_call": 0,
+       "pot": 11600,
+       "kind": "neural",
+       "policy": [
+        0.0,
+        0.3328,
+        0.3526,
+        0.0,
+        0.0,
+        0.3146
+       ],
+       "legal": [
+        false,
+        true,
+        true,
+        false,
+        false,
+        true
+       ],
+       "confidence": 0.3526,
+       "value_bb": 1.408,
+       "equity_random": 0.5625,
+       "equity_kind": "reference (vs random hands, not a range belief)"
+      },
+      "action": [
+       "r",
+       5800
+      ]
+     }
+    ]
+   },
+   "tables": {
+    "soft": {
+     "facing_bet": {
+      "calls": 1468,
+      "folds": 3119,
+      "calls_reference_says_fold": 654,
+      "folds_reference_says_call": 244,
+      "regret_bb_per_100_hands_calls": 16.78628446950162,
+      "regret_bb_per_100_hands_folds": 70.99802181057235,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 573,
+       "reference_bad_hindsight_ok": 81,
+       "reference_ok_hindsight_bad": 236,
+       "reference_ok_hindsight_ok": 578
+      }
+     },
+     "bluffs": {
+      "n": 235,
+      "per_100_hands": 4.895833333333333,
+      "fold_out_rate": 0.0,
+      "breakeven_fold_rate": 0.47642226848500413,
+      "net_bb_per_bluff_hand": 14.264659574468086
+     }
+    },
+    "styles": {
+     "facing_bet": {
+      "calls": 1298,
+      "folds": 3300,
+      "calls_reference_says_fold": 186,
+      "folds_reference_says_call": 208,
+      "regret_bb_per_100_hands_calls": 5.149070614623277,
+      "regret_bb_per_100_hands_folds": 24.67544289945369,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 150,
+       "reference_bad_hindsight_ok": 36,
+       "reference_ok_hindsight_bad": 255,
+       "reference_ok_hindsight_ok": 857
+      }
+     },
+     "bluffs": {
+      "n": 159,
+      "per_100_hands": 3.3125,
+      "fold_out_rate": 0.5094339622641509,
+      "breakeven_fold_rate": 0.36263314291064364,
+      "net_bb_per_bluff_hand": 2.3818081761006287
+     }
+    },
+    "adversarial": {
+     "facing_bet": {
+      "calls": 1357,
+      "folds": 2524,
+      "calls_reference_says_fold": 495,
+      "folds_reference_says_call": 121,
+      "regret_bb_per_100_hands_calls": 17.530165935737593,
+      "regret_bb_per_100_hands_folds": 16.322980822728933,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 432,
+       "reference_bad_hindsight_ok": 63,
+       "reference_ok_hindsight_bad": 391,
+       "reference_ok_hindsight_ok": 471
+      }
+     },
+     "bluffs": {
+      "n": 420,
+      "per_100_hands": 8.75,
+      "fold_out_rate": 0.004761904761904762,
+      "breakeven_fold_rate": 0.48318261947029,
+      "net_bb_per_bluff_hand": 6.341285714285714
+     }
+    },
+    "5xE1-A": {
+     "facing_bet": {
+      "calls": 1293,
+      "folds": 3276,
+      "calls_reference_says_fold": 200,
+      "folds_reference_says_call": 183,
+      "regret_bb_per_100_hands_calls": 4.959338306731225,
+      "regret_bb_per_100_hands_folds": 24.808114581258526,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 170,
+       "reference_bad_hindsight_ok": 30,
+       "reference_ok_hindsight_bad": 272,
+       "reference_ok_hindsight_ok": 821
+      }
+     },
+     "bluffs": {
+      "n": 171,
+      "per_100_hands": 3.5625,
+      "fold_out_rate": 0.4619883040935672,
+      "breakeven_fold_rate": 0.37612845826849267,
+      "net_bb_per_bluff_hand": -0.9746783625730994
+     }
+    }
+   },
+   "checker_per_1000": {
+    "risk/warning": 3.2590364191622223
+   }
+  },
+  "router": {
+   "decisions": 33822,
+   "receipts": {},
+   "tables": {
+    "soft": {
+     "calibration": {
+      "n": 3114,
+      "mean_belief": 0.2266737315350032,
+      "mean_realised": 0.2453423785056733,
+      "bias_belief_minus_realised": -0.01866864697067009,
+      "by_street_bias": {
+       "0": -0.027970576619273303,
+       "1": 0.0009018087855297115,
+       "2": 0.02425626204238921,
+       "3": 0.05469094922737307
+      },
+      "by_belief_decile_realised_minus_belief": {
+       "0.0": [
+        0.036777545327754534,
+        239
+       ],
+       "0.1": [
+        0.026819169960474308,
+        1518
+       ],
+       "0.2": [
+        0.02222812971342383,
+        884
+       ],
+       "0.3": [
+        0.044409009009009015,
+        185
+       ],
+       "0.4": [
+        0.04026712328767124,
+        73
+       ],
+       "0.5": [
+        -0.1556540404040404,
+        66
+       ],
+       "0.6": [
+        -0.022160606060606054,
+        55
+       ],
+       "0.7": [
+        -0.13570542635658914,
+        43
+       ],
+       "0.8": [
+        -0.022436781609195388,
+        29
+       ],
+       "0.9": [
+        -0.19063636363636363,
+        22
+       ]
+      }
+     },
+     "facing_bet": {
+      "calls": 487,
+      "folds": 3805,
+      "calls_reference_says_fold": 73,
+      "folds_reference_says_call": 274,
+      "regret_bb_per_100_hands_calls": 2.6877701687800015,
+      "regret_bb_per_100_hands_folds": 18.794185957394212,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 59,
+       "reference_bad_hindsight_ok": 14,
+       "reference_ok_hindsight_bad": 89,
+       "reference_ok_hindsight_ok": 325
+      }
+     },
+     "bluffs": {
+      "n": 163,
+      "per_100_hands": 3.3958333333333335,
+      "fold_out_rate": 0.0,
+      "breakeven_fold_rate": 0.41243673150965,
+      "net_bb_per_bluff_hand": -2.4479742331288343
+     },
+     "by_constituent": {
+      "ex": {
+       "facing_decisions": 4171,
+       "regret_bb_per_100_hands": 18.25366198594471,
+       "calls_reference_says_fold": 17,
+       "bluffs": 16,
+       "bluff_fold_out_rate": 0.0
+      },
+      "bp": {
+       "facing_decisions": 121,
+       "regret_bb_per_100_hands": 3.228294140229506,
+       "calls_reference_says_fold": 56,
+       "bluffs": 147,
+       "bluff_fold_out_rate": 0.0
+      }
+     }
+    },
+    "adversarial": {
+     "calibration": {
+      "n": 2579,
+      "mean_belief": 0.2481190383869717,
+      "mean_realised": 0.23518947912627633,
+      "bias_belief_minus_realised": 0.012929559260695361,
+      "by_street_bias": {
+       "0": -0.01952651321398124,
+       "1": 0.08870126874279124,
+       "2": 0.15120786516853932,
+       "3": 0.120828025477707
+      },
+      "by_belief_decile_realised_minus_belief": {
+       "0.0": [
+        0.026440972222222223,
+        192
+       ],
+       "0.1": [
+        0.013727272727272727,
+        1067
+       ],
+       "0.2": [
+        0.0144963298791019,
+        772
+       ],
+       "0.3": [
+        -0.03431555555555556,
+        225
+       ],
+       "0.4": [
+        -0.09196138211382114,
+        82
+       ],
+       "0.5": [
+        -0.2269349593495935,
+        82
+       ],
+       "0.6": [
+        -0.142989898989899,
+        66
+       ],
+       "0.7": [
+        -0.2800877192982456,
+        38
+       ],
+       "0.8": [
+        -0.20771875,
+        32
+       ],
+       "0.9": [
+        -0.15921739130434784,
+        23
+       ]
+      }
+     },
+     "facing_bet": {
+      "calls": 497,
+      "folds": 3449,
+      "calls_reference_says_fold": 109,
+      "folds_reference_says_call": 290,
+      "regret_bb_per_100_hands_calls": 13.670774972017774,
+      "regret_bb_per_100_hands_folds": 8.79489973823403,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 88,
+       "reference_bad_hindsight_ok": 21,
+       "reference_ok_hindsight_bad": 123,
+       "reference_ok_hindsight_ok": 265
+      }
+     },
+     "bluffs": {
+      "n": 267,
+      "per_100_hands": 5.5625,
+      "fold_out_rate": 0.018726591760299626,
+      "breakeven_fold_rate": 0.3990067900128937,
+      "net_bb_per_bluff_hand": -2.776279650436954
+     },
+     "by_constituent": {
+      "ex": {
+       "facing_decisions": 3793,
+       "regret_bb_per_100_hands": 19.944064930464357,
+       "calls_reference_says_fold": 61,
+       "bluffs": 50,
+       "bluff_fold_out_rate": 0.02
+      },
+      "bp": {
+       "facing_decisions": 153,
+       "regret_bb_per_100_hands": 2.521609779787445,
+       "calls_reference_says_fold": 48,
+       "bluffs": 217,
+       "bluff_fold_out_rate": 0.018433179723502304
+      }
+     }
+    },
+    "styles": {
+     "calibration": {
+      "n": 3313,
+      "mean_belief": 0.2954268035013583,
+      "mean_realised": 0.28358345910051314,
+      "bias_belief_minus_realised": 0.011843344400845156,
+      "by_street_bias": {
+       "0": -0.01877588767382206,
+       "1": 0.08660177595628414,
+       "2": 0.12894372294372294,
+       "3": 0.108376
+      },
+      "by_belief_decile_realised_minus_belief": {
+       "0.0": [
+        0.03159100877192983,
+        152
+       ],
+       "0.1": [
+        0.018761,
+        1000
+       ],
+       "0.2": [
+        0.00923659793814433,
+        970
+       ],
+       "0.3": [
+        0.016920222634508347,
+        539
+       ],
+       "0.4": [
+        -0.042742690058479534,
+        228
+       ],
+       "0.5": [
+        -0.14582857142857142,
+        140
+       ],
+       "0.6": [
+        -0.19085760517799355,
+        103
+       ],
+       "0.7": [
+        -0.23844285714285712,
+        70
+       ],
+       "0.8": [
+        -0.17025641025641025,
+        65
+       ],
+       "0.9": [
+        -0.07178260869565216,
+        46
+       ]
+      }
+     },
+     "facing_bet": {
+      "calls": 1070,
+      "folds": 3586,
+      "calls_reference_says_fold": 165,
+      "folds_reference_says_call": 201,
+      "regret_bb_per_100_hands_calls": 15.07343311654269,
+      "regret_bb_per_100_hands_folds": 9.449655384283268,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 132,
+       "reference_bad_hindsight_ok": 33,
+       "reference_ok_hindsight_bad": 244,
+       "reference_ok_hindsight_ok": 661
+      }
+     },
+     "bluffs": {
+      "n": 150,
+      "per_100_hands": 3.125,
+      "fold_out_rate": 0.4666666666666667,
+      "breakeven_fold_rate": 0.43178103292761394,
+      "net_bb_per_bluff_hand": -0.5806666666666668
+     },
+     "by_constituent": {
+      "ex": {
+       "facing_decisions": 4276,
+       "regret_bb_per_100_hands": 17.76802554434981,
+       "calls_reference_says_fold": 67,
+       "bluffs": 62,
+       "bluff_fold_out_rate": 0.6290322580645161
+      },
+      "bp": {
+       "facing_decisions": 380,
+       "regret_bb_per_100_hands": 6.755062956476148,
+       "calls_reference_says_fold": 98,
+       "bluffs": 88,
+       "bluff_fold_out_rate": 0.3522727272727273
+      }
+     }
+    },
+    "5xE1-A": {
+     "calibration": {
+      "n": 3355,
+      "mean_belief": 0.28576959761549925,
+      "mean_realised": 0.2711898658718331,
+      "bias_belief_minus_realised": 0.014579731743666169,
+      "by_street_bias": {
+       "0": -0.016848221343873516,
+       "1": 0.08079744136460554,
+       "2": 0.16051111111111113,
+       "3": 0.1338320610687023
+      },
+      "by_belief_decile_realised_minus_belief": {
+       "0.0": [
+        0.02566265060240964,
+        166
+       ],
+       "0.1": [
+        0.019175292667898955,
+        1082
+       ],
+       "0.2": [
+        0.003605775922059846,
+        958
+       ],
+       "0.3": [
+        0.01237538086532602,
+        547
+       ],
+       "0.4": [
+        -0.0605,
+        202
+       ],
+       "0.5": [
+        -0.16919655172413794,
+        145
+       ],
+       "0.6": [
+        -0.17520555555555556,
+        90
+       ],
+       "0.7": [
+        -0.2514975845410628,
+        69
+       ],
+       "0.8": [
+        -0.19287931034482758,
+        58
+       ],
+       "0.9": [
+        -0.08113157894736843,
+        38
+       ]
+      }
+     },
+     "facing_bet": {
+      "calls": 1047,
+      "folds": 3593,
+      "calls_reference_says_fold": 144,
+      "folds_reference_says_call": 197,
+      "regret_bb_per_100_hands_calls": 9.669955590585115,
+      "regret_bb_per_100_hands_folds": 7.507298667105591,
+      "calls_2x2": {
+       "reference_bad_hindsight_bad": 113,
+       "reference_bad_hindsight_ok": 31,
+       "reference_ok_hindsight_bad": 269,
+       "reference_ok_hindsight_ok": 634
+      }
+     },
+     "bluffs": {
+      "n": 147,
+      "per_100_hands": 3.0625,
+      "fold_out_rate": 0.3741496598639456,
+      "breakeven_fold_rate": 0.4434320133090255,
+      "net_bb_per_bluff_hand": -3.6567346938775507
+     },
+     "by_constituent": {
+      "ex": {
+       "facing_decisions": 4264,
+       "regret_bb_per_100_hands": 11.69185230046551,
+       "calls_reference_says_fold": 44,
+       "bluffs": 53,
+       "bluff_fold_out_rate": 0.4716981132075472
+      },
+      "bp": {
+       "facing_decisions": 376,
+       "regret_bb_per_100_hands": 5.485401957225197,
+       "calls_reference_says_fold": 100,
+       "bluffs": 94,
+       "bluff_fold_out_rate": 0.3191489361702128
+      }
+     }
+    }
+   },
+   "checker_per_1000": {}
+  }
+ }
+}

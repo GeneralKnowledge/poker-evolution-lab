@@ -1,0 +1,242 @@
+{
+ "status": "EXPLORATORY: dev seeds",
+ "seeds": [
+  432,
+  433
+ ],
+ "decks": 500,
+ "summary": {
+  "E1-A": {
+   "decisions": 41601,
+   "per_1000_decisions": {
+    "pot_odds/warning": 0.024037883704718637
+   },
+   "by_table": {
+    "soft": {
+     "pot_odds/warning": 0.09602458229306703
+    },
+    "styles": {},
+    "adversarial": {},
+    "5xE1-A": {}
+   }
+  },
+  "PPO s48": {
+   "decisions": 54865,
+   "per_1000_decisions": {},
+   "by_table": {
+    "soft": {},
+    "styles": {},
+    "adversarial": {},
+    "5xE1-A": {}
+   }
+  },
+  "router": {
+   "decisions": 42112,
+   "per_1000_decisions": {},
+   "by_table": {
+    "soft": {},
+    "styles": {},
+    "adversarial": {},
+    "5xE1-A": {}
+   }
+  }
+ },
+ "rows": [
+  {
+   "subject": "E1-A",
+   "table": "soft",
+   "seed": 433,
+   "decisions": 5237,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "E1-A",
+   "table": "soft",
+   "seed": 432,
+   "decisions": 5177,
+   "issues": {
+    "pot_odds/warning": 1
+   },
+   "examples": {
+    "pot_odds/warning": "fold with own equity 0.35 >= price 0.30 + 0.05"
+   }
+  },
+  {
+   "subject": "E1-A",
+   "table": "styles",
+   "seed": 433,
+   "decisions": 5035,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "E1-A",
+   "table": "styles",
+   "seed": 432,
+   "decisions": 5034,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "E1-A",
+   "table": "adversarial",
+   "seed": 432,
+   "decisions": 5613,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "E1-A",
+   "table": "adversarial",
+   "seed": 433,
+   "decisions": 5659,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "PPO s48",
+   "table": "soft",
+   "seed": 433,
+   "decisions": 7589,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "PPO s48",
+   "table": "soft",
+   "seed": 432,
+   "decisions": 7466,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "E1-A",
+   "table": "5xE1-A",
+   "seed": 432,
+   "decisions": 4934,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "E1-A",
+   "table": "5xE1-A",
+   "seed": 433,
+   "decisions": 4912,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "PPO s48",
+   "table": "adversarial",
+   "seed": 432,
+   "decisions": 8116,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "PPO s48",
+   "table": "adversarial",
+   "seed": 433,
+   "decisions": 8354,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "PPO s48",
+   "table": "styles",
+   "seed": 433,
+   "decisions": 5794,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "PPO s48",
+   "table": "styles",
+   "seed": 432,
+   "decisions": 5794,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "PPO s48",
+   "table": "5xE1-A",
+   "seed": 432,
+   "decisions": 5863,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "PPO s48",
+   "table": "5xE1-A",
+   "seed": 433,
+   "decisions": 5889,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "router",
+   "table": "soft",
+   "seed": 433,
+   "decisions": 5368,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "router",
+   "table": "soft",
+   "seed": 432,
+   "decisions": 5385,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "router",
+   "table": "styles",
+   "seed": 433,
+   "decisions": 4854,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "router",
+   "table": "styles",
+   "seed": 432,
+   "decisions": 5048,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "router",
+   "table": "adversarial",
+   "seed": 432,
+   "decisions": 5793,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "router",
+   "table": "adversarial",
+   "seed": 433,
+   "decisions": 5854,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "router",
+   "table": "5xE1-A",
+   "seed": 433,
+   "decisions": 4841,
+   "issues": {},
+   "examples": {}
+  },
+  {
+   "subject": "router",
+   "table": "5xE1-A",
+   "seed": 432,
+   "decisions": 4969,
+   "issues": {},
+   "examples": {}
+  }
+ ]
+}

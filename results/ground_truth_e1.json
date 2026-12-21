@@ -1,0 +1,258 @@
+{
+ "classes": {
+  "range_overestimate": "Called (or folded) against the reference estimate because the agent's OWN equity estimate was on the wrong side of the price: it misjudged the opponent's range or its own hand (only measurable for agents that report an equity belief).",
+  "overcall": "Called a bet where an estimate built from the information available at the time says folding was better by more than 5 equity points (not explained by the agent's own estimate).",
+  "overfold": "Folded to a bet where an estimate built from the information available at the time says calling was better by more than 5 equity points (not explained by the agent's own estimate).",
+  "losing_bluffs": "Post-flop bets/raises with low estimated equity (< 35%) whose hands lost money overall (value is the net loss of those hands; 0 if they made money)."
+ },
+ "agents": {
+  "E1-A": {
+   "soft": [
+    {
+     "class": "range_overestimate",
+     "bb_per_100": 6.69,
+     "ci95": [
+      4.02,
+      9.36
+     ],
+     "share_of_losses": 0.602
+    },
+    {
+     "class": "overfold",
+     "bb_per_100": 4.38,
+     "ci95": [
+      3.47,
+      5.29
+     ],
+     "share_of_losses": 0.394
+    },
+    {
+     "class": "losing_bluffs",
+     "bb_per_100": 0.04,
+     "ci95": [
+      -8.95,
+      9.03
+     ],
+     "share_of_losses": 0.004
+    },
+    {
+     "class": "overcall",
+     "bb_per_100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "share_of_losses": 0.0
+    }
+   ],
+   "adversarial": [
+    {
+     "class": "range_overestimate",
+     "bb_per_100": 12.5,
+     "ci95": [
+      9.14,
+      15.85
+     ],
+     "share_of_losses": 0.557
+    },
+    {
+     "class": "losing_bluffs",
+     "bb_per_100": 5.98,
+     "ci95": [
+      -10.61,
+      22.57
+     ],
+     "share_of_losses": 0.266
+    },
+    {
+     "class": "overfold",
+     "bb_per_100": 3.96,
+     "ci95": [
+      3.2,
+      4.71
+     ],
+     "share_of_losses": 0.176
+    },
+    {
+     "class": "overcall",
+     "bb_per_100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "share_of_losses": 0.0
+    }
+   ],
+   "styles": [
+    {
+     "class": "range_overestimate",
+     "bb_per_100": 25.71,
+     "ci95": [
+      19.82,
+      31.6
+     ],
+     "share_of_losses": 0.92
+    },
+    {
+     "class": "overfold",
+     "bb_per_100": 2.24,
+     "ci95": [
+      1.61,
+      2.86
+     ],
+     "share_of_losses": 0.08
+    },
+    {
+     "class": "overcall",
+     "bb_per_100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "share_of_losses": 0.0
+    },
+    {
+     "class": "losing_bluffs",
+     "bb_per_100": -1.83,
+     "ci95": [
+      -10.36,
+      6.7
+     ],
+     "share_of_losses": 0.0
+    }
+   ]
+  },
+  "PPO s48": {
+   "soft": [
+    {
+     "class": "overfold",
+     "bb_per_100": 49.33,
+     "ci95": [
+      38.28,
+      60.38
+     ],
+     "share_of_losses": 0.753
+    },
+    {
+     "class": "overcall",
+     "bb_per_100": 16.16,
+     "ci95": [
+      14.42,
+      17.9
+     ],
+     "share_of_losses": 0.247
+    },
+    {
+     "class": "range_overestimate",
+     "bb_per_100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "share_of_losses": 0.0
+    },
+    {
+     "class": "losing_bluffs",
+     "bb_per_100": -76.75,
+     "ci95": [
+      -129.73,
+      -23.78
+     ],
+     "share_of_losses": 0.0
+    }
+   ],
+   "adversarial": [
+    {
+     "class": "overcall",
+     "bb_per_100": 14.49,
+     "ci95": [
+      11.69,
+      17.29
+     ],
+     "share_of_losses": 0.632
+    },
+    {
+     "class": "overfold",
+     "bb_per_100": 8.43,
+     "ci95": [
+      4.82,
+      12.04
+     ],
+     "share_of_losses": 0.368
+    },
+    {
+     "class": "range_overestimate",
+     "bb_per_100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "share_of_losses": 0.0
+    },
+    {
+     "class": "losing_bluffs",
+     "bb_per_100": -25.95,
+     "ci95": [
+      -99.19,
+      47.28
+     ],
+     "share_of_losses": 0.0
+    }
+   ],
+   "styles": [
+    {
+     "class": "overfold",
+     "bb_per_100": 22.86,
+     "ci95": [
+      17.26,
+      28.45
+     ],
+     "share_of_losses": 0.834
+    },
+    {
+     "class": "overcall",
+     "bb_per_100": 4.56,
+     "ci95": [
+      2.93,
+      6.18
+     ],
+     "share_of_losses": 0.166
+    },
+    {
+     "class": "range_overestimate",
+     "bb_per_100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "share_of_losses": 0.0
+    },
+    {
+     "class": "losing_bluffs",
+     "bb_per_100": -3.12,
+     "ci95": [
+      -19.64,
+      13.4
+     ],
+     "share_of_losses": 0.0
+    }
+   ]
+  }
+ },
+ "main_weakness": {
+  "E1-A": "range_overestimate",
+  "PPO s48": "overfold"
+ },
+ "seeds": [
+  434,
+  435
+ ],
+ "decks_per_table": 800,
+ "notes": "Decision quality vs a reference estimate fitted on seed 434 (public info + own cards), measured on seed 435; not hindsight. bb_per_100 = strategic regret (one street) per 100 hands, except losing_bluffs = net loss of low-equity post-flop bluff hands (0 or negative = they made money).",
+ "source_commits": [
+  "e3189033c24737a3abaabb576325a27a115a92ca",
+  "PR 8 b890c57",
+  "PR 9 e318903",
+  "PR 11 e3658b9"
+ ]
+}
