@@ -27,6 +27,7 @@ This lab moved here from GeneralKnowledge/1060 (`poker-evolution-lab/`) with its
 | `poker/agents/` | Agent base, the five E1 opponents, the E1-A mathematical agent, opponent model |
 | `poker/evaluation/` | Per-agent metrics and confidence intervals |
 | `poker/representation/` | C0: layer 1 exact state (lossless packing), layer 2 strategic features, stratum tags |
+| `sng/` | Six-entrant Sit & Go simulator: schedule, payouts, ICM, complete histories, independent replay, paired runner ([sng/README.md](sng/README.md)) |
 | `tournaments/` | Seat rotation, duplicate decks, parallel runner, E1 gate, throughput benchmark, leaderboards, Hall of Fame, decision recorder |
 | `benchmark/` | Protected held-out opponents and tables (seeds 500-999); never imported by `poker/` or `training/` |
 | `research/` | C1 feature analysis, report renderers |
@@ -42,7 +43,7 @@ This lab moved here from GeneralKnowledge/1060 (`poker-evolution-lab/`) with its
 - Cards come from a seeded deck, so every hand can be replayed, and deck `k` of seed `s`
   is the same for every lineup (paired comparisons).
 - Each deck is played once per seat rotation (a block). Confidence intervals are over blocks.
-- Seed ranges (`experience/seeds.py`): 1-449 development evaluation, 450-499 reserved for confirmation, 500-999 held-out benchmark, 1000-2999 legacy (used for tuning and ad-hoc evaluation before M3; refused for new runs), 3000-9999 in-training monitoring, 10000 and above training data.
+- Seed ranges (`experience/seeds.py`): 1-449 development evaluation, 450-499 and 9900-9999 reserved for confirmation (450-499 all used by 2026-12-21), 500-999 held-out benchmark, 1000-2999 legacy (used for tuning and ad-hoc evaluation before M3; refused for new runs), 3000-9899 in-training monitoring, 10000 and above training data.
 - Held-out opponents load only with `allow_heldout=True` (benchmark runs); a test fails if `poker/` or `training/` mention the benchmark.
 - E1-A is frozen: a test fingerprints a short E1-A match from the M1 gate commit.
 - Promotion: lower 95% bound of the paired generalisation difference against the champion above zero, and not significantly worse on any held-out table (`tournaments/hall_of_fame.py`).
@@ -60,6 +61,13 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m tournaments.leaderboards --decks 2000      # population, development, generalisation boards
 .venv/bin/python -m tournaments.record --decks 3000             # C0: log E1-A decisions (dev tables only)
 .venv/bin/python -m research.c1_features results/c0_decisions.npz results/c1_features
+```
+
+```bash
+.venv/bin/python research/sng_baselines.py --port 8090 --blocks 500   # SNG baselines (E1-A, SHARINGAN), dev seeds 31-34
+.venv/bin/python research/sng_sharingan_compat.py --port 8090         # SHARINGAN in tournaments: refusals, repairs, replay
+.venv/bin/python research/sng_icm0_eval.py --port 8090 --blocks 500 --field-blocks 300 --hu-blocks 1000  # SNG-ICM0, dev seeds 35-38
+.venv/bin/python -m training.sng_t1 bc|ppo ...   # SNG-T1 tournament policy, ICM-change vs payout reward (results/sng/t1.md)
 ```
 
 `tournaments.e1` seats the subject with Random, Calling station, Tight, Aggressive and

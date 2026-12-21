@@ -1,0 +1,62 @@
+{
+ "e1_table__E1-A.jsonl.gz": {
+  "tournaments": 3000,
+  "hands": 218817,
+  "with_problems": 0,
+  "first_problems": []
+ },
+ "e1_table__ICM0.jsonl.gz": {
+  "tournaments": 3000,
+  "hands": 193448,
+  "with_problems": 0,
+  "first_problems": []
+ },
+ "e1_table__ICM0_chips.jsonl.gz": {
+  "tournaments": 3000,
+  "hands": 192654,
+  "with_problems": 0,
+  "first_problems": []
+ },
+ "field__E1-A.jsonl.gz": {
+  "tournaments": 1800,
+  "hands": 132131,
+  "with_problems": 0,
+  "first_problems": []
+ },
+ "field__ICM0.jsonl.gz": {
+  "tournaments": 1800,
+  "hands": 129222,
+  "with_problems": 0,
+  "first_problems": []
+ },
+ "field__ICM0_chips.jsonl.gz": {
+  "tournaments": 1800,
+  "hands": 127958,
+  "with_problems": 0,
+  "first_problems": []
+ },
+ "hu_vs_e1a__E1-A.jsonl.gz": {
+  "tournaments": 2000,
+  "hands": 88043,
+  "with_problems": 0,
+  "first_problems": []
+ },
+ "hu_vs_e1a__ICM0.jsonl.gz": {
+  "tournaments": 2000,
+  "hands": 71245,
+  "with_problems": 0,
+  "first_problems": []
+ },
+ "hu_vs_sharingan__E1-A.jsonl.gz": {
+  "tournaments": 2000,
+  "hands": 97135,
+  "with_problems": 0,
+  "first_problems": []
+ },
+ "hu_vs_sharingan__ICM0.jsonl.gz": {
+  "tournaments": 2000,
+  "hands": 88581,
+  "with_problems": 0,
+  "first_problems": []
+ }
+}

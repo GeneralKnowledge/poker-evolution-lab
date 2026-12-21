@@ -1,0 +1,362 @@
+[
+ {
+  "id": 0,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding Tc 8c.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO bets/raises to 2.5 bb; [preflop] BTN folds; [preflop] SB folds\nPot 4 bb, to call 1.5 bb, your stack 99 bb. Opponents still in: CO (stacks 97.5 bb).",
+  "A": "bet/raise to 5.25 bb",
+  "B": "call 1.5 bb"
+ },
+ {
+  "id": 1,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are UTG holding 5c Kc.\nBoard: (none yet) (preflop).\nAction so far: none\nPot 1.5 bb, to call 1 bb, your stack 100 bb. Opponents still in: SB, BB, HJ, CO, BTN (stacks 99.5, 99, 100, 100, 100 bb).",
+  "A": "bet/raise to 2.5 bb",
+  "B": "fold"
+ },
+ {
+  "id": 2,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding 9c 4h.\nBoard: Kd 4s 6h (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ bets/raises to 2.5 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You call 1.5 bb; [flop] You bet/raise to 2.75 bb; [flop] HJ bets/raises to 13.75 bb\nPot 22 bb, to call 11 bb, your stack 94.75 bb. Opponents still in: HJ (stacks 83.75 bb).",
+  "A": "fold",
+  "B": "call 11 bb"
+ },
+ {
+  "id": 3,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are UTG holding Qd Qh.\nBoard: Ah 5s 9c (flop).\nAction so far: [preflop] You bet/raise to 2.5 bb; [preflop] HJ calls 2.5 bb; [preflop] CO calls 2.5 bb; [preflop] BTN folds; [preflop] SB folds; [preflop] BB folds\nPot 9 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: HJ, CO (stacks 97.5, 97.5 bb).",
+  "A": "bet/raise to 4.5 bb",
+  "B": "check"
+ },
+ {
+  "id": 4,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are CO holding Ah Kh.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG bets/raises to 3 bb; [preflop] HJ folds\nPot 4.5 bb, to call 3 bb, your stack 100 bb. Opponents still in: SB, BB, UTG, BTN (stacks 99.5, 99, 97, 100 bb).",
+  "A": "bet/raise to 8.63 bb",
+  "B": "fold"
+ },
+ {
+  "id": 5,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding 5d 6c.\nBoard: Jh 9h 5s 9c (turn).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO bets/raises to 2.5 bb; [preflop] BTN folds; [preflop] SB folds; [preflop] You call 1.5 bb; [flop] You check; [flop] CO bets/raises to 5.64 bb; [flop] You call 5.64 bb\nPot 16.78 bb, to call 0 bb, your stack 91.86 bb. Opponents still in: CO (stacks 91.86 bb).",
+  "A": "check",
+  "B": "bet/raise to 16.78 bb"
+ },
+ {
+  "id": 6,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are HJ holding Kh 7c.\nBoard: Ad 9h Th 2c (turn).\nAction so far: [preflop] UTG folds; [preflop] You bet/raise to 2.5 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] BB calls 1.5 bb; [flop] BB checks; [flop] You check; [turn] BB checks\nPot 5.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: BB (stacks 97.5 bb).",
+  "A": "check",
+  "B": "bet/raise to 2.75 bb"
+ },
+ {
+  "id": 7,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are CO holding Ad Th.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds\nPot 1.5 bb, to call 1 bb, your stack 100 bb. Opponents still in: SB, BB, BTN (stacks 99.5, 99, 100 bb).",
+  "A": "bet/raise to 2.5 bb",
+  "B": "bet/raise to 2 bb"
+ },
+ {
+  "id": 8,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are CO holding Kd Ks.\nBoard: Ad 9d As (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] You bet/raise to 2.5 bb; [preflop] BTN folds; [preflop] SB folds; [preflop] BB calls 1.5 bb; [flop] BB bets/raises to 2.75 bb\nPot 8.25 bb, to call 2.75 bb, your stack 97.5 bb. Opponents still in: BB (stacks 94.75 bb).",
+  "A": "bet/raise to 13.75 bb",
+  "B": "call 2.75 bb"
+ },
+ {
+  "id": 9,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding 5d Tc.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds\nPot 1.5 bb, to call 1 bb, your stack 100 bb. Opponents still in: SB, BB (stacks 99.5, 99 bb).",
+  "A": "fold",
+  "B": "bet/raise to 2.5 bb"
+ },
+ {
+  "id": 10,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding 2d 2s.\nBoard: 6s 7h Kc Jh (turn).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN bets/raises to 2.5 bb; [preflop] SB folds; [preflop] You call 1.5 bb; [flop] You check; [flop] BTN bets/raises to 5.22 bb; [flop] You call 5.22 bb; [turn] You check; [turn] BTN bets/raises to 15.14 bb\nPot 31.08 bb, to call 15.14 bb, your stack 92.28 bb. Opponents still in: BTN (stacks 77.14 bb).",
+  "A": "fold",
+  "B": "call 15.14 bb"
+ },
+ {
+  "id": 11,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are UTG holding Jc Js.\nBoard: 6s 8c Kd (flop).\nAction so far: [preflop] You bet/raise to 2.5 bb; [preflop] HJ folds; [preflop] CO calls 2.5 bb; [preflop] BTN folds; [preflop] SB folds; [preflop] BB folds\nPot 6.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: CO (stacks 97.5 bb).",
+  "A": "check",
+  "B": "bet/raise to 6.5 bb"
+ },
+ {
+  "id": 12,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding Kd 6c.\nBoard: As Js Jc (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN bets/raises to 2.5 bb; [preflop] SB folds; [preflop] You call 1.5 bb; [flop] You check; [flop] BTN bets/raises to 2.75 bb\nPot 8.25 bb, to call 2.75 bb, your stack 97.5 bb. Opponents still in: BTN (stacks 94.75 bb).",
+  "A": "fold",
+  "B": "call 2.75 bb"
+ },
+ {
+  "id": 13,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding Qh Ts.\nBoard: 9s 7c Td (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN bets/raises to 2.5 bb; [preflop] SB folds; [preflop] You call 1.5 bb\nPot 5.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: BTN (stacks 97.5 bb).",
+  "A": "check",
+  "B": "bet/raise to 5.5 bb"
+ },
+ {
+  "id": 14,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are HJ holding 6h As.\nBoard: 4s 7c 5s (flop).\nAction so far: [preflop] UTG folds; [preflop] You bet/raise to 2.5 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] BB calls 1.5 bb; [flop] BB checks\nPot 5.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: BB (stacks 97.5 bb).",
+  "A": "bet/raise to 2.75 bb",
+  "B": "bet/raise to 5.5 bb"
+ },
+ {
+  "id": 15,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are SB holding Kh Td.\nBoard: Kd 9d Js (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN folds; [preflop] You bet/raise to 3 bb; [preflop] BB calls 2 bb\nPot 6 bb, to call 0 bb, your stack 97 bb. Opponents still in: BB (stacks 97 bb).",
+  "A": "check",
+  "B": "bet/raise to 6 bb"
+ },
+ {
+  "id": 16,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are SB holding 3h 6c.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG calls 1 bb; [preflop] HJ bets/raises to 4 bb; [preflop] CO bets/raises to 12 bb; [preflop] BTN folds\nPot 18.5 bb, to call 11.5 bb, your stack 99.5 bb. Opponents still in: BB, UTG, HJ, CO (stacks 99, 99, 96, 88 bb).",
+  "A": "fold",
+  "B": "call 11.5 bb"
+ },
+ {
+  "id": 17,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding As Qc.\nBoard: 4d 9h 3h 3s (turn).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds; [preflop] You bet/raise to 2.5 bb; [preflop] SB folds; [preflop] BB calls 1.5 bb; [flop] BB bets/raises to 5.5 bb; [flop] You call 5.5 bb; [turn] BB bets/raises to 16.5 bb\nPot 33 bb, to call 16.5 bb, your stack 92 bb. Opponents still in: BB (stacks 75.5 bb).",
+  "A": "fold",
+  "B": "call 16.5 bb"
+ },
+ {
+  "id": 18,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are SB holding Kc Ah.\nBoard: 4d 5h Ad Td (turn).\nAction so far: [preflop] UTG calls 1 bb; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN folds; [preflop] You bet/raise to 4 bb; [preflop] BB calls 3 bb; [preflop] UTG calls 3 bb; [flop] You bet/raise to 12 bb; [flop] BB calls 12 bb; [flop] UTG calls 12 bb\nPot 48 bb, to call 0 bb, your stack 84 bb. Opponents still in: BB, UTG (stacks 84, 84 bb).",
+  "A": "bet/raise to 48 bb",
+  "B": "bet/raise to 24 bb"
+ },
+ {
+  "id": 19,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding 4s 7s.\nBoard: 4c Qh 3h Qc (turn).\nAction so far: [preflop] UTG bets/raises to 2.5 bb; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You call 1.5 bb; [flop] You check; [flop] UTG bets/raises to 5.5 bb; [flop] You call 5.5 bb\nPot 16.5 bb, to call 0 bb, your stack 92 bb. Opponents still in: UTG (stacks 92 bb).",
+  "A": "bet/raise to 16.5 bb",
+  "B": "check"
+ },
+ {
+  "id": 20,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding Td Th.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG folds; [preflop] HJ bets/raises to 3 bb; [preflop] CO folds\nPot 4.5 bb, to call 3 bb, your stack 100 bb. Opponents still in: SB, BB, HJ (stacks 99.5, 99, 97 bb).",
+  "A": "fold",
+  "B": "bet/raise to 6.75 bb"
+ },
+ {
+  "id": 21,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are UTG holding Qs Jd.\nBoard: 8c Ks 2s (flop).\nAction so far: [preflop] You bet/raise to 2.5 bb; [preflop] HJ bets/raises to 5.75 bb; [preflop] CO calls 5.75 bb; [preflop] BTN folds; [preflop] SB folds; [preflop] BB folds; [preflop] You call 3.25 bb\nPot 18.75 bb, to call 0 bb, your stack 94.25 bb. Opponents still in: HJ, CO (stacks 94.25, 94.25 bb).",
+  "A": "check",
+  "B": "bet/raise to 18.75 bb"
+ },
+ {
+  "id": 22,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding Tc Td.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG folds; [preflop] HJ bets/raises to 2.5 bb; [preflop] CO folds; [preflop] You call 2.5 bb; [preflop] SB calls 2 bb; [preflop] BB bets/raises to 7.5 bb; [preflop] HJ folds\nPot 15 bb, to call 5 bb, your stack 97.5 bb. Opponents still in: SB, BB (stacks 97.5, 92.5 bb).",
+  "A": "call 5 bb",
+  "B": "bet/raise to 100 bb"
+ },
+ {
+  "id": 23,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding 6s 3c.\nBoard: 6d 5h 7d Jc (turn).\nAction so far: [preflop] UTG folds; [preflop] HJ bets/raises to 2.5 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You call 1.5 bb; [flop] You bet/raise to 5.5 bb; [flop] HJ bets/raises to 22 bb; [flop] You call 16.5 bb; [turn] You bet/raise to 49.5 bb; [turn] HJ bets/raises to 75.5 bb\nPot 174.5 bb, to call 26 bb, your stack 26 bb. Opponents still in: HJ (stacks 0 bb).",
+  "A": "fold",
+  "B": "call 26 bb"
+ },
+ {
+  "id": 24,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding 7d 7s.\nBoard: 6d 8s 5s Ks (turn).\nAction so far: [preflop] UTG calls 1 bb; [preflop] HJ bets/raises to 4 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You call 3 bb; [preflop] UTG calls 3 bb; [flop] You bet/raise to 12.5 bb; [flop] UTG calls 12.5 bb; [flop] HJ folds\nPot 37.5 bb, to call 0 bb, your stack 83.5 bb. Opponents still in: UTG (stacks 83.5 bb).",
+  "A": "bet/raise to 37.5 bb",
+  "B": "check"
+ },
+ {
+  "id": 25,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are SB holding 7h Ad.\nBoard: Ts Ks 4c 9d (turn).\nAction so far: [preflop] UTG folds; [preflop] HJ calls 1 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] You bet/raise to 4 bb; [preflop] BB calls 3 bb; [preflop] HJ folds; [flop] You bet/raise to 9 bb; [flop] BB calls 9 bb\nPot 27 bb, to call 0 bb, your stack 87 bb. Opponents still in: BB (stacks 87 bb).",
+  "A": "bet/raise to 27 bb",
+  "B": "check"
+ },
+ {
+  "id": 26,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are UTG holding 5c Kc.\nBoard: (none yet) (preflop).\nAction so far: none\nPot 1.5 bb, to call 1 bb, your stack 100 bb. Opponents still in: SB, BB, HJ, CO, BTN (stacks 99.5, 99, 100, 100, 100 bb).",
+  "A": "bet/raise to 2 bb",
+  "B": "bet/raise to 2.5 bb"
+ },
+ {
+  "id": 27,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are UTG holding 5d Th.\nBoard: (none yet) (preflop).\nAction so far: none\nPot 1.5 bb, to call 1 bb, your stack 100 bb. Opponents still in: SB, BB, HJ, CO, BTN (stacks 99.5, 99, 100, 100, 100 bb).",
+  "A": "call 1 bb",
+  "B": "fold"
+ },
+ {
+  "id": 28,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are CO holding Th Ah.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG bets/raises to 3 bb; [preflop] HJ folds\nPot 4.5 bb, to call 3 bb, your stack 100 bb. Opponents still in: SB, BB, UTG, BTN (stacks 99.5, 99, 97, 100 bb).",
+  "A": "fold",
+  "B": "call 3 bb"
+ },
+ {
+  "id": 29,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are CO holding Jc 8s.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds\nPot 1.5 bb, to call 1 bb, your stack 100 bb. Opponents still in: SB, BB, BTN (stacks 99.5, 99, 100 bb).",
+  "A": "bet/raise to 2.5 bb",
+  "B": "fold"
+ },
+ {
+  "id": 30,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are CO holding 9c Qc.\nBoard: Jh 7d 4s (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] You bet/raise to 2.5 bb; [preflop] BTN folds; [preflop] SB folds; [preflop] BB calls 1.5 bb; [flop] BB checks\nPot 5.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: BB (stacks 97.5 bb).",
+  "A": "bet/raise to 2.75 bb",
+  "B": "check"
+ },
+ {
+  "id": 31,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding 8s Ah.\nBoard: 8h 6d 9d (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds; [preflop] You bet/raise to 2.5 bb; [preflop] SB folds; [preflop] BB calls 1.5 bb; [flop] BB checks\nPot 5.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: BB (stacks 97.5 bb).",
+  "A": "check",
+  "B": "bet/raise to 5.5 bb"
+ },
+ {
+  "id": 32,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding Js Jc.\nBoard: 6c Kc 8d (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ bets/raises to 3 bb; [preflop] CO calls 3 bb; [preflop] You call 3 bb; [preflop] SB calls 2.5 bb; [preflop] BB calls 2 bb; [flop] SB checks; [flop] BB checks; [flop] HJ checks; [flop] CO checks\nPot 15 bb, to call 0 bb, your stack 97 bb. Opponents still in: SB, BB, HJ, CO (stacks 97, 97, 97, 97 bb).",
+  "A": "check",
+  "B": "bet/raise to 97 bb"
+ },
+ {
+  "id": 33,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are SB holding Ad As.\nBoard: 7h Ah 2d (flop).\nAction so far: [preflop] UTG calls 1 bb; [preflop] HJ folds; [preflop] CO bets/raises to 4 bb; [preflop] BTN folds; [preflop] You bet/raise to 14 bb; [preflop] BB calls 13 bb; [preflop] UTG calls 13 bb; [preflop] CO calls 10 bb\nPot 56 bb, to call 0 bb, your stack 86 bb. Opponents still in: BB, UTG, CO (stacks 86, 86, 86 bb).",
+  "A": "check",
+  "B": "bet/raise to 56 bb"
+ },
+ {
+  "id": 34,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding Ad 6d.\nBoard: 6h Kd Ah (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ bets/raises to 2.5 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You call 1.5 bb\nPot 5.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: HJ (stacks 97.5 bb).",
+  "A": "bet/raise to 2.75 bb",
+  "B": "bet/raise to 5.5 bb"
+ },
+ {
+  "id": 35,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding As Qc.\nBoard: 4d 9h 3h 3s (turn).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds; [preflop] You bet/raise to 2.5 bb; [preflop] SB folds; [preflop] BB calls 1.5 bb; [flop] BB bets/raises to 6.46 bb; [flop] You call 6.46 bb; [turn] BB bets/raises to 21.64 bb\nPot 40.06 bb, to call 21.64 bb, your stack 91.04 bb. Opponents still in: BB (stacks 69.4 bb).",
+  "A": "bet/raise to 91.04 bb",
+  "B": "call 21.64 bb"
+ },
+ {
+  "id": 36,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are CO holding 9s Jd.\nBoard: Tc 3s Jh (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] You bet/raise to 2.5 bb; [preflop] BTN calls 2.5 bb; [preflop] SB folds; [preflop] BB folds\nPot 6.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: BTN (stacks 97.5 bb).",
+  "A": "bet/raise to 3.25 bb",
+  "B": "bet/raise to 6.5 bb"
+ },
+ {
+  "id": 37,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are SB holding Qd Kc.\nBoard: 3h 8c 6c (flop).\nAction so far: [preflop] UTG calls 1 bb; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN folds; [preflop] You bet/raise to 4 bb; [preflop] BB folds; [preflop] UTG calls 3 bb\nPot 9 bb, to call 0 bb, your stack 96 bb. Opponents still in: UTG (stacks 96 bb).",
+  "A": "bet/raise to 9 bb",
+  "B": "bet/raise to 4.5 bb"
+ },
+ {
+  "id": 38,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are SB holding Kc Ah.\nBoard: 4d 5h Ad (flop).\nAction so far: [preflop] UTG calls 1 bb; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN folds; [preflop] You bet/raise to 4 bb; [preflop] BB calls 3 bb; [preflop] UTG calls 3 bb\nPot 12 bb, to call 0 bb, your stack 96 bb. Opponents still in: BB, UTG (stacks 96, 96 bb).",
+  "A": "bet/raise to 6 bb",
+  "B": "bet/raise to 12 bb"
+ },
+ {
+  "id": 39,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are UTG holding Jh Th.\nBoard: Qh 7d Td 3c (turn).\nAction so far: [preflop] You bet/raise to 2.5 bb; [preflop] HJ calls 2.5 bb; [preflop] CO bets/raises to 7.5 bb; [preflop] BTN folds; [preflop] SB folds; [preflop] BB folds; [preflop] You call 5 bb; [preflop] HJ calls 5 bb; [flop] You check; [flop] HJ checks; [flop] CO checks\nPot 24 bb, to call 0 bb, your stack 92.5 bb. Opponents still in: HJ, CO (stacks 92.5, 92.5 bb).",
+  "A": "check",
+  "B": "bet/raise to 24 bb"
+ },
+ {
+  "id": 40,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding Qs Th.\nBoard: 7d Qc Ac (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ bets/raises to 2.5 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You call 1.5 bb\nPot 5.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: HJ (stacks 97.5 bb).",
+  "A": "check",
+  "B": "bet/raise to 5.5 bb"
+ },
+ {
+  "id": 41,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are HJ holding Qc Qd.\nBoard: 6d 5h 7d Jc (turn).\nAction so far: [preflop] UTG folds; [preflop] You bet/raise to 2.5 bb; [preflop] CO calls 2.5 bb; [preflop] BTN folds; [preflop] SB folds; [preflop] BB folds; [flop] You bet/raise to 6.5 bb; [flop] CO calls 6.5 bb\nPot 19.5 bb, to call 0 bb, your stack 91 bb. Opponents still in: CO (stacks 91 bb).",
+  "A": "bet/raise to 9.75 bb",
+  "B": "bet/raise to 19.5 bb"
+ },
+ {
+  "id": 42,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding Tc Kd.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG bets/raises to 2.5 bb; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds\nPot 4 bb, to call 1.5 bb, your stack 99 bb. Opponents still in: UTG (stacks 97.5 bb).",
+  "A": "bet/raise to 8 bb",
+  "B": "call 1.5 bb"
+ },
+ {
+  "id": 43,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding 4s 7c.\nBoard: Kh 4c 9d (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO bets/raises to 2.5 bb; [preflop] BTN folds; [preflop] SB folds; [preflop] You call 1.5 bb; [flop] You check; [flop] CO bets/raises to 5.64 bb\nPot 11.14 bb, to call 5.64 bb, your stack 97.5 bb. Opponents still in: CO (stacks 91.86 bb).",
+  "A": "fold",
+  "B": "call 5.64 bb"
+ },
+ {
+  "id": 44,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are CO holding Jd As.\nBoard: 8d 4d 4h 7h (turn).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] You bet/raise to 2.5 bb; [preflop] BTN folds; [preflop] SB calls 2 bb; [preflop] BB folds; [flop] SB checks; [flop] You bet/raise to 6 bb; [flop] SB calls 6 bb; [turn] SB checks\nPot 18 bb, to call 0 bb, your stack 91.5 bb. Opponents still in: SB (stacks 91.5 bb).",
+  "A": "bet/raise to 18 bb",
+  "B": "check"
+ },
+ {
+  "id": 45,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding Jh Js.\nBoard: Kd Qs Tc (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds; [preflop] You bet/raise to 2.5 bb; [preflop] SB calls 2 bb; [preflop] BB calls 1.5 bb; [flop] SB checks; [flop] BB checks\nPot 7.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: SB, BB (stacks 97.5, 97.5 bb).",
+  "A": "bet/raise to 3.75 bb",
+  "B": "check"
+ },
+ {
+  "id": 46,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding Qc Td.\nBoard: 6d Kh 8c (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds; [preflop] You bet/raise to 2.5 bb; [preflop] SB calls 2 bb; [preflop] BB folds; [flop] SB checks\nPot 6 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: SB (stacks 97.5 bb).",
+  "A": "check",
+  "B": "bet/raise to 3 bb"
+ },
+ {
+  "id": 47,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding Qh Kh.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG bets/raises to 3 bb; [preflop] HJ bets/raises to 9 bb; [preflop] CO folds\nPot 13.5 bb, to call 9 bb, your stack 100 bb. Opponents still in: SB, BB, UTG, HJ (stacks 99.5, 99, 97, 91 bb).",
+  "A": "fold",
+  "B": "call 9 bb"
+ },
+ {
+  "id": 48,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are HJ holding Ts As.\nBoard: 9h 7d 5s (flop).\nAction so far: [preflop] UTG folds; [preflop] You bet/raise to 2.5 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] BB calls 1.5 bb; [flop] BB checks\nPot 5.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: BB (stacks 97.5 bb).",
+  "A": "check",
+  "B": "bet/raise to 2.75 bb"
+ },
+ {
+  "id": 49,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are SB holding Qc Tc.\nBoard: 6c Kc 8d Ad (turn).\nAction so far: [preflop] UTG bets/raises to 2.5 bb; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN calls 2.5 bb; [preflop] You call 2 bb; [preflop] BB calls 1.5 bb; [flop] You check; [flop] BB checks; [flop] UTG checks; [flop] BTN checks\nPot 10 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: BB, UTG, BTN (stacks 97.5, 97.5, 97.5 bb).",
+  "A": "bet/raise to 5 bb",
+  "B": "check"
+ },
+ {
+  "id": 50,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding Ad 6d.\nBoard: 6h Kd Ah 2h (turn).\nAction so far: [preflop] UTG folds; [preflop] HJ bets/raises to 2.5 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You call 1.5 bb; [flop] You bet/raise to 5.5 bb; [flop] HJ calls 5.5 bb\nPot 16.5 bb, to call 0 bb, your stack 92 bb. Opponents still in: HJ (stacks 92 bb).",
+  "A": "bet/raise to 8.25 bb",
+  "B": "bet/raise to 16.5 bb"
+ },
+ {
+  "id": 51,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding Td 9d.\nBoard: 9h Kd 5d (flop).\nAction so far: [preflop] UTG bets/raises to 2.5 bb; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You call 1.5 bb\nPot 5.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: UTG (stacks 97.5 bb).",
+  "A": "bet/raise to 2.75 bb",
+  "B": "bet/raise to 5.5 bb"
+ },
+ {
+  "id": 52,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are HJ holding 2c As.\nBoard: Td 7c 8s 2s (turn).\nAction so far: [preflop] UTG folds; [preflop] You bet/raise to 2.5 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] BB calls 1.5 bb; [flop] BB checks; [flop] You check; [turn] BB checks\nPot 5.5 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: BB (stacks 97.5 bb).",
+  "A": "check",
+  "B": "bet/raise to 5.5 bb"
+ },
+ {
+  "id": 53,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding Th 7c.\nBoard: 8h 9c 5c Jd (turn).\nAction so far: [preflop] UTG calls 1 bb; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You check; [flop] You check; [flop] UTG checks\nPot 2.5 bb, to call 0 bb, your stack 99 bb. Opponents still in: UTG (stacks 99 bb).",
+  "A": "bet/raise to 2.5 bb",
+  "B": "check"
+ },
+ {
+  "id": 54,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are UTG holding 9s Ts.\nBoard: (none yet) (preflop).\nAction so far: none\nPot 1.5 bb, to call 1 bb, your stack 100 bb. Opponents still in: SB, BB, HJ, CO, BTN (stacks 99.5, 99, 100, 100, 100 bb).",
+  "A": "bet/raise to 2.5 bb",
+  "B": "fold"
+ },
+ {
+  "id": 55,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BTN holding 7d 9h.\nBoard: (none yet) (preflop).\nAction so far: [preflop] UTG folds; [preflop] HJ folds; [preflop] CO folds\nPot 1.5 bb, to call 1 bb, your stack 100 bb. Opponents still in: SB, BB (stacks 99.5, 99 bb).",
+  "A": "bet/raise to 2.5 bb",
+  "B": "fold"
+ },
+ {
+  "id": 56,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding 5s Ks.\nBoard: Kh 2s Kc (flop).\nAction so far: [preflop] UTG folds; [preflop] HJ calls 1 bb; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You check\nPot 2.5 bb, to call 0 bb, your stack 99 bb. Opponents still in: HJ (stacks 99 bb).",
+  "A": "bet/raise to 2.5 bb",
+  "B": "check"
+ },
+ {
+  "id": 57,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are HJ holding Js Kh.\nBoard: 4h 5d 2d Kc (turn).\nAction so far: [preflop] UTG folds; [preflop] You bet/raise to 2.5 bb; [preflop] CO calls 2.5 bb; [preflop] BTN calls 2.5 bb; [preflop] SB folds; [preflop] BB folds; [flop] You check; [flop] CO checks; [flop] BTN checks\nPot 9 bb, to call 0 bb, your stack 97.5 bb. Opponents still in: CO, BTN (stacks 97.5, 97.5 bb).",
+  "A": "bet/raise to 4.5 bb",
+  "B": "bet/raise to 9 bb"
+ },
+ {
+  "id": 58,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are SB holding Qd Kc.\nBoard: 3h 8c 6c (flop).\nAction so far: [preflop] UTG calls 1 bb; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN folds; [preflop] You bet/raise to 4 bb; [preflop] BB folds; [preflop] UTG calls 3 bb\nPot 9 bb, to call 0 bb, your stack 96 bb. Opponents still in: UTG (stacks 96 bb).",
+  "A": "bet/raise to 4.5 bb",
+  "B": "bet/raise to 9 bb"
+ },
+ {
+  "id": 59,
+  "situation": "Six-max no-limit hold'em, blinds 0.5/1 bb, everyone started the hand with 100 bb.\nYou are BB holding Td 9d.\nBoard: 9h Kd 5d (flop).\nAction so far: [preflop] UTG calls 1 bb; [preflop] HJ folds; [preflop] CO folds; [preflop] BTN folds; [preflop] SB folds; [preflop] You check\nPot 2.5 bb, to call 0 bb, your stack 99 bb. Opponents still in: UTG (stacks 99 bb).",
+  "A": "bet/raise to 2.5 bb",
+  "B": "bet/raise to 1.25 bb"
+ }
+]
