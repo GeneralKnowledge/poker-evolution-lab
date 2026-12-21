@@ -16,6 +16,7 @@ PAYOUT_POOLED_MARGIN = 0.02   # buy-ins; Level 1 contract (frozen 21 Dec 13:28)
 PAYOUT_FIELD_MARGIN = 0.05    # buy-ins; Level 1 contract
 X1_CHIPS_CEILING = 2.0        # bb per SNG, pooled upper 95% bound of what X1 costs the candidate
 X1_PAYOUT_CEILING = 0.02      # buy-ins, pooled upper 95% bound of what X1 costs the candidate
+X1_CHIPS_MEAN_LIMIT = 1.0     # bb per SNG, pooled point estimate (amendment 1, 21 Dec 23:38)
 MIX_BAND = (0.45, 0.55)       # share of half-pot among half-pot + pot-size first bets (reported, not gating)
 
 
@@ -42,9 +43,11 @@ def main():
           "x1_cost_chips": x1["chips"], "x1_cost_payout": x1["payout"],
           "x1_chips_upper_below_ceiling": x1["chips"]["ci95"][1] < X1_CHIPS_CEILING,
           "x1_payout_upper_below_ceiling": x1["payout"]["ci95"][1] < X1_PAYOUT_CEILING,
+          "x1_chips_mean_below_1bb": x1["chips"]["diff"] < X1_CHIPS_MEAN_LIMIT,
           "reference_x1_same_seed": xr["pooled"]["x1"], "x2_cost_candidate": xc["pooled"].get("x2"),
           "x2_cost_reference": xr["pooled"].get("x2")}
-    g2["pass"] = g2["P1_pass"] and g2["x1_chips_upper_below_ceiling"] and g2["x1_payout_upper_below_ceiling"]
+    g2["pass"] = (g2["P1_pass"] and g2["x1_chips_upper_below_ceiling"] and g2["x1_payout_upper_below_ceiling"]
+                  and g2["x1_chips_mean_below_1bb"])
 
     bins = p["pooled"]["P1"]["bins"]
     nh, np_ = bins.get("0.4-0.6", {}).get("n", 0), bins.get("0.85-1.15", {}).get("n", 0)

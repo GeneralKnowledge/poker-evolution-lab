@@ -53,3 +53,9 @@ and pot-size first bets, expected 0.45-0.55); stage report fields from the gate 
   new candidate with its own dev screen and its own fresh confirmation seed.
 - The 77 call-off leak (stack-aware pre-flop) is not touched until this confirmation is reported.
 - Runtime estimate: about 2 to 2.5 hours of cloud CPU (value run ~1.5-2 h, exploiter tables ~30 min).
+
+## Amendment 1 (21 Dec 23:38, user's card choice; written before any exploiter output was read)
+G2 additionally requires the size reader X1's pooled cost to the candidate in chips to have a POINT ESTIMATE
+below 1.0 bb per SNG (user: "the size reader still gains less than 1 bb per SNG"), on top of the upper 95%
+bound below 2.0 bb per SNG and below 0.02 buy-ins. Also reported: the chip cost per field (opponent type), to
+see whether the deficit is concentrated. Everything else is unchanged. The exploiter run itself is unchanged.
