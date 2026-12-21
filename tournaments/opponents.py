@@ -88,6 +88,15 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base == "receipt":  # "receipt:<spec>" -> the same agent with logging-only decision receipts (poker/receipts.py)
         from poker.receipts import ReceiptAgent
         return ReceiptAgent(make(args, seed, allow_heldout))
+    if base == "ev":  # M4 basic EV candidate on weighted ranges, "ev[:min_hands]"
+        from poker.agents.ev_agent import EVAgent
+        return EVAgent(seed, min_hands=int(args) if args else 20)
+    if base == "adv":  # M5 adversarial population member, "adv:<mistake|tilt|switcher|sizer|randomiser|adapter>"
+        from poker.agents.adversarial_pop import make_adv
+        return make_adv(args, seed)
+    if base == "human":  # M7 human-like opponent fitted on real hand histories, "human[:<model.json>]"
+        from poker.agents.humanlike import HumanLikeAgent
+        return HumanLikeAgent(seed, args or "results/humanlike_pluribus_pros.json")
     if base == "e1b_hu_bal":  # balanced-sizing candidate: the reference with one bet size for value and bluffs
         from poker.agents.l1_sizing import BalancedSizingAgent
         return BalancedSizingAgent(seed, size=float(args) if args else 0.75)
