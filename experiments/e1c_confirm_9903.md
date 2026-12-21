@@ -7,12 +7,19 @@ Data: `results/e1c_confirm_9903.json`, decision `results/e1c_report_9903.json`, 
 `results/e1c_9903_slices_*.json` (descriptive). Unit = paired tournament block; pooled = 0.5 x mean(soft,
 competent, deceptive) + 0.5 x mean(6 Weak Player League tables).
 
+Pooled intervals (correction, 21 December 14:2x): every field uses seed 9903 and the same block indices,
+so block t shares its card sequence across fields. Pooled intervals are now computed by pooling inside
+each block first, then taking the interval over the 300 blocks (`e1c_report.py --hist`), which keeps the
+cross-field covariance. The first version added field variances as if independent; its intervals are kept
+as `pooled_independent` in the report JSON. The correction widens intervals slightly and changes no
+decision (E1-B+HU - E1-A +0.209 [+0.194, +0.224]; E1-C - E1-B+HU -0.035 [-0.054, -0.016]).
+
 ## Decision
 
 **E1-B + heads-up fix is the Level 1 reference. E1-C is not adopted.**
 
 - Step 1 (E1-B+HU vs E1-A): PASS. Pooled +0.209 [+0.195, +0.223] buy-ins; ahead on all nine tables.
-- Step 2 (E1-C vs E1-B+HU): FAIL. Pooled -0.035 [-0.052, -0.018]; non-inferiority fails on soft,
+- Step 2 (E1-C vs E1-B+HU): FAIL. Pooled -0.035 [-0.054, -0.016]; non-inferiority fails on soft,
   deceptive, weak_passive, weak_fitfold, weak_mixed.
 
 ## Payout (buy-ins per tournament, 95% CI)
@@ -28,7 +35,7 @@ competent, deceptive) + 0.5 x mean(6 Weak Player League tables).
 | weak fit-or-fold | +0.376 [+0.33, +0.43] | **-0.325 [-0.39, -0.26]** |
 | weak beginner | +0.178 [+0.14, +0.22] | +0.034 [-0.00, +0.07] |
 | weak mixed | +0.232 [+0.20, +0.27] | -0.043 [-0.08, -0.00] |
-| pooled | +0.209 [+0.195, +0.223] | -0.035 [-0.052, -0.018] |
+| pooled | +0.209 [+0.194, +0.224] | -0.035 [-0.054, -0.016] |
 
 ## Chip EV (all-in-adjusted bb per tournament, 95% CI)
 
@@ -72,6 +79,12 @@ preflop action), * = 95% CI excludes 0:
   `icm0_hu:call_scale=1.5`.
 
 ## Not covered here
+
+- The stack-band view uses one convention per hand (largest covering stack at our first preflop action).
+  The full per-decision breakdown against each opponent, including the postflop largest and smallest
+  covering stacks, needs the situation object (step 2A). It supports the hypothesis that ICM0's
+  short-stack play is the cause; it does not yet show which decisions or opponent-stack relationships.
+- ICM0 stays experimental, not default. Short-stack ablations parked.
 
 - Exploitability of E1-B+HU (Level 1 probes) not yet measured.
 - `research/stack_depth.py` (fixed 6/15/30/60 bb runs) written, not run.

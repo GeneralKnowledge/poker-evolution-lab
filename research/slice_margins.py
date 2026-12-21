@@ -25,6 +25,7 @@ import argparse
 import ast
 import gzip
 import json
+import functools
 import math
 import os
 from collections import defaultdict
@@ -109,6 +110,7 @@ def per_block(path: str) -> dict[int, dict]:
     return out
 
 
+@functools.lru_cache(maxsize=None)
 def payout_blocks(path: str) -> dict[int, float]:
     acc: dict[int, list] = defaultdict(list)
     with gzip.open(path, "rt") as f:

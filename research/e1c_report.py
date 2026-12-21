@@ -2,6 +2,7 @@
 import argparse
 import json
 import math
+import os
 
 GROUPS = {"original": ["soft", "competent", "deceptive"],
           "league": ["weak_station", "weak_passive", "weak_lag", "weak_fitfold", "weak_beginner", "weak_mixed"]}
@@ -22,6 +23,28 @@ def pooled(fields, key):
             v += (w * se_of(d["ci95"])) ** 2
     s = math.sqrt(v)
     return {"diff": m, "ci95": [m - 1.96 * s, m + 1.96 * s], "z": m / s}
+
+
+def pooled_blocks(hist, seed, key):
+    """Same weights, but pooled per tournament block t first, then the interval over blocks.
+
+    Every field uses the same seed and block indices, so block t shares its card sequence across fields;
+    pooling inside each block keeps that cross-field covariance (the independence version above drops it).
+    """
+    from poker.evaluation.metrics import mean_ci
+    from research.slice_margins import payout_blocks
+    cand, ref = key.split(" - ")
+    tot = None
+    for g, names in GROUPS.items():
+        for f in names:
+            c = payout_blocks(os.path.join(hist, f"{seed}_{f}_{cand}.jsonl.gz"))
+            r = payout_blocks(os.path.join(hist, f"{seed}_{f}_{ref}.jsonl.gz"))
+            w = 0.5 / len(names)
+            d = {t: w * (c[t] - r[t]) for t in c}
+            tot = d if tot is None else {t: tot[t] + d[t] for t in tot}
+    m, lo, hi = mean_ci([tot[t] for t in sorted(tot)])
+    s = (hi - lo) / (2 * 1.96)
+    return {"diff": m, "ci95": [lo, hi], "z": m / s if s else float("inf"), "blocks": len(tot)}
 
 
 def p_two(d):
@@ -50,14 +73,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("result")
     ap.add_argument("--out")
+    ap.add_argument("--hist", help="history dir: pooled intervals from block-level pooling (keeps cross-field covariance)")
     a = ap.parse_args()
-    F = json.load(open(a.result))["fields"]
+    R = json.load(open(a.result))
+    F = R["fields"]
     rep = {"margin": M, "delta": DELTA, "pooled": {}, "fields": {}}
     keys = ["HU-fix - E1-A", "E1-B - E1-A", "ICM0 - E1-A", "E1-B+HU - E1-A", "E1-C - E1-A", "E1-B+HU - HU-fix",
             "E1-B+HU - E1-B", "E1-C - E1-B+HU", "E1-C - HU-fix", "E1-C - E1-B", "E1-C - ICM0"]
     keys = [k for k in keys if all(k in F[f]["paired"] for f in F)]
     for k in keys:
         rep["pooled"][k] = pooled(F, k)
+        if a.hist:
+            rep.setdefault("pooled_independent", {})[k] = rep["pooled"][k]
+            rep["pooled"][k] = pooled_blocks(a.hist, R["seed"], k)
         rep["fields"][k] = {f: {"payout": v["payout_return"], "chip_ev_bb_per_sng": v.get("chip_ev_bb_per_sng")}
                             for f, v in field_table(F, k).items()}
     # Step 1: E1-B+HU as the provisional Level 1 reference
