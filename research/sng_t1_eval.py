@@ -57,8 +57,8 @@ def main():
     ap.add_argument("--out")
     a = ap.parse_args()
     if a.monitor:
-        if a.seed < 3000 or a.seed > 9999:
-            raise SystemExit("--monitor uses monitor seeds 3000-9999")
+        if a.seed < 3000 or a.seed > 9899:
+            raise SystemExit("--monitor uses monitor seeds 3000-9899")
         r = evaluate({"ICM0": "icm0", "policy": f"sngnet:{a.ckpt}"}, a.seed, a.blocks, a.workers,
                      tables={k: TABLES[k] for k in ("e1_table", "field")})
         print(json.dumps({t: {"policy": v["payout_return"]["policy"], "icm0": v["payout_return"]["ICM0"],

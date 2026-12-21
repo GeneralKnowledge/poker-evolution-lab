@@ -11,7 +11,8 @@ SEED_RANGES = {
     "confirm": (450, 499),    # reserved: pre-registered confirmations only; see CONFIRM_SEEDS_USED
     "heldout": (500, 999),    # protected benchmark
     "legacy": (1000, 2999),   # burned before M3; refused for new runs
-    "monitor": (3000, 9999),  # in-training progress evaluation (never training data, never a gate)
+    "monitor": (3000, 9899),  # in-training progress evaluation (never training data, never a gate)
+    "confirm2": (9900, 9999),  # second confirmation block (added 2026-12-21 when 450-499 ran out); purpose "confirm"
     "train": (10000, 2**31 - 1),
 }
 # Held-out seeds already looked at (selection on them is spent): promotion must use fresh ones.
@@ -23,7 +24,7 @@ HELDOUT_SEEDS_USED = {500: "M2 leaderboard", 501: "M2 leaderboard", 502: "M2 lea
 def purpose_of_seed(seed: int) -> str:
     for p, (lo, hi) in SEED_RANGES.items():
         if lo <= seed <= hi:
-            return p
+            return "confirm" if p == "confirm2" else p
     raise ValueError(f"seed {seed} is outside every range")
 
 

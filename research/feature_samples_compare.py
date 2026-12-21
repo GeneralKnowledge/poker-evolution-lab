@@ -65,7 +65,7 @@ def main():
     for ti, (tname, opps) in enumerate(TABLES.items()):
         for seed in a.seeds:
             s = seed + ti
-            assert 3000 <= s <= 9999
+            assert 3000 <= s <= 9899
             t = time.time()
             ref = run_match(["mathematical"] + opps, a.decks, s, workers=4, chunk=50)
             for name, spec in SUBJECTS.items():
