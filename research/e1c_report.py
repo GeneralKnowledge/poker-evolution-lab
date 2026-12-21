@@ -38,38 +38,58 @@ def holm(ps):
     return out
 
 
+M = 0.05      # non-inferiority margin, buy-ins per tournament, every field (amendment 1)
+DELTA = 0.02  # "meaningful" pooled gain for E1-C over E1-B+HU (amendment 1)
+
+
+def field_table(F, key):
+    return {f: F[f]["paired"][key] for f in F if key in F[f]["paired"]}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("result")
     ap.add_argument("--out")
     a = ap.parse_args()
     F = json.load(open(a.result))["fields"]
-    rep = {"pooled": {}, "field_losses": {}}
-    for cand, parts in (("E1-C", ["E1-A", "HU-fix", "E1-B", "ICM0"]), ("E1-B+HU", ["E1-A", "HU-fix", "E1-B"])):
-        rep["pooled"][f"{cand} - E1-A"] = pooled(F, f"{cand} - E1-A")
-        ps, diffs = {}, {}
-        for f in F:
-            for part in parts:
-                key = f"{cand} - {part}" if part != "E1-A" else f"{cand} - E1-A"
-                if key in F[f]["paired"]:
-                    d = F[f]["paired"][key]["payout_return"]
-                    ps[(f, part)] = p_two(d)
-                    diffs[(f, part)] = d["diff"]
-        adj = holm(ps)
-        rep["field_losses"][cand] = [{"field": f, "vs": part, "diff": diffs[(f, part)], "p_holm": adj[(f, part)]}
-                                     for (f, part) in adj if diffs[(f, part)] < 0 and adj[(f, part)] < 0.05]
-    # direct pooled contrast
-    for f in F:
-        F[f]["paired"].setdefault("E1-C - E1-B+HU", F[f]["paired"].get("E1-C - E1-B+HU"))
-    rep["pooled"]["E1-C - E1-B+HU"] = pooled(F, "E1-C - E1-B+HU")
-    ok = {c: rep["pooled"][f"{c} - E1-A"]["ci95"][0] > 0 and not rep["field_losses"][c] for c in ("E1-C", "E1-B+HU")}
-    rep["eligible"] = ok
-    c = rep["pooled"]["E1-C - E1-B+HU"]
-    if ok["E1-C"] and ok["E1-B+HU"]:
-        rep["reference"] = "E1-C" if c["diff"] >= 0 else "E1-B+HU"
+    rep = {"margin": M, "delta": DELTA, "pooled": {}, "fields": {}}
+    keys = ["HU-fix - E1-A", "E1-B - E1-A", "ICM0 - E1-A", "E1-B+HU - E1-A", "E1-C - E1-A", "E1-B+HU - HU-fix",
+            "E1-B+HU - E1-B", "E1-C - E1-B+HU", "E1-C - HU-fix", "E1-C - E1-B", "E1-C - ICM0"]
+    keys = [k for k in keys if all(k in F[f]["paired"] for f in F)]
+    for k in keys:
+        rep["pooled"][k] = pooled(F, k)
+        rep["fields"][k] = {f: {"payout": v["payout_return"], "chip_ev_bb_per_sng": v.get("chip_ev_bb_per_sng")}
+                            for f, v in field_table(F, k).items()}
+    # Step 1: E1-B+HU as the provisional Level 1 reference
+    b = rep["fields"]["E1-B+HU - E1-A"]
+    s1 = {"pooled_gain": rep["pooled"]["E1-B+HU - E1-A"]["ci95"][0] > 0,
+          "non_inferior_every_field": {f: v["payout"]["ci95"][0] > -M for f, v in b.items()}}
+    s1["pass"] = s1["pooled_gain"] and all(s1["non_inferior_every_field"].values())
+    # Step 2: E1-C replaces it only if ICM0 adds meaningful value without unacceptable regressions
+    c = rep["fields"]["E1-C - E1-B+HU"]
+    pc = rep["pooled"]["E1-C - E1-B+HU"]
+    s2 = {"pooled_meaningful": pc["ci95"][0] > 0 and pc["diff"] >= DELTA,
+          "non_inferior_every_field": {f: v["payout"]["ci95"][0] > -M for f, v in c.items()}}
+    s2["pass"] = s2["pooled_meaningful"] and all(s2["non_inferior_every_field"].values())
+    # ICM0 as a conditional layer: fields where E1-C beats E1-B+HU (Holm over fields)
+    ps = {f: p_two(v["payout"]) for f, v in c.items()}
+    adj = holm(ps)
+    rep["icm0_helps_fields"] = [f for f in c if c[f]["payout"]["diff"] > 0 and adj[f] < 0.05]
+    rep["icm0_hurts_fields"] = [f for f in c if c[f]["payout"]["diff"] < 0 and adj[f] < 0.05]
+    rep["step1_e1b_hu"], rep["step2_e1c"] = s1, s2
+    if s1["pass"]:
+        rep["reference"] = "E1-C" if s2["pass"] else "E1-B+HU"
     else:
-        rep["reference"] = next((k for k in ("E1-C", "E1-B+HU") if ok[k]), "none (E1-A stays)")
-    print(json.dumps(rep, indent=1))
+        e = rep["fields"]["E1-C - E1-A"]
+        ok = rep["pooled"]["E1-C - E1-A"]["ci95"][0] > 0 and all(v["payout"]["ci95"][0] > -M for v in e.values())
+        rep["reference"] = "E1-C" if ok else "none (E1-A stays)"
+    print(json.dumps({k: rep[k] for k in ("reference", "step1_e1b_hu", "step2_e1c", "icm0_helps_fields",
+                                          "icm0_hurts_fields")}, indent=1))
+    for k in keys:
+        p = rep["pooled"][k]
+        print(f"{k:18s} pooled {p['diff']:+.3f} [{p['ci95'][0]:+.3f}, {p['ci95'][1]:+.3f}]  " + "  ".join(
+            f"{f.replace('weak_', 'w:')} {v['payout']['diff']:+.3f}[{v['payout']['ci95'][0]:+.2f},{v['payout']['ci95'][1]:+.2f}]"
+            for f, v in rep["fields"][k].items()))
     if a.out:
         json.dump(rep, open(a.out, "w"), indent=1)
 

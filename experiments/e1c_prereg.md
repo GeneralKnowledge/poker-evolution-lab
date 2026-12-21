@@ -33,3 +33,26 @@ Decision rule (`research/e1c_report.py`), payout return per buy-in:
 4. Reported separately, not part of the rule: chip results by position, stack depth and stage; learning curves;
    per-field contrasts; ICM0's own field effects. A field loss of the chosen reference is reported as a known leak.
 No retuning after the confirmation run. Exploitability of the reference is the next gate (not measured here).
+
+## Amendment 1 (2026-12-21 12:5xZ, user review 12:43Z) -- REPLACES the confirmation and decision rule above
+Why: the user asked for non-inferiority margins instead of "no significant loss", E1-C judged against E1-B + fix
+(does ICM0 add value?), E1-B + fix as the provisional Level 1 reference, and league profiles visible with payout and
+chip EV separately. The seed-9902 run had started under the old rule and its first table's arm returns had been seen,
+so it was stopped and **seed 9902 is spent and not used**; the confirmation moves to fresh seed **9903**.
+
+Run: `python research/e1c_sng.py --seed 9903 --blocks 300 --confirm --hist-dir /home/user/dis/e1c_9903 --out
+results/e1c_confirm_9903.json` (arms E1-A, HU-fix, E1-B, ICM0, E1-B+HU, E1-C; ICM0+HU dropped; 1,800 SNGs per arm
+and table, paired seats and cards), then `python research/e1c_report.py results/e1c_confirm_9903.json`.
+
+Margin M = 0.05 buy-ins per tournament (from the dev CI widths, so a true zero difference can pass at 300 blocks).
+Pooled = 0.5 x mean of the 3 original tables + 0.5 x mean of the 6 league tables.
+1. **E1-B + fix is confirmed as the provisional Level 1 reference** if its pooled gain over E1-A has lower 95% bound
+   > 0 AND on every one of the 9 tables (each league profile separately) the lower 95% bound of (E1-B+HU - E1-A) is
+   above -M.
+2. **E1-C replaces it** only if pooled (E1-C - E1-B+HU) has lower bound > 0 and point estimate >= 0.02 (meaningful),
+   AND on every table the lower bound of (E1-C - E1-B+HU) is above -M.
+3. If step 1 fails, E1-C becomes the reference only if it meets step 1's conditions itself; otherwise E1-A stays.
+4. Tables where E1-C is Holm-significantly better / worse than E1-B+HU are listed as evidence for (or against) ICM0
+   as a conditional tournament layer, whatever the decision.
+Reported for every comparison and table: payout and chip EV (all-in-adjusted bb per SNG) with 95% CIs; position,
+stack-depth and stage breakdowns (descriptive). No retuning; ICM0 diagnostics come after, on dev seeds.

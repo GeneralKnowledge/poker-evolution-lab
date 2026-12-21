@@ -20,9 +20,19 @@ import sys
 from collections import defaultdict
 
 sys.path.insert(0, ".")
-from sng.runner import paired, run_sng  # noqa: E402
+from sng.runner import _block_means, mean_ci, paired as _paired, run_sng  # noqa: E402
+
+
+def paired(a, b, slot=0):
+    """sng.runner.paired plus chip EV: all-in-adjusted big blinds per tournament, paired by block."""
+    out = _paired(a, b, slot)
+    d = [x - y for x, y in zip(_block_means(a["_blocks"], "adj_bb", slot), _block_means(b["_blocks"], "adj_bb", slot))]
+    m, lo, hi = mean_ci(d)
+    out["chip_ev_bb_per_sng"] = {"diff": m, "ci95": [lo, hi]}
+    return out
 
 ARMS = {"E1-A": "mathematical", "HU-fix": "e1a_hu", "E1-B": "e1b:conf,0.4", "ICM0": "icm0", "ICM0+HU": "icm0_hu", "E1-B+HU": "e1b_hu", "E1-C": "e1c"}
+CONFIRM_ARMS = ["E1-A", "HU-fix", "E1-B", "ICM0", "E1-B+HU", "E1-C"]  # amendment 1: ICM0+HU dropped
 FIELDS = {
     "soft": ["random", "station", "tight", "aggressive", "balanced"],
     "competent": ["style:tight", "style:aggressive", "style:bluffer", "style:positional", "style:adaptive"],
@@ -119,6 +129,8 @@ def main():
     for f in a.fields:
         runs, curves = {}, {}
         for arm, spec in ARMS.items():
+            if a.confirm and arm not in CONFIRM_ARMS:
+                continue
             hp = os.path.join(a.hist_dir, f"{a.seed}_{f}_{arm}.jsonl.gz")
             if a.reuse and os.path.exists(hp):
                 r = _from_hist(hp, [spec] + FIELDS[f], a.seed, a.blocks)
@@ -129,12 +141,15 @@ def main():
             breakdowns.setdefault(f, {})[arm] = breakdown(hp)
             print(f, arm, round(r["agents"][0]["payout_return"], 3), f"{r['seconds']:.0f}s", flush=True)
         fo = {"breakdown": breakdowns[f], "payout_return": {k: v["agents"][0]["payout_return"] for k, v in runs.items()}, "paired": {}, "curves": {}}
-        for arm in ARMS:
+        for arm in runs:
             if arm != "E1-A":
                 fo["paired"][f"{arm} - E1-A"] = paired(runs[arm], runs["E1-A"], 0)
                 fo["curves"][f"{arm} - E1-A"] = curve_diff(curves[arm], curves["E1-A"])
         for arm in ("HU-fix", "E1-B", "ICM0", "ICM0+HU", "E1-B+HU"):
-            fo["paired"][f"E1-C - {arm}"] = paired(runs["E1-C"], runs[arm], 0)
+            if arm in runs:
+                fo["paired"][f"E1-C - {arm}"] = paired(runs["E1-C"], runs[arm], 0)
+        for arm in ("HU-fix", "E1-B"):
+            fo["paired"][f"E1-B+HU - {arm}"] = paired(runs["E1-B+HU"], runs[arm], 0)
         out["fields"][f] = fo
         for k, v in fo["paired"].items():
             pr = v["payout_return"]
