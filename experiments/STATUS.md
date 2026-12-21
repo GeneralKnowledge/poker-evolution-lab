@@ -15,7 +15,7 @@ seeds, seatings and deals. The larger objective is one strong six-player SNG pla
 | M1 sound vs weak | Level 1 gate runner | research/level1_gate.py | smoke-tested | reference dev 46: strength passes, P1/P3 fail |
 | M2 hard to exploit | probes, exploiters X1-X3, SNG exploiter table, ABR | PR 25 | smoke-tested | reference: X1 costs +0.136 buy-ins (competent); ABR +134/+106 bb/100 cash |
 | M2 | sizing policy 1, single size | e1b_hu_bal | experimentally tested, NEGATIVE | dev 50: P1 passes, pooled payout -0.03..-0.04 |
-| M2 | sizing policies 2, 3 (mixed; opponent-sensitive) | e1b_hu_mix, e1b_hu_opp | experimentally tested (dev) | mixed: payout level with reference, X1 edge removed, chips -4.7 bb; opponent-sensitive: negative (see regimes_stacks_sizing_dev.md) |
+| M2 | sizing policies 2, 3 (mixed; opponent-sensitive) | e1b_hu_mix, e1b_hu_opp | mixed: frozen confirmation NOT CONFIRMED (9906/9907); opponent-sensitive: dev negative | mixed payout -0.041 [-0.049,-0.032], chips -5.1, X1 cost removed; see c2_mixed_sizing_result.md |
 | M3 reads players | player model, styles, change detector | poker/reads/player.py, change.py | smoke-tested | change test 56: 5/142 changes caught, FA 0.03/100 hands |
 | M3 | weighted 1,326 ranges + action model | poker/reads/ranges.py, actions.py | experimentally tested, gate NOT met | bench 51 (L1 fields): holdings -8.7% vs uniform, actions 0.939 vs 0.964, ECE 0.092; unfamiliar fields 57/58: no gain over uniform |
 | M3 | behavioural regimes + sizing read | poker/reads/regime.py | experimentally tested (dev), partial | tilt 29/37 caught (deep), short shoves not flagged; premium jammer, overbettor, switcher mostly missed |
