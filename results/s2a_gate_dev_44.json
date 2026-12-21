@@ -1,0 +1,194 @@
+{
+ "seed": 44,
+ "blocks": 100,
+ "fields": {
+  "soft": {
+   "ref": {
+    "payout_return": 1.9669999999999999,
+    "sha256": "6626fc7566cba130e28e0e2bee064db691a8f4e5fed564cb377f5ea5245345d4",
+    "seconds": 24.3,
+    "error": null
+   },
+   "sit": {
+    "payout_return": 1.9669999999999999,
+    "sha256": "6626fc7566cba130e28e0e2bee064db691a8f4e5fed564cb377f5ea5245345d4",
+    "seconds": 28.4,
+    "error": null
+   },
+   "rebuilt_decisions": 173293,
+   "rebuild_errors": [],
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "overhead": 0.169
+  },
+  "competent": {
+   "ref": {
+    "payout_return": 1.161,
+    "sha256": "78696be9e124f3e2428a38ed127dd1c454bf50af150a776d9ac159759c946893",
+    "seconds": 60.0,
+    "error": null
+   },
+   "sit": {
+    "payout_return": 1.161,
+    "sha256": "78696be9e124f3e2428a38ed127dd1c454bf50af150a776d9ac159759c946893",
+    "seconds": 65.7,
+    "error": null
+   },
+   "rebuilt_decisions": 226823,
+   "rebuild_errors": [],
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "overhead": 0.095
+  },
+  "deceptive": {
+   "ref": {
+    "payout_return": 1.831,
+    "sha256": "5bc8c8e7c8db29816ee5d434eb3cc06d9e69fe189521b5a500ec7faf41897e2b",
+    "seconds": 25.3,
+    "error": null
+   },
+   "sit": {
+    "payout_return": 1.831,
+    "sha256": "5bc8c8e7c8db29816ee5d434eb3cc06d9e69fe189521b5a500ec7faf41897e2b",
+    "seconds": 29.4,
+    "error": null
+   },
+   "rebuilt_decisions": 195834,
+   "rebuild_errors": [],
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "overhead": 0.162
+  },
+  "weak_station": {
+   "ref": {
+    "payout_return": 1.911,
+    "sha256": "f4c8ca699f8a00298cd8431dc7a23e2366b935c481ed58db358b594d37317d96",
+    "seconds": 43.5,
+    "error": null
+   },
+   "sit": {
+    "payout_return": 1.911,
+    "sha256": "f4c8ca699f8a00298cd8431dc7a23e2366b935c481ed58db358b594d37317d96",
+    "seconds": 51.2,
+    "error": null
+   },
+   "rebuilt_decisions": 311155,
+   "rebuild_errors": [],
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "overhead": 0.177
+  },
+  "weak_passive": {
+   "ref": {
+    "payout_return": 1.587,
+    "sha256": "eee2affcc3f82d7325d30899488a2a4acf36f96742d3e8c4bb094a3ebf6e4aa1",
+    "seconds": 38.1,
+    "error": null
+   },
+   "sit": {
+    "payout_return": 1.587,
+    "sha256": "eee2affcc3f82d7325d30899488a2a4acf36f96742d3e8c4bb094a3ebf6e4aa1",
+    "seconds": 44.2,
+    "error": null
+   },
+   "rebuilt_decisions": 301880,
+   "rebuild_errors": [],
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "overhead": 0.16
+  },
+  "weak_lag": {
+   "ref": {
+    "payout_return": 1.635,
+    "sha256": "be086690be9d0515085de5c4d6938a6d8dca10ccc63b5ed4aa652bce0c8d450f",
+    "seconds": 18.7,
+    "error": null
+   },
+   "sit": {
+    "payout_return": 1.635,
+    "sha256": "be086690be9d0515085de5c4d6938a6d8dca10ccc63b5ed4aa652bce0c8d450f",
+    "seconds": 21.9,
+    "error": null
+   },
+   "rebuilt_decisions": 126437,
+   "rebuild_errors": [],
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "overhead": 0.171
+  },
+  "weak_fitfold": {
+   "ref": {
+    "payout_return": 1.588,
+    "sha256": "64f56185941cd9644322c3a8af6110d8cf03e281b5498e152c2aae4d607718a7",
+    "seconds": 32.8,
+    "error": null
+   },
+   "sit": {
+    "payout_return": 1.588,
+    "sha256": "64f56185941cd9644322c3a8af6110d8cf03e281b5498e152c2aae4d607718a7",
+    "seconds": 39.5,
+    "error": null
+   },
+   "rebuilt_decisions": 289267,
+   "rebuild_errors": [],
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "overhead": 0.204
+  },
+  "weak_beginner": {
+   "ref": {
+    "payout_return": 1.794,
+    "sha256": "20e51f1a00ee37a077830b8da9344781ac737098c77a29923e6b7cfd4add230c",
+    "seconds": 26.1,
+    "error": null
+   },
+   "sit": {
+    "payout_return": 1.794,
+    "sha256": "20e51f1a00ee37a077830b8da9344781ac737098c77a29923e6b7cfd4add230c",
+    "seconds": 30.5,
+    "error": null
+   },
+   "rebuilt_decisions": 188339,
+   "rebuild_errors": [],
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "overhead": 0.169
+  },
+  "weak_mixed": {
+   "ref": {
+    "payout_return": 1.7,
+    "sha256": "3a3d5c30371477ff2059796079ef3b8519d634a2154131b684c82666fd0e3163",
+    "seconds": 28.9,
+    "error": null
+   },
+   "sit": {
+    "payout_return": 1.7,
+    "sha256": "3a3d5c30371477ff2059796079ef3b8519d634a2154131b684c82666fd0e3163",
+    "seconds": 34.3,
+    "error": null
+   },
+   "rebuilt_decisions": 220035,
+   "rebuild_errors": [],
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "overhead": 0.187
+  }
+ },
+ "cash": {
+  "identical": true,
+  "error": null,
+  "note": "first comparison used summary floats and failed on last-bit differences (allin_avg_equity, chunk merge order); per-block results, hands and decisions identical (8609 decisions). Gate amended before confirmation to compare per-block results."
+ },
+ "pass": true,
+ "decisions_checked": 2033063,
+ "overhead_median": 0.169
+}

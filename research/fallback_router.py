@@ -196,7 +196,7 @@ def evaluate(a):
     for ti, ((kind, t), opps) in enumerate(tables.items()):
         for seed in a.seeds:
             s = seed + ti
-            assert (3000 <= s <= 9999) or (a.confirm and 450 <= s <= 499)
+            assert (3000 <= s <= 9899) or (a.confirm and (450 <= s <= 499 or 9900 <= s <= 9999))
             t0 = time.time()
             ref = run_match(["mathematical"] + opps, a.decks, s, workers=4, chunk=50)
             for name, spec in subjects.items():

@@ -68,7 +68,7 @@ def main():
     for ti, (t, opps) in enumerate(TABLES.items()):
         for base in a.seeds:
             s = base + ti
-            ok = 1 <= s <= 449 or 3000 <= s <= 9999 or (a.confirm and 450 <= s <= 499)
+            ok = 1 <= s <= 449 or 3000 <= s <= 9899 or (a.confirm and (450 <= s <= 499 or 9900 <= s <= 9999))
             assert ok and not (500 <= s <= 999), f"seed {s} not allowed here"
             t0 = time.time()
             ma = run_match([a.a] + opps, a.decks, s, workers=4, chunk=50)

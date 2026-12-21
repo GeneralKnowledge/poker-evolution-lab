@@ -1,0 +1,100 @@
+"""E2-A cold start (experiments/e2a_cold_start_prereg.md): unfamiliar six-entrant SNG tables.
+
+Every agent is created fresh for every tournament (sng.runner), so each tournament is a cold start.
+Slot 0 arms on identical seeds, seats and cards:
+  static  = E1-A with opponent adaptation off (mathematical_frozen)
+  E1-A    = frozen incumbent (mathematical)              <- control
+  E1-B    = e1b:conf,0.4 (PR 17)
+  cold    = cold:0.4,asym (poker/agents/coldstart.py, v2: fold-more only)
+Fields: soft (E1 table), competent (five styles), deceptive (value bettor, bluffer, switcher, baitswitch,
+showbluffer). Outputs payout return (tournament utility) and slot-0 chip results by hand-index window.
+"""
+import argparse
+import gzip
+import json
+import math
+import os
+import sys
+from collections import defaultdict
+
+sys.path.insert(0, ".")
+from sng.runner import paired, run_sng  # noqa: E402
+
+ARMS = {"static": "mathematical_frozen", "E1-A": "mathematical", "E1-B": "e1b:conf,0.4", "cold": "cold:0.4,asym"}
+FIELDS = {
+    "soft": ["random", "station", "tight", "aggressive", "balanced"],
+    "competent": ["style:tight", "style:aggressive", "style:bluffer", "style:positional", "style:adaptive"],
+    "deceptive": ["profile:value", "profile:bluffer", "profile:switch", "baitswitch", "showbluffer"],
+}
+WINDOWS = [(0, 20), (20, 50), (50, 100), (100, 10**9)]
+
+
+def curve(path):
+    """slot-0 entrant: all-in-adjusted bb per hand by hand-index window, per (t, rotation)."""
+    out = {}
+    for line in gzip.open(path, "rt"):
+        h = json.loads(line)
+        acc = defaultdict(lambda: [0.0, 0])
+        for k, hd in enumerate(h["hands"]):
+            if 0 not in hd["entrants"]:
+                break
+            i = hd["entrants"].index(0)
+            w = next(j for j, (lo, hi) in enumerate(WINDOWS) if lo <= k < hi)
+            acc[w][0] += hd["allin_adj"][i] / hd["bb"]
+            acc[w][1] += 1
+        out[(h["t"], h["rotation"])] = dict(acc)
+    return out
+
+
+def curve_diff(ca, cb):
+    """Per window: paired mean of (bb/hand in a) - (bb/hand in b) over tournaments both reached, x100."""
+    res = {}
+    for j, (lo, hi) in enumerate(WINDOWS):
+        d = []
+        for key in ca:
+            a, b = ca[key].get(j), cb.get(key, {}).get(j)
+            if a and b and a[1] and b[1]:
+                d.append(100 * (a[0] / a[1] - b[0] / b[1]))
+        if len(d) > 2:
+            m = sum(d) / len(d)
+            se = math.sqrt(sum((x - m) ** 2 for x in d) / (len(d) - 1) / len(d))
+            res[f"{lo}-{hi if hi < 10**9 else 'end'}"] = {"n": len(d), "diff_bb100": m, "ci95": [m - 1.96 * se, m + 1.96 * se]}
+    return res
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--seed", type=int, required=True)
+    ap.add_argument("--blocks", type=int, default=200)
+    ap.add_argument("--fields", nargs="+", default=list(FIELDS))
+    ap.add_argument("--confirm", action="store_true")
+    ap.add_argument("--hist-dir", default="/home/user/dis/e2a")
+    ap.add_argument("--out", required=True)
+    a = ap.parse_args()
+    os.makedirs(a.hist_dir, exist_ok=True)
+    out = {"seed": a.seed, "blocks": a.blocks, "fields": {}}
+    for f in a.fields:
+        runs, curves = {}, {}
+        for arm, spec in ARMS.items():
+            hp = os.path.join(a.hist_dir, f"{a.seed}_{f}_{arm}.jsonl.gz")
+            r = run_sng([spec] + FIELDS[f], a.seed, a.blocks, "standard", workers=4, histories=hp,
+                        allow_confirm=a.confirm)
+            runs[arm], curves[arm] = r, curve(hp)
+            print(f, arm, round(r["agents"][0]["payout_return"], 3), f"{r['seconds']:.0f}s", flush=True)
+        fo = {"payout_return": {k: v["agents"][0]["payout_return"] for k, v in runs.items()}, "paired": {}, "curves": {}}
+        for arm in ARMS:
+            if arm != "E1-A":
+                fo["paired"][f"{arm} - E1-A"] = paired(runs[arm], runs["E1-A"], 0)
+                fo["curves"][f"{arm} - E1-A"] = curve_diff(curves[arm], curves["E1-A"])
+        fo["paired"]["cold - E1-B"] = paired(runs["cold"], runs["E1-B"], 0)
+        out["fields"][f] = fo
+        for k, v in fo["paired"].items():
+            pr = v["payout_return"]
+            print(f"  {f} {k}: payout {pr['diff']:+.3f} [{pr['ci95'][0]:+.3f}, {pr['ci95'][1]:+.3f}]", flush=True)
+        for k, v in fo["curves"].items():
+            print(f"  {f} {k} curve: " + "  ".join(f"{w} {x['diff_bb100']:+.0f}" for w, x in v.items()), flush=True)
+        json.dump(out, open(a.out, "w"), indent=1)
+
+
+if __name__ == "__main__":
+    main()
