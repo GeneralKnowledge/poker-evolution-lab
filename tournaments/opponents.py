@@ -91,6 +91,10 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         if base == "icm0_hu" and args:  # "icm0_hu:push_bb=0,commit=9" ICM0 ablations (diagnostics only)
             return _ICM0HU(seed, params=_kv(args))
         return {"e1a_hu": HUFixAgent, "icm0_hu": _ICM0HU, "e1b_hu": E1BHUAgent, "e1c": E1CAgent}[base](seed)
+    if base == "cfr_hu":  # "cfr_hu:<pushfold|limp|minraise|reshove>[,max_bb]" heads-up short-stack CFR preflop
+        from poker.agents.cfr_hu import CFRHUAgent
+        stage, _, mx = (args or "pushfold").partition(",")
+        return CFRHUAgent(seed, stage=stage, max_bb=float(mx or 20))
     if base == "e1b_hu_sit":  # Level 1 step 2A: the reference reading the situation object
         from poker.agents.situated import SituatedE1BHUAgent
         return SituatedE1BHUAgent(seed, on_error=args or "fallback")
