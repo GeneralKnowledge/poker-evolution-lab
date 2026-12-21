@@ -1,0 +1,31 @@
+{
+ "target": "e1b_hu",
+ "init": "training/checkpoints/bc_s48.pt",
+ "budget": {
+  "iters": 0,
+  "hands": 0
+ },
+ "train_minutes": 0.4,
+ "eval": [
+  {
+   "seed": 4100,
+   "diff_bb_per_100": -55.929805555555554,
+   "ci95": [
+    -100.1060456430552,
+    -11.75356546805591
+   ],
+   "adjusted": true
+  },
+  {
+   "seed": 4101,
+   "diff_bb_per_100": -24.188694444444444,
+   "ci95": [
+    -66.67012547054617,
+    18.29273658165728
+   ],
+   "adjusted": true
+  }
+ ],
+ "note": "approximate best response: a lower bound on exploitability at this budget, table = exploiter + 5 targets",
+ "train_log": []
+}

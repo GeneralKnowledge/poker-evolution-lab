@@ -79,9 +79,18 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         if args.startswith("switch"):
             return SwitchProfile(seed, int(args.partition(",")[2] or 100))
         return ProfileAgent(seed, **PROFILES[args])
+    if base in ("x1", "x2", "x3"):  # adversarial gate layer 2: frozen targeted exploiters (poker/agents/exploiters.py)
+        from poker.agents.exploiters import EXPLOITERS
+        return EXPLOITERS[base](seed, **_kv(args)) if args else EXPLOITERS[base](seed)
     if base == "weak":  # "weak:<station|passive|lag|fitfold|beginner>" Weak Player League profiles
         from poker.agents.weak_league import make_weak
         return make_weak(args, seed)
+    if base == "receipt":  # "receipt:<spec>" -> the same agent with logging-only decision receipts (poker/receipts.py)
+        from poker.receipts import ReceiptAgent
+        return ReceiptAgent(make(args, seed, allow_heldout))
+    if base == "e1b_hu_bal":  # balanced-sizing candidate: the reference with one bet size for value and bluffs
+        from poker.agents.l1_sizing import BalancedSizingAgent
+        return BalancedSizingAgent(seed, size=float(args) if args else 0.75)
     if base in ("e1a_hu", "e1b_hu"):  # Level 1 reference (E1-B + heads-up seat fix) and the fix alone
         from poker.agents.e1b_hu import E1BHUAgent, HUFixAgent
         return {"e1a_hu": HUFixAgent, "e1b_hu": E1BHUAgent}[base](seed)
