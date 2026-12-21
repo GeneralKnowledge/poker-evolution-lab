@@ -1,0 +1,34 @@
+# Milestone status (grand plan M0-M8, H1-H3)
+
+Status words (user, 21 Dec 20:49): **implemented** (code exists) / **smoke-tested** (runs, deterministic fixture,
+behaves as specified on fixed inputs) / **experimentally validated** (a dev or confirmation experiment against
+the frozen reference shows the claimed effect) / **accepted** (passed its frozen gate on confirmation seeds and
+the user accepted it). A passing smoke test never proves an improvement and never promotes a candidate.
+
+Frozen reference: `e1b_hu` (E1-B + heads-up seat fix, PR 24). Every candidate is compared with it on the same
+seeds, seatings and deals. The larger objective is one strong six-player SNG player, not separate components.
+
+| Milestone | Part | Code | Status | Evidence (dev seeds unless stated) |
+|---|---|---|---|---|
+| M0 foundation | situation object, replay | PR 22/24 | accepted (2A confirm 9904) | 12.09M decisions, 0 errors |
+| M0 | decision receipts | poker/receipts.py | smoke-tested | dev 47: 75,187 decisions, R1-R5 pass |
+| M1 sound vs weak | Level 1 gate runner | research/level1_gate.py | smoke-tested | reference dev 46: strength passes, P1/P3 fail |
+| M2 hard to exploit | probes, exploiters X1-X3, SNG exploiter table, ABR | PR 25 | smoke-tested | reference: X1 costs +0.136 buy-ins (competent); ABR +134/+106 bb/100 cash |
+| M2 | sizing policy 1, single size | e1b_hu_bal | experimentally tested, NEGATIVE | dev 50: P1 passes, pooled payout -0.03..-0.04 |
+| M2 | sizing policies 2, 3 (mixed; opponent-sensitive) | e1b_hu_mix, e1b_hu_opp | smoke-tested | screen dev 65/66 + exploiters 4630 queued |
+| M3 reads players | player model, styles, change detector | poker/reads/player.py, change.py | smoke-tested | change test 56: 5/142 changes caught, FA 0.03/100 hands |
+| M3 | weighted 1,326 ranges + action model | poker/reads/ranges.py, actions.py | experimentally tested, gate NOT met | bench 51 (L1 fields): holdings -8.7% vs uniform, actions 0.939 vs 0.964, ECE 0.092; unfamiliar fields 57/58: no gain over uniform |
+| M3 | behavioural regimes + sizing read | poker/reads/regime.py | smoke-tested | regime test 62: see results/m5_regime_62.json |
+| M4 uses reads | EV candidate (heads-up post-flop) | ev | experimentally tested, inconclusive | dev 52 x30: every field CI includes 0 |
+| M4 | regime-aware candidate (shove reads, size reads) | evr | smoke-tested | lunatic tables 63 (results/m4_evr_lunatic_63.json) |
+| M4/M6 | Stack- and Tournament-Aware Strategy foundation | poker/stack_geometry.py | smoke-tested | fixtures only |
+| M4/M6 | stack-strategy test suite | research/stack_suite.py | implemented | first run dev 64 |
+| M5 copes with change | adversarial population + fixed twins + held-out mixtures | adversarial_pop.py, m5_fields.py | smoke-tested | |
+| M5 | named behaviour scenarios | scenario_pop.py | smoke-tested | truth logged; fixed twins never change |
+| M6 whole tournament | stage report (ICM, payout, chip EV, places) | research/stage_report.py | smoke-tested | ref vs E1-A dev 46: gain mostly heads-up |
+| M6 | deep six-player structures (150/200/300 bb) | sng/config.py | smoke-tested | deep200 ~118 hands per SNG vs ~60 standard |
+| M7 outside our bots | human-like opponents from real histories, split by player | fit_humanlike.py, humanlike.py | smoke-tested | unseen players log loss 0.595 vs 0.726 strength-blind |
+| M8 supervised table | supervisor, timeouts, faults, dry run | poker/supervisor.py, dry_run.py | smoke-tested | dry run 55: D1-D5 pass; timeout never leaves an unresolved or duplicated action |
+| H1-H3 | analysis (participant clusters, hashed pre-registration), power | research/human_study.py | implemented | no human data |
+
+No milestone M1-M8 is passed. Nothing here has been promoted.

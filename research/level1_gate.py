@@ -48,7 +48,7 @@ def hist_path(d, seed, field, name):
 def ensure(spec, name, field, a):
     p = hist_path(a.hist, a.seed, field, name)
     if not os.path.exists(p):
-        run_sng([spec] + FIELDS[field], a.seed, a.blocks, workers=a.workers, histories=p + ".part",
+        run_sng([spec] + FIELDS[field], a.seed, a.blocks, cfg=a.preset, workers=a.workers, histories=p + ".part",
                 allow_confirm=a.confirm)
         os.replace(p + ".part", p)
     return p
@@ -84,6 +84,7 @@ def main():
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--confirm", action="store_true", help="fresh confirm seed (9906+), frozen rule only")
     ap.add_argument("--mix-spec", default="experiments/gate/mix_spec_e1b_hu.json")
+    ap.add_argument("--preset", default="standard", help="SNG structure; the Level 1 contract is 'standard'")
     ap.add_argument("--fieldset", default="l1", choices=["l1", "m5", "lunatic"],
                     help="l1 = the 9 Level 1 fields (contract); m5 / lunatic = diagnostic fieldsets (research/m5_fields.py)")
     ap.add_argument("--out", required=True)
@@ -97,7 +98,7 @@ def main():
     comp = a.comparator or COMPARATOR[a.mode]
     os.makedirs(a.hist, exist_ok=True)
     C, R = a.cand.replace(":", "_").replace(",", "_"), comp.replace(":", "_").replace(",", "_")  # history names
-    rep = {"mode": a.mode, "fieldset": a.fieldset, "cand": a.cand, "comparator": comp, "seed": a.seed, "blocks": a.blocks,
+    rep = {"mode": a.mode, "preset": a.preset, "fieldset": a.fieldset, "cand": a.cand, "comparator": comp, "seed": a.seed, "blocks": a.blocks,
            "margins": MARGIN, "fields": {}, "contract": "Level 1 contract, frozen 21 Dec 13:28; M1 definition 19:27"}
     pooled = {"payout": {}, "chips": {}}
     for field in FIELDS:

@@ -24,6 +24,17 @@ STANDARD_LEVELS = (
 )
 NOANTE_LEVELS = tuple(Level(lv.sb, lv.bb, 0) for lv in STANDARD_LEVELS)
 
+# Deep six-player structure (user, 21 Dec 21:04: rank structures by STARTING EFFECTIVE DEPTH, target 150-300 bb
+# with regular, not hyper-turbo, blind increases). Blinds rise ~25-35% per level, antes from level 7, and 15
+# hands per level (roughly a 10-15 minute online level at six-max). Same schedule for every deep preset; the
+# starting stack sets the depth.
+DEEP_LEVELS = (
+    Level(10, 20), Level(15, 30), Level(20, 40), Level(25, 50), Level(30, 60), Level(40, 80),
+    Level(50, 100, 10), Level(60, 120, 15), Level(80, 160, 20), Level(100, 200, 25), Level(125, 250, 30),
+    Level(150, 300, 40), Level(200, 400, 50), Level(250, 500, 60), Level(300, 600, 75), Level(400, 800, 100),
+    Level(500, 1000, 125), Level(600, 1200, 150), Level(800, 1600, 200), Level(1000, 2000, 250),
+)
+
 
 @dataclass(frozen=True)
 class SNGConfig:
@@ -36,6 +47,11 @@ class SNGConfig:
     buy_in: float = 1.0  # prize pool = entrants * buy_in; results are reported in buy-ins
     allin_samples: int = 300  # Monte Carlo samples for all-in-adjusted chip results
     max_hands: int = 3000  # safety stop; reaching it is an error, never a result
+
+    @property
+    def starting_depth_bb(self) -> float:
+        """Starting stack in big blinds of level 1: how structures are ranked, not by chips on screen."""
+        return self.stack / self.levels[0].bb
 
     def level(self, hand_no: int) -> Level:
         k = hand_no // self.hands_per_level
@@ -72,6 +88,17 @@ PRESETS = {
     "noante": SNGConfig(name="noante", levels=NOANTE_LEVELS),
     # Heads-up freezeout: two entrants, winner takes all (ICM = chips), same stack and schedule.
     "hu": SNGConfig(name="hu", entrants=2, payouts=(1.0,)),
+    # Deep six-player SNGs: 150 / 200 / 300 bb, 50/30/20; and 200 bb with 65/35.
+    "deep150": SNGConfig(name="deep150", stack=3000, levels=DEEP_LEVELS, hands_per_level=15),
+    "deep200": SNGConfig(name="deep200", stack=4000, levels=DEEP_LEVELS, hands_per_level=15),
+    "deep300": SNGConfig(name="deep300", stack=6000, levels=DEEP_LEVELS, hands_per_level=15),
+    "deep200_6535": SNGConfig(name="deep200_6535", stack=4000, levels=DEEP_LEVELS, hands_per_level=15,
+                              payouts=(0.65, 0.35)),
 }
 
-__all__ = ["Level", "SNGConfig", "PRESETS", "STANDARD_LEVELS", "NOANTE_LEVELS"]
+
+def by_depth() -> list[tuple[str, float]]:
+    """Presets ranked by starting effective depth (big blinds), deepest first."""
+    return sorted(((k, c.starting_depth_bb) for k, c in PRESETS.items()), key=lambda x: -x[1])
+
+__all__ = ["Level", "SNGConfig", "PRESETS", "STANDARD_LEVELS", "NOANTE_LEVELS", "DEEP_LEVELS", "by_depth"]

@@ -37,8 +37,8 @@ REG = {"normal": "normal", "short_shove": "normal", "premium": "premium", "wide"
 
 
 def one(job):
-    spec, field, seed, t = job
-    cfg = PRESETS["standard"]
+    spec, field, seed, t, preset = job
+    cfg = PRESETS[preset]
     acc = defaultdict(list)
     delays, missed = [], 0
     for r in range(cfg.entrants):
@@ -90,17 +90,18 @@ def main():
     ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--blocks", type=int, default=10)
     ap.add_argument("--fields", nargs="+", default=list(FIELDS_LUNATIC))
+    ap.add_argument("--preset", default="standard", help="SNG structure (sng/config.py), e.g. deep200")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     check_seed(a.seed)
     tot = {f: {"acc": defaultdict(list), "delays": [], "missed": 0} for f in a.fields}
     with Pool(4) as p:
-        for f, acc, d, m in p.imap_unordered(one, [(a.spec, f, a.seed, t) for f in a.fields for t in range(a.blocks)]):
+        for f, acc, d, m in p.imap_unordered(one, [(a.spec, f, a.seed, t, a.preset) for f in a.fields for t in range(a.blocks)]):
             for k, v in acc.items():
                 tot[f]["acc"][k] += v
             tot[f]["delays"] += d
             tot[f]["missed"] += m
-    res = {"spec": a.spec, "seed": a.seed, "blocks": a.blocks, "fields": {}}
+    res = {"spec": a.spec, "preset": a.preset, "seed": a.seed, "blocks": a.blocks, "fields": {}}
     for f in a.fields:
         A = tot[f]["acc"]
         row = {k: summ(v) for k, v in A.items()}
