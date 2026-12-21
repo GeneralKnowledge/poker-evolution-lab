@@ -59,6 +59,10 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base in ("baitswitch", "showbluffer"):  # dev-pool adversaries for adaptive agents
         from poker.agents.adversaries import BaitSwitch, ShowBluffer
         return {"baitswitch": BaitSwitch, "showbluffer": ShowBluffer}[base](seed)
+    if base == "e1b":  # "e1b:<uniform|conf>,<delta>" E1-B post-flop calling diagnostic arms
+        from poker.agents.e1b import E1BAgent
+        mode, _, delta = args.partition(",")
+        return E1BAgent(seed, mode=mode or "conf", delta=float(delta or 0.10))
     if base == "fullhouse":  # Fullhouse Bot v17 (external MIT checkout, FULLHOUSE_DIR); F0 reproduction
         from poker.agents.fullhouse import FullhouseAgent
         return FullhouseAgent(seed)
