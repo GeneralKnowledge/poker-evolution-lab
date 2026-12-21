@@ -11,6 +11,11 @@ Hand strength: pre-flop starting-hand percentile; post-flop made-hand percentile
 measure as poker.reads.ranges). Hands are split by hand number: even = fit, odd = held out; the held-out log
 loss is reported against a uniform and a strength-blind baseline. Laplace smoothing (+1) everywhere.
 
+Split by PLAYER first (user, 21 Dec 20:49): players whose sha256(name) starts with 0-4 are held out entirely
+(rule fixed before looking at results: MrBlonde, MrBrown, ORen, Gogo); the model is fitted on the even hands of
+the other players. Reported: log loss on the held-out players (unseen people: the M7 question) and on the odd
+hands of the fitted players (seen people, for comparison).
+
 Data provenance: historical human play (cash game, deep stacks), not SNG play; this is stated with every result
 that uses the model. Licence: see the dataset's own terms; only counts are stored here, no hands.
 
@@ -20,6 +25,7 @@ from __future__ import annotations
 
 import argparse
 import glob
+import hashlib
 import json
 import math
 import sys
@@ -87,7 +93,11 @@ def parse(path):
         else:
             continue
         if human:
-            yield h.get("hand", 0), street, to_call > 0, s, act, frac
+            yield h.get("hand", 0), names[k], street, to_call > 0, s, act, frac
+
+
+def held_out(name: str) -> bool:
+    return hashlib.sha256(name.encode()).hexdigest()[0] in "01234"
 
 
 def size_bin(f):
@@ -101,36 +111,41 @@ def main():
     a = ap.parse_args()
     files = sorted(glob.glob(f"{a.root}/data/pluribus/**/*.phh", recursive=True))
     fit = defaultdict(lambda: {"acts": {x: 1 for x in ACTS}, "sizes": {lab: 1 for *_, lab in SIZE_BINS}})
-    held = []
+    held, seen = [], []
     blind = defaultdict(lambda: {x: 1 for x in ACTS})
     n_fit = 0
     for f in files:
-        for hand, street, facing, s, act, frac in parse(f):
+        for hand, name, street, facing, s, act, frac in parse(f):
             kk = key(street, facing, s)
-            if hand % 2 == 0:
+            if held_out(name):
+                held.append((kk, f"{street}|{int(facing)}", facing, act))
+            elif hand % 2 == 0:
                 fit[kk]["acts"][act] += 1
                 blind[f"{street}|{int(facing)}"][act] += 1
                 if act == "r" and frac is not None:
                     fit[kk]["sizes"][size_bin(frac)] += 1
                 n_fit += 1
             else:
-                held.append((kk, f"{street}|{int(facing)}", facing, act))
+                seen.append((kk, f"{street}|{int(facing)}", facing, act))
     def ll(table, k, act, facing):
         c = table[k]["acts"] if "acts" in table[k] else table[k]
         legal = ACTS if facing else ("c", "r")
         z = sum(c[x] for x in legal)
         return -math.log(c[act] / z) if act in legal else float("nan")
-    rows = [(ll(fit, k, act, fc), ll(blind, kb, act, fc), math.log(3 if fc else 2)) for k, kb, fc, act in held
-            if act in (ACTS if fc else ("c", "r"))]
-    n = len(rows)
+    def score(rows_in):
+        rows = [(ll(fit, k, act, fc), ll(blind, kb, act, fc), math.log(3 if fc else 2)) for k, kb, fc, act in rows_in
+                if act in (ACTS if fc else ("c", "r"))]
+        n = len(rows)
+        return {"actions": n, "model": round(sum(r[0] for r in rows) / n, 4),
+                "strength_blind": round(sum(r[1] for r in rows) / n, 4), "uniform": round(sum(r[2] for r in rows) / n, 4)}
     res = {"source": "PHH dataset, data/pluribus (humans only)", "files": len(files), "fit_actions": n_fit,
-           "heldout_actions": n,
-           "heldout_logloss": {"model": round(sum(r[0] for r in rows) / n, 4),
-                               "strength_blind": round(sum(r[1] for r in rows) / n, 4),
-                               "uniform": round(sum(r[2] for r in rows) / n, 4)},
+           "heldout_players": sorted({n for n in ("MrBlue", "MrOrange", "Bill", "MrPink", "Eddie", "MrWhite", "MrBlonde",
+                                                  "Budd", "Joe", "MrBrown", "Hattori", "ORen", "Gogo") if held_out(n)}),
+           "heldout_logloss_unseen_players": score(held), "heldout_logloss_seen_players_odd_hands": score(seen),
            "provenance": "historical human cash-game play, 100 bb six-max; not SNG play",
            "size_bins": [lab for *_, lab in SIZE_BINS], "table": {k: v for k, v in fit.items()}}
-    print(json.dumps({k: res[k] for k in ("files", "fit_actions", "heldout_actions", "heldout_logloss")}))
+    print(json.dumps({k: res[k] for k in ("files", "fit_actions", "heldout_players", "heldout_logloss_unseen_players",
+                                          "heldout_logloss_seen_players_odd_hands")}))
     json.dump(res, open(a.out, "w"), indent=1)
 
 

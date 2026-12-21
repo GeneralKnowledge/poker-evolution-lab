@@ -9,6 +9,10 @@ before that action:
   prior     population tendencies (the OpponentModel priors)
   stats     the player's counted tendencies, no cards (poker.reads.actions.stats_only)
   weighted  sum over the weighted range of the per-hand policy (poker.reads.actions.predict)
+Measured separately (user, 21 Dec 20:49): range quality (holdings log loss, also on showdown hands only),
+action log loss, action calibration (ECE), confidence calibration (how often the truth lies inside the belief's
+50 / 80 / 95% credible sets), learning speed (log loss by hands seen of that opponent), and unfamiliar players
+(--fieldset m5 / m7). Slot 0 plays the reference, so no decision depends on these models (independent of M4).
 Metrics: mean log loss (nats) with a 95% interval over tournament blocks for each model and the difference
 to the best baseline; holdings coverage; action calibration (ECE over 10 equal-count bins of the predicted
 probability of the action that happened vs all actions). Every prediction is fingerprinted before the truth is
@@ -32,7 +36,12 @@ from poker.agents.opponent_model import PRIORS  # noqa: E402
 from poker.reads.actions import predict, stats_only  # noqa: E402
 from poker.reads.player import PlayerModel  # noqa: E402
 from poker.reads.ranges import combos, player_stats, ranges_for  # noqa: E402
-from research.level1_fields import FIELDS  # noqa: E402
+from research.level1_fields import FIELDS as L1  # noqa: E402
+from research.m5_fields import FIELDS_M5  # noqa: E402
+from research.m7_fields import FIELDS_M7  # noqa: E402
+
+FIELDSETS = {"l1": L1, "m5": FIELDS_M5, "m7": FIELDS_M7}
+FIELDS = {**L1, **FIELDS_M5, **FIELDS_M7}
 from research.predict_bench import score as widths_score  # noqa: E402
 from sng.config import PRESETS  # noqa: E402
 from sng.engine import derive, play_tournament  # noqa: E402
@@ -97,7 +106,8 @@ class Observer:
             for s, r in rs.items():
                 p = r.probs()
                 fp = hashlib.sha256(json.dumps(sorted(p.items())).encode()).hexdigest()[:12]
-                self.holdings.append({"hand": self.hand_id, "seat": s, "p": p, "fp": fp})
+                self.holdings.append({"hand": self.hand_id, "seat": s, "p": p, "fp": fp,
+                                      "seen": self.model.hands(obs.players[s])})
         return self.inner.act(obs)
 
 
@@ -135,7 +145,10 @@ def one(job):
                 k += 1
                 truth = set(hd["hole"][s])
                 idx = next(i for i in pred["p"] if set(combos()[i][0]) == truth)
-                row = {"t": t, "fp": pred["fp"], "ll_weighted": -math.log(pred["p"][idx])}
+                pt = pred["p"][idx]
+                mass_above = sum(v for v in pred["p"].values() if v > pt)  # truth is inside the q-set iff < q
+                row = {"t": t, "fp": pred["fp"], "ll_weighted": -math.log(pt), "seen": pred["seen"],
+                       "mass_above": mass_above, "showdown": bool(hd["showdown"][s]), "street": o.street}
                 sc = widths_score(widths[j], dead, hd["hole"][s]) if len(widths) == len(opp) else None
                 if sc:
                     row.update(ll_uniform=sc["ll_uniform"], ll_widths=sc["ll_widths"])
@@ -161,6 +174,30 @@ def block_ci(rows, a, b=None):
     return {"mean": round(m, 4), "ci95": [round(lo, 4), round(hi, 4)]}
 
 
+SEEN = [(0, 10), (10, 30), (30, 60), (60, 10**9)]
+CRED = (0.5, 0.8, 0.95)
+
+
+def holdings_extra(H) -> dict:
+    """Learning speed (log loss by hands seen of that opponent), credible-set coverage (is the belief's
+    confidence calibrated?), and the showdown-only subset (cards a real observer would see revealed)."""
+    out = {"by_hands_seen": {}, "credible_coverage": {}, "showdown_only": {}}
+    for lo, hi in SEEN:
+        q = [x for x in H if lo <= x["seen"] < hi and x.get("ll_widths") is not None]
+        if q:
+            out["by_hands_seen"][f"{lo}-{hi if hi < 10**9 else 'up'}"] = {
+                "n": len(q), "weighted": round(sum(x["ll_weighted"] for x in q) / len(q), 4),
+                "uniform": round(sum(x["ll_uniform"] for x in q) / len(q), 4),
+                "widths": round(sum(x["ll_widths"] for x in q) / len(q), 4)}
+    for c in CRED:
+        out["credible_coverage"][str(c)] = round(sum(x["mass_above"] < c for x in H) / max(1, len(H)), 4)
+    sd = [x for x in H if x["showdown"]]
+    if sd:
+        out["showdown_only"] = {"n": len(sd), "weighted": round(sum(x["ll_weighted"] for x in sd) / len(sd), 4),
+                                "uniform": round(sum(x["ll_uniform"] for x in sd) / len(sd), 4)}
+    return out
+
+
 def ece(acts, bins=10):
     pts = []
     for a in acts:
@@ -182,12 +219,16 @@ def main():
     ap.add_argument("--spec", default="e1b_hu")
     ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--blocks", type=int, default=10)
-    ap.add_argument("--fields", nargs="+", default=list(FIELDS))
+    ap.add_argument("--fieldset", choices=list(FIELDSETS), default="l1",
+                    help="l1 = the Level 1 fields; m5 / m7 = unfamiliar opponents (adversarial, human-like)")
+    ap.add_argument("--fields", nargs="+")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     check_seed(a.seed)
+    a.fields = a.fields or list(FIELDSETS[a.fieldset])
     jobs = [(a.spec, f, a.seed, t) for f in a.fields for t in range(a.blocks)]
-    res = {"seed": a.seed, "blocks": a.blocks, "fields": {}}
+    res = {"seed": a.seed, "blocks": a.blocks, "fieldset": a.fieldset, "fields": {},
+           "independent_of_decisions": "slot 0 plays the Level 1 reference; the models only observe"}
     allh, alla = [], []
     with Pool(4) as p:
         per = {}
@@ -204,7 +245,7 @@ def main():
             "holdings": {"n": len(H), "uniform": block_ci(H, "ll_uniform"), "widths": block_ci(H, "ll_widths"),
                          "weighted": block_ci(H, "ll_weighted"),
                          "weighted_minus_uniform": block_ci(H, "ll_weighted", "ll_uniform"),
-                         "weighted_minus_widths": block_ci(H, "ll_weighted", "ll_widths")},
+                         "weighted_minus_widths": block_ci(H, "ll_weighted", "ll_widths"), **holdings_extra(H)},
             "actions": {"n": len(A), "prior": block_ci(A, "prior"), "stats": block_ci(A, "stats"),
                         "weighted": block_ci(A, "weighted"),
                         "weighted_minus_stats": block_ci(A, "weighted", "stats"), "ece_weighted": ece(A)},

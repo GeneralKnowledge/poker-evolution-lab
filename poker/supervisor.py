@@ -44,7 +44,7 @@ def legal(obs, a: Action) -> bool:
 class SupervisedAgent:
     def __init__(self, inner, control_file: str | None = None, time_limit: float = 2.0):
         self.__dict__.update(inner=inner, control_file=control_file, time_limit=time_limit, state="run",
-                             pending=None, events=[], counts={"decisions": 0, "timeouts": 0, "crashes": 0, "illegal": 0,
+                             pending=None, played=[], events=[], counts={"decisions": 0, "timeouts": 0, "crashes": 0, "illegal": 0,
                                                 "paused_s": 0.0}, times=[])
 
     def __getattr__(self, k):
@@ -82,6 +82,7 @@ class SupervisedAgent:
         if self.pending is not None:  # a timed-out decision still running: let it finish, discard its result
             self.pending.join()
             self.__dict__["pending"] = None
+            self._mark_superseded()
         t_wait = time.time()
         while self._control() == "pause":
             time.sleep(0.05)
@@ -103,21 +104,44 @@ class SupervisedAgent:
         dt = time.time() - t0
         self.times.append(dt)
         self.counts["decisions"] += 1
+        n_rec = len(getattr(self.inner, "receipts", []) or [])
         if th.is_alive():
             self.counts["timeouts"] += 1
             self.events.append(("timeout", round(dt, 3)))
             self.__dict__["pending"] = th
-            return safe_action(obs)
+            self.__dict__["pending_rec"] = n_rec  # its receipt, when it lands, is marked superseded
+            return self._play(obs, safe_action(obs), "timeout")
         if "e" in box:
             self.counts["crashes"] += 1
             self.events.append(("crash", f"{type(box['e']).__name__}: {box['e']}"[:200]))
-            return safe_action(obs)
+            return self._play(obs, safe_action(obs), "crash")
         a = box["a"]
         if not legal(obs, a):
             self.counts["illegal"] += 1
             self.events.append(("illegal", repr(a)))
-            return safe_action(obs)
+            self.__dict__["pending_rec"] = n_rec - 1
+            self._mark_superseded()
+            return self._play(obs, safe_action(obs), "illegal")
+        return self._play(obs, a, "agent")
+
+    def _play(self, obs, a, source):
+        """Exactly one action per decision leaves the supervisor; this log says which and why."""
+        self.played.append({"decision": self.counts["decisions"] - 1, "source": source, "kind": a.kind,
+                            "amount": a.amount})
         return a
+
+    def _mark_superseded(self):
+        rec = getattr(self.inner, "receipts", None)
+        k = self.__dict__.pop("pending_rec", None)
+        if rec is not None and k is not None and 0 <= k < len(rec):
+            rec[k]["superseded_by_supervisor"] = True
+
+    def finish(self):
+        """Call at the end of play: waits for a timed-out decision and marks its receipt."""
+        if self.pending is not None:
+            self.pending.join()
+            self.__dict__["pending"] = None
+            self._mark_superseded()
 
 
 class FaultInjector:

@@ -109,3 +109,42 @@ def test_supervisor_replaces_crashes_and_illegal_actions_and_stops():
 def test_power_matches_the_grand_plan_numbers():
     p = power(0.2)
     assert 180 <= p["sngs_needed"] <= 220
+
+
+class _Slow:
+    """Every 5th decision takes longer than the limit; keeps receipts like ReceiptAgent."""
+
+    def __init__(self):
+        self.n = 0
+        self.receipts = []
+
+    def new_hand(self, *a):
+        pass
+
+    def end_hand(self, *a):
+        pass
+
+    def explain(self):
+        return {}
+
+    def act(self, obs):
+        import time
+        self.n += 1
+        if self.n % 5 == 0:
+            time.sleep(0.15)
+        a = Action(CALL)
+        self.receipts.append({"seq": len(self.receipts), "action": {"kind": a.kind}})
+        return a
+
+
+def test_timeout_never_leaves_an_unresolved_or_duplicated_action():
+    from sng.situations import history_decisions
+    sup = SupervisedAgent(_Slow(), time_limit=0.05)
+    h = play_tournament([sup] + [make(s, 2) for s in FIELDS["soft"]], seating_for(0, 6), PRESETS["standard"], 62, 0, 0)
+    sup.finish()
+    mine = [1 for _h, _k, e, _o, _s in history_decisions(h) if e == 0]
+    assert sup.counts["timeouts"] > 0
+    assert len(mine) == sup.counts["decisions"] == len(sup.played)  # one action per decision, none extra
+    assert [p["decision"] for p in sup.played] == list(range(len(sup.played)))
+    sup_rec = [r for r in sup.inner.receipts if r.get("superseded_by_supervisor")]
+    assert len(sup_rec) == sup.counts["timeouts"]  # every late decision's receipt is marked, not counted as played

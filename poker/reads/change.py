@@ -12,7 +12,7 @@ from collections import deque
 
 
 class ChangeDetector:
-    def __init__(self, window: int = 25, z: float = 3.0, min_n: int = 15, discount: float = 0.2):
+    def __init__(self, window: int = 15, z: float = 3.0, min_n: int = 10, discount: float = 0.2):
         self.window, self.z, self.min_n, self.discount = window, z, min_n, discount
         self.recent: deque = deque(maxlen=window)
         self.old_hits = 0.0

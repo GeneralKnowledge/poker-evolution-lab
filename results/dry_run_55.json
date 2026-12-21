@@ -1,0 +1,31 @@
+{
+ "spec": "e1b_hu",
+ "seed": 55,
+ "limit_s": 0.5,
+ "faults": {
+  "crash": 0.01,
+  "stall": 0.005,
+  "stall_s": 0.8,
+  "illegal": 0.01
+ },
+ "sngs": 60,
+ "decisions": 4582,
+ "timeouts": 28,
+ "crashes": 45,
+ "illegal": 40,
+ "engine_errors": 0,
+ "receipts_complete": 60,
+ "p99_s": 0.0021,
+ "max_s": 0.0047,
+ "pause_held_decisions": 0,
+ "stopped": true,
+ "decisions_after_stop": 0,
+ "checks": {
+  "D1_no_illegal_at_table": true,
+  "D2_faults_handled": true,
+  "D3_time_limit": true,
+  "D4_receipts_complete": true,
+  "D5_pause_and_stop": true
+ },
+ "pass": true
+}

@@ -10,6 +10,13 @@ every training and tuning set; they are evaluation opponents only. Each truthful
   sizer       deceptive sizer: bets big with bluffs and small with value (the reverse of a size tell)
   randomiser  ignores its cards: fixed action frequencies and random sizes
   adapter     adapts to the table: bluffs more when the players it faces fold too much, less when they call
+  drifter     gradual change: aggression drifts from tight to aggressive over 120 hands (no single switch point)
+  feeder      deliberately misleading evidence: value-only for its first 40 hands (so it looks honest), then
+              bluffs heavily with the same sizes
+
+Each type also exists as a fixed opponent (`adv:<kind>,fixed`): the same player with its change switched off
+(tilt never tilts, switcher stays tight, adapter never adapts, drifter stays tight, feeder stays honest), so a
+result can be split into "beats the style" and "copes with the change".
 """
 from __future__ import annotations
 
@@ -24,6 +31,45 @@ class _Moded(GenomeAgent):
         self.mode = style
         self.genome = {**STARTING_STYLES[style], **over}
         self.p = {**self.DEFAULTS, **to_params(self.genome)}
+
+
+class Drifter(_Moded):
+    name = "adv_drifter"
+
+    def __init__(self, seed=0, hands=120):
+        super().__init__(seed, STARTING_STYLES["tight"])
+        self.mode, self.hands, self.hand_no = "tight", hands, 0
+        self.switch_log: list[tuple[int, str]] = [(0, "drift start")]
+        self.fixed = False
+
+    def end_hand(self, res):
+        super().end_hand(res)
+        self.hand_no += 1
+        if self.fixed:
+            return
+        x = min(1.0, self.hand_no / self.hands)
+        t, a = STARTING_STYLES["tight"], STARTING_STYLES["aggressive"]
+        self.genome = {k: t[k] + x * (a[k] - t[k]) for k in t}
+        self.p = {**self.DEFAULTS, **to_params(self.genome)}
+        self.mode = f"drift {x:.2f}"
+
+
+class Feeder(_Moded):
+    name = "adv_feeder"
+
+    def __init__(self, seed=0, honest_hands=40):
+        super().__init__(seed, {**STARTING_STYLES["tight"], "bluff": 0.0})
+        self.mode, self.honest, self.hand_no = "honest", honest_hands, 0
+        self.switch_log: list[tuple[int, str]] = []
+        self.fixed = False
+
+    def end_hand(self, res):
+        super().end_hand(res)
+        self.hand_no += 1
+        if not self.fixed and self.hand_no == self.honest:
+            self.set_style("bluffer", bluff=0.4)
+            self.mode = "bluffing"
+            self.switch_log.append((self.hand_no, "bluffing"))
 
 
 class Mistake(_Moded):
@@ -143,8 +189,20 @@ def _random_legal(obs, rng) -> Action:
 
 
 POP = {"mistake": Mistake, "tilt": Tilt, "switcher": Switcher, "sizer": Sizer, "randomiser": Randomiser,
-       "adapter": Adapter}
+       "adapter": Adapter, "drifter": Drifter, "feeder": Feeder}
 
 
-def make_adv(kind: str, seed: int):
-    return POP[kind](seed)
+def make_adv(spec: str, seed: int):
+    kind, _, opt = spec.partition(",")
+    a = POP[kind](seed)
+    if opt == "fixed":
+        a.fixed = True
+        if kind == "tilt":
+            a.trigger = 10**9
+        elif kind == "switcher":
+            a.next = 10**9
+        elif kind == "adapter":
+            a.end_hand = lambda res, _a=a: GenomeAgent.end_hand(_a, res)
+        elif kind == "mistake":
+            a.rate = 0.0
+    return a

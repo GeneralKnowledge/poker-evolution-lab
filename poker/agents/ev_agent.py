@@ -1,6 +1,7 @@
 """EV decision candidate (grand plan M4 "Uses its reads"), basic version.
 
-Pre-flop play and every multiway or thin-evidence spot are the Level 1 reference's (fallback, counted). In a
+Pre-flop play and every multiway or thin-evidence spot are the Level 1 reference's (fallback, counted, and
+written into the decision's reason as `guard`, so weak evidence never influences a decision silently). In a
 heads-up post-flop spot against an opponent seen for at least `min_hands` hands, the agent:
   1. builds the opponent's weighted 1,326-combo range from this hand's public actions (poker.reads.ranges),
   2. samples `samples` opponent hands from it plus one random runout each, scoring win / tie / loss,
@@ -45,12 +46,16 @@ class EVAgent(E1BHUAgent):
         opp = [s for s in range(obs.n_players) if s != obs.seat and obs.active[s]]
         if len(opp) != 1:
             self.counts["fallback_multiway"] += 1
-            return super()._postflop(obs)
+            a = super()._postflop(obs)
+            self.last["guard"] = "reference: multiway (reads not used)"
+            return a
         o = opp[0]
         name = obs.players[o]
         if self.reads.hands(name) < self.min_hands:
             self.counts["fallback_thin"] += 1
-            return super()._postflop(obs)
+            a = super()._postflop(obs)
+            self.last["guard"] = f"reference: thin evidence ({self.reads.hands(name)} < {self.min_hands} hands)"
+            return a
         self.counts["ev"] += 1
         return self._ev_decision(obs, o, name)
 
