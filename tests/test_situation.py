@@ -188,3 +188,32 @@ def test_situated_reference_plays_identically():
     strip = lambda h: [x for x in h["hands"]]  # noqa: E731
     assert strip(a) == strip(b) and a["finish"] == b["finish"]
     assert agents[0].errors == []
+
+
+# ---------------------------------------------------------------- tournament lifecycle (6 -> 2 players)
+def test_lifecycle_transitions_and_positions(monkeypatch):
+    """Every table size from six to heads-up, blind/button rotation over live seats, and a hand with two or
+    more eliminations, all with the situation checked against PokerKit at every decision."""
+    monkeypatch.setattr(game, "CHECK_SITUATION", True)
+    sizes, multi_bust = set(), 0
+    for t in range(12):
+        hist, _ = _tournament(seed=4330, t=t)
+        hands = hist["hands"]
+        for a, b in zip(hands, hands[1:]):
+            n = len(a["seats"])
+            sizes.add(n)
+            # the button (PokerKit index n-1) of the next hand is the next live physical seat after this button
+            btn, live_next = a["seats"][-1], set(b["seats"])
+            assert b["seats"][-1] == next(s for s in ((btn + k) % 6 for k in range(1, 7)) if s in live_next)
+            if len(b["seats"]) <= n - 2:
+                multi_bust += 1
+        sizes.add(len(hands[-1]["seats"]))
+        for _h, _k, _e, obs, sit in history_decisions(json.loads(json.dumps(hist))):
+            names = [seat_name(s, sit.n) for s in range(sit.n)]
+            assert len(set(names)) == sit.n
+            if sit.n == 2:
+                assert sit.position == ("BTN" if sit.seat == 1 else "BB") and sit.order[0] == (1 if sit.street == 0 else 0)
+            else:
+                assert names[0] == "SB" and names[1] == "BB" and names[-1] == "BTN"
+    assert sizes >= {6, 5, 4, 3, 2}
+    assert multi_bust >= 1
