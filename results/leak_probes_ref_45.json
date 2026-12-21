@@ -16,7 +16,11 @@
      },
      "max_excess": 0.402,
      "tested": true,
-     "pass": false
+     "pass": false,
+     "ci95": [
+      0.389,
+      0.415
+     ]
     },
     "0.85-1.15": {
      "n": 23689,
@@ -27,7 +31,11 @@
      },
      "max_excess": 0.11,
      "tested": true,
-     "pass": false
+     "pass": false,
+     "ci95": [
+      0.104,
+      0.116
+     ]
     },
     "allin": {
      "n": 10667,
@@ -38,7 +46,11 @@
      },
      "max_excess": 0.172,
      "tested": true,
-     "pass": false
+     "pass": false,
+     "ci95": [
+      0.165,
+      0.18
+     ]
     }
    },
    "pass": false
@@ -56,7 +68,11 @@
      "one_minus_mdf": 0.494,
      "excess": 0.084,
      "tested": true,
-     "pass": true
+     "pass": true,
+     "ci95": [
+      0.067,
+      0.102
+     ]
     },
     ">1.15": {
      "n": 6449,
@@ -64,7 +80,11 @@
      "one_minus_mdf": 0.563,
      "excess": 0.13,
      "tested": true,
-     "pass": true
+     "pass": true,
+     "ci95": [
+      0.113,
+      0.147
+     ]
     },
     "0.4-0.6": {
      "n": 13250,
@@ -72,7 +92,11 @@
      "one_minus_mdf": 0.318,
      "excess": 0.194,
      "tested": true,
-     "pass": false
+     "pass": false,
+     "ci95": [
+      0.182,
+      0.207
+     ]
     },
     "<0.4": {
      "n": 5319,
@@ -80,7 +104,11 @@
      "one_minus_mdf": 0.179,
      "excess": 0.117,
      "tested": true,
-     "pass": true
+     "pass": true,
+     "ci95": [
+      0.103,
+      0.131
+     ]
     },
     "0.6-0.85": {
      "n": 5329,
@@ -88,7 +116,11 @@
      "one_minus_mdf": 0.421,
      "excess": 0.11,
      "tested": true,
-     "pass": true
+     "pass": true,
+     "ci95": [
+      0.095,
+      0.126
+     ]
     }
    },
    "pass": false
@@ -96,7 +128,8 @@
   "P4": {
    "pass": null,
    "note": "not measured: histories do not store intended probabilities"
-  }
+  },
+  "decided_on": "upper 95% bound over tournament blocks"
  },
  "fields": {
   "45_six_competent_A.jsonl.gz": {

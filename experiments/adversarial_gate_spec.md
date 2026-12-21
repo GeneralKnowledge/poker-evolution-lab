@@ -58,3 +58,24 @@ depth and ICM; the cash exploiter is not transplanted.
   including hands the target folded out of, and exploits what it finds. Added once X1-X4 are established.
 - Transfer: whether an exploit generalises from one bot to a strategy class and to changing, human-like
   opponents (competent with occasional mistakes, tight turning impatient, aggressive turning passive).
+
+## Amendment 1 (21 December 2026, user decision 19:27 on the grand-plan implementation check)
+Source: https://claude.ai/artifact/CC8SQ7Lkz1JA1QMqD6WrT9 (findings G1-G6). Governing roadmap: the Poker AI grand
+plan (M0-M8, H). This gate is M2's gate and the acceptance test for every strategic candidate after M2.
+
+1. **P3 formula (G1, bug fix).** 1 - MDF = bet / (pot before the bet + bet) = to_call / pot, because the
+   situation's pot already holds the bet faced. The first version used to_call / (pot + to_call), the caller's
+   pot odds, and overstated the excess by 0.08-0.17. Fixed in 8a66f82; the reference's dev-45 result was re-run.
+2. **Decided on bounds (G5).** `leak_probes.py` resamples tournament blocks (1,000 replicates; every field shares
+   the block's cards) and decides P1 and P3 on the upper 95% bound. `--ref-hist` gives the bound of candidate
+   minus reference on the same resampled blocks.
+3. **Absolute ceiling for M2 (G3).** Besides non-inferiority, M2 passes only if, for every exploiter and table,
+   the upper 95% bound of edge(X, candidate) is below 10 bb/100 in cash, and the SNG table below (4) shows no
+   exploiter costing the candidate more than the per-field payout margin (0.05 buy-ins, upper bound).
+4. **SNG exploiter table (G2), mandatory for M2.** Cash results stay diagnostics. Each exploiter X1-X3 takes one
+   seat of a six-entrant SNG with the target and four field opponents (the frozen Level 1 fields); the control
+   puts `balanced` in that seat on the same deals and rotations. Gate measure: the target's loss of payout return
+   and of all-in-adjusted chip EV, (target with control) - (target with X), paired by block, by field and by
+   stack band; the exploiter's own gain is reported beside it. Code: `research/exploiter_sng.py`.
+5. **Confirm seeds (G6).** `exploiter_eval.py --confirm` accepts fresh confirm seeds 9906-9999 for frozen
+   candidate runs; development stays on dev/monitor seeds.

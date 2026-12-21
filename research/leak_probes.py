@@ -48,6 +48,7 @@ def one_file(path, samples=150):
     bets = Counter()                      # (bin, class) -> n   [P1]
     cells = defaultdict(Counter)          # cell -> action counts [P2]
     facing = defaultdict(Counter)         # bin -> fold / continue, sum of 1-MDF [P3]
+    blocks = defaultdict(lambda: {"bets": Counter(), "facing": defaultdict(Counter)})  # tournament block -> P1/P3 counts
     with gzip.open(path, "rt") as f:
         for line in f:
             hist = json.loads(line)
@@ -66,6 +67,7 @@ def one_file(path, samples=150):
                 if sit.to_call == 0 and kind == "r":
                     frac = (amt - sit.my_bet) / max(1, sit.pot)
                     bets[("allin" if allin else size_bin(frac), cls)] += 1
+                    blocks[hist["t"]]["bets"][("allin" if allin else size_bin(frac), cls)] += 1
                 if sit.to_call > 0 and sit.n_in_hand == 2:
                     before = sit.pot - sit.to_call  # pot before the bet we face (our own bet is 0 on a first bet)
                     b = size_bin(sit.to_call / max(1, before))
@@ -75,7 +77,12 @@ def one_file(path, samples=150):
                     # face). Before 21 Dec 19:3xZ this used to_call / (pot + to_call), the caller's pot odds, which
                     # is smaller and overstated the excess.
                     facing[b]["alpha_sum"] += sit.to_call / max(1, sit.pot)
-    return bets, {str(c): dict(v) for c, v in cells.items()}, {b: dict(v) for b, v in facing.items()}
+                    fb = blocks[hist["t"]]["facing"][b]
+                    fb["n"] += 1
+                    fb["fold"] += act == "fold"
+                    fb["alpha_sum"] += sit.to_call / max(1, sit.pot)
+    blk = {t: {"bets": dict(v["bets"]), "facing": {b: dict(x) for b, x in v["facing"].items()}} for t, v in blocks.items()}
+    return bets, {str(c): dict(v) for c, v in cells.items()}, {b: dict(v) for b, v in facing.items()}, blk
 
 
 def summarise(bets, cells, facing, mix_cells=None):
@@ -123,7 +130,7 @@ def summarise(bets, cells, facing, mix_cells=None):
 
 def merge(parts):
     bets, cells, facing = Counter(), defaultdict(Counter), defaultdict(Counter)
-    for b, c, f in parts:
+    for b, c, f, *_ in parts:
         bets.update(b)
         for k, v in c.items():
             cells[k].update(v)
@@ -132,23 +139,98 @@ def merge(parts):
     return bets, cells, facing
 
 
+def _block_stats(parts, ids):
+    """P1 max excess per bin and P3 excess per bucket from the blocks `ids` (with repeats), pooled over files."""
+    bets, fac = Counter(), defaultdict(Counter)
+    for part in parts:
+        blk = part[3]
+        for t in ids:
+            v = blk.get(t)
+            if v is None:
+                continue
+            bets.update(v["bets"])
+            for b, x in v["facing"].items():
+                fac[b].update(x)
+    tot = Counter()
+    for (b, c), n in bets.items():
+        tot[c] += n
+    nt = sum(tot.values())
+    p1 = {}
+    for b in [lab for *_, lab in SIZE_BINS] + ["allin"]:
+        nb = sum(bets.get((b, c), 0) for c in CLASSES)
+        if nb and nt:
+            p1[b] = max(bets.get((b, c), 0) / nb - tot[c] / nt for c in CLASSES)
+    p3 = {b: x["fold"] / x["n"] - x["alpha_sum"] / x["n"] for b, x in fac.items() if x["n"]}
+    return p1, p3
+
+
+def bootstrap(parts, ref_parts=None, reps=1000, seed=0):
+    """95% intervals by resampling tournament blocks (the paired unit; every field shares the block's cards).
+    With ref_parts, the interval is for candidate minus reference on the same resampled blocks."""
+    ids = sorted({t for part in parts for t in part[3]})
+    rng = random.Random(seed)
+    draws = defaultdict(list)
+    for _ in range(reps):
+        pick = [ids[rng.randrange(len(ids))] for _ in ids]
+        p1, p3 = _block_stats(parts, pick)
+        if ref_parts is not None:
+            r1, r3 = _block_stats(ref_parts, pick)
+            p1 = {b: v - r1[b] for b, v in p1.items() if b in r1}
+            p3 = {b: v - r3[b] for b, v in p3.items() if b in r3}
+        for b, v in p1.items():
+            draws[("P1", b)].append(v)
+        for b, v in p3.items():
+            draws[("P3", b)].append(v)
+    out = {"P1": {}, "P3": {}, "blocks": len(ids), "reps": reps}
+    for (probe, b), v in draws.items():
+        v.sort()
+        out[probe][b] = [round(v[int(0.025 * len(v))], 3), round(v[min(len(v) - 1, int(0.975 * len(v)))], 3)]
+    return out
+
+
+def apply_bounds(summary, ci):
+    """Frozen spec: decide on the upper 95% bound, not the point estimate."""
+    for b, v in summary["P1"]["bins"].items():
+        if v["tested"] and b in ci["P1"]:
+            v["ci95"] = ci["P1"][b]
+            v["pass"] = ci["P1"][b][1] <= 0.10
+    summary["P1"]["pass"] = all(v["pass"] for v in summary["P1"]["bins"].values() if v["tested"])
+    for b, v in summary["P3"]["buckets"].items():
+        if v["tested"] and b in ci["P3"]:
+            v["ci95"] = ci["P3"][b]
+            v["pass"] = ci["P3"][b][1] <= 0.15
+    summary["P3"]["pass"] = all(v["pass"] for v in summary["P3"]["buckets"].values() if v["tested"])
+    summary["decided_on"] = "upper 95% bound over tournament blocks"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("hist", nargs="+")
     ap.add_argument("--out")
     ap.add_argument("--mix-spec", help="frozen intended-mix cells for the candidate (experiments/gate/mix_spec_*.json)")
+    ap.add_argument("--ref-hist", nargs="+", help="reference histories, same fields/seeds/blocks (non-inferiority)")
+    ap.add_argument("--reps", type=int, default=1000)
     a = ap.parse_args()
     mix = set(json.load(open(a.mix_spec))["cells"]) if a.mix_spec else None
     with Pool(4) as p:
         parts = p.map(one_file, a.hist)
     res = {"pooled": summarise(*merge(parts), mix_cells=mix), "fields": {}, "mix_spec": a.mix_spec}
+    apply_bounds(res["pooled"], bootstrap(parts, reps=a.reps))
+    if a.ref_hist:
+        with Pool(4) as p:
+            ref_parts = p.map(one_file, a.ref_hist)
+        diff = bootstrap(parts, ref_parts, reps=a.reps)
+        res["vs_reference"] = {"ci95": diff, "P1_pass": all(v[1] <= 0.02 for v in diff["P1"].values()),
+                               "P3_pass": all(v[1] <= 0.02 for v in diff["P3"].values()),
+                               "rule": "upper 95% bound of candidate - reference <= 0.02 per bin / bucket"}
     for path, part in zip(a.hist, parts):
         res["fields"][os.path.basename(path)] = summarise(*merge([part]), mix_cells=mix)
     pooled = res["pooled"]
     print(json.dumps({k: pooled[k]["pass"] for k in ("P1", "P2", "P3", "P4")}))
     print("P1", json.dumps(pooled["P1"]["base"]), json.dumps({b: (v["n"], v["share"], v["max_excess"]) for b, v in pooled["P1"]["bins"].items()}))
     print("P2 tested", pooled["P2"]["intended_mix_cells_tested"], "pure", pooled["P2"]["pure"][:8])
-    print("P3", json.dumps({b: (v["n"], v["fold"], v["one_minus_mdf"], v["excess"]) for b, v in pooled["P3"]["buckets"].items()}))
+    print("P3", json.dumps({b: (v["n"], v["fold"], v["one_minus_mdf"], v["excess"], v.get("ci95")) for b, v in pooled["P3"]["buckets"].items()}))
+    print("P1 ci", json.dumps({b: v.get("ci95") for b, v in pooled["P1"]["bins"].items()}))
     if a.out:
         json.dump(res, open(a.out, "w"), indent=1)
 
