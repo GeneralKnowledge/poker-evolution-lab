@@ -1,0 +1,107 @@
+{
+ "spec": "e1b_hu",
+ "seed": 47,
+ "blocks": 20,
+ "fields": {
+  "soft": {
+   "tournaments": 120,
+   "decisions": 8207,
+   "R1": 120,
+   "R2": 120,
+   "R3": 120,
+   "R4": 120,
+   "R5": 120,
+   "examples": []
+  },
+  "competent": {
+   "tournaments": 120,
+   "decisions": 7239,
+   "R1": 120,
+   "R2": 120,
+   "R3": 120,
+   "R4": 120,
+   "R5": 120,
+   "examples": []
+  },
+  "deceptive": {
+   "tournaments": 120,
+   "decisions": 8000,
+   "R1": 120,
+   "R2": 120,
+   "R3": 120,
+   "R4": 120,
+   "R5": 120,
+   "examples": []
+  },
+  "weak_station": {
+   "tournaments": 120,
+   "decisions": 9376,
+   "R1": 120,
+   "R2": 120,
+   "R3": 120,
+   "R4": 120,
+   "R5": 120,
+   "examples": []
+  },
+  "weak_passive": {
+   "tournaments": 120,
+   "decisions": 10099,
+   "R1": 120,
+   "R2": 120,
+   "R3": 120,
+   "R4": 120,
+   "R5": 120,
+   "examples": []
+  },
+  "weak_lag": {
+   "tournaments": 120,
+   "decisions": 6404,
+   "R1": 120,
+   "R2": 120,
+   "R3": 120,
+   "R4": 120,
+   "R5": 120,
+   "examples": []
+  },
+  "weak_fitfold": {
+   "tournaments": 120,
+   "decisions": 9666,
+   "R1": 120,
+   "R2": 120,
+   "R3": 120,
+   "R4": 120,
+   "R5": 120,
+   "examples": []
+  },
+  "weak_beginner": {
+   "tournaments": 120,
+   "decisions": 7617,
+   "R1": 120,
+   "R2": 120,
+   "R3": 120,
+   "R4": 120,
+   "R5": 120,
+   "examples": []
+  },
+  "weak_mixed": {
+   "tournaments": 120,
+   "decisions": 8579,
+   "R1": 120,
+   "R2": 120,
+   "R3": 120,
+   "R4": 120,
+   "R5": 120,
+   "examples": []
+  }
+ },
+ "total": {
+  "tournaments": 1080,
+  "decisions": 75187,
+  "R1": 1080,
+  "R2": 1080,
+  "R3": 1080,
+  "R4": 1080,
+  "R5": 1080
+ },
+ "pass": true
+}
