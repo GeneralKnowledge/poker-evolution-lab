@@ -1,0 +1,42 @@
+{
+ "status": "EXPLORATORY (dev seed 436); ranges held fixed, so this measures Monte Carlo noise only, not whether the ranges themselves are right",
+ "samples_precise": 4000,
+ "tables": {
+  "soft": {
+   "call": {
+    "n": 63,
+    "mean_recorded_eq": 0.4345,
+    "mean_precise_eq": 0.4287,
+    "mean_bias_recorded_minus_precise": 0.0057,
+    "bias_se": 0.0057,
+    "decision_flips_with_precise_eq": 6
+   },
+   "fold": {
+    "n": 328,
+    "mean_recorded_eq": 0.1785,
+    "mean_precise_eq": 0.1821,
+    "mean_bias_recorded_minus_precise": -0.0037,
+    "bias_se": 0.0018,
+    "decision_flips_with_precise_eq": 6
+   }
+  },
+  "styles": {
+   "call": {
+    "n": 145,
+    "mean_recorded_eq": 0.4512,
+    "mean_precise_eq": 0.4453,
+    "mean_bias_recorded_minus_precise": 0.0059,
+    "bias_se": 0.004,
+    "decision_flips_with_precise_eq": 11
+   },
+   "fold": {
+    "n": 312,
+    "mean_recorded_eq": 0.2031,
+    "mean_precise_eq": 0.2071,
+    "mean_bias_recorded_minus_precise": -0.004,
+    "bias_se": 0.0018,
+    "decision_flips_with_precise_eq": 16
+   }
+  }
+ }
+}

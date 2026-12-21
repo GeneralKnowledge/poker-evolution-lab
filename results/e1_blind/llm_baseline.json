@@ -1,0 +1,96 @@
+{
+ "status": "EXPLORATORY",
+ "prereg": "experiments/e1_blind_diagnosis_prereg.md",
+ "samples": {
+  "S1": {
+   "baseline": {
+    "Agent X": {
+     "rates": {
+      "calls_too_much": 0.303,
+      "bluffs_into_callers": 0.175,
+      "folds_too_much": 0.0505,
+      "oversized_value": 0.0167
+     },
+     "top3": [
+      "bluffs_into_callers",
+      "folds_too_much",
+      "calls_too_much"
+     ]
+    },
+    "Agent Y": {
+     "rates": {
+      "calls_too_much": 0.1635,
+      "bluffs_into_callers": 0.0,
+      "folds_too_much": 0.0192,
+      "oversized_value": 0.0167
+     },
+     "top3": [
+      "oversized_value",
+      "calls_too_much",
+      "folds_too_much"
+     ]
+    }
+   }
+  },
+  "S2": {
+   "baseline": {
+    "Agent X": {
+     "rates": {
+      "calls_too_much": 0.3059,
+      "bluffs_into_callers": 0.15,
+      "folds_too_much": 0.1176,
+      "oversized_value": 0.0167
+     },
+     "top3": [
+      "oversized_value",
+      "folds_too_much",
+      "bluffs_into_callers"
+     ]
+    },
+    "Agent Y": {
+     "rates": {
+      "calls_too_much": 0.1792,
+      "bluffs_into_callers": 0.0167,
+      "folds_too_much": 0.0094,
+      "oversized_value": 0.0
+     },
+     "top3": [
+      "calls_too_much",
+      "bluffs_into_callers",
+      "folds_too_much"
+     ]
+    }
+   }
+  },
+  "S3": {
+   "baseline": {
+    "Agent X": {
+     "rates": {
+      "calls_too_much": 0.2556,
+      "bluffs_into_callers": 0.1833,
+      "folds_too_much": 0.1333,
+      "oversized_value": 0.0417
+     },
+     "top3": [
+      "bluffs_into_callers",
+      "folds_too_much",
+      "oversized_value"
+     ]
+    },
+    "Agent Y": {
+     "rates": {
+      "calls_too_much": 0.2059,
+      "bluffs_into_callers": 0.0083,
+      "folds_too_much": 0.0294,
+      "oversized_value": 0.025
+     },
+     "top3": [
+      "calls_too_much",
+      "oversized_value",
+      "folds_too_much"
+     ]
+    }
+   }
+  }
+ }
+}

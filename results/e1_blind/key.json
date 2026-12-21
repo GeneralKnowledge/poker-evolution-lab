@@ -1,0 +1,27 @@
+{
+ "agents": {
+  "E1-A": "Agent Y",
+  "PPO s48": "Agent X"
+ },
+ "tables": {
+  "soft": "T4",
+  "styles": "T2",
+  "adversarial": "T3",
+  "5xE1-A": "T1"
+ },
+ "seeds": [
+  438,
+  439
+ ],
+ "decks": 40,
+ "pool_sizes": {
+  "E1-A/soft": 637,
+  "E1-A/styles": 696,
+  "E1-A/adversarial": 632,
+  "E1-A/5xE1-A": 708,
+  "PPO s48/soft": 994,
+  "PPO s48/styles": 888,
+  "PPO s48/adversarial": 1040,
+  "PPO s48/5xE1-A": 910
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "seed": 436,
+ "decks": 100,
+ "status": "EXPLORATORY (dev seed)",
+ "runs": {
+  "e1a/soft": {
+   "decisions": 1012,
+   "hands": 600,
+   "actions": {
+    "fold": 506,
+    "raise": 113,
+    "check": 217,
+    "bet": 97,
+    "call": 63,
+    "all-in": 16
+   },
+   "seconds_plain": 3.1,
+   "seconds_recording": 2.8,
+   "bytes_per_decision_json": 4531,
+   "shown_hands_checked_against_range": 868,
+   "shown_hands_inside_estimated_preflop_range": 513,
+   "bets_with_fold_estimate": 112,
+   "mean_expected_fold": 0.169,
+   "observed_all_folded": 0.0
+  },
+  "e1a/styles": {
+   "decisions": 972,
+   "hands": 600,
+   "actions": {
+    "fold": 470,
+    "raise": 117,
+    "call": 145,
+    "check": 114,
+    "bet": 118,
+    "all-in": 8
+   },
+   "seconds_plain": 4.3,
+   "seconds_recording": 4.4,
+   "bytes_per_decision_json": 4013,
+   "shown_hands_checked_against_range": 170,
+   "shown_hands_inside_estimated_preflop_range": 130,
+   "bets_with_fold_estimate": 133,
+   "mean_expected_fold": 0.399,
+   "observed_all_folded": 0.391
+  },
+  "ppo_s48/soft": {
+   "decisions": 1567,
+   "hands": 600,
+   "actions": {
+    "call": 241,
+    "check": 332,
+    "fold": 428,
+    "raise": 235,
+    "bet": 278,
+    "all-in": 53
+   },
+   "seconds_plain": 2.4,
+   "seconds_recording": 3.2,
+   "bytes_per_decision_json": 5806,
+   "shown_hands_checked_against_range": 0,
+   "shown_hands_inside_estimated_preflop_range": 0,
+   "bets_with_fold_estimate": 0,
+   "mean_expected_fold": 0.0,
+   "observed_all_folded": 0.0
+  },
+  "ppo_s48/styles": {
+   "decisions": 1205,
+   "hands": 600,
+   "actions": {
+    "call": 189,
+    "check": 175,
+    "fold": 405,
+    "raise": 194,
+    "all-in": 14,
+    "bet": 228
+   },
+   "seconds_plain": 4.2,
+   "seconds_recording": 5.3,
+   "bytes_per_decision_json": 5404,
+   "shown_hands_checked_against_range": 0,
+   "shown_hands_inside_estimated_preflop_range": 0,
+   "bets_with_fold_estimate": 0,
+   "mean_expected_fold": 0.0,
+   "observed_all_folded": 0.0
+  }
+ }
+}

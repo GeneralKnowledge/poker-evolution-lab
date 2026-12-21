@@ -26,6 +26,7 @@ This lab moved here from GeneralKnowledge/1060 (`poker-evolution-lab/`) with its
 | `poker/strategy/` | Cards, Monte Carlo equity (phevaluator), ranges, pot odds, bet sizing |
 | `poker/agents/` | Agent base, the five E1 opponents, the E1-A mathematical agent, opponent model |
 | `poker/evaluation/` | Per-agent metrics and confidence intervals |
+| `poker/thought/` | Thought records per decision, counterfactual replay, grounded explanations (T1-T6, `docs/thought_process.md`) |
 | `poker/representation/` | C0: layer 1 exact state (lossless packing), layer 2 strategic features, stratum tags |
 | `sng/` | Six-entrant Sit & Go simulator: schedule, payouts, ICM, complete histories, independent replay, paired runner ([sng/README.md](sng/README.md)) |
 | `tournaments/` | Seat rotation, duplicate decks, parallel runner, E1 gate, throughput benchmark, leaderboards, Hall of Fame, decision recorder |
