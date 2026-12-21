@@ -41,3 +41,9 @@ reach non-inferiority. The losses are concentrated against weak opponents, where
 game gives up the exploitation E1-B+HU gets (e.g. fit-or-fold players who fold to normal raises). Against E1-A the
 push/fold strategy is level or slightly ahead. This is a result about the restricted preflop game under check-down
 continuation and the current opponents; it says nothing about a full heads-up solver.
+
+## Decision (user, 21 December 18:36)
+
+Recorded as negative. No confirmation on seed 9905 (seed stays unused). E1-B+HU stays the heads-up reference.
+The solver is kept as a regression test (tests/test_pushfold_regression.py) and as a tool for
+restricted-game exploitability and labels. Next work: 2B stack-aware preflop.

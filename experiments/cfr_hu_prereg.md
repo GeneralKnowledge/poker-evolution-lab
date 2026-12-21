@@ -1,4 +1,4 @@
-# Experiment 1: heads-up preflop action expansion under a fixed check-down continuation model — pre-registration (DRAFT, not frozen)
+# Experiment 1: heads-up preflop action expansion under a fixed check-down continuation model — pre-registration (CLOSED after dev screen: negative, no confirmation run; user 21 Dec 18:36)
 
 Frozen Level 1 contract: https://claude.ai/artifact/77f2ZztjQXKND56jiuDMvf. Margins as frozen there.
 
