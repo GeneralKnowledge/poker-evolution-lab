@@ -59,6 +59,11 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base in ("baitswitch", "showbluffer"):  # dev-pool adversaries for adaptive agents
         from poker.agents.adversaries import BaitSwitch, ShowBluffer
         return {"baitswitch": BaitSwitch, "showbluffer": ShowBluffer}[base](seed)
+    if base == "profile":  # "profile:<value|bluffer|aggbal|station|switch>" E1-B attack-test opponents
+        from poker.agents.profiles import PROFILES, ProfileAgent, SwitchProfile
+        if args.startswith("switch"):
+            return SwitchProfile(seed, int(args.partition(",")[2] or 100))
+        return ProfileAgent(seed, **PROFILES[args])
     if base == "e1b":  # "e1b:<uniform|conf>,<delta>" E1-B post-flop calling diagnostic arms
         from poker.agents.e1b import E1BAgent
         mode, _, delta = args.partition(",")

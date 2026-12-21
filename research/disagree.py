@@ -54,6 +54,10 @@ TABLES = {
     "5xE1-A": ["mathematical"] * 5,
     "mixed": ["station", "aggressive", f"sharingan:{PORT}", "mathematical", "style:bluffer"],
 }
+ORIGINAL_TABLES = list(TABLES)
+# E1-B attack test (experiments/e1b_attack_prereg.md): five copies of one frozen profile
+for _p in ("value", "bluffer", "aggbal", "station", "switch"):
+    TABLES[f"p_{_p}"] = [f"profile:{_p}"] * 5
 REFS = {"sharingan": f"sharingan:{PORT}", "fullhouse": "fullhouse"}
 BB, SB, STACK = 100, 50, 10000
 USED = {0: 0, 1: 4, 2: 6, 3: 8}  # board+burn cards dealt before the decision, by street
@@ -95,18 +99,27 @@ class Shadow(Agent):
         self.seat, self.k = seat, 0
         self.inner.new_hand(seat, n)
         for r in self.refs.values():
-            r.new_hand(seat, n)
+            if r != "nodelta":
+                r.new_hand(seat, n)
 
     def end_hand(self, result):
         self.inner.end_hand(result)
         for r in self.refs.values():
-            r.end_hand(result)
+            if r != "nodelta":
+                r.end_hand(result)
 
     def act(self, obs):
         before = copy.deepcopy(self.inner)
         a = norm(self.inner.act(obs), obs)
         why = dict(self.inner.last)
-        refs = {n: norm(r.act(obs), obs) for n, r in self.refs.items()}
+        refs = {}
+        for n, r in self.refs.items():
+            if r == "nodelta":  # the actor itself with its E1-B call-margin shift off (same beliefs, same RNG)
+                twin = copy.deepcopy(before)
+                twin.delta = 0.0
+                refs[n] = norm(twin.act(obs), obs)
+            else:
+                refs[n] = norm(r.act(obs), obs)
         dis = {n: b for n, b in refs.items() if not same(a, b, obs)}
         if dis:
             prior = copy.deepcopy(before)
@@ -217,14 +230,15 @@ def classify(spot, ref):
 
 
 def work(args):
-    table, seed, start, stop, K = args
+    table, seed, start, stop, K = args[:5]
+    actor, refs = (args[5], args[6]) if len(args) > 5 else ("mathematical", REFS)
     from poker.strategy.equity import preflop_percentile_table
     preflop_percentile_table()
-    lineup = ["mathematical"] + TABLES[table]
+    lineup = [actor] + TABLES[table]
     n = len(lineup)
     agents = [make(name, seed * 7919 + i * 104729 + start) for i, name in enumerate(lineup)]
-    ref_makers = {r: (lambda s=s: make(s, 1)) for r, s in REFS.items()}
-    shadow = Shadow(agents[0], {r: f() for r, f in ref_makers.items()})
+    ref_makers = {r: (lambda s=s: make(s, 1)) for r, s in refs.items() if s != "nodelta"}
+    shadow = Shadow(agents[0], {r: (ref_makers[r]() if r in ref_makers else "nodelta") for r in refs})
     names = [f"P{i + 1}" for i in range(n)]
     rows, n_dec = [], 0
     for k in range(start, stop):
@@ -232,7 +246,8 @@ def work(args):
         for i, ag in enumerate(agents):
             ag.rng.seed(seed * 1_000_003 + k * 31 + i)
         for r in shadow.refs.values():
-            r.rng.seed(seed * 1_000_003 + k * 31 + 99)
+            if r != "nodelta":
+                r.rng.seed(seed * 1_000_003 + k * 31 + 99)
         for ri, rot in enumerate(rotations(n)):
             snap = copy.deepcopy([agents[a] for a in rot])
             seated = [shadow if a == 0 else agents[a] for a in rot]
@@ -248,14 +263,15 @@ def work(args):
                 for ref in spot["dis"]:
                     b = spot["refs"][ref]
                     cands[f"{ref}|e1a"] = (b, "e1a")
-                    cands[f"{ref}|{ref}"] = (b, ref)
+                    if ref in ref_makers:
+                        cands[f"{ref}|{ref}"] = (b, ref)
                 ev = score(snap, seat, spot, deck, cands, K, salt, ref_makers)
                 eq_t = true_equity(deck, obs, n) if obs.street > 0 else None
                 base = ev["e1a|e1a"]
                 per_ref = {}
                 for ref in spot["dis"]:
                     d_e = mean_se([x - y for x, y in zip(ev[f"{ref}|e1a"], base)])
-                    d_o = mean_se([x - y for x, y in zip(ev[f"{ref}|{ref}"], base)])
+                    d_o = mean_se([x - y for x, y in zip(ev[f"{ref}|{ref}"], base)]) if ref in ref_makers else d_e
                     per_ref[ref] = {"action": astr(spot["refs"][ref]), "cat": classify(spot, ref),
                                     "d_e1a_cont": d_e, "d_own_cont": d_o}
                 rows.append({
@@ -279,14 +295,18 @@ def main():
     ap.add_argument("--decks", type=int, default=60)
     ap.add_argument("--K", type=int, default=16)
     ap.add_argument("--chunk", type=int, default=5)
-    ap.add_argument("--tables", nargs="+", default=list(TABLES))
+    ap.add_argument("--tables", nargs="+", default=ORIGINAL_TABLES)
+    ap.add_argument("--actor", default="mathematical")
+    ap.add_argument("--refs", nargs="+", default=None, help="name=spec pairs (default SHARINGAN + Fullhouse)")
     ap.add_argument("--out", required=True)
     ap.add_argument("--workers", type=int, default=4)
     a = ap.parse_args()
     from experience.seeds import purpose_of_seed
     for s in a.seeds:
         assert purpose_of_seed(s) in ("monitor", "confirm"), (s, purpose_of_seed(s))
-    jobs = [(t, s, st, min(a.decks, st + a.chunk), a.K) for s in a.seeds for t in a.tables
+    refs = dict(x.split("=", 1) for x in a.refs) if a.refs else REFS
+    assert "e1a" not in refs, "'e1a' is the actor's key in the score table; name the reference otherwise"
+    jobs = [(t, s, st, min(a.decks, st + a.chunk), a.K, a.actor, refs) for s in a.seeds for t in a.tables
             for st in range(0, a.decks, a.chunk)]
     t0 = time.time()
     done = 0
