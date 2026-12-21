@@ -1,0 +1,2655 @@
+{
+ "e1_table__E1-A.jsonl.gz": {
+  "all_players": [
+   {
+    "left": 2,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 29286,
+    "icm_mean": 1.924,
+    "paid_mean": 1.882,
+    "paid_ci95_half": 0.003
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 95835,
+    "icm_mean": 2.247,
+    "paid_mean": 2.229,
+    "paid_ci95_half": 0.004
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 87797,
+    "icm_mean": 2.726,
+    "paid_mean": 2.759,
+    "paid_ci95_half": 0.003
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 1362,
+    "icm_mean": 1.227,
+    "paid_mean": 1.241,
+    "paid_ci95_half": 0.01
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 11895,
+    "icm_mean": 1.393,
+    "paid_mean": 1.409,
+    "paid_ci95_half": 0.008
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 75536,
+    "icm_mean": 1.756,
+    "paid_mean": 1.759,
+    "paid_ci95_half": 0.005
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 62883,
+    "icm_mean": 2.229,
+    "paid_mean": 2.216,
+    "paid_ci95_half": 0.006
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 19930,
+    "icm_mean": 2.619,
+    "paid_mean": 2.638,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1935,
+    "icm_mean": 0.124,
+    "paid_mean": 0.237,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 2403,
+    "icm_mean": 0.381,
+    "paid_mean": 0.489,
+    "paid_ci95_half": 0.032
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 3620,
+    "icm_mean": 0.635,
+    "paid_mean": 0.699,
+    "paid_ci95_half": 0.03
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 7118,
+    "icm_mean": 0.892,
+    "paid_mean": 0.956,
+    "paid_ci95_half": 0.023
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 28144,
+    "icm_mean": 1.153,
+    "paid_mean": 1.333,
+    "paid_ci95_half": 0.012
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 25303,
+    "icm_mean": 1.348,
+    "paid_mean": 1.419,
+    "paid_ci95_half": 0.013
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 36823,
+    "icm_mean": 1.753,
+    "paid_mean": 1.661,
+    "paid_ci95_half": 0.011
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 22035,
+    "icm_mean": 2.207,
+    "paid_mean": 2.001,
+    "paid_ci95_half": 0.014
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 1415,
+    "icm_mean": 2.57,
+    "paid_mean": 2.492,
+    "paid_ci95_half": 0.039
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1992,
+    "icm_mean": 0.128,
+    "paid_mean": 0.191,
+    "paid_ci95_half": 0.025
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 2318,
+    "icm_mean": 0.378,
+    "paid_mean": 0.371,
+    "paid_ci95_half": 0.032
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 3229,
+    "icm_mean": 0.635,
+    "paid_mean": 0.531,
+    "paid_ci95_half": 0.033
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 7293,
+    "icm_mean": 0.903,
+    "paid_mean": 0.879,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 28253,
+    "icm_mean": 1.098,
+    "paid_mean": 1.296,
+    "paid_ci95_half": 0.012
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 6715,
+    "icm_mean": 1.363,
+    "paid_mean": 1.257,
+    "paid_ci95_half": 0.027
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 12775,
+    "icm_mean": 1.736,
+    "paid_mean": 1.481,
+    "paid_ci95_half": 0.021
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 3043,
+    "icm_mean": 2.146,
+    "paid_mean": 1.752,
+    "paid_ci95_half": 0.041
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1368,
+    "icm_mean": 0.123,
+    "paid_mean": 0.144,
+    "paid_ci95_half": 0.03
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 1567,
+    "icm_mean": 0.376,
+    "paid_mean": 0.259,
+    "paid_ci95_half": 0.035
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 2239,
+    "icm_mean": 0.633,
+    "paid_mean": 0.402,
+    "paid_ci95_half": 0.036
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 12380,
+    "icm_mean": 0.942,
+    "paid_mean": 0.954,
+    "paid_ci95_half": 0.02
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 36238,
+    "icm_mean": 1.025,
+    "paid_mean": 1.091,
+    "paid_ci95_half": 0.012
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 2482,
+    "icm_mean": 1.36,
+    "paid_mean": 1.099,
+    "paid_ci95_half": 0.046
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 2416,
+    "icm_mean": 1.68,
+    "paid_mean": 1.234,
+    "paid_ci95_half": 0.049
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 232,
+    "icm_mean": 2.122,
+    "paid_mean": 1.487,
+    "paid_ci95_half": 0.166
+   }
+  ],
+  "slot0_by_stage_entry": {
+   "early": {
+    "paid_minus_icm": 0.731,
+    "ci95_half": 0.043,
+    "n": 3000
+   },
+   "late": {
+    "paid_minus_icm": 0.383,
+    "ci95_half": 0.04,
+    "n": 2792
+   },
+   "heads_up": {
+    "paid_minus_icm": 0.073,
+    "ci95_half": 0.023,
+    "n": 1733
+   },
+   "middle": {
+    "paid_minus_icm": 0.564,
+    "ci95_half": 1.081,
+    "n": 6
+   }
+  }
+ },
+ "e1_table__ICM0.jsonl.gz": {
+  "all_players": [
+   {
+    "left": 2,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 21739,
+    "icm_mean": 1.911,
+    "paid_mean": 1.858,
+    "paid_ci95_half": 0.003
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 78263,
+    "icm_mean": 2.261,
+    "paid_mean": 2.237,
+    "paid_ci95_half": 0.004
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 66334,
+    "icm_mean": 2.724,
+    "paid_mean": 2.77,
+    "paid_ci95_half": 0.004
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 1366,
+    "icm_mean": 1.226,
+    "paid_mean": 1.231,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 10312,
+    "icm_mean": 1.395,
+    "paid_mean": 1.403,
+    "paid_ci95_half": 0.008
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 72447,
+    "icm_mean": 1.757,
+    "paid_mean": 1.741,
+    "paid_ci95_half": 0.005
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 59989,
+    "icm_mean": 2.227,
+    "paid_mean": 2.232,
+    "paid_ci95_half": 0.006
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 18258,
+    "icm_mean": 2.618,
+    "paid_mean": 2.659,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1919,
+    "icm_mean": 0.126,
+    "paid_mean": 0.197,
+    "paid_ci95_half": 0.022
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 2268,
+    "icm_mean": 0.382,
+    "paid_mean": 0.465,
+    "paid_ci95_half": 0.031
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 3770,
+    "icm_mean": 0.636,
+    "paid_mean": 0.704,
+    "paid_ci95_half": 0.03
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 7612,
+    "icm_mean": 0.892,
+    "paid_mean": 0.983,
+    "paid_ci95_half": 0.023
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 29563,
+    "icm_mean": 1.153,
+    "paid_mean": 1.298,
+    "paid_ci95_half": 0.011
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 26052,
+    "icm_mean": 1.348,
+    "paid_mean": 1.43,
+    "paid_ci95_half": 0.012
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 38045,
+    "icm_mean": 1.753,
+    "paid_mean": 1.682,
+    "paid_ci95_half": 0.011
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 22762,
+    "icm_mean": 2.207,
+    "paid_mean": 1.998,
+    "paid_ci95_half": 0.014
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 1449,
+    "icm_mean": 2.57,
+    "paid_mean": 2.431,
+    "paid_ci95_half": 0.038
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1823,
+    "icm_mean": 0.126,
+    "paid_mean": 0.157,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 2199,
+    "icm_mean": 0.38,
+    "paid_mean": 0.305,
+    "paid_ci95_half": 0.029
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 3230,
+    "icm_mean": 0.636,
+    "paid_mean": 0.501,
+    "paid_ci95_half": 0.032
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 7454,
+    "icm_mean": 0.903,
+    "paid_mean": 0.863,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 28081,
+    "icm_mean": 1.098,
+    "paid_mean": 1.293,
+    "paid_ci95_half": 0.013
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 6705,
+    "icm_mean": 1.362,
+    "paid_mean": 1.283,
+    "paid_ci95_half": 0.028
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 12507,
+    "icm_mean": 1.735,
+    "paid_mean": 1.495,
+    "paid_ci95_half": 0.021
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 2966,
+    "icm_mean": 2.143,
+    "paid_mean": 1.778,
+    "paid_ci95_half": 0.041
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1347,
+    "icm_mean": 0.122,
+    "paid_mean": 0.092,
+    "paid_ci95_half": 0.023
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 1540,
+    "icm_mean": 0.376,
+    "paid_mean": 0.248,
+    "paid_ci95_half": 0.036
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 2215,
+    "icm_mean": 0.633,
+    "paid_mean": 0.403,
+    "paid_ci95_half": 0.036
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 12375,
+    "icm_mean": 0.942,
+    "paid_mean": 0.949,
+    "paid_ci95_half": 0.02
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 36178,
+    "icm_mean": 1.025,
+    "paid_mean": 1.093,
+    "paid_ci95_half": 0.012
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 2473,
+    "icm_mean": 1.359,
+    "paid_mean": 1.12,
+    "paid_ci95_half": 0.047
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 2391,
+    "icm_mean": 1.68,
+    "paid_mean": 1.243,
+    "paid_ci95_half": 0.049
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 217,
+    "icm_mean": 2.129,
+    "paid_mean": 1.344,
+    "paid_ci95_half": 0.157
+   }
+  ],
+  "slot0_by_stage_entry": {
+   "early": {
+    "paid_minus_icm": 0.827,
+    "ci95_half": 0.043,
+    "n": 3000
+   },
+   "late": {
+    "paid_minus_icm": 0.48,
+    "ci95_half": 0.04,
+    "n": 2801
+   },
+   "heads_up": {
+    "paid_minus_icm": 0.175,
+    "ci95_half": 0.021,
+    "n": 1756
+   },
+   "middle": {
+    "paid_minus_icm": 0.464,
+    "ci95_half": 0.734,
+    "n": 7
+   }
+  }
+ },
+ "e1_table__ICM0_chips.jsonl.gz": {
+  "all_players": [
+   {
+    "left": 2,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 23366,
+    "icm_mean": 1.911,
+    "paid_mean": 1.858,
+    "paid_ci95_half": 0.003
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 79371,
+    "icm_mean": 2.261,
+    "paid_mean": 2.24,
+    "paid_ci95_half": 0.004
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 68629,
+    "icm_mean": 2.727,
+    "paid_mean": 2.77,
+    "paid_ci95_half": 0.004
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 1356,
+    "icm_mean": 1.226,
+    "paid_mean": 1.239,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 9961,
+    "icm_mean": 1.394,
+    "paid_mean": 1.408,
+    "paid_ci95_half": 0.008
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 71203,
+    "icm_mean": 1.757,
+    "paid_mean": 1.744,
+    "paid_ci95_half": 0.005
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 59297,
+    "icm_mean": 2.227,
+    "paid_mean": 2.228,
+    "paid_ci95_half": 0.006
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 17804,
+    "icm_mean": 2.615,
+    "paid_mean": 2.655,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1799,
+    "icm_mean": 0.123,
+    "paid_mean": 0.209,
+    "paid_ci95_half": 0.023
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 2110,
+    "icm_mean": 0.384,
+    "paid_mean": 0.492,
+    "paid_ci95_half": 0.032
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 3312,
+    "icm_mean": 0.635,
+    "paid_mean": 0.68,
+    "paid_ci95_half": 0.032
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 6823,
+    "icm_mean": 0.891,
+    "paid_mean": 0.942,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 27843,
+    "icm_mean": 1.154,
+    "paid_mean": 1.297,
+    "paid_ci95_half": 0.011
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 24891,
+    "icm_mean": 1.348,
+    "paid_mean": 1.432,
+    "paid_ci95_half": 0.013
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 35746,
+    "icm_mean": 1.753,
+    "paid_mean": 1.676,
+    "paid_ci95_half": 0.011
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 21249,
+    "icm_mean": 2.206,
+    "paid_mean": 2.018,
+    "paid_ci95_half": 0.014
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 1159,
+    "icm_mean": 2.566,
+    "paid_mean": 2.388,
+    "paid_ci95_half": 0.048
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1792,
+    "icm_mean": 0.126,
+    "paid_mean": 0.177,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 2180,
+    "icm_mean": 0.38,
+    "paid_mean": 0.321,
+    "paid_ci95_half": 0.03
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 3159,
+    "icm_mean": 0.635,
+    "paid_mean": 0.481,
+    "paid_ci95_half": 0.031
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 7190,
+    "icm_mean": 0.904,
+    "paid_mean": 0.85,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 27703,
+    "icm_mean": 1.098,
+    "paid_mean": 1.288,
+    "paid_ci95_half": 0.013
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 6534,
+    "icm_mean": 1.362,
+    "paid_mean": 1.286,
+    "paid_ci95_half": 0.028
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 12278,
+    "icm_mean": 1.734,
+    "paid_mean": 1.503,
+    "paid_ci95_half": 0.021
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 2920,
+    "icm_mean": 2.144,
+    "paid_mean": 1.801,
+    "paid_ci95_half": 0.042
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1352,
+    "icm_mean": 0.123,
+    "paid_mean": 0.116,
+    "paid_ci95_half": 0.026
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 1549,
+    "icm_mean": 0.376,
+    "paid_mean": 0.283,
+    "paid_ci95_half": 0.038
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 2200,
+    "icm_mean": 0.632,
+    "paid_mean": 0.415,
+    "paid_ci95_half": 0.037
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 12308,
+    "icm_mean": 0.942,
+    "paid_mean": 0.946,
+    "paid_ci95_half": 0.02
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 36126,
+    "icm_mean": 1.025,
+    "paid_mean": 1.094,
+    "paid_ci95_half": 0.012
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 2466,
+    "icm_mean": 1.359,
+    "paid_mean": 1.099,
+    "paid_ci95_half": 0.046
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 2386,
+    "icm_mean": 1.68,
+    "paid_mean": 1.224,
+    "paid_ci95_half": 0.049
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 223,
+    "icm_mean": 2.128,
+    "paid_mean": 1.326,
+    "paid_ci95_half": 0.155
+   }
+  ],
+  "slot0_by_stage_entry": {
+   "early": {
+    "paid_minus_icm": 0.751,
+    "ci95_half": 0.044,
+    "n": 3000
+   },
+   "late": {
+    "paid_minus_icm": 0.416,
+    "ci95_half": 0.041,
+    "n": 2756
+   },
+   "heads_up": {
+    "paid_minus_icm": 0.179,
+    "ci95_half": 0.021,
+    "n": 1662
+   },
+   "middle": {
+    "paid_minus_icm": 0.598,
+    "ci95_half": 0.879,
+    "n": 7
+   }
+  }
+ },
+ "field__E1-A.jsonl.gz": {
+  "all_players": [
+   {
+    "left": 2,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 7527,
+    "icm_mean": 1.934,
+    "paid_mean": 1.914,
+    "paid_ci95_half": 0.008
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 57469,
+    "icm_mean": 2.267,
+    "paid_mean": 2.272,
+    "paid_ci95_half": 0.005
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 39754,
+    "icm_mean": 2.681,
+    "paid_mean": 2.677,
+    "paid_ci95_half": 0.005
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 200,
+    "icm_mean": 1.23,
+    "paid_mean": 1.248,
+    "paid_ci95_half": 0.03
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 4126,
+    "icm_mean": 1.396,
+    "paid_mean": 1.414,
+    "paid_ci95_half": 0.013
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 20475,
+    "icm_mean": 1.777,
+    "paid_mean": 1.758,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 20509,
+    "icm_mean": 2.222,
+    "paid_mean": 2.226,
+    "paid_ci95_half": 0.01
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 4271,
+    "icm_mean": 2.623,
+    "paid_mean": 2.678,
+    "paid_ci95_half": 0.017
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 798,
+    "icm_mean": 0.159,
+    "paid_mean": 0.316,
+    "paid_ci95_half": 0.042
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 1747,
+    "icm_mean": 0.384,
+    "paid_mean": 0.455,
+    "paid_ci95_half": 0.037
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 2904,
+    "icm_mean": 0.635,
+    "paid_mean": 0.651,
+    "paid_ci95_half": 0.032
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 5266,
+    "icm_mean": 0.889,
+    "paid_mean": 0.911,
+    "paid_ci95_half": 0.026
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 11015,
+    "icm_mean": 1.141,
+    "paid_mean": 1.179,
+    "paid_ci95_half": 0.019
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 12041,
+    "icm_mean": 1.37,
+    "paid_mean": 1.361,
+    "paid_ci95_half": 0.019
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 23548,
+    "icm_mean": 1.75,
+    "paid_mean": 1.722,
+    "paid_ci95_half": 0.013
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 11274,
+    "icm_mean": 2.19,
+    "paid_mean": 2.187,
+    "paid_ci95_half": 0.016
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 555,
+    "icm_mean": 2.58,
+    "paid_mean": 2.541,
+    "paid_ci95_half": 0.065
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 2299,
+    "icm_mean": 0.147,
+    "paid_mean": 0.244,
+    "paid_ci95_half": 0.027
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 3672,
+    "icm_mean": 0.384,
+    "paid_mean": 0.48,
+    "paid_ci95_half": 0.028
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 6321,
+    "icm_mean": 0.637,
+    "paid_mean": 0.663,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 15765,
+    "icm_mean": 0.899,
+    "paid_mean": 0.914,
+    "paid_ci95_half": 0.016
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 36187,
+    "icm_mean": 1.106,
+    "paid_mean": 1.103,
+    "paid_ci95_half": 0.011
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 14350,
+    "icm_mean": 1.363,
+    "paid_mean": 1.323,
+    "paid_ci95_half": 0.018
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 23166,
+    "icm_mean": 1.723,
+    "paid_mean": 1.707,
+    "paid_ci95_half": 0.014
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 2840,
+    "icm_mean": 2.125,
+    "paid_mean": 2.159,
+    "paid_ci95_half": 0.033
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 3471,
+    "icm_mean": 0.125,
+    "paid_mean": 0.183,
+    "paid_ci95_half": 0.02
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 3815,
+    "icm_mean": 0.377,
+    "paid_mean": 0.384,
+    "paid_ci95_half": 0.026
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 7937,
+    "icm_mean": 0.648,
+    "paid_mean": 0.655,
+    "paid_ci95_half": 0.022
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 48893,
+    "icm_mean": 0.937,
+    "paid_mean": 0.939,
+    "paid_ci95_half": 0.01
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 70459,
+    "icm_mean": 1.054,
+    "paid_mean": 1.046,
+    "paid_ci95_half": 0.008
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 9142,
+    "icm_mean": 1.346,
+    "paid_mean": 1.313,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 6294,
+    "icm_mean": 1.665,
+    "paid_mean": 1.744,
+    "paid_ci95_half": 0.027
+   }
+  ],
+  "slot0_by_stage_entry": {
+   "early": {
+    "paid_minus_icm": -0.05,
+    "ci95_half": 0.052,
+    "n": 1800
+   },
+   "late": {
+    "paid_minus_icm": -0.033,
+    "ci95_half": 0.056,
+    "n": 1153
+   },
+   "middle": {
+    "paid_minus_icm": -0.04,
+    "ci95_half": 0.086,
+    "n": 564
+   },
+   "heads_up": {
+    "paid_minus_icm": -0.014,
+    "ci95_half": 0.042,
+    "n": 561
+   }
+  }
+ },
+ "field__ICM0.jsonl.gz": {
+  "all_players": [
+   {
+    "left": 2,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 6084,
+    "icm_mean": 1.932,
+    "paid_mean": 1.907,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 54931,
+    "icm_mean": 2.28,
+    "paid_mean": 2.303,
+    "paid_ci95_half": 0.005
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 34359,
+    "icm_mean": 2.674,
+    "paid_mean": 2.643,
+    "paid_ci95_half": 0.006
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 208,
+    "icm_mean": 1.229,
+    "paid_mean": 1.249,
+    "paid_ci95_half": 0.033
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 3707,
+    "icm_mean": 1.396,
+    "paid_mean": 1.407,
+    "paid_ci95_half": 0.014
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 21678,
+    "icm_mean": 1.778,
+    "paid_mean": 1.796,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 20443,
+    "icm_mean": 2.222,
+    "paid_mean": 2.21,
+    "paid_ci95_half": 0.01
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 4331,
+    "icm_mean": 2.617,
+    "paid_mean": 2.571,
+    "paid_ci95_half": 0.018
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 717,
+    "icm_mean": 0.159,
+    "paid_mean": 0.272,
+    "paid_ci95_half": 0.042
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 1618,
+    "icm_mean": 0.386,
+    "paid_mean": 0.503,
+    "paid_ci95_half": 0.039
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 3042,
+    "icm_mean": 0.639,
+    "paid_mean": 0.744,
+    "paid_ci95_half": 0.033
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 5630,
+    "icm_mean": 0.889,
+    "paid_mean": 0.948,
+    "paid_ci95_half": 0.026
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 11859,
+    "icm_mean": 1.14,
+    "paid_mean": 1.171,
+    "paid_ci95_half": 0.019
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 12970,
+    "icm_mean": 1.37,
+    "paid_mean": 1.375,
+    "paid_ci95_half": 0.018
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 24820,
+    "icm_mean": 1.749,
+    "paid_mean": 1.705,
+    "paid_ci95_half": 0.013
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 11563,
+    "icm_mean": 2.189,
+    "paid_mean": 2.171,
+    "paid_ci95_half": 0.015
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 577,
+    "icm_mean": 2.582,
+    "paid_mean": 2.523,
+    "paid_ci95_half": 0.058
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1976,
+    "icm_mean": 0.144,
+    "paid_mean": 0.189,
+    "paid_ci95_half": 0.027
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 3593,
+    "icm_mean": 0.39,
+    "paid_mean": 0.4,
+    "paid_ci95_half": 0.027
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 6692,
+    "icm_mean": 0.639,
+    "paid_mean": 0.632,
+    "paid_ci95_half": 0.022
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 16562,
+    "icm_mean": 0.899,
+    "paid_mean": 0.914,
+    "paid_ci95_half": 0.016
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 36707,
+    "icm_mean": 1.106,
+    "paid_mean": 1.122,
+    "paid_ci95_half": 0.011
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 14611,
+    "icm_mean": 1.364,
+    "paid_mean": 1.35,
+    "paid_ci95_half": 0.019
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 23412,
+    "icm_mean": 1.723,
+    "paid_mean": 1.694,
+    "paid_ci95_half": 0.014
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 2710,
+    "icm_mean": 2.122,
+    "paid_mean": 2.113,
+    "paid_ci95_half": 0.032
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 3207,
+    "icm_mean": 0.13,
+    "paid_mean": 0.154,
+    "paid_ci95_half": 0.019
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 3676,
+    "icm_mean": 0.38,
+    "paid_mean": 0.401,
+    "paid_ci95_half": 0.027
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 8418,
+    "icm_mean": 0.648,
+    "paid_mean": 0.629,
+    "paid_ci95_half": 0.021
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 50001,
+    "icm_mean": 0.936,
+    "paid_mean": 0.931,
+    "paid_ci95_half": 0.01
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 70954,
+    "icm_mean": 1.055,
+    "paid_mean": 1.052,
+    "paid_ci95_half": 0.008
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 9342,
+    "icm_mean": 1.344,
+    "paid_mean": 1.375,
+    "paid_ci95_half": 0.023
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 6032,
+    "icm_mean": 1.664,
+    "paid_mean": 1.692,
+    "paid_ci95_half": 0.028
+   }
+  ],
+  "slot0_by_stage_entry": {
+   "early": {
+    "paid_minus_icm": 0.209,
+    "ci95_half": 0.056,
+    "n": 1800
+   },
+   "late": {
+    "paid_minus_icm": 0.221,
+    "ci95_half": 0.055,
+    "n": 1245
+   },
+   "heads_up": {
+    "paid_minus_icm": 0.117,
+    "ci95_half": 0.039,
+    "n": 726
+   },
+   "middle": {
+    "paid_minus_icm": 0.268,
+    "ci95_half": 0.09,
+    "n": 594
+   }
+  }
+ },
+ "field__ICM0_chips.jsonl.gz": {
+  "all_players": [
+   {
+    "left": 2,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 6341,
+    "icm_mean": 1.93,
+    "paid_mean": 1.914,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 55899,
+    "icm_mean": 2.28,
+    "paid_mean": 2.289,
+    "paid_ci95_half": 0.005
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 35170,
+    "icm_mean": 2.676,
+    "paid_mean": 2.664,
+    "paid_ci95_half": 0.006
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 226,
+    "icm_mean": 1.229,
+    "paid_mean": 1.256,
+    "paid_ci95_half": 0.032
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 3820,
+    "icm_mean": 1.394,
+    "paid_mean": 1.425,
+    "paid_ci95_half": 0.015
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 20485,
+    "icm_mean": 1.779,
+    "paid_mean": 1.791,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 20619,
+    "icm_mean": 2.222,
+    "paid_mean": 2.209,
+    "paid_ci95_half": 0.01
+   },
+   {
+    "left": 3,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 3966,
+    "icm_mean": 2.613,
+    "paid_mean": 2.59,
+    "paid_ci95_half": 0.019
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 703,
+    "icm_mean": 0.161,
+    "paid_mean": 0.292,
+    "paid_ci95_half": 0.044
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 1558,
+    "icm_mean": 0.385,
+    "paid_mean": 0.521,
+    "paid_ci95_half": 0.041
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 2867,
+    "icm_mean": 0.637,
+    "paid_mean": 0.697,
+    "paid_ci95_half": 0.032
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 5200,
+    "icm_mean": 0.889,
+    "paid_mean": 0.906,
+    "paid_ci95_half": 0.026
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 11309,
+    "icm_mean": 1.142,
+    "paid_mean": 1.17,
+    "paid_ci95_half": 0.019
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 12431,
+    "icm_mean": 1.371,
+    "paid_mean": 1.347,
+    "paid_ci95_half": 0.018
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 24229,
+    "icm_mean": 1.75,
+    "paid_mean": 1.715,
+    "paid_ci95_half": 0.013
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 10841,
+    "icm_mean": 2.187,
+    "paid_mean": 2.211,
+    "paid_ci95_half": 0.016
+   },
+   {
+    "left": 4,
+    "icm_bin": [
+     2.5,
+     3.01
+    ],
+    "n": 434,
+    "icm_mean": 2.583,
+    "paid_mean": 2.582,
+    "paid_ci95_half": 0.059
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1956,
+    "icm_mean": 0.144,
+    "paid_mean": 0.213,
+    "paid_ci95_half": 0.027
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 3392,
+    "icm_mean": 0.388,
+    "paid_mean": 0.428,
+    "paid_ci95_half": 0.028
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 6206,
+    "icm_mean": 0.639,
+    "paid_mean": 0.663,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 16132,
+    "icm_mean": 0.9,
+    "paid_mean": 0.929,
+    "paid_ci95_half": 0.016
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 36712,
+    "icm_mean": 1.106,
+    "paid_mean": 1.111,
+    "paid_ci95_half": 0.011
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 14172,
+    "icm_mean": 1.363,
+    "paid_mean": 1.319,
+    "paid_ci95_half": 0.019
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 22883,
+    "icm_mean": 1.723,
+    "paid_mean": 1.71,
+    "paid_ci95_half": 0.014
+   },
+   {
+    "left": 5,
+    "icm_bin": [
+     2.0,
+     2.5
+    ],
+    "n": 2467,
+    "icm_mean": 2.12,
+    "paid_mean": 2.065,
+    "paid_ci95_half": 0.035
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 3079,
+    "icm_mean": 0.129,
+    "paid_mean": 0.136,
+    "paid_ci95_half": 0.017
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 3584,
+    "icm_mean": 0.379,
+    "paid_mean": 0.393,
+    "paid_ci95_half": 0.027
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 7934,
+    "icm_mean": 0.648,
+    "paid_mean": 0.672,
+    "paid_ci95_half": 0.022
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 48899,
+    "icm_mean": 0.937,
+    "paid_mean": 0.924,
+    "paid_ci95_half": 0.01
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 69949,
+    "icm_mean": 1.054,
+    "paid_mean": 1.056,
+    "paid_ci95_half": 0.008
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 8838,
+    "icm_mean": 1.344,
+    "paid_mean": 1.35,
+    "paid_ci95_half": 0.024
+   },
+   {
+    "left": 6,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 5812,
+    "icm_mean": 1.664,
+    "paid_mean": 1.691,
+    "paid_ci95_half": 0.029
+   }
+  ],
+  "slot0_by_stage_entry": {
+   "early": {
+    "paid_minus_icm": 0.063,
+    "ci95_half": 0.055,
+    "n": 1800
+   },
+   "late": {
+    "paid_minus_icm": 0.073,
+    "ci95_half": 0.06,
+    "n": 1173
+   },
+   "heads_up": {
+    "paid_minus_icm": 0.084,
+    "ci95_half": 0.042,
+    "n": 622
+   },
+   "middle": {
+    "paid_minus_icm": 0.131,
+    "ci95_half": 0.099,
+    "n": 548
+   }
+  }
+ },
+ "hu_vs_e1a__E1-A.jsonl.gz": {
+  "all_players": [
+   {
+    "left": 2,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 5245,
+    "icm_mean": 0.131,
+    "paid_mean": 0.142,
+    "paid_ci95_half": 0.014
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 7603,
+    "icm_mean": 0.386,
+    "paid_mean": 0.405,
+    "paid_ci95_half": 0.018
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 14561,
+    "icm_mean": 0.642,
+    "paid_mean": 0.636,
+    "paid_ci95_half": 0.015
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 52806,
+    "icm_mean": 0.924,
+    "paid_mean": 0.947,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 68239,
+    "icm_mean": 1.058,
+    "paid_mean": 1.041,
+    "paid_ci95_half": 0.007
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 14627,
+    "icm_mean": 1.355,
+    "paid_mean": 1.356,
+    "paid_ci95_half": 0.015
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 13005,
+    "icm_mean": 1.715,
+    "paid_mean": 1.703,
+    "paid_ci95_half": 0.012
+   }
+  ],
+  "slot0_by_stage_entry": {
+   "heads_up": {
+    "paid_minus_icm": -0.004,
+    "ci95_half": 0.044,
+    "n": 2000
+   }
+  }
+ },
+ "hu_vs_e1a__ICM0.jsonl.gz": {
+  "all_players": [
+   {
+    "left": 2,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 1704,
+    "icm_mean": 0.124,
+    "paid_mean": 0.185,
+    "paid_ci95_half": 0.028
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 3005,
+    "icm_mean": 0.391,
+    "paid_mean": 0.538,
+    "paid_ci95_half": 0.032
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 9609,
+    "icm_mean": 0.651,
+    "paid_mean": 0.76,
+    "paid_ci95_half": 0.019
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 49192,
+    "icm_mean": 0.927,
+    "paid_mean": 0.971,
+    "paid_ci95_half": 0.009
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 64511,
+    "icm_mean": 1.055,
+    "paid_mean": 1.021,
+    "paid_ci95_half": 0.008
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 9692,
+    "icm_mean": 1.346,
+    "paid_mean": 1.239,
+    "paid_ci95_half": 0.019
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 4777,
+    "icm_mean": 1.703,
+    "paid_mean": 1.588,
+    "paid_ci95_half": 0.023
+   }
+  ],
+  "slot0_by_stage_entry": {
+   "heads_up": {
+    "paid_minus_icm": 0.158,
+    "ci95_half": 0.043,
+    "n": 2000
+   }
+  }
+ },
+ "hu_vs_sharingan__E1-A.jsonl.gz": {
+  "all_players": [
+   {
+    "left": 2,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 3615,
+    "icm_mean": 0.142,
+    "paid_mean": 0.105,
+    "paid_ci95_half": 0.015
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 6533,
+    "icm_mean": 0.38,
+    "paid_mean": 0.333,
+    "paid_ci95_half": 0.018
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 11913,
+    "icm_mean": 0.639,
+    "paid_mean": 0.585,
+    "paid_ci95_half": 0.016
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 67617,
+    "icm_mean": 0.927,
+    "paid_mean": 0.949,
+    "paid_ci95_half": 0.008
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 82297,
+    "icm_mean": 1.059,
+    "paid_mean": 1.041,
+    "paid_ci95_half": 0.007
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 12075,
+    "icm_mean": 1.358,
+    "paid_mean": 1.411,
+    "paid_ci95_half": 0.016
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 10220,
+    "icm_mean": 1.703,
+    "paid_mean": 1.748,
+    "paid_ci95_half": 0.013
+   }
+  ],
+  "slot0_by_stage_entry": {
+   "heads_up": {
+    "paid_minus_icm": -0.077,
+    "ci95_half": 0.044,
+    "n": 2000
+   }
+  }
+ },
+ "hu_vs_sharingan__ICM0.jsonl.gz": {
+  "all_players": [
+   {
+    "left": 2,
+    "icm_bin": [
+     0,
+     0.25
+    ],
+    "n": 3785,
+    "icm_mean": 0.142,
+    "paid_mean": 0.132,
+    "paid_ci95_half": 0.016
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.25,
+     0.5
+    ],
+    "n": 6467,
+    "icm_mean": 0.38,
+    "paid_mean": 0.318,
+    "paid_ci95_half": 0.018
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.5,
+     0.75
+    ],
+    "n": 9622,
+    "icm_mean": 0.634,
+    "paid_mean": 0.574,
+    "paid_ci95_half": 0.018
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     0.75,
+     1.0
+    ],
+    "n": 61332,
+    "icm_mean": 0.931,
+    "paid_mean": 0.889,
+    "paid_ci95_half": 0.008
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.0,
+     1.25
+    ],
+    "n": 75955,
+    "icm_mean": 1.055,
+    "paid_mean": 1.089,
+    "paid_ci95_half": 0.007
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.25,
+     1.5
+    ],
+    "n": 9653,
+    "icm_mean": 1.363,
+    "paid_mean": 1.424,
+    "paid_ci95_half": 0.018
+   },
+   {
+    "left": 2,
+    "icm_bin": [
+     1.5,
+     2.0
+    ],
+    "n": 10348,
+    "icm_mean": 1.706,
+    "paid_mean": 1.75,
+    "paid_ci95_half": 0.013
+   }
+  ],
+  "slot0_by_stage_entry": {
+   "heads_up": {
+    "paid_minus_icm": 0.51,
+    "ci95_half": 0.038,
+    "n": 2000
+   }
+  }
+ }
+}
