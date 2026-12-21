@@ -6,6 +6,7 @@ replayed and dealt in duplicate) and translate between PokerKit and agents.
 """
 from __future__ import annotations
 
+import os
 import random
 import warnings
 
@@ -13,6 +14,10 @@ from pokerkit import Automation, Mode, NoLimitTexasHoldem
 
 from .actions import CALL, FOLD, RAISE, Action
 from .observations import Event, HandRecord, Obs, PublicResult
+
+# Level 1 step 2A: when set, every decision's situation object is built and compared with PokerKit's state;
+# any disagreement raises SituationError (a controlled stop, never a guessed state). Off by default.
+CHECK_SITUATION = os.environ.get("POKER_SITUATION_CHECK") == "1"
 
 AUTOMATIONS = (
     Automation.ANTE_POSTING,
@@ -31,6 +36,34 @@ def _cs(c) -> str:
 
 def _board(st) -> list[str]:
     return [_cs(c[0]) if isinstance(c, list) else _cs(c) for c in st.board_cards]
+
+
+def observe(st, hole, history, bb, players, tournament=False, sb=0, ante=0, blinds_paid=None, antes_paid=None,
+            start=None, context=None) -> Obs:
+    """The acting seat's observation of a PokerKit state: public information plus its own hole cards.
+
+    Shared by play_hand and the decision replay (poker.situation_replay), so a replayed decision sees
+    exactly the observation the agent saw.
+    """
+    i = st.actor_index
+    n = st.player_count
+    pot = st.total_pot_amount
+    can_raise = st.can_complete_bet_or_raise_to()
+    to_call = st.checking_or_calling_amount
+    obs = Obs(
+        seat=i, n_players=n, hole=list(hole), board=_board(st), street=st.street_index,
+        pot=pot, to_call=to_call, my_bet=st.bets[i], my_stack=st.stacks[i],
+        bets=list(st.bets), stacks=list(st.stacks), active=list(st.statuses),
+        can_fold=st.can_fold() and to_call > 0, can_raise=can_raise,
+        min_raise_to=st.min_completion_betting_or_raising_to_amount if can_raise else 0,
+        max_raise_to=st.max_completion_betting_or_raising_to_amount if can_raise else 0,
+        bb=bb, history=list(history), button=n - 1, players=players,
+    )
+    if tournament:  # cash-game Obs stay exactly as before (the C0 exact layer encodes those)
+        obs.sb, obs.ante, obs.blinds, obs.antes, obs.start_stacks = \
+            sb, ante, list(blinds_paid), list(antes_paid), list(start)
+        obs.tournament = dict(context) if context is not None else None
+    return obs
 
 
 def play_hand(agents, deck: list[str], stack: int = 10000, sb: int = 50, bb: int = 100,
@@ -109,19 +142,11 @@ def play_hand(agents, deck: list[str], stack: int = 10000, sb: int = 50, bb: int
             pot = st.total_pot_amount
             can_raise = st.can_complete_bet_or_raise_to()
             to_call = st.checking_or_calling_amount
-            obs = Obs(
-                seat=i, n_players=n, hole=list(holes[i]), board=_board(st), street=st.street_index,
-                pot=pot, to_call=to_call, my_bet=st.bets[i], my_stack=st.stacks[i],
-                bets=list(st.bets), stacks=list(st.stacks), active=list(st.statuses),
-                can_fold=st.can_fold() and to_call > 0, can_raise=can_raise,
-                min_raise_to=st.min_completion_betting_or_raising_to_amount if can_raise else 0,
-                max_raise_to=st.max_completion_betting_or_raising_to_amount if can_raise else 0,
-                bb=bb, history=list(history), button=button, players=players,
-            )
-            if tournament:  # cash-game Obs stay exactly as before (the C0 exact layer encodes those)
-                obs.sb, obs.ante, obs.blinds, obs.antes, obs.start_stacks = \
-                    sb, ante, list(blinds_paid), list(antes_paid), list(start)
-                obs.tournament = dict(context) if context is not None else None
+            obs = observe(st, holes[i], history, bb, players, tournament=tournament, sb=sb, ante=ante,
+                          blinds_paid=blinds_paid, antes_paid=antes_paid, start=start, context=context)
+            if CHECK_SITUATION:  # Level 1 step 2A: situation object verified against PokerKit every decision
+                from ..situation import build, verify
+                verify(build(obs), st)
             act: Action = agents[i].act(obs)
             street = st.street_index
             if act.kind == FOLD and obs.can_fold:
