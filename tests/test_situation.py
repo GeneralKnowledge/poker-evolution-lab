@@ -217,3 +217,62 @@ def test_lifecycle_transitions_and_positions(monkeypatch):
                 assert names[0] == "SB" and names[1] == "BB" and names[-1] == "BTN"
     assert sizes >= {6, 5, 4, 3, 2}
     assert multi_bust >= 1
+
+
+# ---------------------------------------------------------------- named transition states (user, 21 Dec 16:09, 18:04)
+def _first_decisions(seed, tournaments):
+    """For every hand, the first decision's situation, with the hand record and the previous hand's size."""
+    for t in range(tournaments):
+        hist, _ = _tournament(seed=seed, t=t)
+        hist = json.loads(json.dumps(hist))
+        first = {}
+        for h, _k, _e, obs, sit in history_decisions(hist):
+            first.setdefault(h, (obs, sit))
+        prev_n = 6
+        for h, hd in enumerate(hist["hands"]):
+            if h in first:
+                yield t, hd, prev_n, *first[h]
+            prev_n = len(hd["seats"])
+
+
+def test_transition_states_six_to_heads_up():
+    """At the first decision after every elimination (6->5, 5->4, the bubble, three-handed, heads-up, and hands
+    with two or more eliminations): table size, players left, stage, payout pressure, who is still seated and
+    per-opponent effective stacks with unequal stacks all follow from the stored state, not from labels."""
+    seen = {}
+    for t, hd, prev_n, obs, sit in _first_decisions(seed=4330, tournaments=12):
+        n = len(hd["seats"])
+        assert sit.n == n and sit.left == n and len(sit.opponents) == n - 1
+        assert sit.paid == 3 and len(sit.prizes) >= 1
+        expect = {2: "heads_up", 3: "itm", 4: "bubble"}.get(n)
+        if expect:
+            assert sit.stage == expect
+        else:
+            assert sit.stage in ("early", "middle")
+        # only entrants still seated appear, under the hand's own names
+        assert {o.name for o in sit.opponents} | {obs.players[sit.seat]} == set(obs.players)
+        assert len(set(obs.players)) == n
+        # effective stack is per opponent: min(own stack, that opponent's stack), never a table average
+        for o in sit.opponents:
+            assert o.eff == min(sit.my_stack, o.stack)
+        if n < prev_n:
+            kind = f"{prev_n}->{n}" if prev_n - n == 1 else "multi"
+            seen[kind] = seen.get(kind, 0) + 1
+            if n == 2:
+                assert sit.position in ("BTN", "BB")
+    for kind in ("6->5", "5->4", "4->3", "3->2", "multi"):
+        assert seen.get(kind, 0) >= 1, (kind, seen)
+
+
+def test_blind_rise_is_separate_from_stack_change():
+    """Across a level change the stack in big blinds falls although no chips moved: the situation keeps the
+    chip stack, the current big blind and the next level's big blind apart, so a stack change from decisions
+    can be told from one caused by rising blinds."""
+    rises = 0
+    for t, hd, prev_n, obs, sit in _first_decisions(seed=4341, tournaments=6):
+        assert sit.my_stack_bb == pytest.approx(sit.my_stack / sit.bb)
+        if sit.next_bb > sit.bb:
+            assert sit.my_stack_next_bb == pytest.approx(sit.my_stack / sit.next_bb)
+            assert sit.my_stack_next_bb < sit.my_stack_bb
+            rises += 1
+    assert rises >= 1
