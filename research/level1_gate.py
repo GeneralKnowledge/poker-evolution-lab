@@ -90,7 +90,7 @@ def main():
         assert 9906 <= a.seed <= 9999, "confirm seeds 9906-9999 (9900-9905 used)"
     comp = a.comparator or COMPARATOR[a.mode]
     os.makedirs(a.hist, exist_ok=True)
-    C, R = "cand", "comp"
+    C, R = a.cand.replace(":", "_").replace(",", "_"), comp.replace(":", "_").replace(",", "_")  # history names
     rep = {"mode": a.mode, "cand": a.cand, "comparator": comp, "seed": a.seed, "blocks": a.blocks,
            "margins": MARGIN, "fields": {}, "contract": "Level 1 contract, frozen 21 Dec 13:28; M1 definition 19:27"}
     pooled = {"payout": {}, "chips": {}}
