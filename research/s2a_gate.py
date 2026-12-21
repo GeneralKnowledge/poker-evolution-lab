@@ -62,10 +62,16 @@ def main():
     ap.add_argument("--hist", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--allow-confirm", action="store_true")
+    ap.add_argument("--resume", action="store_true", help="keep finished fields from --out (machine restarts)")
     a = ap.parse_args()
     os.makedirs(a.hist, exist_ok=True)
     out = {"seed": a.seed, "blocks": a.blocks, "fields": {}}
+    if a.resume and os.path.exists(a.out):
+        out = json.load(open(a.out))
+        out.setdefault("resumed_after", []).append(sorted(out["fields"]))
     for f, opp in FIELDS.items():
+        if f in out["fields"]:
+            continue
         row = {}
         for arm, spec, check in (("ref", "e1b_hu", False), ("sit", "e1b_hu_sit", True)):
             game.CHECK_SITUATION = check  # forked workers inherit it
