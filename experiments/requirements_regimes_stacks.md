@@ -41,3 +41,21 @@ These extend M3-M7; they do not replace the grand plan or any frozen gate.
   reported separately.
 - Standing rule unchanged: no bot play on real-money sites; play money / simulator / consenting private games /
   platforms that explicitly permit bots only.
+
+## R-D Behavioural Archetypes and Conditional Deviations (22:16) - formal extension of M3 and M5
+
+- A Human Behaviour Layer above the theoretically grounded engine: personality and current state (tightness,
+  impulsiveness, confidence, risk aversion, tilt, card attachment, deception, consistency) -> conditional
+  deviation rules with explicit triggers -> the decision engine (ranges, equity, EV, position, stack geometry,
+  tournament equity).
+- Human behaviour is not a synonym for mistakes: coherent personalities with inconsistent decisions; some
+  deviations are good (big folds). Traits are hypotheses, tunable in frequency and strength independently.
+- First set: 10 profiles (`poker/agents/archetypes.py`, `arch:<profile>[,shift=<profile>@<hand>][,off]`),
+  including the ace-believer (ace attachment + fit-or-fold) and the wild player who slow-plays monsters; every
+  profile has machine-readable truth (traits, each fired deviation, state switches, personality shifts) and a
+  fixed twin with every trait off.
+- Discovery loop (`research/m3_archetype_discovery.py`): does the observer discover each trait from public play,
+  without flagging traits the player lacks (twin = "style is not a trait"), within one session and pooled; and
+  after a mid-session personality change, does the read follow the new traits or keep exploiting the old ones.
+- Two benchmarks stay separate: strategic (strong, theoretically grounded opponents) and human (understanding
+  and exploiting human tendencies without becoming exploitable). Neither replaces the other.

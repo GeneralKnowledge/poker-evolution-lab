@@ -119,3 +119,30 @@ def test_scenarios_log_truth_and_fixed_twins_never_change():
         assert ag[5].truth
         if "fixed" in spec:
             assert ag[5].switch_log == []
+
+
+# --------------------------------------------------------------- behavioural archetypes (21 Dec 22:16)
+def test_ace_believer_calls_a_raise_with_a_weak_ace():
+    from poker.agents.archetypes import Archetype
+    a = Archetype(3, "ace_believer")
+    a.strength["ace_attachment"] = 1.0
+    o = decision_obs([30, 30, 30, 30, 30, 30], 5, ["As", "4d"], actions={2: "r3", 3: "f", 4: "f"})
+    twin = make("arch:ace_believer,off", 3)
+    assert twin.act(o).kind == "f"  # engine folds A4o to an early raise
+    assert a.act(o).kind == "c" and a.fired[-1][1] == "ace_attachment"
+
+
+def test_twin_has_no_traits_and_shift_changes_profile():
+    t = make("arch:tilter,off", 1)
+    assert all(v == 0 for v in t.strength.values())
+    s = make("arch:ace_believer,shift=tilter@2", 1)
+    from types import SimpleNamespace
+    for _ in range(2):
+        s.end_hand(SimpleNamespace(payoffs=[0] * 6, bb=100, players=[f"P{i}" for i in range(6)], history=[],
+                                   board=[], shown=[None] * 6, n_players=6))
+    assert s.profile == "tilter" and s.switch_log == [(2, "tilter")]
+
+
+@pytest.mark.parametrize("spec", ["arch:mixed_human", "arch:ace_believer,shift=tilter@20"])
+def test_archetype_deterministic_fixture(spec):
+    assert _digest(spec) == _digest(spec)

@@ -97,6 +97,9 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base == "evr":  # M4 regime-aware EV candidate (shove reads + sizing interpretation), "evr[:min_hands]"
         from poker.agents.regime_agent import RegimeEVAgent
         return RegimeEVAgent(seed, min_hands=int(args) if args else 20)
+    if base == "arch":  # behavioural archetype (Human Behaviour Layer), "arch:<profile>[,shift=<profile>@<hand>]"
+        from poker.agents.archetypes import make_arch
+        return make_arch(args, seed)
     if base == "scn":  # M3/M4/M5 named behaviour scenario, "scn:<kind>[,gradual][,fixed]" (scenario_pop.py)
         from poker.agents.scenario_pop import make_scn
         return make_scn(args, seed)
