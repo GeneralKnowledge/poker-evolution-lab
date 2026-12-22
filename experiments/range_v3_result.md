@@ -51,3 +51,11 @@ Outputs `results/range_v3_diag_m5_9912.json`, `results/range_v3_diag_m7_9913.jso
 Implication: the accepted result is a robust, calibrated observer, but "self-checking" is not yet shown to be
 the mechanism. The fixed-weight ablation (same tempers, no self-check) is the direct test and should come
 before any claim that trust tracks reliability.
+
+## Fixed-weight ablation (dev seed 85, training population; `research/range_v3_ablation.py`)
+Same tempers and prior, weights never updated (no self-check) vs v3: difference −0.000 [−0.023, +0.022] nats;
+coverage 80/95% sets 0.94/0.99 (fixed) vs 0.92/0.98 (v3). **The per-player self-check adds nothing measurable.**
+The accepted v3 result is carried by the fixed mixture of tempers (a read that always keeps room for being
+wrong). The model is accepted as is; the name "self-checking" overstates its mechanism. A reliability signal
+that does track range quality remains an open research question (it would need a signal other than action
+prediction, which the diagnostics show does not track holdings).
