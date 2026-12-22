@@ -59,3 +59,17 @@ The accepted v3 result is carried by the fixed mixture of tempers (a read that a
 wrong). The model is accepted as is; the name "self-checking" overstates its mechanism. A reliability signal
 that does track range quality remains an open research question (it would need a signal other than action
 prediction, which the diagnostics show does not track holdings).
+
+## Interpretation agreed with the user (22 Dec 12:49)
+- Name: **fixed-mixture range observer** (accepted, frozen, observer status). "Self-checking" is retired as the
+  explanation; per-player trust adaptation is kept in the code as an unproven experimental component.
+- Three separate findings: (1) the mixture holds up on previously observed failure populations on fresh seeds;
+  (2) action-prediction quality is not a useful proxy for holding-prediction quality; (3) per-player adaptation
+  showed no incremental value (frozen-prior ablation: no loss difference, slightly better coverage frozen).
+- Limits: the ablation used a dev seed and training opponents only. It does not show the fixed mixture alone would
+  pass all four held-out gates on genuinely new populations; a future fresh-population test compares both variants.
+- Trust weights must not be described as measuring reliability. The observer is not fed into L1.1 decisions without a
+  separate strategy candidate and its own frozen evaluation.
+- Open research question: what observable evidence predicts whether a holding range is accurate? Showdown hands are
+  a candidate but are a selected sample (hands reaching showdown are not random); any estimator must model that
+  selection, sample size and the conditions under which hands become visible. This does not block trait observer v2.
