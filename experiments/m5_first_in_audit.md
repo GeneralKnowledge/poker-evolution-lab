@@ -1,5 +1,9 @@
 # Milestone 5 audit: L1.1 first-in decisions (dev seed 96, exploratory)
 
+**Caveat added after F1 (experiments/f1_dev.md):** acting on finding 2 LOST tournament payout on the Level 1
+fields at every cutoff. The grid's regret is relative to its own responder population and end-of-hand ICM; it
+must not be read as the cost of these decisions in the fields L1.1 is judged on.
+
 `research/stack_suite.py --grid open` (new grid; nothing else in the suite changed), output
 `results/m5_open_audit_96.json`. L1.1 (`e1b_hu_sc`) first in (everyone before folds) at HJ / CO / BTN / SB,
 own stack 5 / 8 / 11 / 15 / 20 bb (others 16-30 bb), 12 hands from strong to weak, antes 1/8 bb, six left and
