@@ -127,3 +127,24 @@ def test_rangecal_read_only():
     assert abs(sum(d.values()) - 1) < 1e-9
     assert 0 <= rangecal.mixture_equity(["As", "Ad"], ["2c", "7d", "9h"], [d], 50, random.Random(1)) <= 1
     assert rangecal.analyse(rows)["all"]["n"] == len(rows)
+
+
+def test_o2_changes_only_its_own_equity():
+    """Importing O2 leaves every other agent bit-identical; O2 itself uses the observer and differs."""
+    import subprocess
+    import sys
+    code = ("import sys; sys.path.insert(0, '.'); {imp}"
+            "from selfplay.record import plain_digest; from sng.config import PRESETS; "
+            "print(plain_digest(['e1b_hu_sc','style:tight','style:aggressive','style:positional','style:adaptive','icm0'],"
+            " 302, 0, 0, PRESETS['standard']))")
+    plain = subprocess.run([sys.executable, "-c", code.format(imp="")], capture_output=True, text=True).stdout
+    with_o2 = subprocess.run([sys.executable, "-c", code.format(imp="import selfplay.candidates.o2; ")],
+                             capture_output=True, text=True).stdout
+    assert plain and plain == with_o2
+    from selfplay.record import play_recorded
+    from sng.config import PRESETS
+    rec = play_recorded(["o2", "e1b_hu_sc", "e1b_hu_sc", "e1b_hu_sc", "e1b_hu_sc", "e1b_hu_sc"], 302, 0, 0,
+                        PRESETS["standard"])
+    inputs = [d["why"].get("equity_input") for d in rec["decisions"] if d["e"] == 0 and isinstance(d["why"], dict)
+              and "eq" in d["why"]]
+    assert inputs and inputs.count("observer") >= 0.9 * len(inputs)

@@ -1,0 +1,3588 @@
+{
+ "candidate": "o2",
+ "reference": "e1b_hu_sc",
+ "seed": 303,
+ "blocks": 10,
+ "populations": {
+  "ref5_cand": {
+   "paired": {
+    "tournaments": 60,
+    "payout": {
+     "candidate": 0.98,
+     "reference": 0.73,
+     "diff": 0.25,
+     "ci": [
+      -0.05,
+      0.47
+     ]
+    },
+    "bb_won": {
+     "candidate": 5.2864,
+     "reference": -6.6395,
+     "diff": 11.9259,
+     "ci": [
+      2.9517,
+      22.5931
+     ]
+    },
+    "allin_spots": {
+     "candidate": 2.85,
+     "reference": 2.35,
+     "diff": 0.5,
+     "ci": [
+      -0.15,
+      1.2167
+     ]
+    },
+    "allin_calls": {
+     "candidate": 1.3167,
+     "reference": 1.3,
+     "diff": 0.0167,
+     "ci": [
+      -0.35,
+      0.4667
+     ]
+    },
+    "allin_call_ev_bb": {
+     "candidate": 6.7399,
+     "reference": 3.773,
+     "diff": 2.9669,
+     "ci": [
+      -5.4175,
+      11.1941
+     ]
+    },
+    "allin_bad_calls": {
+     "candidate": 0.6833,
+     "reference": 0.5667,
+     "diff": 0.1167,
+     "ci": [
+      0.0,
+      0.2333
+     ]
+    },
+    "allin_bad_call_bb": {
+     "candidate": -4.3424,
+     "reference": -4.728,
+     "diff": 0.3856,
+     "ci": [
+      -1.7455,
+      2.7301
+     ]
+    },
+    "allin_missed_good_folds": {
+     "candidate": 0.1667,
+     "reference": 0.1333,
+     "diff": 0.0333,
+     "ci": [
+      -0.1667,
+      0.2333
+     ]
+    },
+    "call_value_bb": {
+     "candidate": 19.3661,
+     "reference": 12.9705,
+     "diff": 6.3956,
+     "ci": [
+      -1.0309,
+      13.5238
+     ]
+    },
+    "call_value_tight_agg_bb": {
+     "candidate": 0.0,
+     "reference": 0.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "call_value_price40_bb": {
+     "candidate": -0.1526,
+     "reference": 0.0,
+     "diff": -0.1526,
+     "ci": [
+      -0.3113,
+      -0.0292
+     ]
+    },
+    "stage_early_bb": {
+     "candidate": 6.3588,
+     "reference": -3.6011,
+     "diff": 9.9599,
+     "ci": [
+      1.9527,
+      18.5643
+     ]
+    },
+    "stage_heads_up_bb": {
+     "candidate": -2.1602,
+     "reference": -0.393,
+     "diff": -1.7672,
+     "ci": [
+      -5.4222,
+      1.5065
+     ]
+    },
+    "stage_late_bb": {
+     "candidate": 0.7029,
+     "reference": -2.5683,
+     "diff": 3.2711,
+     "ci": [
+      -2.8707,
+      9.3507
+     ]
+    },
+    "stage_middle_bb": {
+     "candidate": 0.3849,
+     "reference": -0.0772,
+     "diff": 0.462,
+     "ci": [
+      -2.193,
+      3.2415
+     ]
+    }
+   },
+   "compare": {
+    "payout_return": {
+     "candidate": 0.9800000000000001,
+     "reference": 0.73,
+     "diff": 0.25,
+     "ci95": [
+      -0.02291822136961752,
+      0.5229182213696175
+     ]
+    },
+    "win_rate": {
+     "candidate": 0.13333333333333333,
+     "reference": 0.1,
+     "diff": 0.03333333333333333,
+     "ci95": [
+      -0.061593799214885774,
+      0.12826046588155243
+     ]
+    },
+    "bb_per_100": {
+     "candidate": 11.368436367733228,
+     "reference": -20.363625628512075,
+     "diff": 31.7320619962453,
+     "ci95": [
+      6.761417786397988,
+      56.702706206092614
+     ]
+    },
+    "allin_adj_bb_per_100": {
+     "candidate": 14.454789074183386,
+     "reference": 4.241457789467516,
+     "diff": 10.213331284715869,
+     "ci95": [
+      -11.292162252107302,
+      31.718824821539037
+     ]
+    },
+    "leads_candidate": {
+     "allin_call_weak": 1,
+     "size_tell": 1
+    },
+    "leads_reference": {
+     "overfold_strong": 2,
+     "open_then_fold_short": 27,
+     "allin_call_weak": 3,
+     "size_tell": 1,
+     "contradiction": 39
+    }
+   },
+   "strata_candidate": {
+    "street": {
+     "flop": {
+      "calls": 113,
+      "mean_true_ev_bb": 1.9748,
+      "bad_share": 0.3982,
+      "mean_true_eq": 0.4474
+     },
+     "pre-flop": {
+      "calls": 671,
+      "mean_true_ev_bb": 0.6961,
+      "bad_share": 0.1654,
+      "mean_true_eq": 0.4034
+     },
+     "river": {
+      "calls": 14,
+      "mean_true_ev_bb": 17.9388,
+      "bad_share": 0.5,
+      "mean_true_eq": 0.4643
+     },
+     "turn": {
+      "calls": 42,
+      "mean_true_ev_bb": 5.2517,
+      "bad_share": 0.5476,
+      "mean_true_eq": 0.3739
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 527,
+      "mean_true_ev_bb": 1.7505,
+      "bad_share": 0.0968,
+      "mean_true_eq": 0.4421
+     },
+     "0.30-0.40": {
+      "calls": 263,
+      "mean_true_ev_bb": -0.138,
+      "bad_share": 0.4601,
+      "mean_true_eq": 0.353
+     },
+     "<0.20": {
+      "calls": 47,
+      "mean_true_ev_bb": 6.0618,
+      "bad_share": 0.234,
+      "mean_true_eq": 0.353
+     },
+     ">=0.40": {
+      "calls": 3,
+      "mean_true_ev_bb": -3.0524,
+      "bad_share": 1.0,
+      "mean_true_eq": 0.3277
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 681,
+      "mean_true_ev_bb": 1.5985,
+      "bad_share": 0.2085,
+      "mean_true_eq": 0.423
+     },
+     "2": {
+      "calls": 148,
+      "mean_true_ev_bb": 0.4715,
+      "bad_share": 0.277,
+      "mean_true_eq": 0.3529
+     },
+     "3+": {
+      "calls": 11,
+      "mean_true_ev_bb": 0.3264,
+      "bad_share": 0.2727,
+      "mean_true_eq": 0.2832
+     }
+    },
+    "aggressor_type": {
+     "e1b_hu_sc": {
+      "calls": 837,
+      "mean_true_ev_bb": 1.388,
+      "bad_share": 0.221,
+      "mean_true_eq": 0.4094
+     },
+     "none": {
+      "calls": 3,
+      "mean_true_ev_bb": 0.0622,
+      "bad_share": 0.3333,
+      "mean_true_eq": 0.2658
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 79,
+      "mean_true_ev_bb": 5.1189,
+      "bad_share": 0.519,
+      "mean_true_eq": 0.3429
+     },
+     "bet": {
+      "calls": 761,
+      "mean_true_ev_bb": 0.9955,
+      "bad_share": 0.1905,
+      "mean_true_eq": 0.4157
+     }
+    }
+   },
+   "strata_reference": {
+    "street": {
+     "flop": {
+      "calls": 112,
+      "mean_true_ev_bb": 3.095,
+      "bad_share": 0.3393,
+      "mean_true_eq": 0.5076
+     },
+     "pre-flop": {
+      "calls": 443,
+      "mean_true_ev_bb": 0.8816,
+      "bad_share": 0.1264,
+      "mean_true_eq": 0.4302
+     },
+     "river": {
+      "calls": 16,
+      "mean_true_ev_bb": 1.8971,
+      "bad_share": 0.625,
+      "mean_true_eq": 0.3438
+     },
+     "turn": {
+      "calls": 47,
+      "mean_true_ev_bb": 0.2279,
+      "bad_share": 0.5319,
+      "mean_true_eq": 0.352
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 423,
+      "mean_true_ev_bb": 1.8126,
+      "bad_share": 0.1064,
+      "mean_true_eq": 0.4706
+     },
+     "0.30-0.40": {
+      "calls": 144,
+      "mean_true_ev_bb": -1.8905,
+      "bad_share": 0.4861,
+      "mean_true_eq": 0.3555
+     },
+     "<0.20": {
+      "calls": 51,
+      "mean_true_ev_bb": 5.5636,
+      "bad_share": 0.2745,
+      "mean_true_eq": 0.3772
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 523,
+      "mean_true_ev_bb": 1.3896,
+      "bad_share": 0.195,
+      "mean_true_eq": 0.4517
+     },
+     "2": {
+      "calls": 86,
+      "mean_true_ev_bb": 0.6178,
+      "bad_share": 0.2442,
+      "mean_true_eq": 0.3562
+     },
+     "3+": {
+      "calls": 9,
+      "mean_true_ev_bb": -0.1847,
+      "bad_share": 0.6667,
+      "mean_true_eq": 0.2883
+     }
+    },
+    "aggressor_type": {
+     "e1b_hu_sc": {
+      "calls": 617,
+      "mean_true_ev_bb": 1.2599,
+      "bad_share": 0.2091,
+      "mean_true_eq": 0.4357
+     },
+     "none": {
+      "calls": 1,
+      "mean_true_ev_bb": 0.8759,
+      "bad_share": 0.0,
+      "mean_true_eq": 0.6687
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 78,
+      "mean_true_ev_bb": 2.9023,
+      "bad_share": 0.4359,
+      "mean_true_eq": 0.3593
+     },
+     "bet": {
+      "calls": 540,
+      "mean_true_ev_bb": 1.0219,
+      "bad_share": 0.1759,
+      "mean_true_eq": 0.4472
+     }
+    }
+   },
+   "seconds": {
+    "candidate": 31.7,
+    "reference": 13.6
+   },
+   "cpu_seconds": {
+    "candidate": 109.4,
+    "reference": 43.9
+   }
+  },
+  "lab_default": {
+   "paired": {
+    "tournaments": 60,
+    "payout": {
+     "candidate": 1.04,
+     "reference": 0.96,
+     "diff": 0.08,
+     "ci": [
+      -0.28,
+      0.43
+     ]
+    },
+    "bb_won": {
+     "candidate": 5.9893,
+     "reference": -5.2344,
+     "diff": 11.2237,
+     "ci": [
+      -3.6757,
+      26.1508
+     ]
+    },
+    "allin_spots": {
+     "candidate": 2.5667,
+     "reference": 2.35,
+     "diff": 0.2167,
+     "ci": [
+      -0.2667,
+      0.7
+     ]
+    },
+    "allin_calls": {
+     "candidate": 1.4833,
+     "reference": 1.1667,
+     "diff": 0.3167,
+     "ci": [
+      -0.0333,
+      0.6333
+     ]
+    },
+    "allin_call_ev_bb": {
+     "candidate": 6.2366,
+     "reference": 2.7453,
+     "diff": 3.4914,
+     "ci": [
+      -4.9884,
+      11.932
+     ]
+    },
+    "allin_bad_calls": {
+     "candidate": 0.7,
+     "reference": 0.5667,
+     "diff": 0.1333,
+     "ci": [
+      -0.1667,
+      0.4167
+     ]
+    },
+    "allin_bad_call_bb": {
+     "candidate": -6.0947,
+     "reference": -5.5566,
+     "diff": -0.5381,
+     "ci": [
+      -3.9276,
+      2.4824
+     ]
+    },
+    "allin_missed_good_folds": {
+     "candidate": 0.1667,
+     "reference": 0.15,
+     "diff": 0.0167,
+     "ci": [
+      -0.1,
+      0.1333
+     ]
+    },
+    "call_value_bb": {
+     "candidate": 15.4508,
+     "reference": 8.0069,
+     "diff": 7.4439,
+     "ci": [
+      -3.1661,
+      17.9963
+     ]
+    },
+    "call_value_tight_agg_bb": {
+     "candidate": 0.0,
+     "reference": 0.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "call_value_price40_bb": {
+     "candidate": -0.2745,
+     "reference": 0.0,
+     "diff": -0.2745,
+     "ci": [
+      -0.7291,
+      0.0
+     ]
+    },
+    "stage_early_bb": {
+     "candidate": 3.521,
+     "reference": -4.4409,
+     "diff": 7.9619,
+     "ci": [
+      -3.0322,
+      18.2862
+     ]
+    },
+    "stage_heads_up_bb": {
+     "candidate": 3.6445,
+     "reference": 0.1442,
+     "diff": 3.5003,
+     "ci": [
+      0.5747,
+      6.5435
+     ]
+    },
+    "stage_late_bb": {
+     "candidate": -0.9479,
+     "reference": -1.521,
+     "diff": 0.5731,
+     "ci": [
+      -3.9594,
+      4.8798
+     ]
+    },
+    "stage_middle_bb": {
+     "candidate": -0.2283,
+     "reference": 0.5833,
+     "diff": -0.8116,
+     "ci": [
+      -3.9191,
+      1.727
+     ]
+    }
+   },
+   "compare": {
+    "payout_return": {
+     "candidate": 1.04,
+     "reference": 0.96,
+     "diff": 0.07999999999999999,
+     "ci95": [
+      -0.27879838969042825,
+      0.4387983896904283
+     ]
+    },
+    "win_rate": {
+     "candidate": 0.26666666666666666,
+     "reference": 0.15,
+     "diff": 0.11666666666666667,
+     "ci95": [
+      0.018666666666666665,
+      0.21466666666666667
+     ]
+    },
+    "bb_per_100": {
+     "candidate": 13.052773043305109,
+     "reference": -20.425514119865706,
+     "diff": 33.47828716317082,
+     "ci95": [
+      -7.840032888393793,
+      74.79660721473543
+     ]
+    },
+    "allin_adj_bb_per_100": {
+     "candidate": 33.25818553158416,
+     "reference": 4.3839060315236145,
+     "diff": 28.87427950006055,
+     "ci95": [
+      -15.05254788125993,
+      72.80110688138103
+     ]
+    },
+    "leads_candidate": {
+     "overfold_strong": 1,
+     "allin_call_weak": 1
+    },
+    "leads_reference": {
+     "overfold_strong": 2,
+     "open_then_fold_short": 17,
+     "size_tell": 2,
+     "contradiction": 17,
+     "no_adaptation": 1
+    }
+   },
+   "strata_candidate": {
+    "street": {
+     "flop": {
+      "calls": 116,
+      "mean_true_ev_bb": 2.7077,
+      "bad_share": 0.4224,
+      "mean_true_eq": 0.4613
+     },
+     "pre-flop": {
+      "calls": 521,
+      "mean_true_ev_bb": 0.6626,
+      "bad_share": 0.1939,
+      "mean_true_eq": 0.3945
+     },
+     "river": {
+      "calls": 9,
+      "mean_true_ev_bb": 7.1419,
+      "bad_share": 0.7778,
+      "mean_true_eq": 0.2222
+     },
+     "turn": {
+      "calls": 44,
+      "mean_true_ev_bb": 4.624,
+      "bad_share": 0.5,
+      "mean_true_eq": 0.3723
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 424,
+      "mean_true_ev_bb": 2.1352,
+      "bad_share": 0.1274,
+      "mean_true_eq": 0.4469
+     },
+     "0.30-0.40": {
+      "calls": 216,
+      "mean_true_ev_bb": -0.1532,
+      "bad_share": 0.5046,
+      "mean_true_eq": 0.3425
+     },
+     "<0.20": {
+      "calls": 46,
+      "mean_true_ev_bb": 1.5494,
+      "bad_share": 0.2609,
+      "mean_true_eq": 0.2766
+     },
+     ">=0.40": {
+      "calls": 4,
+      "mean_true_ev_bb": -4.1173,
+      "bad_share": 1.0,
+      "mean_true_eq": 0.3085
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 562,
+      "mean_true_ev_bb": 1.5827,
+      "bad_share": 0.2402,
+      "mean_true_eq": 0.4202
+     },
+     "2": {
+      "calls": 122,
+      "mean_true_ev_bb": 0.32,
+      "bad_share": 0.3279,
+      "mean_true_eq": 0.3248
+     },
+     "3+": {
+      "calls": 6,
+      "mean_true_ev_bb": -0.2463,
+      "bad_share": 0.6667,
+      "mean_true_eq": 0.2695
+     }
+    },
+    "aggressor_type": {
+     "e1b_hu_sc": {
+      "calls": 605,
+      "mean_true_ev_bb": 0.662,
+      "bad_share": 0.2496,
+      "mean_true_eq": 0.3936
+     },
+     "none": {
+      "calls": 3,
+      "mean_true_ev_bb": 0.6691,
+      "bad_share": 0.0,
+      "mean_true_eq": 0.5198
+     },
+     "persona:F": {
+      "calls": 82,
+      "mean_true_ev_bb": 6.3964,
+      "bad_share": 0.3415,
+      "mean_true_eq": 0.4599
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 89,
+      "mean_true_ev_bb": 4.2045,
+      "bad_share": 0.4719,
+      "mean_true_eq": 0.3536
+     },
+     "bet": {
+      "calls": 601,
+      "mean_true_ev_bb": 0.9199,
+      "bad_share": 0.228,
+      "mean_true_eq": 0.4092
+     }
+    }
+   },
+   "strata_reference": {
+    "street": {
+     "flop": {
+      "calls": 95,
+      "mean_true_ev_bb": 1.568,
+      "bad_share": 0.4947,
+      "mean_true_eq": 0.4147
+     },
+     "pre-flop": {
+      "calls": 442,
+      "mean_true_ev_bb": 0.8881,
+      "bad_share": 0.1222,
+      "mean_true_eq": 0.4136
+     },
+     "river": {
+      "calls": 14,
+      "mean_true_ev_bb": -6.7669,
+      "bad_share": 0.7857,
+      "mean_true_eq": 0.1786
+     },
+     "turn": {
+      "calls": 40,
+      "mean_true_ev_bb": 0.8415,
+      "bad_share": 0.55,
+      "mean_true_eq": 0.3602
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 395,
+      "mean_true_ev_bb": 1.1589,
+      "bad_share": 0.1291,
+      "mean_true_eq": 0.4369
+     },
+     "0.30-0.40": {
+      "calls": 153,
+      "mean_true_ev_bb": -1.4409,
+      "bad_share": 0.4967,
+      "mean_true_eq": 0.3347
+     },
+     "<0.20": {
+      "calls": 43,
+      "mean_true_ev_bb": 5.6532,
+      "bad_share": 0.1628,
+      "mean_true_eq": 0.3569
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 487,
+      "mean_true_ev_bb": 0.7928,
+      "bad_share": 0.2402,
+      "mean_true_eq": 0.4135
+     },
+     "2": {
+      "calls": 94,
+      "mean_true_ev_bb": 0.9778,
+      "bad_share": 0.1383,
+      "mean_true_eq": 0.3666
+     },
+     "3+": {
+      "calls": 10,
+      "mean_true_ev_bb": 0.2403,
+      "bad_share": 0.4,
+      "mean_true_eq": 0.329
+     }
+    },
+    "aggressor_type": {
+     "e1b_hu_sc": {
+      "calls": 525,
+      "mean_true_ev_bb": 0.6022,
+      "bad_share": 0.221,
+      "mean_true_eq": 0.4022
+     },
+     "persona:F": {
+      "calls": 66,
+      "mean_true_ev_bb": 2.4884,
+      "bad_share": 0.2727,
+      "mean_true_eq": 0.4235
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 70,
+      "mean_true_ev_bb": 2.3531,
+      "bad_share": 0.4857,
+      "mean_true_eq": 0.3248
+     },
+     "bet": {
+      "calls": 521,
+      "mean_true_ev_bb": 0.6059,
+      "bad_share": 0.1919,
+      "mean_true_eq": 0.4153
+     }
+    }
+   },
+   "seconds": {
+    "candidate": 35.1,
+    "reference": 13.8
+   },
+   "cpu_seconds": {
+    "candidate": 117.1,
+    "reference": 46.0
+   }
+  },
+  "mixed_competent": {
+   "paired": {
+    "tournaments": 60,
+    "payout": {
+     "candidate": 1.27,
+     "reference": 1.05,
+     "diff": 0.22,
+     "ci": [
+      -0.3,
+      0.74
+     ]
+    },
+    "bb_won": {
+     "candidate": 10.7071,
+     "reference": -8.2742,
+     "diff": 18.9813,
+     "ci": [
+      0.6911,
+      37.9473
+     ]
+    },
+    "allin_spots": {
+     "candidate": 3.6333,
+     "reference": 3.35,
+     "diff": 0.2833,
+     "ci": [
+      -0.9667,
+      1.55
+     ]
+    },
+    "allin_calls": {
+     "candidate": 1.9167,
+     "reference": 1.6333,
+     "diff": 0.2833,
+     "ci": [
+      -0.2333,
+      0.7833
+     ]
+    },
+    "allin_call_ev_bb": {
+     "candidate": 9.835,
+     "reference": 1.1232,
+     "diff": 8.7118,
+     "ci": [
+      -5.0467,
+      23.774
+     ]
+    },
+    "allin_bad_calls": {
+     "candidate": 0.7833,
+     "reference": 0.5333,
+     "diff": 0.25,
+     "ci": [
+      0.1167,
+      0.4
+     ]
+    },
+    "allin_bad_call_bb": {
+     "candidate": -4.8556,
+     "reference": -8.7606,
+     "diff": 3.9051,
+     "ci": [
+      -1.1121,
+      9.4451
+     ]
+    },
+    "allin_missed_good_folds": {
+     "candidate": 0.3167,
+     "reference": 0.4167,
+     "diff": -0.1,
+     "ci": [
+      -0.4,
+      0.1833
+     ]
+    },
+    "call_value_bb": {
+     "candidate": 18.6802,
+     "reference": 6.4654,
+     "diff": 12.2148,
+     "ci": [
+      -6.2979,
+      31.6333
+     ]
+    },
+    "call_value_tight_agg_bb": {
+     "candidate": -0.4159,
+     "reference": -0.8082,
+     "diff": 0.3923,
+     "ci": [
+      -1.0368,
+      2.1062
+     ]
+    },
+    "call_value_price40_bb": {
+     "candidate": -0.7252,
+     "reference": -0.9709,
+     "diff": 0.2457,
+     "ci": [
+      -1.5337,
+      3.0469
+     ]
+    },
+    "stage_early_bb": {
+     "candidate": 2.4594,
+     "reference": -12.818,
+     "diff": 15.2774,
+     "ci": [
+      0.7144,
+      30.2902
+     ]
+    },
+    "stage_heads_up_bb": {
+     "candidate": 3.4778,
+     "reference": 1.1094,
+     "diff": 2.3684,
+     "ci": [
+      -1.3293,
+      5.223
+     ]
+    },
+    "stage_late_bb": {
+     "candidate": 3.6601,
+     "reference": 1.6194,
+     "diff": 2.0407,
+     "ci": [
+      -7.094,
+      10.7059
+     ]
+    },
+    "stage_middle_bb": {
+     "candidate": 1.1098,
+     "reference": 1.815,
+     "diff": -0.7052,
+     "ci": [
+      -4.0241,
+      2.5047
+     ]
+    }
+   },
+   "compare": {
+    "payout_return": {
+     "candidate": 1.27,
+     "reference": 1.05,
+     "diff": 0.21999999999999997,
+     "ci95": [
+      -0.30738206264528944,
+      0.7473820626452894
+     ]
+    },
+    "win_rate": {
+     "candidate": 0.3,
+     "reference": 0.2333333333333333,
+     "diff": 0.06666666666666665,
+     "ci95": [
+      -0.12318759842977156,
+      0.25652093176310486
+     ]
+    },
+    "bb_per_100": {
+     "candidate": 14.375067108446476,
+     "reference": -36.31784645011184,
+     "diff": 50.69291355855831,
+     "ci95": [
+      -12.444118996063708,
+      113.82994611318033
+     ]
+    },
+    "allin_adj_bb_per_100": {
+     "candidate": 15.699570566787736,
+     "reference": -33.81931040295016,
+     "diff": 49.51888096973789,
+     "ci95": [
+      -2.041159535931172,
+      101.07892147540696
+     ]
+    },
+    "leads_candidate": {
+     "open_then_fold_short": 2,
+     "allin_call_weak": 1,
+     "size_tell": 1,
+     "wrong_target": 2
+    },
+    "leads_reference": {
+     "open_then_fold_short": 2,
+     "allin_call_weak": 1,
+     "size_tell": 1
+    }
+   },
+   "strata_candidate": {
+    "street": {
+     "flop": {
+      "calls": 103,
+      "mean_true_ev_bb": 2.0913,
+      "bad_share": 0.4175,
+      "mean_true_eq": 0.4278
+     },
+     "pre-flop": {
+      "calls": 497,
+      "mean_true_ev_bb": 0.7107,
+      "bad_share": 0.2052,
+      "mean_true_eq": 0.3961
+     },
+     "river": {
+      "calls": 11,
+      "mean_true_ev_bb": 18.1742,
+      "bad_share": 0.4545,
+      "mean_true_eq": 0.5455
+     },
+     "turn": {
+      "calls": 47,
+      "mean_true_ev_bb": 7.4954,
+      "bad_share": 0.4681,
+      "mean_true_eq": 0.4461
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 386,
+      "mean_true_ev_bb": 1.6533,
+      "bad_share": 0.1373,
+      "mean_true_eq": 0.4381
+     },
+     "0.30-0.40": {
+      "calls": 210,
+      "mean_true_ev_bb": 0.3237,
+      "bad_share": 0.4667,
+      "mean_true_eq": 0.3627
+     },
+     "<0.20": {
+      "calls": 48,
+      "mean_true_ev_bb": 9.5451,
+      "bad_share": 0.1875,
+      "mean_true_eq": 0.3749
+     },
+     ">=0.40": {
+      "calls": 14,
+      "mean_true_ev_bb": -3.1081,
+      "bad_share": 0.8571,
+      "mean_true_eq": 0.3301
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 520,
+      "mean_true_ev_bb": 1.9417,
+      "bad_share": 0.2558,
+      "mean_true_eq": 0.4237
+     },
+     "2": {
+      "calls": 127,
+      "mean_true_ev_bb": 0.9038,
+      "bad_share": 0.2441,
+      "mean_true_eq": 0.3486
+     },
+     "3+": {
+      "calls": 11,
+      "mean_true_ev_bb": -0.3311,
+      "bad_share": 0.7273,
+      "mean_true_eq": 0.2987
+     }
+    },
+    "aggressor_type": {
+     "icm0": {
+      "calls": 115,
+      "mean_true_ev_bb": 4.8724,
+      "bad_share": 0.3043,
+      "mean_true_eq": 0.4913
+     },
+     "none": {
+      "calls": 2,
+      "mean_true_ev_bb": 0.8127,
+      "bad_share": 0.0,
+      "mean_true_eq": 0.6235
+     },
+     "style:adaptive": {
+      "calls": 122,
+      "mean_true_ev_bb": 0.7266,
+      "bad_share": 0.2787,
+      "mean_true_eq": 0.4007
+     },
+     "style:aggressive": {
+      "calls": 179,
+      "mean_true_ev_bb": 2.4397,
+      "bad_share": 0.1788,
+      "mean_true_eq": 0.417
+     },
+     "style:positional": {
+      "calls": 163,
+      "mean_true_ev_bb": 0.3586,
+      "bad_share": 0.2515,
+      "mean_true_eq": 0.3899
+     },
+     "style:tight": {
+      "calls": 77,
+      "mean_true_ev_bb": -0.3241,
+      "bad_share": 0.3896,
+      "mean_true_eq": 0.2995
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 115,
+      "mean_true_ev_bb": 5.1313,
+      "bad_share": 0.4087,
+      "mean_true_eq": 0.4091
+     },
+     "bet": {
+      "calls": 543,
+      "mean_true_ev_bb": 0.9774,
+      "bad_share": 0.2302,
+      "mean_true_eq": 0.4067
+     }
+    }
+   },
+   "strata_reference": {
+    "street": {
+     "flop": {
+      "calls": 102,
+      "mean_true_ev_bb": 2.1993,
+      "bad_share": 0.3922,
+      "mean_true_eq": 0.4804
+     },
+     "pre-flop": {
+      "calls": 339,
+      "mean_true_ev_bb": 1.0366,
+      "bad_share": 0.1357,
+      "mean_true_eq": 0.4295
+     },
+     "river": {
+      "calls": 17,
+      "mean_true_ev_bb": -18.8518,
+      "bad_share": 0.8824,
+      "mean_true_eq": 0.0882
+     },
+     "turn": {
+      "calls": 58,
+      "mean_true_ev_bb": 2.2877,
+      "bad_share": 0.5517,
+      "mean_true_eq": 0.3985
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 312,
+      "mean_true_ev_bb": 2.1064,
+      "bad_share": 0.109,
+      "mean_true_eq": 0.4688
+     },
+     "0.30-0.40": {
+      "calls": 158,
+      "mean_true_ev_bb": -2.5667,
+      "bad_share": 0.5506,
+      "mean_true_eq": 0.3409
+     },
+     "<0.20": {
+      "calls": 39,
+      "mean_true_ev_bb": 4.9877,
+      "bad_share": 0.2308,
+      "mean_true_eq": 0.4038
+     },
+     ">=0.40": {
+      "calls": 7,
+      "mean_true_ev_bb": -8.3221,
+      "bad_share": 0.4286,
+      "mean_true_eq": 0.4781
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 441,
+      "mean_true_ev_bb": 0.9406,
+      "bad_share": 0.2472,
+      "mean_true_eq": 0.44
+     },
+     "2": {
+      "calls": 67,
+      "mean_true_ev_bb": -0.3979,
+      "bad_share": 0.2985,
+      "mean_true_eq": 0.3343
+     },
+     "3+": {
+      "calls": 8,
+      "mean_true_ev_bb": -0.0259,
+      "bad_share": 0.5,
+      "mean_true_eq": 0.3458
+     }
+    },
+    "aggressor_type": {
+     "icm0": {
+      "calls": 83,
+      "mean_true_ev_bb": 0.8547,
+      "bad_share": 0.3976,
+      "mean_true_eq": 0.4307
+     },
+     "none": {
+      "calls": 1,
+      "mean_true_ev_bb": 0.7862,
+      "bad_share": 0.0,
+      "mean_true_eq": 0.602
+     },
+     "style:adaptive": {
+      "calls": 104,
+      "mean_true_ev_bb": 2.0029,
+      "bad_share": 0.2212,
+      "mean_true_eq": 0.4308
+     },
+     "style:aggressive": {
+      "calls": 162,
+      "mean_true_ev_bb": 1.0312,
+      "bad_share": 0.1914,
+      "mean_true_eq": 0.4444
+     },
+     "style:positional": {
+      "calls": 133,
+      "mean_true_ev_bb": -0.0802,
+      "bad_share": 0.2707,
+      "mean_true_eq": 0.4195
+     },
+     "style:tight": {
+      "calls": 33,
+      "mean_true_ev_bb": -1.4694,
+      "bad_share": 0.303,
+      "mean_true_eq": 0.3117
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 98,
+      "mean_true_ev_bb": 0.6877,
+      "bad_share": 0.3265,
+      "mean_true_eq": 0.4118
+     },
+     "bet": {
+      "calls": 418,
+      "mean_true_ev_bb": 0.7668,
+      "bad_share": 0.2416,
+      "mean_true_eq": 0.4279
+     }
+    }
+   },
+   "seconds": {
+    "candidate": 37.7,
+    "reference": 19.2
+   },
+   "cpu_seconds": {
+    "candidate": 135.7,
+    "reference": 68.7
+   }
+  },
+  "competent_lunatic": {
+   "paired": {
+    "tournaments": 60,
+    "payout": {
+     "candidate": 1.09,
+     "reference": 1.16,
+     "diff": -0.07,
+     "ci": [
+      -0.35,
+      0.18
+     ]
+    },
+    "bb_won": {
+     "candidate": 6.6725,
+     "reference": 3.2428,
+     "diff": 3.4297,
+     "ci": [
+      -7.9325,
+      13.9053
+     ]
+    },
+    "allin_spots": {
+     "candidate": 2.85,
+     "reference": 3.3333,
+     "diff": -0.4833,
+     "ci": [
+      -1.2,
+      0.4167
+     ]
+    },
+    "allin_calls": {
+     "candidate": 1.5167,
+     "reference": 1.5667,
+     "diff": -0.05,
+     "ci": [
+      -0.4167,
+      0.3
+     ]
+    },
+    "allin_call_ev_bb": {
+     "candidate": 12.169,
+     "reference": 8.8401,
+     "diff": 3.3289,
+     "ci": [
+      -7.1622,
+      13.8346
+     ]
+    },
+    "allin_bad_calls": {
+     "candidate": 0.4667,
+     "reference": 0.5833,
+     "diff": -0.1167,
+     "ci": [
+      -0.3667,
+      0.1333
+     ]
+    },
+    "allin_bad_call_bb": {
+     "candidate": -5.8669,
+     "reference": -7.7194,
+     "diff": 1.8524,
+     "ci": [
+      -1.5159,
+      5.3005
+     ]
+    },
+    "allin_missed_good_folds": {
+     "candidate": 0.3,
+     "reference": 0.3333,
+     "diff": -0.0333,
+     "ci": [
+      -0.2,
+      0.15
+     ]
+    },
+    "call_value_bb": {
+     "candidate": 20.4997,
+     "reference": 16.3135,
+     "diff": 4.1862,
+     "ci": [
+      -11.9291,
+      18.9647
+     ]
+    },
+    "call_value_tight_agg_bb": {
+     "candidate": -0.255,
+     "reference": -0.065,
+     "diff": -0.19,
+     "ci": [
+      -2.1348,
+      1.8058
+     ]
+    },
+    "call_value_price40_bb": {
+     "candidate": 0.6652,
+     "reference": 0.7039,
+     "diff": -0.0387,
+     "ci": [
+      -2.1935,
+      2.1106
+     ]
+    },
+    "stage_early_bb": {
+     "candidate": 2.2841,
+     "reference": -0.8013,
+     "diff": 3.0854,
+     "ci": [
+      -3.7878,
+      10.1189
+     ]
+    },
+    "stage_heads_up_bb": {
+     "candidate": 4.8275,
+     "reference": 2.4466,
+     "diff": 2.3809,
+     "ci": [
+      -1.8531,
+      7.0248
+     ]
+    },
+    "stage_late_bb": {
+     "candidate": -0.3199,
+     "reference": 2.3263,
+     "diff": -2.6462,
+     "ci": [
+      -11.5209,
+      4.9413
+     ]
+    },
+    "stage_middle_bb": {
+     "candidate": -0.1192,
+     "reference": -0.7288,
+     "diff": 0.6096,
+     "ci": [
+      -1.7147,
+      3.1044
+     ]
+    }
+   },
+   "compare": {
+    "payout_return": {
+     "candidate": 1.09,
+     "reference": 1.16,
+     "diff": -0.07000000000000003,
+     "ci95": [
+      -0.35635086481059874,
+      0.2163508648105987
+     ]
+    },
+    "win_rate": {
+     "candidate": 0.26666666666666666,
+     "reference": 0.2333333333333333,
+     "diff": 0.03333333333333334,
+     "ci95": [
+      -0.08394358913315143,
+      0.15061025579981813
+     ]
+    },
+    "bb_per_100": {
+     "candidate": 14.357288811689292,
+     "reference": -3.56208722721187,
+     "diff": 17.919376038901163,
+     "ci95": [
+      -11.399158088012708,
+      47.23791016581504
+     ]
+    },
+    "allin_adj_bb_per_100": {
+     "candidate": 38.13705150148991,
+     "reference": -0.4894501800758004,
+     "diff": 38.626501681565706,
+     "ci95": [
+      7.576305657819255,
+      69.67669770531216
+     ]
+    },
+    "leads_candidate": {
+     "overfold_strong": 1,
+     "ignores_evidence": 1,
+     "size_tell": 1
+    },
+    "leads_reference": {
+     "open_then_fold_short": 5,
+     "ignores_evidence": 2,
+     "size_tell": 1
+    }
+   },
+   "strata_candidate": {
+    "street": {
+     "flop": {
+      "calls": 85,
+      "mean_true_ev_bb": 4.1346,
+      "bad_share": 0.3647,
+      "mean_true_eq": 0.5043
+     },
+     "pre-flop": {
+      "calls": 460,
+      "mean_true_ev_bb": 0.6836,
+      "bad_share": 0.213,
+      "mean_true_eq": 0.394
+     },
+     "river": {
+      "calls": 10,
+      "mean_true_ev_bb": 4.9453,
+      "bad_share": 0.6,
+      "mean_true_eq": 0.4
+     },
+     "turn": {
+      "calls": 43,
+      "mean_true_ev_bb": 11.9685,
+      "bad_share": 0.3721,
+      "mean_true_eq": 0.541
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 354,
+      "mean_true_ev_bb": 2.1847,
+      "bad_share": 0.1525,
+      "mean_true_eq": 0.4218
+     },
+     "0.30-0.40": {
+      "calls": 194,
+      "mean_true_ev_bb": 0.4851,
+      "bad_share": 0.4485,
+      "mean_true_eq": 0.3914
+     },
+     "<0.20": {
+      "calls": 33,
+      "mean_true_ev_bb": 9.7751,
+      "bad_share": 0.1212,
+      "mean_true_eq": 0.5025
+     },
+     ">=0.40": {
+      "calls": 17,
+      "mean_true_ev_bb": 2.3477,
+      "bad_share": 0.3529,
+      "mean_true_eq": 0.5616
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 475,
+      "mean_true_ev_bb": 2.2991,
+      "bad_share": 0.24,
+      "mean_true_eq": 0.434
+     },
+     "2": {
+      "calls": 113,
+      "mean_true_ev_bb": 1.2404,
+      "bad_share": 0.2655,
+      "mean_true_eq": 0.3745
+     },
+     "3+": {
+      "calls": 10,
+      "mean_true_ev_bb": -0.2252,
+      "bad_share": 0.7,
+      "mean_true_eq": 0.2897
+     }
+    },
+    "aggressor_type": {
+     "icm0": {
+      "calls": 134,
+      "mean_true_ev_bb": 1.6146,
+      "bad_share": 0.2388,
+      "mean_true_eq": 0.4438
+     },
+     "none": {
+      "calls": 4,
+      "mean_true_ev_bb": 0.5615,
+      "bad_share": 0.0,
+      "mean_true_eq": 0.4702
+     },
+     "scn:overbettor": {
+      "calls": 98,
+      "mean_true_ev_bb": 8.3682,
+      "bad_share": 0.2551,
+      "mean_true_eq": 0.5382
+     },
+     "style:adaptive": {
+      "calls": 148,
+      "mean_true_ev_bb": 0.3074,
+      "bad_share": 0.2973,
+      "mean_true_eq": 0.388
+     },
+     "style:positional": {
+      "calls": 156,
+      "mean_true_ev_bb": 1.0327,
+      "bad_share": 0.2115,
+      "mean_true_eq": 0.3862
+     },
+     "style:tight": {
+      "calls": 58,
+      "mean_true_ev_bb": -0.2638,
+      "bad_share": 0.2931,
+      "mean_true_eq": 0.3379
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 91,
+      "mean_true_ev_bb": 8.0235,
+      "bad_share": 0.3077,
+      "mean_true_eq": 0.5078
+     },
+     "bet": {
+      "calls": 507,
+      "mean_true_ev_bb": 0.9859,
+      "bad_share": 0.2426,
+      "mean_true_eq": 0.4046
+     }
+    }
+   },
+   "strata_reference": {
+    "street": {
+     "flop": {
+      "calls": 101,
+      "mean_true_ev_bb": 2.3751,
+      "bad_share": 0.4257,
+      "mean_true_eq": 0.469
+     },
+     "pre-flop": {
+      "calls": 356,
+      "mean_true_ev_bb": 0.9761,
+      "bad_share": 0.1348,
+      "mean_true_eq": 0.4229
+     },
+     "river": {
+      "calls": 17,
+      "mean_true_ev_bb": 11.9461,
+      "bad_share": 0.5882,
+      "mean_true_eq": 0.4118
+     },
+     "turn": {
+      "calls": 46,
+      "mean_true_ev_bb": 4.0941,
+      "bad_share": 0.5217,
+      "mean_true_eq": 0.4259
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 303,
+      "mean_true_ev_bb": 1.9368,
+      "bad_share": 0.1287,
+      "mean_true_eq": 0.4422
+     },
+     "0.30-0.40": {
+      "calls": 158,
+      "mean_true_ev_bb": -1.2463,
+      "bad_share": 0.4494,
+      "mean_true_eq": 0.3893
+     },
+     "<0.20": {
+      "calls": 44,
+      "mean_true_ev_bb": 12.4236,
+      "bad_share": 0.2273,
+      "mean_true_eq": 0.4786
+     },
+     ">=0.40": {
+      "calls": 15,
+      "mean_true_ev_bb": 2.8156,
+      "bad_share": 0.3333,
+      "mean_true_eq": 0.5291
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 437,
+      "mean_true_ev_bb": 2.0904,
+      "bad_share": 0.238,
+      "mean_true_eq": 0.4457
+     },
+     "2": {
+      "calls": 77,
+      "mean_true_ev_bb": 0.8432,
+      "bad_share": 0.2338,
+      "mean_true_eq": 0.3625
+     },
+     "3+": {
+      "calls": 6,
+      "mean_true_ev_bb": 0.0628,
+      "bad_share": 0.5,
+      "mean_true_eq": 0.301
+     }
+    },
+    "aggressor_type": {
+     "icm0": {
+      "calls": 103,
+      "mean_true_ev_bb": 4.3644,
+      "bad_share": 0.1359,
+      "mean_true_eq": 0.483
+     },
+     "scn:overbettor": {
+      "calls": 69,
+      "mean_true_ev_bb": 6.2507,
+      "bad_share": 0.2754,
+      "mean_true_eq": 0.5398
+     },
+     "style:adaptive": {
+      "calls": 140,
+      "mean_true_ev_bb": -0.4994,
+      "bad_share": 0.2857,
+      "mean_true_eq": 0.3932
+     },
+     "style:positional": {
+      "calls": 148,
+      "mean_true_ev_bb": 1.1608,
+      "bad_share": 0.2568,
+      "mean_true_eq": 0.3949
+     },
+     "style:tight": {
+      "calls": 60,
+      "mean_true_ev_bb": -0.065,
+      "bad_share": 0.2333,
+      "mean_true_eq": 0.4003
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 94,
+      "mean_true_ev_bb": 5.6426,
+      "bad_share": 0.3723,
+      "mean_true_eq": 0.441
+     },
+     "bet": {
+      "calls": 426,
+      "mean_true_ev_bb": 1.0526,
+      "bad_share": 0.2113,
+      "mean_true_eq": 0.4297
+     }
+    }
+   },
+   "seconds": {
+    "candidate": 36.0,
+    "reference": 17.7
+   },
+   "cpu_seconds": {
+    "candidate": 122.8,
+    "reference": 63.4
+   }
+  },
+  "personalities": {
+   "paired": {
+    "tournaments": 60,
+    "payout": {
+     "candidate": 1.59,
+     "reference": 1.18,
+     "diff": 0.41,
+     "ci": [
+      0.05,
+      0.73
+     ]
+    },
+    "bb_won": {
+     "candidate": 17.2595,
+     "reference": 3.2189,
+     "diff": 14.0406,
+     "ci": [
+      1.4114,
+      27.0741
+     ]
+    },
+    "allin_spots": {
+     "candidate": 2.8167,
+     "reference": 1.9667,
+     "diff": 0.85,
+     "ci": [
+      0.1833,
+      1.4333
+     ]
+    },
+    "allin_calls": {
+     "candidate": 1.5333,
+     "reference": 1.0833,
+     "diff": 0.45,
+     "ci": [
+      0.1167,
+      0.7667
+     ]
+    },
+    "allin_call_ev_bb": {
+     "candidate": 16.5024,
+     "reference": 1.8597,
+     "diff": 14.6426,
+     "ci": [
+      8.0639,
+      21.8515
+     ]
+    },
+    "allin_bad_calls": {
+     "candidate": 0.5167,
+     "reference": 0.5667,
+     "diff": -0.05,
+     "ci": [
+      -0.2333,
+      0.1167
+     ]
+    },
+    "allin_bad_call_bb": {
+     "candidate": -3.3627,
+     "reference": -5.1422,
+     "diff": 1.7796,
+     "ci": [
+      -1.3813,
+      5.7266
+     ]
+    },
+    "allin_missed_good_folds": {
+     "candidate": 0.2167,
+     "reference": 0.1,
+     "diff": 0.1167,
+     "ci": [
+      -0.0167,
+      0.2667
+     ]
+    },
+    "call_value_bb": {
+     "candidate": 26.7608,
+     "reference": 10.1428,
+     "diff": 16.6181,
+     "ci": [
+      7.6765,
+      24.9062
+     ]
+    },
+    "call_value_tight_agg_bb": {
+     "candidate": 0.0,
+     "reference": 0.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "call_value_price40_bb": {
+     "candidate": -0.3443,
+     "reference": 0.0,
+     "diff": -0.3443,
+     "ci": [
+      -0.7131,
+      -0.0268
+     ]
+    },
+    "stage_early_bb": {
+     "candidate": 2.9544,
+     "reference": 0.398,
+     "diff": 2.5564,
+     "ci": [
+      -6.9749,
+      13.5551
+     ]
+    },
+    "stage_heads_up_bb": {
+     "candidate": 5.0101,
+     "reference": 3.56,
+     "diff": 1.4501,
+     "ci": [
+      -1.1349,
+      4.5791
+     ]
+    },
+    "stage_late_bb": {
+     "candidate": 7.9797,
+     "reference": -0.9949,
+     "diff": 8.9746,
+     "ci": [
+      4.1994,
+      14.6489
+     ]
+    },
+    "stage_middle_bb": {
+     "candidate": 1.3153,
+     "reference": 0.2558,
+     "diff": 1.0595,
+     "ci": [
+      -0.4783,
+      2.2959
+     ]
+    }
+   },
+   "compare": {
+    "payout_return": {
+     "candidate": 1.59,
+     "reference": 1.18,
+     "diff": 0.41000000000000003,
+     "ci95": [
+      0.05281124815520244,
+      0.7671887518447976
+     ]
+    },
+    "win_rate": {
+     "candidate": 0.4166666666666667,
+     "reference": 0.2333333333333333,
+     "diff": 0.18333333333333335,
+     "ci95": [
+      0.05965932935812737,
+      0.30700733730853935
+     ]
+    },
+    "bb_per_100": {
+     "candidate": 32.36652799408357,
+     "reference": 6.560319590650947,
+     "diff": 25.806208403432617,
+     "ci95": [
+      -6.726451328422083,
+      58.33886813528731
+     ]
+    },
+    "allin_adj_bb_per_100": {
+     "candidate": 27.97904815921124,
+     "reference": 4.29967385632486,
+     "diff": 23.679374302886373,
+     "ci95": [
+      -7.9252985197288055,
+      55.28404712550155
+     ]
+    },
+    "leads_candidate": {
+     "allin_call_weak": 1,
+     "size_tell": 1
+    },
+    "leads_reference": {
+     "open_then_fold_short": 2,
+     "size_tell": 1
+    }
+   },
+   "strata_candidate": {
+    "street": {
+     "flop": {
+      "calls": 126,
+      "mean_true_ev_bb": 2.5286,
+      "bad_share": 0.3333,
+      "mean_true_eq": 0.4335
+     },
+     "pre-flop": {
+      "calls": 529,
+      "mean_true_ev_bb": 0.5464,
+      "bad_share": 0.189,
+      "mean_true_eq": 0.3935
+     },
+     "river": {
+      "calls": 14,
+      "mean_true_ev_bb": 29.1386,
+      "bad_share": 0.3571,
+      "mean_true_eq": 0.5714
+     },
+     "turn": {
+      "calls": 55,
+      "mean_true_ev_bb": 10.7282,
+      "bad_share": 0.4909,
+      "mean_true_eq": 0.4338
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 437,
+      "mean_true_ev_bb": 2.2565,
+      "bad_share": 0.1236,
+      "mean_true_eq": 0.4335
+     },
+     "0.30-0.40": {
+      "calls": 199,
+      "mean_true_ev_bb": 1.6473,
+      "bad_share": 0.4422,
+      "mean_true_eq": 0.3805
+     },
+     "<0.20": {
+      "calls": 84,
+      "mean_true_ev_bb": 3.7191,
+      "bad_share": 0.3333,
+      "mean_true_eq": 0.3384
+     },
+     ">=0.40": {
+      "calls": 4,
+      "mean_true_ev_bb": -5.1648,
+      "bad_share": 1.0,
+      "mean_true_eq": 0.2623
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 584,
+      "mean_true_ev_bb": 2.6825,
+      "bad_share": 0.2158,
+      "mean_true_eq": 0.4235
+     },
+     "2": {
+      "calls": 129,
+      "mean_true_ev_bb": 0.3114,
+      "bad_share": 0.3256,
+      "mean_true_eq": 0.3396
+     },
+     "3+": {
+      "calls": 11,
+      "mean_true_ev_bb": -0.0986,
+      "bad_share": 0.5455,
+      "mean_true_eq": 0.3187
+     }
+    },
+    "aggressor_type": {
+     "persona:A": {
+      "calls": 85,
+      "mean_true_ev_bb": -0.1682,
+      "bad_share": 0.2824,
+      "mean_true_eq": 0.3363
+     },
+     "persona:B": {
+      "calls": 184,
+      "mean_true_ev_bb": 2.1729,
+      "bad_share": 0.163,
+      "mean_true_eq": 0.422
+     },
+     "persona:C": {
+      "calls": 143,
+      "mean_true_ev_bb": 1.1337,
+      "bad_share": 0.2308,
+      "mean_true_eq": 0.4171
+     },
+     "persona:D": {
+      "calls": 223,
+      "mean_true_ev_bb": 3.7636,
+      "bad_share": 0.2152,
+      "mean_true_eq": 0.4342
+     },
+     "persona:F": {
+      "calls": 89,
+      "mean_true_ev_bb": 2.4577,
+      "bad_share": 0.4382,
+      "mean_true_eq": 0.3588
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 92,
+      "mean_true_ev_bb": 10.7624,
+      "bad_share": 0.337,
+      "mean_true_eq": 0.452
+     },
+     "bet": {
+      "calls": 632,
+      "mean_true_ev_bb": 0.9739,
+      "bad_share": 0.2263,
+      "mean_true_eq": 0.4004
+     }
+    }
+   },
+   "strata_reference": {
+    "street": {
+     "flop": {
+      "calls": 116,
+      "mean_true_ev_bb": 1.7687,
+      "bad_share": 0.3966,
+      "mean_true_eq": 0.4364
+     },
+     "pre-flop": {
+      "calls": 378,
+      "mean_true_ev_bb": 0.816,
+      "bad_share": 0.1349,
+      "mean_true_eq": 0.4194
+     },
+     "river": {
+      "calls": 15,
+      "mean_true_ev_bb": -4.3518,
+      "bad_share": 0.7333,
+      "mean_true_eq": 0.2
+     },
+     "turn": {
+      "calls": 47,
+      "mean_true_ev_bb": 3.4091,
+      "bad_share": 0.5957,
+      "mean_true_eq": 0.3755
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 349,
+      "mean_true_ev_bb": 1.4759,
+      "bad_share": 0.1003,
+      "mean_true_eq": 0.4621
+     },
+     "0.30-0.40": {
+      "calls": 144,
+      "mean_true_ev_bb": 0.2455,
+      "bad_share": 0.5069,
+      "mean_true_eq": 0.3616
+     },
+     "<0.20": {
+      "calls": 63,
+      "mean_true_ev_bb": 0.9224,
+      "bad_share": 0.4444,
+      "mean_true_eq": 0.2616
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 461,
+      "mean_true_ev_bb": 1.221,
+      "bad_share": 0.2386,
+      "mean_true_eq": 0.4255
+     },
+     "2": {
+      "calls": 88,
+      "mean_true_ev_bb": 0.4843,
+      "bad_share": 0.2614,
+      "mean_true_eq": 0.3488
+     },
+     "3+": {
+      "calls": 7,
+      "mean_true_ev_bb": 0.4362,
+      "bad_share": 0.4286,
+      "mean_true_eq": 0.4236
+     }
+    },
+    "aggressor_type": {
+     "none": {
+      "calls": 1,
+      "mean_true_ev_bb": -0.0584,
+      "bad_share": 1.0,
+      "mean_true_eq": 0.2335
+     },
+     "persona:A": {
+      "calls": 61,
+      "mean_true_ev_bb": 0.9719,
+      "bad_share": 0.2951,
+      "mean_true_eq": 0.3762
+     },
+     "persona:B": {
+      "calls": 191,
+      "mean_true_ev_bb": 0.7402,
+      "bad_share": 0.199,
+      "mean_true_eq": 0.421
+     },
+     "persona:C": {
+      "calls": 116,
+      "mean_true_ev_bb": 0.0935,
+      "bad_share": 0.25,
+      "mean_true_eq": 0.4323
+     },
+     "persona:D": {
+      "calls": 135,
+      "mean_true_ev_bb": 1.9098,
+      "bad_share": 0.2222,
+      "mean_true_eq": 0.4009
+     },
+     "persona:F": {
+      "calls": 52,
+      "mean_true_ev_bb": 2.6786,
+      "bad_share": 0.3846,
+      "mean_true_eq": 0.422
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 65,
+      "mean_true_ev_bb": 1.7167,
+      "bad_share": 0.5231,
+      "mean_true_eq": 0.3361
+     },
+     "bet": {
+      "calls": 491,
+      "mean_true_ev_bb": 1.0122,
+      "bad_share": 0.2077,
+      "mean_true_eq": 0.4236
+     }
+    }
+   },
+   "seconds": {
+    "candidate": 34.6,
+    "reference": 13.5
+   },
+   "cpu_seconds": {
+    "candidate": 115.3,
+    "reference": 43.0
+   }
+  },
+  "overlapping": {
+   "paired": {
+    "tournaments": 60,
+    "payout": {
+     "candidate": 0.96,
+     "reference": 1.1,
+     "diff": -0.14,
+     "ci": [
+      -0.44,
+      0.17
+     ]
+    },
+    "bb_won": {
+     "candidate": -1.8667,
+     "reference": 3.9415,
+     "diff": -5.8081,
+     "ci": [
+      -18.6189,
+      7.2254
+     ]
+    },
+    "allin_spots": {
+     "candidate": 2.3333,
+     "reference": 2.0833,
+     "diff": 0.25,
+     "ci": [
+      -0.35,
+      0.8333
+     ]
+    },
+    "allin_calls": {
+     "candidate": 1.1667,
+     "reference": 1.1667,
+     "diff": 0.0,
+     "ci": [
+      -0.2833,
+      0.3
+     ]
+    },
+    "allin_call_ev_bb": {
+     "candidate": 9.296,
+     "reference": 11.4852,
+     "diff": -2.1892,
+     "ci": [
+      -8.9279,
+      6.1793
+     ]
+    },
+    "allin_bad_calls": {
+     "candidate": 0.6333,
+     "reference": 0.4667,
+     "diff": 0.1667,
+     "ci": [
+      0.0333,
+      0.3
+     ]
+    },
+    "allin_bad_call_bb": {
+     "candidate": -6.3486,
+     "reference": -3.8397,
+     "diff": -2.5088,
+     "ci": [
+      -5.0288,
+      -0.1305
+     ]
+    },
+    "allin_missed_good_folds": {
+     "candidate": 0.1333,
+     "reference": 0.0667,
+     "diff": 0.0667,
+     "ci": [
+      -0.0167,
+      0.15
+     ]
+    },
+    "call_value_bb": {
+     "candidate": 14.0936,
+     "reference": 14.5208,
+     "diff": -0.4272,
+     "ci": [
+      -6.0491,
+      6.7165
+     ]
+    },
+    "call_value_tight_agg_bb": {
+     "candidate": 0.0,
+     "reference": 0.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "call_value_price40_bb": {
+     "candidate": -0.1087,
+     "reference": 0.0,
+     "diff": -0.1087,
+     "ci": [
+      -0.2852,
+      0.0
+     ]
+    },
+    "stage_early_bb": {
+     "candidate": -1.4686,
+     "reference": -2.0582,
+     "diff": 0.5897,
+     "ci": [
+      -9.7401,
+      12.2915
+     ]
+    },
+    "stage_heads_up_bb": {
+     "candidate": 1.5261,
+     "reference": 4.0245,
+     "diff": -2.4985,
+     "ci": [
+      -5.8262,
+      1.3101
+     ]
+    },
+    "stage_late_bb": {
+     "candidate": -2.0469,
+     "reference": 3.1782,
+     "diff": -5.2252,
+     "ci": [
+      -11.954,
+      1.0737
+     ]
+    },
+    "stage_middle_bb": {
+     "candidate": 0.1227,
+     "reference": -1.2031,
+     "diff": 1.3258,
+     "ci": [
+      -0.1361,
+      2.9236
+     ]
+    }
+   },
+   "compare": {
+    "payout_return": {
+     "candidate": 0.96,
+     "reference": 1.1,
+     "diff": -0.13999999999999999,
+     "ci95": [
+      -0.4746699601431569,
+      0.19466996014315688
+     ]
+    },
+    "win_rate": {
+     "candidate": 0.16666666666666666,
+     "reference": 0.2333333333333333,
+     "diff": -0.06666666666666667,
+     "ci95": [
+      -0.16646498180126051,
+      0.03313164846792718
+     ]
+    },
+    "bb_per_100": {
+     "candidate": -27.284561901323535,
+     "reference": 3.023715374483812,
+     "diff": -30.30827727580735,
+     "ci95": [
+      -81.31653677862874,
+      20.699982227014047
+     ]
+    },
+    "allin_adj_bb_per_100": {
+     "candidate": -12.307933906728211,
+     "reference": 10.70369349968689,
+     "diff": -23.0116274064151,
+     "ci95": [
+      -74.07368328510111,
+      28.0504284722709
+     ]
+    },
+    "leads_candidate": {
+     "overfold_strong": 1,
+     "open_then_fold_short": 1,
+     "ignores_evidence": 1,
+     "size_tell": 1
+    },
+    "leads_reference": {
+     "open_then_fold_short": 2,
+     "size_tell": 1
+    }
+   },
+   "strata_candidate": {
+    "street": {
+     "flop": {
+      "calls": 102,
+      "mean_true_ev_bb": 0.4654,
+      "bad_share": 0.4804,
+      "mean_true_eq": 0.3847
+     },
+     "pre-flop": {
+      "calls": 386,
+      "mean_true_ev_bb": 0.4293,
+      "bad_share": 0.2953,
+      "mean_true_eq": 0.3477
+     },
+     "river": {
+      "calls": 17,
+      "mean_true_ev_bb": 29.8119,
+      "bad_share": 0.4706,
+      "mean_true_eq": 0.5
+     },
+     "turn": {
+      "calls": 48,
+      "mean_true_ev_bb": 2.617,
+      "bad_share": 0.5417,
+      "mean_true_eq": 0.3675
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 302,
+      "mean_true_ev_bb": 2.8803,
+      "bad_share": 0.1987,
+      "mean_true_eq": 0.3972
+     },
+     "0.30-0.40": {
+      "calls": 206,
+      "mean_true_ev_bb": -0.9396,
+      "bad_share": 0.5728,
+      "mean_true_eq": 0.324
+     },
+     "<0.20": {
+      "calls": 43,
+      "mean_true_ev_bb": 4.0896,
+      "bad_share": 0.3953,
+      "mean_true_eq": 0.2859
+     },
+     ">=0.40": {
+      "calls": 2,
+      "mean_true_ev_bb": -3.2605,
+      "bad_share": 1.0,
+      "mean_true_eq": 0.294
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 443,
+      "mean_true_ev_bb": 1.9099,
+      "bad_share": 0.3567,
+      "mean_true_eq": 0.3717
+     },
+     "2": {
+      "calls": 105,
+      "mean_true_ev_bb": -0.0117,
+      "bad_share": 0.3429,
+      "mean_true_eq": 0.3232
+     },
+     "3+": {
+      "calls": 5,
+      "mean_true_ev_bb": 0.1532,
+      "bad_share": 0.6,
+      "mean_true_eq": 0.1953
+     }
+    },
+    "aggressor_type": {
+     "arch:ace_believer": {
+      "calls": 100,
+      "mean_true_ev_bb": -0.4201,
+      "bad_share": 0.42,
+      "mean_true_eq": 0.3285
+     },
+     "arch:impulsive_gambler": {
+      "calls": 161,
+      "mean_true_ev_bb": 1.5979,
+      "bad_share": 0.3354,
+      "mean_true_eq": 0.3524
+     },
+     "arch:mixed_human": {
+      "calls": 96,
+      "mean_true_ev_bb": 2.3962,
+      "bad_share": 0.2917,
+      "mean_true_eq": 0.3643
+     },
+     "arch:overconfident": {
+      "calls": 104,
+      "mean_true_ev_bb": 3.1861,
+      "bad_share": 0.3654,
+      "mean_true_eq": 0.4257
+     },
+     "arch:trapper": {
+      "calls": 91,
+      "mean_true_ev_bb": 0.7502,
+      "bad_share": 0.3846,
+      "mean_true_eq": 0.3315
+     },
+     "none": {
+      "calls": 1,
+      "mean_true_ev_bb": 0.6988,
+      "bad_share": 0.0,
+      "mean_true_eq": 0.5866
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 70,
+      "mean_true_ev_bb": 7.968,
+      "bad_share": 0.5429,
+      "mean_true_eq": 0.3265
+     },
+     "bet": {
+      "calls": 483,
+      "mean_true_ev_bb": 0.596,
+      "bad_share": 0.3292,
+      "mean_true_eq": 0.3659
+     }
+    }
+   },
+   "strata_reference": {
+    "street": {
+     "flop": {
+      "calls": 98,
+      "mean_true_ev_bb": 2.8193,
+      "bad_share": 0.4796,
+      "mean_true_eq": 0.4488
+     },
+     "pre-flop": {
+      "calls": 288,
+      "mean_true_ev_bb": 0.668,
+      "bad_share": 0.2222,
+      "mean_true_eq": 0.382
+     },
+     "river": {
+      "calls": 17,
+      "mean_true_ev_bb": 13.7245,
+      "bad_share": 0.5294,
+      "mean_true_eq": 0.4706
+     },
+     "turn": {
+      "calls": 55,
+      "mean_true_ev_bb": 3.0776,
+      "bad_share": 0.5273,
+      "mean_true_eq": 0.3843
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 263,
+      "mean_true_ev_bb": 3.0035,
+      "bad_share": 0.1825,
+      "mean_true_eq": 0.4456
+     },
+     "0.30-0.40": {
+      "calls": 156,
+      "mean_true_ev_bb": -1.1227,
+      "bad_share": 0.5769,
+      "mean_true_eq": 0.3275
+     },
+     "<0.20": {
+      "calls": 39,
+      "mean_true_ev_bb": 6.576,
+      "bad_share": 0.2821,
+      "mean_true_eq": 0.3809
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 368,
+      "mean_true_ev_bb": 2.3532,
+      "bad_share": 0.3261,
+      "mean_true_eq": 0.4183
+     },
+     "2": {
+      "calls": 79,
+      "mean_true_ev_bb": 0.0975,
+      "bad_share": 0.2911,
+      "mean_true_eq": 0.3349
+     },
+     "3+": {
+      "calls": 11,
+      "mean_true_ev_bb": -0.2227,
+      "bad_share": 0.5455,
+      "mean_true_eq": 0.2495
+     }
+    },
+    "aggressor_type": {
+     "arch:ace_believer": {
+      "calls": 91,
+      "mean_true_ev_bb": 2.8964,
+      "bad_share": 0.4286,
+      "mean_true_eq": 0.3821
+     },
+     "arch:impulsive_gambler": {
+      "calls": 151,
+      "mean_true_ev_bb": 1.8272,
+      "bad_share": 0.2649,
+      "mean_true_eq": 0.4019
+     },
+     "arch:mixed_human": {
+      "calls": 67,
+      "mean_true_ev_bb": 2.4881,
+      "bad_share": 0.209,
+      "mean_true_eq": 0.4074
+     },
+     "arch:overconfident": {
+      "calls": 71,
+      "mean_true_ev_bb": 1.5408,
+      "bad_share": 0.4085,
+      "mean_true_eq": 0.4178
+     },
+     "arch:trapper": {
+      "calls": 76,
+      "mean_true_ev_bb": 0.713,
+      "bad_share": 0.3553,
+      "mean_true_eq": 0.3878
+     },
+     "none": {
+      "calls": 2,
+      "mean_true_ev_bb": 0.7392,
+      "bad_share": 0.0,
+      "mean_true_eq": 0.6222
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 70,
+      "mean_true_ev_bb": 9.8444,
+      "bad_share": 0.4,
+      "mean_true_eq": 0.4438
+     },
+     "bet": {
+      "calls": 388,
+      "mean_true_ev_bb": 0.4694,
+      "bad_share": 0.3119,
+      "mean_true_eq": 0.3919
+     }
+    }
+   },
+   "seconds": {
+    "candidate": 30.4,
+    "reference": 11.7
+   },
+   "cpu_seconds": {
+    "candidate": 106.7,
+    "reference": 40.8
+   }
+  },
+  "changing": {
+   "paired": {
+    "tournaments": 60,
+    "payout": {
+     "candidate": 1.19,
+     "reference": 1.09,
+     "diff": 0.1,
+     "ci": [
+      -0.27,
+      0.44
+     ]
+    },
+    "bb_won": {
+     "candidate": 12.2439,
+     "reference": 2.6242,
+     "diff": 9.6197,
+     "ci": [
+      -9.1328,
+      26.11
+     ]
+    },
+    "allin_spots": {
+     "candidate": 3.7667,
+     "reference": 3.3333,
+     "diff": 0.4333,
+     "ci": [
+      -0.65,
+      1.55
+     ]
+    },
+    "allin_calls": {
+     "candidate": 1.6667,
+     "reference": 1.6167,
+     "diff": 0.05,
+     "ci": [
+      -0.4667,
+      0.6167
+     ]
+    },
+    "allin_call_ev_bb": {
+     "candidate": 7.1947,
+     "reference": 6.3646,
+     "diff": 0.83,
+     "ci": [
+      -10.5382,
+      12.9303
+     ]
+    },
+    "allin_bad_calls": {
+     "candidate": 0.8667,
+     "reference": 0.7167,
+     "diff": 0.15,
+     "ci": [
+      -0.2167,
+      0.5333
+     ]
+    },
+    "allin_bad_call_bb": {
+     "candidate": -7.0964,
+     "reference": -4.9951,
+     "diff": -2.1013,
+     "ci": [
+      -5.4554,
+      0.9398
+     ]
+    },
+    "allin_missed_good_folds": {
+     "candidate": 0.15,
+     "reference": 0.3,
+     "diff": -0.15,
+     "ci": [
+      -0.35,
+      0.0833
+     ]
+    },
+    "call_value_bb": {
+     "candidate": 11.3174,
+     "reference": 10.3483,
+     "diff": 0.9691,
+     "ci": [
+      -14.0738,
+      15.9979
+     ]
+    },
+    "call_value_tight_agg_bb": {
+     "candidate": 0.0,
+     "reference": 0.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "call_value_price40_bb": {
+     "candidate": -1.1787,
+     "reference": -0.0729,
+     "diff": -1.1058,
+     "ci": [
+      -3.5929,
+      0.6465
+     ]
+    },
+    "stage_early_bb": {
+     "candidate": 4.3566,
+     "reference": -1.4814,
+     "diff": 5.8381,
+     "ci": [
+      -10.7116,
+      19.8943
+     ]
+    },
+    "stage_heads_up_bb": {
+     "candidate": 4.4531,
+     "reference": 2.1707,
+     "diff": 2.2824,
+     "ci": [
+      -1.0352,
+      6.0625
+     ]
+    },
+    "stage_late_bb": {
+     "candidate": 1.9713,
+     "reference": 1.1432,
+     "diff": 0.828,
+     "ci": [
+      -5.9744,
+      8.1083
+     ]
+    },
+    "stage_middle_bb": {
+     "candidate": 1.4629,
+     "reference": 0.7917,
+     "diff": 0.6712,
+     "ci": [
+      -2.6957,
+      4.4324
+     ]
+    }
+   },
+   "compare": {
+    "payout_return": {
+     "candidate": 1.19,
+     "reference": 1.09,
+     "diff": 0.09999999999999994,
+     "ci95": [
+      -0.26842439296731335,
+      0.4684243929673132
+     ]
+    },
+    "win_rate": {
+     "candidate": 0.31666666666666665,
+     "reference": 0.25,
+     "diff": 0.06666666666666668,
+     "ci95": [
+      -0.064,
+      0.19733333333333336
+     ]
+    },
+    "bb_per_100": {
+     "candidate": 25.64893171111371,
+     "reference": -0.18202179070822339,
+     "diff": 25.830953501821938,
+     "ci95": [
+      -9.915413890205969,
+      61.577320893849844
+     ]
+    },
+    "allin_adj_bb_per_100": {
+     "candidate": 23.560768077860644,
+     "reference": 8.520955044724518,
+     "diff": 15.039813033136127,
+     "ci95": [
+      -24.080442779990115,
+      54.16006884626237
+     ]
+    },
+    "leads_candidate": {
+     "ignores_evidence": 5,
+     "size_tell": 1,
+     "no_adaptation": 1
+    },
+    "leads_reference": {
+     "open_then_fold_short": 3,
+     "ignores_evidence": 2,
+     "size_tell": 1,
+     "no_adaptation": 1
+    }
+   },
+   "strata_candidate": {
+    "street": {
+     "flop": {
+      "calls": 108,
+      "mean_true_ev_bb": 2.1829,
+      "bad_share": 0.4444,
+      "mean_true_eq": 0.4256
+     },
+     "pre-flop": {
+      "calls": 400,
+      "mean_true_ev_bb": 0.2228,
+      "bad_share": 0.29,
+      "mean_true_eq": 0.3595
+     },
+     "river": {
+      "calls": 15,
+      "mean_true_ev_bb": 7.0322,
+      "bad_share": 0.6667,
+      "mean_true_eq": 0.3333
+     },
+     "turn": {
+      "calls": 47,
+      "mean_true_ev_bb": 5.2914,
+      "bad_share": 0.617,
+      "mean_true_eq": 0.3755
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 317,
+      "mean_true_ev_bb": 1.747,
+      "bad_share": 0.1861,
+      "mean_true_eq": 0.4062
+     },
+     "0.30-0.40": {
+      "calls": 194,
+      "mean_true_ev_bb": -0.3651,
+      "bad_share": 0.6186,
+      "mean_true_eq": 0.325
+     },
+     "<0.20": {
+      "calls": 48,
+      "mean_true_ev_bb": 5.5582,
+      "bad_share": 0.3333,
+      "mean_true_eq": 0.3431
+     },
+     ">=0.40": {
+      "calls": 11,
+      "mean_true_ev_bb": -6.4293,
+      "bad_share": 0.7273,
+      "mean_true_eq": 0.3743
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 474,
+      "mean_true_ev_bb": 1.5569,
+      "bad_share": 0.3439,
+      "mean_true_eq": 0.3866
+     },
+     "2": {
+      "calls": 87,
+      "mean_true_ev_bb": -0.0924,
+      "bad_share": 0.3908,
+      "mean_true_eq": 0.3069
+     },
+     "3+": {
+      "calls": 9,
+      "mean_true_ev_bb": -5.6528,
+      "bad_share": 0.6667,
+      "mean_true_eq": 0.2716
+     }
+    },
+    "aggressor_type": {
+     "adv:drifter": {
+      "calls": 139,
+      "mean_true_ev_bb": 0.6363,
+      "bad_share": 0.3741,
+      "mean_true_eq": 0.3699
+     },
+     "adv:tilt": {
+      "calls": 118,
+      "mean_true_ev_bb": 0.3879,
+      "bad_share": 0.339,
+      "mean_true_eq": 0.3681
+     },
+     "arch:fit_or_fold_nit,shift=tilter@25": {
+      "calls": 127,
+      "mean_true_ev_bb": 0.4838,
+      "bad_share": 0.3858,
+      "mean_true_eq": 0.3522
+     },
+     "none": {
+      "calls": 1,
+      "mean_true_ev_bb": 1.0482,
+      "bad_share": 0.0,
+      "mean_true_eq": 0.7302
+     },
+     "scn:switcher3": {
+      "calls": 96,
+      "mean_true_ev_bb": 0.7441,
+      "bad_share": 0.2604,
+      "mean_true_eq": 0.3498
+     },
+     "scn:tilt_spiral": {
+      "calls": 89,
+      "mean_true_ev_bb": 4.6169,
+      "bad_share": 0.4157,
+      "mean_true_eq": 0.4328
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 100,
+      "mean_true_ev_bb": 4.3168,
+      "bad_share": 0.52,
+      "mean_true_eq": 0.3836
+     },
+     "bet": {
+      "calls": 470,
+      "mean_true_ev_bb": 0.5263,
+      "bad_share": 0.3213,
+      "mean_true_eq": 0.3703
+     }
+    }
+   },
+   "strata_reference": {
+    "street": {
+     "flop": {
+      "calls": 101,
+      "mean_true_ev_bb": 2.341,
+      "bad_share": 0.4356,
+      "mean_true_eq": 0.4456
+     },
+     "pre-flop": {
+      "calls": 299,
+      "mean_true_ev_bb": 0.6978,
+      "bad_share": 0.1739,
+      "mean_true_eq": 0.4045
+     },
+     "river": {
+      "calls": 14,
+      "mean_true_ev_bb": -2.938,
+      "bad_share": 0.6429,
+      "mean_true_eq": 0.3214
+     },
+     "turn": {
+      "calls": 56,
+      "mean_true_ev_bb": 3.8743,
+      "bad_share": 0.6429,
+      "mean_true_eq": 0.3076
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 272,
+      "mean_true_ev_bb": 2.0791,
+      "bad_share": 0.1507,
+      "mean_true_eq": 0.4546
+     },
+     "0.30-0.40": {
+      "calls": 139,
+      "mean_true_ev_bb": -0.9762,
+      "bad_share": 0.5971,
+      "mean_true_eq": 0.3173
+     },
+     "<0.20": {
+      "calls": 50,
+      "mean_true_ev_bb": 3.9087,
+      "bad_share": 0.26,
+      "mean_true_eq": 0.3225
+     },
+     ">=0.40": {
+      "calls": 9,
+      "mean_true_ev_bb": -0.486,
+      "bad_share": 0.4444,
+      "mean_true_eq": 0.4241
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 402,
+      "mean_true_ev_bb": 1.4734,
+      "bad_share": 0.3035,
+      "mean_true_eq": 0.4078
+     },
+     "2": {
+      "calls": 56,
+      "mean_true_ev_bb": 0.7437,
+      "bad_share": 0.2143,
+      "mean_true_eq": 0.3537
+     },
+     "3+": {
+      "calls": 12,
+      "mean_true_ev_bb": -1.0871,
+      "bad_share": 0.5833,
+      "mean_true_eq": 0.3284
+     }
+    },
+    "aggressor_type": {
+     "adv:drifter": {
+      "calls": 113,
+      "mean_true_ev_bb": 1.5374,
+      "bad_share": 0.2389,
+      "mean_true_eq": 0.4355
+     },
+     "adv:tilt": {
+      "calls": 103,
+      "mean_true_ev_bb": 0.3799,
+      "bad_share": 0.3592,
+      "mean_true_eq": 0.3561
+     },
+     "arch:fit_or_fold_nit,shift=tilter@25": {
+      "calls": 99,
+      "mean_true_ev_bb": 0.3982,
+      "bad_share": 0.2626,
+      "mean_true_eq": 0.3779
+     },
+     "none": {
+      "calls": 6,
+      "mean_true_ev_bb": 0.6077,
+      "bad_share": 0.0,
+      "mean_true_eq": 0.5189
+     },
+     "scn:switcher3": {
+      "calls": 76,
+      "mean_true_ev_bb": 2.4413,
+      "bad_share": 0.2105,
+      "mean_true_eq": 0.428
+     },
+     "scn:tilt_spiral": {
+      "calls": 73,
+      "mean_true_ev_bb": 2.4578,
+      "bad_share": 0.4795,
+      "mean_true_eq": 0.3937
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 97,
+      "mean_true_ev_bb": 3.9369,
+      "bad_share": 0.4433,
+      "mean_true_eq": 0.3604
+     },
+     "bet": {
+      "calls": 373,
+      "mean_true_ev_bb": 0.6408,
+      "bad_share": 0.2627,
+      "mean_true_eq": 0.4094
+     }
+    }
+   },
+   "seconds": {
+    "candidate": 30.1,
+    "reference": 12.6
+   },
+   "cpu_seconds": {
+    "candidate": 102.4,
+    "reference": 42.4
+   }
+  },
+  "changing_fixed": {
+   "paired": {
+    "tournaments": 60,
+    "payout": {
+     "candidate": 0.99,
+     "reference": 1.11,
+     "diff": -0.12,
+     "ci": [
+      -0.37,
+      0.13
+     ]
+    },
+    "bb_won": {
+     "candidate": 8.0661,
+     "reference": 2.7245,
+     "diff": 5.3416,
+     "ci": [
+      -7.8031,
+      17.5784
+     ]
+    },
+    "allin_spots": {
+     "candidate": 2.3333,
+     "reference": 2.7167,
+     "diff": -0.3833,
+     "ci": [
+      -0.9667,
+      0.1333
+     ]
+    },
+    "allin_calls": {
+     "candidate": 1.4833,
+     "reference": 1.3833,
+     "diff": 0.1,
+     "ci": [
+      -0.2333,
+      0.45
+     ]
+    },
+    "allin_call_ev_bb": {
+     "candidate": 6.9282,
+     "reference": 6.4052,
+     "diff": 0.523,
+     "ci": [
+      -9.7147,
+      9.4405
+     ]
+    },
+    "allin_bad_calls": {
+     "candidate": 0.7,
+     "reference": 0.6333,
+     "diff": 0.0667,
+     "ci": [
+      -0.2167,
+      0.4
+     ]
+    },
+    "allin_bad_call_bb": {
+     "candidate": -5.8104,
+     "reference": -5.183,
+     "diff": -0.6274,
+     "ci": [
+      -3.8165,
+      2.5161
+     ]
+    },
+    "allin_missed_good_folds": {
+     "candidate": 0.0667,
+     "reference": 0.2,
+     "diff": -0.1333,
+     "ci": [
+      -0.2667,
+      -0.0167
+     ]
+    },
+    "call_value_bb": {
+     "candidate": 10.6702,
+     "reference": 8.833,
+     "diff": 1.8372,
+     "ci": [
+      -12.8538,
+      15.0313
+     ]
+    },
+    "call_value_tight_agg_bb": {
+     "candidate": 0.0,
+     "reference": 0.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "call_value_price40_bb": {
+     "candidate": -0.1243,
+     "reference": 0.0,
+     "diff": -0.1243,
+     "ci": [
+      -0.3377,
+      0.0
+     ]
+    },
+    "stage_early_bb": {
+     "candidate": 4.9864,
+     "reference": 0.4963,
+     "diff": 4.4901,
+     "ci": [
+      -6.1697,
+      15.3518
+     ]
+    },
+    "stage_heads_up_bb": {
+     "candidate": 3.0328,
+     "reference": 1.0741,
+     "diff": 1.9587,
+     "ci": [
+      -0.3036,
+      4.4253
+     ]
+    },
+    "stage_late_bb": {
+     "candidate": 1.0056,
+     "reference": -0.1191,
+     "diff": 1.1247,
+     "ci": [
+      -4.2056,
+      6.4123
+     ]
+    },
+    "stage_middle_bb": {
+     "candidate": -0.9588,
+     "reference": 1.2732,
+     "diff": -2.232,
+     "ci": [
+      -4.2432,
+      0.0868
+     ]
+    }
+   },
+   "compare": {
+    "payout_return": {
+     "candidate": 0.99,
+     "reference": 1.1099999999999999,
+     "diff": -0.11999999999999995,
+     "ci95": [
+      -0.37936592768604827,
+      0.13936592768604839
+     ]
+    },
+    "win_rate": {
+     "candidate": 0.26666666666666666,
+     "reference": 0.21666666666666665,
+     "diff": 0.04999999999999999,
+     "ci95": [
+      -0.06977777777777779,
+      0.16977777777777775
+     ]
+    },
+    "bb_per_100": {
+     "candidate": 19.488712128544257,
+     "reference": -0.9832421309612899,
+     "diff": 20.471954259505544,
+     "ci95": [
+      -12.174818005764152,
+      53.11872652477524
+     ]
+    },
+    "allin_adj_bb_per_100": {
+     "candidate": 15.145596027136335,
+     "reference": 3.2394905609650047,
+     "diff": 11.906105466171331,
+     "ci95": [
+      -21.812896946600453,
+      45.62510787894312
+     ]
+    },
+    "leads_candidate": {
+     "size_tell": 1,
+     "wrong_target": 1
+    },
+    "leads_reference": {
+     "open_then_fold_short": 3,
+     "ignores_evidence": 1,
+     "size_tell": 1
+    }
+   },
+   "strata_candidate": {
+    "street": {
+     "flop": {
+      "calls": 114,
+      "mean_true_ev_bb": 1.517,
+      "bad_share": 0.4649,
+      "mean_true_eq": 0.4236
+     },
+     "pre-flop": {
+      "calls": 359,
+      "mean_true_ev_bb": 0.2529,
+      "bad_share": 0.3064,
+      "mean_true_eq": 0.3445
+     },
+     "river": {
+      "calls": 15,
+      "mean_true_ev_bb": 9.2693,
+      "bad_share": 0.6,
+      "mean_true_eq": 0.4
+     },
+     "turn": {
+      "calls": 51,
+      "mean_true_ev_bb": 4.6556,
+      "bad_share": 0.5686,
+      "mean_true_eq": 0.3935
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 291,
+      "mean_true_ev_bb": 1.7142,
+      "bad_share": 0.2096,
+      "mean_true_eq": 0.4014
+     },
+     "0.30-0.40": {
+      "calls": 203,
+      "mean_true_ev_bb": -0.2586,
+      "bad_share": 0.6108,
+      "mean_true_eq": 0.328
+     },
+     "<0.20": {
+      "calls": 43,
+      "mean_true_ev_bb": 4.6823,
+      "bad_share": 0.3256,
+      "mean_true_eq": 0.3268
+     },
+     ">=0.40": {
+      "calls": 2,
+      "mean_true_ev_bb": -3.7285,
+      "bad_share": 1.0,
+      "mean_true_eq": 0.2963
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 458,
+      "mean_true_ev_bb": 1.383,
+      "bad_share": 0.369,
+      "mean_true_eq": 0.3776
+     },
+     "2": {
+      "calls": 78,
+      "mean_true_ev_bb": 0.1022,
+      "bad_share": 0.3718,
+      "mean_true_eq": 0.3128
+     },
+     "3+": {
+      "calls": 3,
+      "mean_true_ev_bb": -0.3881,
+      "bad_share": 1.0,
+      "mean_true_eq": 0.2319
+     }
+    },
+    "aggressor_type": {
+     "adv:drifter,fixed": {
+      "calls": 124,
+      "mean_true_ev_bb": 0.9152,
+      "bad_share": 0.3629,
+      "mean_true_eq": 0.3817
+     },
+     "adv:tilt,fixed": {
+      "calls": 129,
+      "mean_true_ev_bb": 0.5169,
+      "bad_share": 0.3333,
+      "mean_true_eq": 0.3651
+     },
+     "arch:fit_or_fold_nit": {
+      "calls": 127,
+      "mean_true_ev_bb": 0.4335,
+      "bad_share": 0.4016,
+      "mean_true_eq": 0.3538
+     },
+     "none": {
+      "calls": 3,
+      "mean_true_ev_bb": 0.0282,
+      "bad_share": 0.6667,
+      "mean_true_eq": 0.376
+     },
+     "scn:switcher3,fixed": {
+      "calls": 79,
+      "mean_true_ev_bb": 0.1995,
+      "bad_share": 0.3291,
+      "mean_true_eq": 0.3182
+     },
+     "scn:tilt_spiral,fixed": {
+      "calls": 77,
+      "mean_true_ev_bb": 5.0541,
+      "bad_share": 0.4416,
+      "mean_true_eq": 0.421
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 89,
+      "mean_true_ev_bb": 4.6707,
+      "bad_share": 0.4719,
+      "mean_true_eq": 0.3838
+     },
+     "bet": {
+      "calls": 450,
+      "mean_true_ev_bb": 0.4989,
+      "bad_share": 0.3533,
+      "mean_true_eq": 0.3642
+     }
+    }
+   },
+   "strata_reference": {
+    "street": {
+     "flop": {
+      "calls": 90,
+      "mean_true_ev_bb": 1.4345,
+      "bad_share": 0.4778,
+      "mean_true_eq": 0.4023
+     },
+     "pre-flop": {
+      "calls": 276,
+      "mean_true_ev_bb": 0.5619,
+      "bad_share": 0.221,
+      "mean_true_eq": 0.3779
+     },
+     "river": {
+      "calls": 12,
+      "mean_true_ev_bb": -4.3167,
+      "bad_share": 0.75,
+      "mean_true_eq": 0.2083
+     },
+     "turn": {
+      "calls": 53,
+      "mean_true_ev_bb": 5.6149,
+      "bad_share": 0.566,
+      "mean_true_eq": 0.3664
+     }
+    },
+    "price": {
+     "0.20-0.30": {
+      "calls": 233,
+      "mean_true_ev_bb": 1.6693,
+      "bad_share": 0.1545,
+      "mean_true_eq": 0.4185
+     },
+     "0.30-0.40": {
+      "calls": 154,
+      "mean_true_ev_bb": -0.5143,
+      "bad_share": 0.6104,
+      "mean_true_eq": 0.3312
+     },
+     "<0.20": {
+      "calls": 44,
+      "mean_true_ev_bb": 5.0053,
+      "bad_share": 0.2955,
+      "mean_true_eq": 0.316
+     }
+    },
+    "opponents": {
+     "1": {
+      "calls": 376,
+      "mean_true_ev_bb": 1.4239,
+      "bad_share": 0.3245,
+      "mean_true_eq": 0.3855
+     },
+     "2": {
+      "calls": 49,
+      "mean_true_ev_bb": -0.0683,
+      "bad_share": 0.3673,
+      "mean_true_eq": 0.3211
+     },
+     "3+": {
+      "calls": 6,
+      "mean_true_ev_bb": -0.3448,
+      "bad_share": 0.5,
+      "mean_true_eq": 0.291
+     }
+    },
+    "aggressor_type": {
+     "adv:drifter,fixed": {
+      "calls": 104,
+      "mean_true_ev_bb": 1.6554,
+      "bad_share": 0.2788,
+      "mean_true_eq": 0.4202
+     },
+     "adv:tilt,fixed": {
+      "calls": 105,
+      "mean_true_ev_bb": 0.6215,
+      "bad_share": 0.2952,
+      "mean_true_eq": 0.3522
+     },
+     "arch:fit_or_fold_nit": {
+      "calls": 110,
+      "mean_true_ev_bb": -0.0743,
+      "bad_share": 0.3091,
+      "mean_true_eq": 0.3634
+     },
+     "none": {
+      "calls": 1,
+      "mean_true_ev_bb": 1.0885,
+      "bad_share": 0.0,
+      "mean_true_eq": 0.7275
+     },
+     "scn:switcher3,fixed": {
+      "calls": 47,
+      "mean_true_ev_bb": 2.7278,
+      "bad_share": 0.3404,
+      "mean_true_eq": 0.3615
+     },
+     "scn:tilt_spiral,fixed": {
+      "calls": 64,
+      "mean_true_ev_bb": 2.6789,
+      "bad_share": 0.5156,
+      "mean_true_eq": 0.3757
+     }
+    },
+    "allin": {
+     "all-in": {
+      "calls": 83,
+      "mean_true_ev_bb": 4.6302,
+      "bad_share": 0.4578,
+      "mean_true_eq": 0.3512
+     },
+     "bet": {
+      "calls": 348,
+      "mean_true_ev_bb": 0.4186,
+      "bad_share": 0.3017,
+      "mean_true_eq": 0.383
+     }
+    }
+   },
+   "seconds": {
+    "candidate": 29.8,
+    "reference": 9.6
+   },
+   "cpu_seconds": {
+    "candidate": 101.4,
+    "reference": 32.8
+   }
+  }
+ },
+ "pooled": {
+  "payout": {
+   "diff": 0.0912,
+   "ci": [
+    -0.0313,
+    0.2088
+   ]
+  },
+  "bb_won": {
+   "diff": 8.5943,
+   "ci": [
+    3.8456,
+    13.4287
+   ]
+  },
+  "allin_spots": {
+   "diff": 0.2083,
+   "ci": [
+    -0.0854,
+    0.5042
+   ]
+  },
+  "allin_calls": {
+   "diff": 0.1458,
+   "ci": [
+    0.0021,
+    0.2958
+   ]
+  },
+  "allin_call_ev_bb": {
+   "diff": 4.0382,
+   "ci": [
+    0.5594,
+    7.682
+   ]
+  },
+  "allin_bad_calls": {
+   "diff": 0.0896,
+   "ci": [
+    0.0042,
+    0.1854
+   ]
+  },
+  "allin_bad_call_bb": {
+   "diff": 0.2684,
+   "ci": [
+    -1.0167,
+    1.6355
+   ]
+  },
+  "allin_missed_good_folds": {
+   "diff": -0.0229,
+   "ci": [
+    -0.0896,
+    0.0417
+   ]
+  },
+  "call_value_bb": {
+   "diff": 6.1547,
+   "ci": [
+    1.3676,
+    10.7404
+   ]
+  },
+  "call_value_tight_agg_bb": {
+   "diff": 0.0253,
+   "ci": [
+    -0.2587,
+    0.3352
+   ]
+  },
+  "call_value_price40_bb": {
+   "diff": -0.2379,
+   "ci": [
+    -0.7332,
+    0.3359
+   ]
+  }
+ },
+ "tournaments": 480,
+ "decision": {
+  "gates": {
+   "P1": "not shown non-inferior",
+   "P2_no_population_worse": true,
+   "P4_no_harm_tight_or_expensive": true
+  },
+  "worse_populations": [],
+  "harmed": [],
+  "verdict": "not accepted",
+  "P3_allin_reported": {
+   "allin_calls": {
+    "diff": 0.1458,
+    "ci": [
+     0.0021,
+     0.2958
+    ]
+   },
+   "allin_call_ev_bb": {
+    "diff": 4.0382,
+    "ci": [
+     0.5594,
+     7.682
+    ]
+   },
+   "allin_bad_calls": {
+    "diff": 0.0896,
+    "ci": [
+     0.0042,
+     0.1854
+    ]
+   },
+   "allin_bad_call_bb": {
+    "diff": 0.2684,
+    "ci": [
+     -1.0167,
+     1.6355
+    ]
+   },
+   "allin_missed_good_folds": {
+    "diff": -0.0229,
+    "ci": [
+     -0.0896,
+     0.0417
+    ]
+   }
+  }
+ }
+}

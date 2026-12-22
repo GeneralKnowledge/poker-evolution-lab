@@ -49,6 +49,21 @@ The all-in effect is small enough that its sign is stable but its significance n
 
 `mirror` (reported, not gated, n = 3,071): the same pattern; log loss −1.83 nats, all-in bias +0.112 → +0.102.
 
+## Record (agreed with the user 22 Dec 13:54)
+
+- Two things are now separate: **recovering a player's likely holdings** (much improved) and **estimating equity
+  against an all-in range** (the decision-critical error, essentially unchanged).
+- The all-in **signed bias** changes by only 0.003 (+0.096 → +0.093). The pre-registered G3 measured **absolute**
+  equity error, which improves by 0.0124 [0.008, 0.016]. So O1 detected a real improvement, but it is small relative
+  to the remaining optimism. Passing G3 does not mean the all-in problem is solved.
+- The street pattern (pre-flop sign flip, flop little change, turn the clearest gain, river still well over) argues
+  against any global range adjustment.
+- Wording: the fixed-mixture observer is a validated, better-calibrated **holding/range input** in the tested
+  simulator populations. It is not yet a validated replacement for L1.1's complete opponent model, and no
+  tournament-strength gain has been demonstrated.
+- Next: **O2** (observer ranges feed L1.1's equity, nothing else changes, no shove-aware logic) and, separately,
+  **O3** (shove- and size-aware opponent likelihoods for the remaining all-in bias).
+
 ## What this justifies, and what it does not
 
 - It justifies **O2**: a decision candidate that feeds the fixed-mixture observer's ranges into L1.1's equity, with

@@ -30,7 +30,8 @@ def _bb100(blocks, key):
 
 
 def compare(candidate: str, seed: int, blocks: int, out_dir: str, populations: list[str] | None = None,
-            adversarial: bool = False, preset: str = "standard", workers: int = 4) -> dict:
+            adversarial: bool = False, preset: str = "standard", workers: int = 4,
+            allow_confirm: bool = False) -> dict:
     pops = populations or evaluation_populations()
     for p in pops:
         if POPULATIONS[p]["purpose"] == "adversarial" and not adversarial:
@@ -42,7 +43,8 @@ def compare(candidate: str, seed: int, blocks: int, out_dir: str, populations: l
         arms = {}
         for arm, cand in (("candidate", candidate), ("reference", None)):
             d = os.path.join(out_dir, p, arm)
-            meta = run(p, seed, blocks, d, candidate=cand, preset=preset, workers=workers, verify=0, progress=False)
+            meta = run(p, seed, blocks, d, candidate=cand, preset=preset, workers=workers, verify=0, progress=False,
+                       allow_confirm=allow_confirm)
             det = detect(load_records(d))
             arms[arm] = {"blocks": meta["_blocks"], "leads": det["counts"].get(cand or CURRENT, {}),
                          "decisions": det["decisions"], "buy_in": meta["config"]["buy_in"]}

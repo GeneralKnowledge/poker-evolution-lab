@@ -95,6 +95,9 @@ def make(spec: str, seed: int, allow_heldout: bool = False):
         if arg == "F":
             return DepthShifter(seed)
         return _make(PERSONAS[arg][0], seed, allow_heldout)
+    if base == "o2":  # candidate O2: L1.1 with the fixed-mixture observer as its equity input
+        from .candidates.o2 import O2Agent
+        return O2Agent(seed)
     if base == "receipt":
         from poker.receipts import ReceiptAgent
         return ReceiptAgent(make(arg, seed, allow_heldout))

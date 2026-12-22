@@ -56,6 +56,7 @@ def main(argv=None):
     c.add_argument("--adversarial", action="store_true")
     c.add_argument("--preset", default="standard")
     c.add_argument("--workers", type=int, default=4)
+    c.add_argument("--confirm", action="store_true", help="allow confirmation seeds (pre-registered runs only)")
     iv = sub.add_parser("investigate", help="P7 follow-up diagnostics (selfplay/investigate)")
     iv.add_argument("kind", choices=["equity", "openfold", "sizing", "instability", "adaptation"])
     iv.add_argument("run_dir")
@@ -74,7 +75,18 @@ def main(argv=None):
     rd = sub.add_parser("rangecal-decide", help="O1 gates over the four gated populations' results")
     rd.add_argument("results", nargs="+", help="POP=path.json")
     rd.add_argument("--out", required=True)
+    oe = sub.add_parser("o2eval", help="O2: paired evaluation and pre-registered rules over a compare directory")
+    oe.add_argument("compare_dir")
+    oe.add_argument("--out", required=True)
+    oe.add_argument("--workers", type=int, default=4)
     a = ap.parse_args(argv)
+    if a.cmd == "o2eval":
+        from .investigate import o2eval
+        ev = o2eval.evaluate(a.compare_dir, a.workers)
+        ev["decision"] = o2eval.decide(ev)
+        json.dump(ev, open(a.out, "w"), indent=1, default=str)
+        print(json.dumps(ev["decision"], default=str))
+        return
     if a.cmd == "rangecal-decide":
         from .investigate import rangecal
         res = rangecal.decide(dict(x.split("=", 1) for x in a.results))
@@ -153,7 +165,8 @@ def main(argv=None):
         print(out)
     elif a.cmd == "compare":
         from .compare import compare
-        compare(a.candidate, a.seed, a.blocks, a.out, a.populations, a.adversarial, a.preset, a.workers)
+        compare(a.candidate, a.seed, a.blocks, a.out, a.populations, a.adversarial, a.preset, a.workers,
+                a.confirm)
 
 
 if __name__ == "__main__":
