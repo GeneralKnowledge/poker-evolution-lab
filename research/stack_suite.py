@@ -33,6 +33,7 @@ import sys
 from multiprocessing import Pool
 
 sys.path.insert(0, ".")
+from poker.reference import CURRENT  # noqa: E402
 from poker.agents.base import Agent  # noqa: E402
 from poker.environment.actions import CALL, FOLD, RAISE, Action  # noqa: E402
 from poker.environment.game import play_hand  # noqa: E402
@@ -303,7 +304,7 @@ def _ci(v):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--agents", nargs="+", default=["e1b_hu"])
+    ap.add_argument("--agents", nargs="+", default=[CURRENT])
     ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--rollouts", type=int, default=200)
     ap.add_argument("--choices", type=int, default=20)

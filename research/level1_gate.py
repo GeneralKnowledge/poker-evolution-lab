@@ -8,7 +8,7 @@ with a comparator arm on the same seed, deals and rotations:
              above E1-A (lower bound > 0); every field non-inferior (lower bound > -0.05 buy-ins); probes P1-P3
              pass their absolute thresholds on upper bounds; slices vs E1-A no loss beyond 10 bb/100 (lower
              bound) where the slice is powered (expected half-width <= 10 bb/100), others diagnostic.
-  candidate  A strategic candidate vs the Level 1 reference (comparator `e1b_hu`). Pass = non-inferior on the
+  candidate  A strategic candidate vs the current Level 1 reference (poker/reference.py; L1.0 `e1b_hu`, L1.1 `e1b_hu_sc`). Pass = non-inferior on the
              contract margins (pooled payout 0.02 buy-ins, pooled chip EV 1 bb/SNG, every field 0.05, powered
              slices 10 bb/100) and probes non-inferior (leak_probes --ref-hist, 0.02); an improvement claim also
              needs the pooled lower bound above 0. The adversarial gate is run separately.
@@ -33,12 +33,13 @@ sys.path.insert(0, ".")
 from poker.evaluation.metrics import mean_ci  # noqa: E402
 from research.level1_fields import FIELDS  # noqa: E402
 from research.slice_margins import compare  # noqa: E402
+from poker.reference import CURRENT, VERSION  # noqa: E402
 from sng.runner import blocks_from_histories, run_sng  # noqa: E402
 
 GROUPS = {"original": ["soft", "competent", "deceptive"],
           "league": ["weak_station", "weak_passive", "weak_lag", "weak_fitfold", "weak_beginner", "weak_mixed"]}
 MARGIN = {"pooled_payout": 0.02, "pooled_chips_bb": 1.0, "field_payout": 0.05, "slice_bb100": 10.0}
-COMPARATOR = {"agent": "mathematical", "candidate": "e1b_hu"}
+COMPARATOR = {"agent": "mathematical", "candidate": CURRENT}  # candidate mode: the current Level 1 reference
 
 
 def hist_path(d, seed, field, name):
@@ -77,7 +78,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["agent", "candidate"], required=True)
     ap.add_argument("--cand", required=True, help="agent spec in slot 0")
-    ap.add_argument("--comparator", help="default: mathematical (agent mode) / e1b_hu (candidate mode)")
+    ap.add_argument("--comparator", help="default: mathematical (agent mode) / the current Level 1 reference (candidate mode)")
     ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--blocks", type=int, default=600, help="tournament blocks per field (contract: 600 to confirm)")
     ap.add_argument("--hist", required=True)
@@ -98,7 +99,7 @@ def main():
     comp = a.comparator or COMPARATOR[a.mode]
     os.makedirs(a.hist, exist_ok=True)
     C, R = a.cand.replace(":", "_").replace(",", "_"), comp.replace(":", "_").replace(",", "_")  # history names
-    rep = {"mode": a.mode, "preset": a.preset, "fieldset": a.fieldset, "cand": a.cand, "comparator": comp, "seed": a.seed, "blocks": a.blocks,
+    rep = {"mode": a.mode, "preset": a.preset, "fieldset": a.fieldset, "cand": a.cand, "comparator": comp, "comparator_reference_version": VERSION.get(comp), "seed": a.seed, "blocks": a.blocks,
            "margins": MARGIN, "fields": {}, "contract": "Level 1 contract, frozen 21 Dec 13:28; M1 definition 19:27"}
     pooled = {"payout": {}, "chips": {}}
     for field in FIELDS:

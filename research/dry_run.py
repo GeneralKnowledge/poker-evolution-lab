@@ -19,6 +19,7 @@ import threading
 import time
 
 sys.path.insert(0, ".")
+from poker.reference import CURRENT  # noqa: E402
 from poker.supervisor import FaultInjector, SupervisedAgent, SupervisorStop  # noqa: E402
 from research.level1_fields import FIELDS  # noqa: E402
 from sng.config import PRESETS  # noqa: E402
@@ -95,7 +96,7 @@ def _hung_check(a, cfg):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--spec", default="e1b_hu")
+    ap.add_argument("--spec", default=CURRENT)
     ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--sngs", type=int, default=30)
     ap.add_argument("--limit", type=float, default=0.5)
