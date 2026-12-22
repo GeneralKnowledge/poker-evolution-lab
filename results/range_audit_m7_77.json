@@ -1,0 +1,337 @@
+{
+ "seed": 77,
+ "fieldset": "m7",
+ "blocks": 10,
+ "spec": "e1b_hu_sc",
+ "provenance": {
+  "spec": "e1b_hu_sc",
+  "version": "L1.1",
+  "commit": "7d0336f323f21a2b05f1e3ba9822e83bac446e33",
+  "dirty": false,
+  "code_sha256": "93c9bd32a29244443fb57acfd8870c320c332e5a3d58e1f2b8743ffdfd25c554",
+  "source_sha256": "9ea7ace19575f5a009ff044795b7e44b05bc3737857d047f47ff49230ca46dcc"
+ },
+ "variants": {
+  "uniform": null,
+  "current": {},
+  "pop_stats": {
+   "pop": true
+  },
+  "no_pre": {
+   "skip_street0": true
+  },
+  "no_post": {
+   "skip_post": true
+  },
+  "tau_half": {
+   "tau": 0.04
+  },
+  "tau_x2": {
+   "tau": 0.16
+  },
+  "mistake_05": {
+   "mistake": 0.05
+  },
+  "eps_05": {
+   "eps": 0.05
+  },
+  "draws": {
+   "draws": true
+  },
+  "draws_tau_x2": {
+   "draws": true,
+   "tau": 0.16
+  }
+ },
+ "all": {
+  "n": 3218,
+  "loss": {
+   "uniform": 6.9562,
+   "current": 6.8204,
+   "pop_stats": 6.8294,
+   "no_pre": 7.1808,
+   "no_post": 6.6346,
+   "tau_half": 7.181,
+   "tau_x2": 6.5931,
+   "mistake_05": 6.8066,
+   "eps_05": 6.7586,
+   "draws": 6.828,
+   "draws_tau_x2": 6.5973
+  },
+  "minus_uniform": {
+   "current": {
+    "mean": -0.1337,
+    "ci95": [
+     -0.2401,
+     -0.0272
+    ]
+   },
+   "pop_stats": {
+    "mean": -0.126,
+    "ci95": [
+     -0.2281,
+     -0.024
+    ]
+   },
+   "no_pre": {
+    "mean": 0.2278,
+    "ci95": [
+     0.159,
+     0.2967
+    ]
+   },
+   "no_post": {
+    "mean": -0.3227,
+    "ci95": [
+     -0.3963,
+     -0.2491
+    ]
+   },
+   "tau_half": {
+    "mean": 0.2287,
+    "ci95": [
+     0.1066,
+     0.3508
+    ]
+   },
+   "tau_x2": {
+    "mean": -0.3627,
+    "ci95": [
+     -0.4277,
+     -0.2978
+    ]
+   },
+   "mistake_05": {
+    "mean": -0.1467,
+    "ci95": [
+     -0.2424,
+     -0.051
+    ]
+   },
+   "eps_05": {
+    "mean": -0.1954,
+    "ci95": [
+     -0.2911,
+     -0.0996
+    ]
+   },
+   "draws": {
+    "mean": -0.1264,
+    "ci95": [
+     -0.2342,
+     -0.0187
+    ]
+   },
+   "draws_tau_x2": {
+    "mean": -0.3586,
+    "ci95": [
+     -0.4236,
+     -0.2936
+    ]
+   }
+  },
+  "coverage": {
+   "current": {
+    "0.5": 0.305,
+    "0.8": 0.589,
+    "0.95": 0.843
+   },
+   "tau_x2": {
+    "0.5": 0.459,
+    "0.8": 0.755,
+    "0.95": 0.924
+   },
+   "draws": {
+    "0.5": 0.301,
+    "0.8": 0.587,
+    "0.95": 0.838
+   },
+   "draws_tau_x2": {
+    "0.5": 0.453,
+    "0.8": 0.756,
+    "0.95": 0.925
+   }
+  }
+ },
+ "by_field": {
+  "humanlike": {
+   "n": 1375,
+   "current": -0.0725,
+   "pop_stats": -0.0885,
+   "no_pre": 0.2683,
+   "no_post": -0.3004,
+   "tau_x2": -0.3248,
+   "draws": -0.0668,
+   "draws_tau_x2": -0.325
+  },
+  "humanlike_mixed": {
+   "n": 1843,
+   "current": -0.183,
+   "pop_stats": -0.1553,
+   "no_pre": 0.1921,
+   "no_post": -0.3374,
+   "tau_x2": -0.3916,
+   "draws": -0.1739,
+   "draws_tau_x2": -0.3841
+  }
+ },
+ "by_opponent": {
+  "e1b_hu_sc": {
+   "n": 525,
+   "current": 0.0682,
+   "pop_stats": 0.078,
+   "no_pre": 0.34,
+   "no_post": -0.2192,
+   "tau_x2": -0.2295,
+   "draws": 0.0936,
+   "draws_tau_x2": -0.2147
+  },
+  "human": {
+   "n": 2114,
+   "current": -0.1636,
+   "pop_stats": -0.1564,
+   "no_pre": 0.2386,
+   "no_post": -0.3664,
+   "tau_x2": -0.3851,
+   "draws": -0.1673,
+   "draws_tau_x2": -0.3891
+  },
+  "style:tight": {
+   "n": 292,
+   "current": -0.1926,
+   "pop_stats": -0.1836,
+   "no_pre": 0.0976,
+   "no_post": -0.2611,
+   "tau_x2": -0.3713,
+   "draws": -0.1486,
+   "draws_tau_x2": -0.3376
+  },
+  "weak:station": {
+   "n": 287,
+   "current": -0.246,
+   "pop_stats": -0.2248,
+   "no_pre": 0.04,
+   "no_post": -0.2401,
+   "tau_x2": -0.4366,
+   "draws": -0.2246,
+   "draws_tau_x2": -0.4209
+  }
+ },
+ "by_street": {
+  "1": {
+   "n": 1642,
+   "current": -0.2143,
+   "pop_stats": -0.1912,
+   "no_pre": 0.0882,
+   "no_post": -0.2911,
+   "tau_x2": -0.3759,
+   "draws": -0.2158,
+   "draws_tau_x2": -0.3748
+  },
+  "2": {
+   "n": 983,
+   "current": -0.0669,
+   "pop_stats": -0.0656,
+   "no_pre": 0.2981,
+   "no_post": -0.3142,
+   "tau_x2": -0.3458,
+   "draws": -0.0533,
+   "draws_tau_x2": -0.3378
+  },
+  "3": {
+   "n": 593,
+   "current": -0.0327,
+   "pop_stats": -0.0497,
+   "no_pre": 0.4808,
+   "no_post": -0.4179,
+   "tau_x2": -0.3563,
+   "draws": -0.0094,
+   "draws_tau_x2": -0.3494
+  }
+ },
+ "by_truth": {
+  "draw": {
+   "n": 216,
+   "current": -0.0696,
+   "pop_stats": 0.0078,
+   "no_pre": 0.0091,
+   "no_post": -0.055,
+   "tau_x2": -0.3028,
+   "draws": -0.0067,
+   "draws_tau_x2": -0.2358
+  },
+  "medium": {
+   "n": 1233,
+   "current": -0.2568,
+   "pop_stats": -0.2948,
+   "no_pre": 0.2635,
+   "no_post": -0.4844,
+   "tau_x2": -0.4417,
+   "draws": -0.2581,
+   "draws_tau_x2": -0.4449
+  },
+  "strong": {
+   "n": 762,
+   "current": -0.1183,
+   "pop_stats": -0.1154,
+   "no_pre": 0.5486,
+   "no_post": -0.6841,
+   "tau_x2": -0.4125,
+   "draws": -0.1007,
+   "draws_tau_x2": -0.4054
+  },
+  "weak": {
+   "n": 1007,
+   "current": -0.015,
+   "pop_stats": 0.0416,
+   "no_pre": -0.0218,
+   "no_post": 0.0949,
+   "tau_x2": -0.2424,
+   "draws": -0.0159,
+   "draws_tau_x2": -0.2445
+  }
+ },
+ "by_hands_seen": {
+  "0-10": {
+   "n": 638,
+   "current": -0.1141,
+   "pop_stats": -0.1137,
+   "no_pre": 0.2409,
+   "no_post": -0.3196,
+   "tau_x2": -0.384,
+   "draws": -0.1121,
+   "draws_tau_x2": -0.3836
+  },
+  "10-30": {
+   "n": 1270,
+   "current": -0.2088,
+   "pop_stats": -0.1817,
+   "no_pre": 0.2223,
+   "no_post": -0.4078,
+   "tau_x2": -0.4188,
+   "draws": -0.2138,
+   "draws_tau_x2": -0.4227
+  },
+  "30-60": {
+   "n": 1070,
+   "current": -0.1105,
+   "pop_stats": -0.1099,
+   "no_pre": 0.2207,
+   "no_post": -0.2816,
+   "tau_x2": -0.3232,
+   "draws": -0.0883,
+   "draws_tau_x2": -0.3096
+  },
+  "60-1000000000": {
+   "n": 240,
+   "current": 0.0799,
+   "pop_stats": 0.0544,
+   "no_pre": 0.2115,
+   "no_post": -0.0483,
+   "tau_x2": -0.1903,
+   "draws": 0.1054,
+   "draws_tau_x2": -0.1743
+  }
+ },
+ "note": "loss = mean -log p(true holding), nats; by_* tables give variant minus uniform (negative = better)"
+}

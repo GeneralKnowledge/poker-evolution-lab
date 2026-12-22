@@ -1,0 +1,77 @@
+{
+ "G1_beats_uniform": {
+  "values": {
+   "m5": {
+    "mean": -0.2787,
+    "ci95": [
+     -0.3351,
+     -0.2224
+    ]
+   },
+   "m7": {
+    "mean": -0.2849,
+    "ci95": [
+     -0.3692,
+     -0.2006
+    ]
+   }
+  },
+  "pass": true
+ },
+ "G2_beats_current": {
+  "values": {
+   "m5": {
+    "mean": -0.3701,
+    "ci95": [
+     -0.4555,
+     -0.2847
+    ]
+   },
+   "m7": {
+    "mean": -0.2822,
+    "ci95": [
+     -0.3505,
+     -0.2139
+    ]
+   }
+  },
+  "pass": true
+ },
+ "G3_calibrated": {
+  "coverage": {
+   "0.8": 0.802,
+   "0.95": 0.949
+  },
+  "pass": true
+ },
+ "G4_no_type_harmed": {
+  "types": {
+   "adv:adapter": {
+    "n": 640,
+    "V_minus_U": -0.2929
+   },
+   "adv:mistake": {
+    "n": 298,
+    "V_minus_U": -0.2907
+   },
+   "adv:randomiser": {
+    "n": 309,
+    "V_minus_U": -0.1408
+   },
+   "adv:sizer": {
+    "n": 889,
+    "V_minus_U": -0.2724
+   },
+   "human": {
+    "n": 2122,
+    "V_minus_U": -0.2597
+   }
+  },
+  "pass": true
+ },
+ "rows": {
+  "m5": 2136,
+  "m7": 2122
+ },
+ "verdict": "ACCEPTED as the milestone-2 range model (v3)"
+}

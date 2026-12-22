@@ -1,0 +1,77 @@
+{
+ "G1_beats_uniform": {
+  "values": {
+   "m5": {
+    "mean": -0.1247,
+    "ci95": [
+     -0.2487,
+     -0.0007
+    ]
+   },
+   "m7": {
+    "mean": 0.0021,
+    "ci95": [
+     -0.1164,
+     0.1206
+    ]
+   }
+  },
+  "pass": false
+ },
+ "G2_beats_current": {
+  "values": {
+   "m5": {
+    "mean": -0.1754,
+    "ci95": [
+     -0.2286,
+     -0.1222
+    ]
+   },
+   "m7": {
+    "mean": -0.0321,
+    "ci95": [
+     -0.1135,
+     0.0494
+    ]
+   }
+  },
+  "pass": false
+ },
+ "G3_calibrated": {
+  "coverage": {
+   "0.8": 0.603,
+   "0.95": 0.834
+  },
+  "pass": false
+ },
+ "G4_no_type_harmed": {
+  "types": {
+   "adv:adapter": {
+    "n": 524,
+    "K_minus_U": -0.0586
+   },
+   "adv:mistake": {
+    "n": 280,
+    "K_minus_U": -0.2546
+   },
+   "adv:randomiser": {
+    "n": 314,
+    "K_minus_U": 0.2807
+   },
+   "adv:sizer": {
+    "n": 1002,
+    "K_minus_U": -0.116
+   },
+   "human": {
+    "n": 2052,
+    "K_minus_U": 0.0271
+   }
+  },
+  "pass": false
+ },
+ "rows": {
+  "m5": 2120,
+  "m7": 2052
+ },
+ "verdict": "NOT ACCEPTED"
+}
