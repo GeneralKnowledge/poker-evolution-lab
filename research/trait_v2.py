@@ -129,7 +129,7 @@ def one(job):
 
 
 def collect(a):
-    check_seed(a.seed)
+    check_seed(a.seed, allow_confirm=a.heldout)
     if a.seed >= 500 and not a.heldout:
         raise SystemExit("confirmation seeds need --heldout")
     rows = []
