@@ -34,3 +34,14 @@ seeds, seatings and deals. The larger objective is one strong six-player SNG pla
 | H1-H3 | analysis (participant clusters, hashed pre-registration), power | research/human_study.py | implemented | no human data |
 
 No milestone M1-M8 is passed. Nothing here has been promoted.
+
+## Milestone sequence from 22 Dec (user, 11:10)
+| Priority | Milestone | Exit condition | State |
+|---|---|---|---|
+| 1 | L1.1 baseline integrity | reproducible, version-pinned reference | done (046ba09, c0fe674, ce23647; regression experiments/l1_regression_22dec.md) |
+| 2 | Weighted-range v2 | beats uniform on held-out evaluation | audit done (experiments/weighted_range_audit.md); v2 design awaiting go |
+| 3 | Trait observer v2 | recovers overlapping tendencies reliably | not started |
+| 4 | Change detection v2 | detects meaningful changes without confusing context | not started |
+| 5 | Tournament strategy v2 | frozen confirmation against L1.1; separate candidates (effective-stack shove ranges; SB response with BB to act) | not started |
+| 6 | Human evaluation | independent evidence of transfer | later |
+P7 self-play and tournament diagnostics runs alongside (separate thread, PR 27). L1.1 stays frozen throughout.
