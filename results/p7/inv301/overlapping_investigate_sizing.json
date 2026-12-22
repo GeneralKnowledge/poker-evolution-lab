@@ -1,0 +1,263 @@
+{
+ "kind": "sizing",
+ "run_dir": "/home/user/p7runs/inv301/overlapping",
+ "spec": "e1b_hu_sc",
+ "tournaments": 240,
+ "all": {
+  "bets": 1750,
+  "bluff_A": 0.2297,
+  "bluff_A_ci": [
+   0.2071,
+   0.2507
+  ],
+  "bluff_B": 0.2303,
+  "mean_true_equity": 0.6705,
+  "kinds": {
+   "air": 0.1897,
+   "draw": 0.04,
+   "pair": 0.4777,
+   "strong": 0.2926
+  },
+  "reached_showdown": 0.4571,
+  "won_at_once": 0.4714,
+  "showdown_n": 800,
+  "showdown_bluff_A": 0.155,
+  "showdown_bluff_B": 0.3162,
+  "bluffs_reaching_showdown": 0.3085,
+  "value_reaching_showdown": 0.5015
+ },
+ "by_bucket": {
+  "small": {
+   "bets": 646,
+   "bluff_A": 0.5201,
+   "bluff_A_ci": [
+    0.4779,
+    0.5627
+   ],
+   "bluff_B": 0.3963,
+   "mean_true_equity": 0.5135,
+   "kinds": {
+    "air": 0.4536,
+    "draw": 0.0666,
+    "pair": 0.3483,
+    "strong": 0.1316
+   },
+   "reached_showdown": 0.3839,
+   "won_at_once": 0.4458,
+   "showdown_n": 248,
+   "showdown_bluff_A": 0.3952,
+   "showdown_bluff_B": 0.4597,
+   "bluffs_reaching_showdown": 0.2917,
+   "value_reaching_showdown": 0.4839
+  },
+  "medium": {
+   "bets": 44,
+   "bluff_A": 0.0682,
+   "bluff_A_ci": [
+    0.0,
+    0.1395
+   ],
+   "bluff_B": 0.1591,
+   "mean_true_equity": 0.7667,
+   "kinds": {
+    "air": 0.0227,
+    "draw": 0.0455,
+    "pair": 0.3636,
+    "strong": 0.5682
+   },
+   "reached_showdown": 0.6591,
+   "won_at_once": 0.3409,
+   "showdown_n": 29,
+   "showdown_bluff_A": 0.069,
+   "showdown_bluff_B": 0.2414,
+   "bluffs_reaching_showdown": 0.6667,
+   "value_reaching_showdown": 0.6585
+  },
+  "big": {
+   "bets": 1060,
+   "bluff_A": 0.0594,
+   "bluff_A_ci": [
+    0.0453,
+    0.0759
+   ],
+   "bluff_B": 0.1321,
+   "mean_true_equity": 0.7623,
+   "kinds": {
+    "air": 0.0358,
+    "draw": 0.0236,
+    "pair": 0.5613,
+    "strong": 0.3792
+   },
+   "reached_showdown": 0.4934,
+   "won_at_once": 0.4925,
+   "showdown_n": 523,
+   "showdown_bluff_A": 0.0459,
+   "showdown_bluff_B": 0.2524,
+   "bluffs_reaching_showdown": 0.381,
+   "value_reaching_showdown": 0.5005
+  }
+ },
+ "by_street_bucket": {
+  "flop small": {
+   "bets": 405,
+   "bluff_A": 0.6667,
+   "bluff_A_ci": [
+    0.6165,
+    0.7119
+   ],
+   "bluff_B": 0.3951,
+   "mean_true_equity": 0.4908,
+   "kinds": {
+    "air": 0.6049,
+    "draw": 0.0617,
+    "pair": 0.3062,
+    "strong": 0.0272
+   },
+   "reached_showdown": 0.2765,
+   "won_at_once": 0.5012,
+   "showdown_n": 112,
+   "showdown_bluff_A": 0.6429,
+   "showdown_bluff_B": 0.5089,
+   "bluffs_reaching_showdown": 0.2667,
+   "value_reaching_showdown": 0.2963
+  },
+  "turn small": {
+   "bets": 154,
+   "bluff_A": 0.3506,
+   "bluff_A_ci": [
+    0.2759,
+    0.4295
+   ],
+   "bluff_B": 0.4156,
+   "mean_true_equity": 0.5158,
+   "kinds": {
+    "air": 0.2338,
+    "draw": 0.1169,
+    "pair": 0.4351,
+    "strong": 0.2143
+   },
+   "reached_showdown": 0.5455,
+   "won_at_once": 0.3442,
+   "showdown_n": 84,
+   "showdown_bluff_A": 0.2381,
+   "showdown_bluff_B": 0.4167,
+   "bluffs_reaching_showdown": 0.3704,
+   "value_reaching_showdown": 0.64
+  },
+  "river small": {
+   "bets": 87,
+   "bluff_A": 0.1379,
+   "bluff_A_ci": [
+    0.0714,
+    0.2118
+   ],
+   "bluff_B": 0.3678,
+   "mean_true_equity": 0.6149,
+   "kinds": {
+    "air": 0.1379,
+    "draw": 0.0,
+    "pair": 0.3908,
+    "strong": 0.4713
+   },
+   "reached_showdown": 0.5977,
+   "won_at_once": 0.3678,
+   "showdown_n": 52,
+   "showdown_bluff_A": 0.1154,
+   "showdown_bluff_B": 0.4231,
+   "bluffs_reaching_showdown": 0.5,
+   "value_reaching_showdown": 0.6133
+  },
+  "river medium": {
+   "bets": 20,
+   "bluff_A": 0.0,
+   "bluff_A_ci": [
+    0.0,
+    0.0
+   ],
+   "bluff_B": 0.15,
+   "mean_true_equity": 0.85,
+   "kinds": {
+    "air": 0.0,
+    "draw": 0.0,
+    "pair": 0.3,
+    "strong": 0.7
+   },
+   "reached_showdown": 0.5,
+   "won_at_once": 0.5,
+   "showdown_n": 10,
+   "showdown_bluff_A": 0.0,
+   "showdown_bluff_B": 0.3,
+   "bluffs_reaching_showdown": null,
+   "value_reaching_showdown": 0.5
+  },
+  "flop big": {
+   "bets": 648,
+   "bluff_A": 0.0895,
+   "bluff_A_ci": [
+    0.0673,
+    0.1161
+   ],
+   "bluff_B": 0.1173,
+   "mean_true_equity": 0.7468,
+   "kinds": {
+    "air": 0.0556,
+    "draw": 0.034,
+    "pair": 0.6451,
+    "strong": 0.2654
+   },
+   "reached_showdown": 0.446,
+   "won_at_once": 0.534,
+   "showdown_n": 289,
+   "showdown_bluff_A": 0.0796,
+   "showdown_bluff_B": 0.2388,
+   "bluffs_reaching_showdown": 0.3966,
+   "value_reaching_showdown": 0.4508
+  },
+  "turn big": {
+   "bets": 300,
+   "bluff_A": 0.0167,
+   "bluff_A_ci": [
+    0.0034,
+    0.0321
+   ],
+   "bluff_B": 0.1567,
+   "mean_true_equity": 0.7668,
+   "kinds": {
+    "air": 0.0067,
+    "draw": 0.01,
+    "pair": 0.51,
+    "strong": 0.4733
+   },
+   "reached_showdown": 0.5633,
+   "won_at_once": 0.43,
+   "showdown_n": 169,
+   "showdown_bluff_A": 0.0059,
+   "showdown_bluff_B": 0.2722,
+   "bluffs_reaching_showdown": 0.2,
+   "value_reaching_showdown": 0.5695
+  },
+  "river big": {
+   "bets": 112,
+   "bluff_A": 0.0,
+   "bluff_A_ci": [
+    0.0,
+    0.0
+   ],
+   "bluff_B": 0.1518,
+   "mean_true_equity": 0.8393,
+   "kinds": {
+    "air": 0.0,
+    "draw": 0.0,
+    "pair": 0.2143,
+    "strong": 0.7857
+   },
+   "reached_showdown": 0.5804,
+   "won_at_once": 0.4196,
+   "showdown_n": 65,
+   "showdown_bluff_A": 0.0,
+   "showdown_bluff_B": 0.2615,
+   "bluffs_reaching_showdown": null,
+   "value_reaching_showdown": 0.5804
+  }
+ }
+}

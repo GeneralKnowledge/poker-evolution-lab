@@ -179,7 +179,9 @@ def markdown(rep: dict) -> str:
          f"{rep['tournaments']} tournaments, preset `{rep['preset']}`, "
          f"{rep['hands_per_tournament']['mean']:.0f} hands per tournament. Logging-only check: "
          f"{rep['verified_logging_only']} tournaments replayed without receipts, identical.", "",
-         "Seat rotation: every slot plays every seat on the same cards within a block; intervals are over blocks.",
+         "Seat rotation: every slot plays every seat on the same cards within a block; intervals are over blocks."
+         + (" No candidate was given, so this population is identical to `mirror` (same lineup, seed and tournaments)."
+            if pop["name"] == "ref5_cand" and not pop.get("candidate") else ""),
          "", "## Results by slot", "",
          "| slot | agent | role | buy-ins won (return) | 95% CI | 1st | ITM | chips bb/100 | all-in adj bb/100 |",
          "|---|---|---|---|---|---|---|---|---|"]

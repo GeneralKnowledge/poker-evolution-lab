@@ -24,7 +24,7 @@ POPULATIONS = {
         "what": "six identical references (with no candidate given): pure self-play, every pathology is our own"},
     "ref5_cand": {
         "slots": [CAND, REF, REF, REF, REF, REF], "purpose": "evaluation",
-        "what": "five references and one candidate"},
+        "what": "five references and one candidate (without --candidate it is identical to mirror; diagnose skips it)"},
     "lab_default": {
         "slots": [CAND, REF, REF, REF, REF, "persona:F"], "purpose": "evaluation",
         "what": "the user's seat table: four references, the candidate, one different archetype (F)"},

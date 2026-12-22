@@ -31,7 +31,7 @@ them in a separate section).
 | Population | Purpose | Seats 1-5 |
 |---|---|---|
 | mirror | diagnostic | five L1.1 (six identical references) |
-| ref5_cand | evaluation | five L1.1 |
+| ref5_cand | evaluation | five L1.1 (identical to `mirror` when no `--candidate` is given) |
 | lab_default | evaluation | four L1.1 + persona F (the user's seat table) |
 | mixed_competent | evaluation | style:tight, style:aggressive, style:positional, style:adaptive, icm0 |
 | competent_lunatic | evaluation | four competent + scn:overbettor |
@@ -121,9 +121,18 @@ Leads worth investigating (leads, not established mistakes):
 
 Seeds: P7 diagnostics use dev seeds from 300 (300 used here). No confirmation or held-out seed was touched.
 
+## Follow-up (seed 301)
+
+The four leads and the adaptation question were investigated with dedicated diagnostics (`python -m selfplay
+investigate ...`): see [p7_investigations.md](p7_investigations.md). In short: the all-in equity gap is opponent-model
+error (ranges too wide against all-ins and late-street bets), not Monte Carlo error or the calling rule; open-then-fold
+is a small leak (0.1-0.8 bb per SNG); the size tell holds across all bets (about half of small bets are air, 6-7% of big
+ones); Monte Carlo noise costs about 1 bb per agent per SNG against its own model; adaptation vs the fixed twin is
+slightly in the right direction pre-flop, with no chip effect. Status stays smoke-tested.
+
 ## Next
 
-- Same-hand-split control for adaptation on `changing_fixed`, so the no_adaptation detector compares against the
-  twin instead of an absolute 5-point rule.
+- Separate, single-change experiments from p7_investigations.md (opponent model, short-stack open policy, sizing mix,
+  precision), never bundled; none started.
 - Use `compare` for every new candidate (weighted ranges v2 first) as a diagnostic beside its frozen gate.
 - Grow the detector set from what the viewer shows us; each new detector states its threshold before its first run.

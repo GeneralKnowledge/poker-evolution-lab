@@ -93,3 +93,21 @@ def test_run_report_and_viewer(tiny):
 def test_compare_refuses_adversarial(tmp_path):
     with pytest.raises(ValueError):
         compare("e1b_hu", 300, 1, str(tmp_path), populations=["exploiters"])
+
+
+def test_investigations_run(tiny):
+    from selfplay.investigate import adaptation, common, equity, instability, openfold, sizing
+    import random
+    d, _ = tiny
+    assert common.true_equity([["As", "Ad"], ["Kc", "Kd"]], ["2c", "7d", "9h", "3s"], 0, 10, random.Random(1)) > 0.9
+    rows = equity.collect(d, [CURRENT], post_cap=0.05, precise=200, workers=1, pre_cap=0.05)
+    assert rows and all(0 <= r["c"] <= 1 for r in rows)
+    assert equity.analyse(rows)["all"]["n"] == len(rows)
+    r, n, rates = openfold.collect(d, [CURRENT], workers=1)
+    assert openfold.analyse(r, n, rates)["tournaments"] == 6
+    r, n = sizing.collect(d, [CURRENT], workers=1)
+    assert sizing.analyse(r, n)["tournaments"] == 6
+    r, n, ok = instability.collect(d, CURRENT, rate=0.02, repeats=3, precise=300, max_tournaments=1, workers=1)
+    assert ok == 1  # probing deep copies leaves the replay identical
+    instability.analyse(r, n, ok, 0.02, 6)
+    assert adaptation.analyse(adaptation.collect(d, d, CURRENT))["all"]["switches"] == 0  # mirror has no switches

@@ -56,6 +56,14 @@ def main(argv=None):
     c.add_argument("--adversarial", action="store_true")
     c.add_argument("--preset", default="standard")
     c.add_argument("--workers", type=int, default=4)
+    iv = sub.add_parser("investigate", help="P7 follow-up diagnostics (selfplay/investigate)")
+    iv.add_argument("kind", choices=["equity", "openfold", "sizing", "instability", "adaptation"])
+    iv.add_argument("run_dir")
+    iv.add_argument("--fixed", help="adaptation: the changing_fixed run with the same seed and blocks")
+    iv.add_argument("--spec", help="agent under study (default: the current reference)")
+    iv.add_argument("--out", help="JSON output (default RUN_DIR/investigate_<kind>.json)")
+    iv.add_argument("--rate", type=float, default=0.05, help="instability: share of facing-bet decisions probed")
+    iv.add_argument("--max-tournaments", type=int, default=120)
     a = ap.parse_args(argv)
     if a.cmd == "populations":
         for name, pop in POPULATIONS.items():
@@ -93,6 +101,32 @@ def main(argv=None):
     elif a.cmd == "view":
         from .viewer import export
         print(export(a.run_dir, a.out, a.t, a.rotation, a.lead, a.max))
+    elif a.cmd == "investigate":
+        from poker.reference import CURRENT
+        spec = a.spec or CURRENT
+        if a.kind == "equity":
+            from .investigate import equity as m
+            res = m.analyse(m.collect(a.run_dir, [spec]))
+        elif a.kind == "openfold":
+            from .investigate import openfold as m
+            res = m.analyse(*m.collect(a.run_dir, [spec]))
+        elif a.kind == "sizing":
+            from .investigate import sizing as m
+            res = m.analyse(*m.collect(a.run_dir, [spec]))
+        elif a.kind == "instability":
+            from .investigate import instability as m
+            from .record import load_records
+            n_slots = sum(s == spec for s in next(load_records(a.run_dir))["lineup"])
+            rows, n, ok = m.collect(a.run_dir, spec, rate=a.rate, max_tournaments=a.max_tournaments)
+            res = m.analyse(rows, n, ok, a.rate, n_slots)
+        else:
+            from .investigate import adaptation as m
+            res = m.analyse(m.collect(a.run_dir, a.fixed, spec))
+        res = {"kind": a.kind, "run_dir": a.run_dir, "spec": spec, **res}
+        out = a.out or os.path.join(a.run_dir, f"investigate_{a.kind}.json")
+        with open(out, "w") as f:
+            json.dump(res, f, indent=1, default=str)
+        print(out)
     elif a.cmd == "compare":
         from .compare import compare
         compare(a.candidate, a.seed, a.blocks, a.out, a.populations, a.adversarial, a.preset, a.workers)
