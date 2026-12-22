@@ -7,6 +7,33 @@ the action change": confidence caps how far the decision moves from L1.1's, as r
 P5 belongs to the playing-strength programme, and the poker lab thread owns the build and the run. This file freezes
 only after the user approves it and the multi-level ABR capacity check exists.
 
+User review 19:19Z: safe exploitation is priority 5, after the range model, balanced bet sizing and multi-street
+action comparison, and it uses **PR 14 (Experiment D) as its baseline**; no new exploitation framework and no further
+large external integration. So this draft is parked behind priorities 2-4 and reuses PR 14's agent, harness and
+attacker.
+
+## Baseline: PR 14 (Experiment D)
+PR 14 played the robust router by default and switched to PPO s48 when a logistic gate on public opponent features
+said the field was beatable. Strength +263 bb/100 [+226, +301] over the router was confirmed; the exploiter won
++74 [+43, +104] from it (router -3, s48 +367), so the frozen bound (< +100) was not demonstrated. Its report names
+the leak: an attacker can look weak enough to switch s48 on, then punish s48. The gate is a deterministic switch on
+features the opponent controls, the same shape as best-responding to a model, which the Leduc frontier below shows
+has no safety.
+
+The change here replaces that gate with a **hidden, feature-independent coin**: its weight depends only on how many
+hands have been observed, never on what the opponent looks like, so an attacker cannot turn the exploit arm on.
+
+## Stage A: the mechanism on PR 14's own harness (cash 6-max, first)
+`bounded-coin`: router by default; at each hand start a hidden coin with probability `c = p_max * n / (s + n)` plays
+s48 for the whole hand (n = hands observed at the table). Since s48's edge over the router under ABR3 is about +370,
+the bound gives at most `p_max` x 370 extra; `p_max = 0.25` makes the bound ~ +93, under PR 14's +100.
+Same strength tables and protocol as PR 14 (fresh confirmation seeds, agreed with the poker lab thread), same ABR3
+attacker, init, budget and amendment-1 session length. Gates as PR 14: S1 (beats the router, no Holm-significant
+table loss) and X1 (exploiter upper bound < +100), each CONFIRMED / NOT DEMONSTRATED; plus the comparison with PR 14:
+strength given up and exploitability removed. Expected strength is lower than PR 14's (about `p_max` x s48's edge on
+soft fields, versus PR 14's near-full switch); that trade is the point being measured.
+Stage B (below) starts only if Stage A shows the bound holding in practice.
+
 ## Evidence that shaped it (Leduc, exact; `results/leduc_frontier.json`, `leduc_frontier.py`, `leduc_mix.py`)
 Gain against the true opponent and exploitability, in chips per hand, averaged over both seats, after 1000 CFR+
 iterations. Equilibrium is 0.0003 exploitable. Full best response gains 0.193 and is 2.40 exploitable.
@@ -25,7 +52,7 @@ iterations. Equilibrium is 0.0003 exploitable. Full best response gains 0.193 an
 - RNR gets far more gain per unit of risk, but it needs a game we can solve.
 - Caveats: this is Leduc, with pure best-response rules and one true and one wrong opponent.
 
-## Candidate P5-AL1 (the one change)
+## Stage B: candidate P5-AL1 in the SNG (the one change)
 Parent **L1.1** (`e1b_hu_sc`, frozen). At the start of each hand, a hidden coin with probability `c` decides whether
 the hero plays the whole hand with **O2's decision rule**. O2 uses the observer ranges as L1.1's equity input; it is
 already built and frozen at `selfplay/candidates/o2.py`. Otherwise the hero plays the hand as L1.1, unchanged.
@@ -71,8 +98,9 @@ test stops the dilution by `c` from hiding the harm O2 showed.
 - R is always reported.
 
 ## Separate follow-on, not bundled: P5-RNR-HU
-RNR where the game is solvable: first heads-up push/fold (our exact solver, `claude/cfr-hu-pushfold`), later preflop
-ICM spots through GTOpen's trust slider. It gets its own id, preregistration and seeds, and starts only after
+RNR where the game is solvable: heads-up push/fold with the existing exact solver (`claude/cfr-hu-pushfold`). Note
+PR 23's heads-up short-stack CFR policy lost to the reference in eight of nine fields, so this is a safety layer on
+L1.1's decisions, not a replacement policy. GTOpen stays an independent checker only. It gets its own id, preregistration and seeds, and starts only after
 P5-AL1's verdict.
 
 ## What this cannot show
