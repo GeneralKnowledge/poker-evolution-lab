@@ -56,3 +56,16 @@ GTOpen verdicts are kept in two separate labelled sets and never overwrite each 
 
 The 15 spots were picked from the costliest decisions on purpose. They are diagnostic cases, not a sample: they say
 nothing about L1.1's overall error rate.
+
+## Multi-level ABR capacity check (design, not run)
+
+Question: what fraction of a KNOWN leak does our learned exploiter (`research/exploit_abr.py`, PPO) recover, as the
+leak shrinks and the target gets stronger? Reported as recovered edge / oracle edge per cell, never as "safe".
+
+- Leduc (exact, minutes): targets = CFR+ at 3, 30, 300 iterations x injected leak (fold scale 1.0, 0.7, 0.4 at one
+  street); oracle = exact best response; exploiter = `abr_leduc.py --warm` at 50k / 200k / 800k hands.
+- SNG (lower bound only): target = L1.1 with one injected, scripted leak at three sizes (calls all-ins at price >= 0.40
+  with 10 / 25 / 50 % more hands; over-folds BB to SB shoves by 15 / 30 %), plus unmodified L1.1 and the weaker ICM0.
+  Oracle = the hand-coded counter to that leak (paired, same seeds). Exploiter budgets 120 and 600 PPO iterations.
+  Cost from earlier runs: 120 iters ~1 min, 3000 iters ~25 min; a 3 x 3 grid at 600 iters with two eval seeds is
+  roughly 1-1.5 h, so it waits for the user's go. Dev seeds 400-419 only.
