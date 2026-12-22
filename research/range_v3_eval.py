@@ -30,8 +30,10 @@ from sng.engine import derive, play_tournament  # noqa: E402
 from sng.runner import check_seed, seating_for  # noqa: E402
 from tournaments.opponents import make  # noqa: E402
 
-FLAT, SHARP = (0.25, 0.25, 0.25, 0.25), (0.4, 0.3, 0.2, 0.1)
+FLAT, SHARP, VSHARP = (0.25, 0.25, 0.25, 0.25), (0.4, 0.3, 0.2, 0.1), (0.7, 0.15, 0.1, 0.05)
+PRIORS_BY_NAME = {"flat": FLAT, "sharp": SHARP, "vsharp": VSHARP}
 GRID = {f"V_f{f}_{pn}": (f, p) for f in (0.95, 0.98, 0.995) for pn, p in (("flat", FLAT), ("sharp", SHARP))}
+GRID2 = {f"V_f{f}_vsharp": (f, VSHARP) for f in (0.98, 0.995)}  # second tuning pass (same seed 83)
 TABLES = None
 
 
@@ -129,7 +131,8 @@ def main():
     ap.add_argument("--blocks", type=int, default=4)
     ap.add_argument("--tune", action="store_true")
     ap.add_argument("--forget", type=float, default=0.98)
-    ap.add_argument("--prior", choices=["flat", "sharp"], default="sharp")
+    ap.add_argument("--prior", choices=list(PRIORS_BY_NAME), default="sharp")
+    ap.add_argument("--grid2", action="store_true")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
@@ -138,7 +141,7 @@ def main():
     if a.tune and a.fieldset != "train":
         raise SystemExit("tuning only on the training population")
     purpose = check_seed(a.seed, allow_confirm=a.heldout)
-    configs = GRID if a.tune else {"V": (a.forget, FLAT if a.prior == "flat" else SHARP)}
+    configs = (GRID2 if a.grid2 else GRID) if a.tune else {"V": (a.forget, PRIORS_BY_NAME[a.prior])}
     jobs = [(a.fieldset, f, a.seed, t, configs) for f in FIELDSETS[a.fieldset] for t in range(a.blocks)]
     rows = []
     with Pool(a.workers, initializer=_init, initargs=(a.tables,)) as pool:
