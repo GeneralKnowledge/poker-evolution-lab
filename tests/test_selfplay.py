@@ -1,0 +1,95 @@
+"""P7 self-play lab: recorded tournaments are logging-only, complete and replayable; detectors, reports, the
+comparison guard and the viewer export run on a small deterministic fixture."""
+import json
+import os
+
+import pytest
+
+from selfplay.compare import compare
+from selfplay.detect import detect, strong_own, walk
+from selfplay.personas import DepthShifter, make
+from selfplay.populations import POPULATIONS, resolve
+from selfplay.record import load_records, plain_digest, play_recorded, run
+from selfplay.report import write
+from selfplay.viewer import export
+from sng.config import PRESETS
+from poker.reference import CURRENT
+
+CFG = PRESETS["standard"]
+
+
+def test_populations_resolve():
+    for name in POPULATIONS:
+        p = resolve(name)
+        assert len(p["lineup"]) == 6 and p["lineup"][0] == CURRENT
+        for spec in p["lineup"]:
+            make(spec, 1)  # every spec builds
+    p = resolve("ref5_cand", candidate="e1b_hu")
+    assert p["lineup"] == ["e1b_hu"] + [CURRENT] * 5 and p["roles"][0] == "candidate"
+    assert resolve("lab_default")["lineup"][5] == "persona:F"
+
+
+def test_recorded_tournament_is_logging_only_and_complete():
+    lineup = resolve("personalities")["lineup"]
+    rec = play_recorded(lineup, 300, 0, 2, CFG)
+    hist = rec["history"]
+    assert plain_digest(lineup, 300, 0, 2, CFG) == hist["digest"]
+    assert len(rec["decisions"]) == sum(len(hd["actions"]) for hd in hist["hands"])
+    assert {d["e"] for d in rec["decisions"]} == set(range(6))
+    assert all(isinstance(d["why"], dict) for d in rec["decisions"])
+    assert all(d["why"].get("why") for d in rec["decisions"] if d["e"] == 0)  # the reference explains itself
+    assert rec["truth"][5]["class"] == "DepthShifter" and rec["truth"][5]["switch_log"]
+    again = play_recorded(lineup, 300, 0, 2, CFG)
+    assert json.dumps(again, sort_keys=True) == json.dumps(rec, sort_keys=True)
+
+
+def test_depth_shifter_modes():
+    a = DepthShifter(1)
+    from poker.environment.observations import Obs
+    def obs(stack, left=6):
+        return Obs(seat=0, n_players=left, hole=["As", "Kd"], board=[], street=0, pot=30, to_call=20, my_bet=0,
+                   my_stack=stack, bets=[0] * left, stacks=[stack] + [1500] * (left - 1), active=[True] * left,
+                   can_fold=True, can_raise=True, min_raise_to=40, max_raise_to=stack, bb=20, history=[], button=left - 1,
+                   players=[f"P{i}" for i in range(left)], start_stacks=[stack] + [1500] * (left - 1),
+                   tournament={"left": left, "paid": 3})
+    assert a._choose(obs(1500))[0] == "tight"
+    assert a._choose(obs(500))[0] == "loose_passive"
+    assert a._choose(obs(200))[0] == "aggressive"
+    assert a._choose(obs(3000, left=4))[0] == "aggressive"  # big stack on the bubble
+
+
+def test_walk_and_strong_own():
+    hd = {"seats": [4, 1, 3], "stacks": [7558, 1040, 402], "antes": [15, 15, 15], "blinds": [75, 150, 0],
+          "actions": [[0, 2, "r", 375], [0, 0, "f", 0], [0, 1, "c", 225], [1, 1, "r", 650], [1, 2, "c", 12]]}
+    steps = list(walk(hd))
+    assert steps[0][2] == 12  # the button's raise left it 12 chips
+    assert steps[-1][1][0] == [90, 1040, 390] and steps[-1][2] == 0
+    assert strong_own(["Ah", "Ad"], ["As", "7c", "2d"]) and strong_own(["Ah", "7d"], ["As", "7c", "2d"])
+    assert not strong_own(["Ah", "Kd"], ["As", "7c", "7d"])
+
+
+@pytest.fixture(scope="module")
+def tiny(tmp_path_factory):
+    d = str(tmp_path_factory.mktemp("p7") / "mirror")
+    meta = run("mirror", 300, 1, d, workers=1, verify=2, progress=False)
+    return d, meta
+
+
+def test_run_report_and_viewer(tiny):
+    d, meta = tiny
+    assert meta["verified_logging_only"] == 2
+    recs = list(load_records(d))
+    assert [(r["t"], r["rotation"]) for r in recs] == [(0, r) for r in range(6)]
+    det = detect(recs)
+    assert det["decisions"] == sum(len(r["decisions"]) for r in recs)
+    assert all(ld["note"].startswith("investigation lead") for ld in det["leads"])
+    rep = write(d)
+    assert os.path.exists(os.path.join(d, "report.md"))
+    assert len(rep["slots"]) == 6 and rep["slots"][0]["by_position"]
+    html = open(export(d, t=0, rotation=1)).read()
+    assert "/*__DATA__*/null" not in html and '"rotation":1' in html
+
+
+def test_compare_refuses_adversarial(tmp_path):
+    with pytest.raises(ValueError):
+        compare("e1b_hu", 300, 1, str(tmp_path), populations=["exploiters"])

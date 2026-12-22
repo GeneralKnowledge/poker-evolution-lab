@@ -1,0 +1,102 @@
+"""Self-play laboratory command line.
+
+    python -m selfplay populations
+    python -m selfplay run --population mirror --seed 300 --blocks 20 --out runs/p7/mirror_300 [--candidate SPEC]
+    python -m selfplay report runs/p7/mirror_300
+    python -m selfplay view runs/p7/mirror_300 [--t 3 --rotation 2] [--lead allin_call_weak] [--out file.html]
+    python -m selfplay compare --candidate SPEC --seed 301 --blocks 50 --out runs/p7/cmp [--populations ...]
+    python -m selfplay diagnose --seed 300 --blocks 10 --out runs/p7/diag     every non-adversarial population
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+
+from .populations import POPULATIONS, resolve
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="python -m selfplay")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("populations")
+    r = sub.add_parser("run")
+    r.add_argument("--population", required=True, choices=sorted(POPULATIONS))
+    r.add_argument("--seed", type=int, required=True)
+    r.add_argument("--blocks", type=int, default=10)
+    r.add_argument("--out", required=True)
+    r.add_argument("--candidate")
+    r.add_argument("--preset", default="standard")
+    r.add_argument("--workers", type=int, default=4)
+    r.add_argument("--verify", type=int, default=1, help="rotations per block replayed without receipts (logging-only check)")
+    r.add_argument("--allow-confirm", action="store_true")
+    g = sub.add_parser("diagnose")
+    g.add_argument("--seed", type=int, required=True)
+    g.add_argument("--blocks", type=int, default=10)
+    g.add_argument("--out", required=True)
+    g.add_argument("--candidate")
+    g.add_argument("--populations", nargs="+")
+    g.add_argument("--preset", default="standard")
+    g.add_argument("--workers", type=int, default=4)
+    p = sub.add_parser("report")
+    p.add_argument("run_dir")
+    v = sub.add_parser("view")
+    v.add_argument("run_dir")
+    v.add_argument("--t", type=int)
+    v.add_argument("--rotation", type=int)
+    v.add_argument("--lead")
+    v.add_argument("--max", type=int, default=12)
+    v.add_argument("--out")
+    c = sub.add_parser("compare")
+    c.add_argument("--candidate", required=True)
+    c.add_argument("--seed", type=int, required=True)
+    c.add_argument("--blocks", type=int, default=50)
+    c.add_argument("--out", required=True)
+    c.add_argument("--populations", nargs="+")
+    c.add_argument("--adversarial", action="store_true")
+    c.add_argument("--preset", default="standard")
+    c.add_argument("--workers", type=int, default=4)
+    a = ap.parse_args(argv)
+    if a.cmd == "populations":
+        for name, pop in POPULATIONS.items():
+            res = resolve(name)
+            print(f"{name:18s} {pop['purpose']:11s} {' | '.join(res['lineup'])}\n{'':31s}{pop['what']}")
+    elif a.cmd == "run":
+        from .record import run
+        from .report import write
+        run(a.population, a.seed, a.blocks, a.out, a.candidate, a.preset, a.workers, a.verify, a.allow_confirm)
+        rep = write(a.out)
+        print(f"report: {os.path.join(a.out, 'report.md')}  leads: {len(rep['leads'])}")
+    elif a.cmd == "diagnose":
+        from .record import run
+        from .report import write
+        from .viewer import export
+        pops = a.populations or [k for k, v in POPULATIONS.items() if v["purpose"] != "adversarial"
+                                 and not (k == "ref5_cand" and not a.candidate)]  # = mirror without a candidate
+        summary = {}
+        for name in pops:
+            d = os.path.join(a.out, name)
+            run(name, a.seed, a.blocks, d, a.candidate, a.preset, a.workers, 1)
+            rep = write(d)
+            export(d)
+            s0 = rep["slots"][0]
+            summary[name] = {"slot0": s0["spec"], "payout_return": s0["payout_return"],
+                             "ci95": s0["payout_return_ci95"], "bb_per_100": s0["bb_per_100"],
+                             "leads_slot0": rep["pathology"]["counts"].get(s0["spec"], {})}
+        with open(os.path.join(a.out, "summary.json"), "w") as f:
+            json.dump(summary, f, indent=1)
+        print(json.dumps(summary, indent=1))
+    elif a.cmd == "report":
+        from .report import write
+        rep = write(a.run_dir)
+        print(f"{len(rep['leads'])} leads; {os.path.join(a.run_dir, 'report.md')}")
+    elif a.cmd == "view":
+        from .viewer import export
+        print(export(a.run_dir, a.out, a.t, a.rotation, a.lead, a.max))
+    elif a.cmd == "compare":
+        from .compare import compare
+        compare(a.candidate, a.seed, a.blocks, a.out, a.populations, a.adversarial, a.preset, a.workers)
+
+
+if __name__ == "__main__":
+    main()
