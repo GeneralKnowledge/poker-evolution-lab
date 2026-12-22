@@ -178,11 +178,38 @@ def _deck(hole: list, street: int, board: list, burns: list, rng) -> list:
     return flat + known + rest
 
 
+def hand_end_equity(start: list, after: list, prizes: list) -> list:
+    """Each in-hand player's prize equity (buy-ins) at the end of a hand.
+
+    Survivors: ICM over the prizes still open to them. Players busted in this hand take the places just below the
+    survivors, the smaller starting stack finishing worse and equal stacks sharing (the engine's rule).
+    Before the hand every player in it is alive, so the same function with after = start gives the starting value.
+    """
+    m = len(start)
+    live = [i for i in range(m) if after[i] > 0]
+    out = [0.0] * m
+    if live:
+        eq = icm([after[i] for i in live], list(prizes[:len(live)]))
+        for i, v in zip(live, eq):
+            out[i] = v
+    place = len(live)  # next place index (0-based) to hand out, best first
+    busted = sorted((i for i in range(m) if after[i] <= 0), key=lambda i: -start[i])
+    j = 0
+    while j < len(busted):
+        grp = [i for i in busted if start[i] == start[busted[j]]]
+        pl = list(range(place, place + len(grp)))
+        share = sum(prizes[p] if p < len(prizes) else 0.0 for p in pl) / len(grp)
+        for i in grp:
+            out[i] = share
+        place += len(grp)
+        j += len(grp)
+    return out
+
+
 def rollout_values(snaps, hero_seat, actions, k, alts, hand_kw, hole, street, board, burns, R, key, prizes_n):
     start = hand_kw["stacks"]
     prizes, entrants, buy_in = prizes_n
-    pad = [0] * (entrants - len(start))
-    e_before = icm(list(start) + pad, prizes)[hero_seat]
+    e_before = hand_end_equity(start, start, prizes)[hero_seat]
     out = {name: [] for name in alts}
     for j in range(R):
         deck = _deck(hole, street, board, burns, random.Random(derive("p0-runout/1", *key, j)))
@@ -197,7 +224,7 @@ def rollout_values(snaps, hero_seat, actions, k, alts, hand_kw, hole, street, bo
             rec = _ORIG_PLAY_HAND(seats, deck, **kw)
             chips = rec.payoffs[hero_seat]
             after = [start[i] + rec.payoffs[i] for i in range(len(start))]
-            e_after = icm(after + pad, prizes)[hero_seat]
+            e_after = hand_end_equity(start, after, prizes)[hero_seat]
             out[name].append((chips / hand_kw["bb"], (e_after - e_before) / buy_in))
     return out
 
@@ -322,7 +349,7 @@ def _hooked(agents, deck, **kw):
             "alts": {nm: [round(sum(v[0] for v in vs) / len(vs), 3), round(sum(v[1] for v in vs) / len(vs), 5)]
                      for nm, vs in vals.items()},
             "regret_icm": round(reg_icm, 5), "regret_bb": round(reg_chips, 3),
-            "best_icm": best_icm, "best_bb": best_chips, "weight": 1 / (keep_p * Ctx.rate), "secs": round(secs, 2),
+            "actual_bb": round(rec.payoffs[hero] / obs.bb, 3), "best_icm": best_icm, "best_bb": best_chips, "weight": 1 / (keep_p * Ctx.rate), "secs": round(secs, 2),
         }
         m, se = paired_se(vals, best_icm, chosen, 1)
         row["gap_icm"], row["gap_icm_se"] = round(m, 5), round(se, 5)
