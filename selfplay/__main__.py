@@ -64,7 +64,31 @@ def main(argv=None):
     iv.add_argument("--out", help="JSON output (default RUN_DIR/investigate_<kind>.json)")
     iv.add_argument("--rate", type=float, default=0.05, help="instability: share of facing-bet decisions probed")
     iv.add_argument("--max-tournaments", type=int, default=120)
+    rc = sub.add_parser("rangecal", help="candidate O1 (read-only): L1.1 ranges vs the fixed-mixture observer")
+    rc.add_argument("population")
+    rc.add_argument("--seed", type=int, required=True)
+    rc.add_argument("--blocks", type=int, default=4)
+    rc.add_argument("--out", required=True)
+    rc.add_argument("--workers", type=int, default=4)
+    rc.add_argument("--confirm", action="store_true", help="allow confirmation seeds (pre-registered runs only)")
+    rd = sub.add_parser("rangecal-decide", help="O1 gates over the four gated populations' results")
+    rd.add_argument("results", nargs="+", help="POP=path.json")
+    rd.add_argument("--out", required=True)
     a = ap.parse_args(argv)
+    if a.cmd == "rangecal-decide":
+        from .investigate import rangecal
+        res = rangecal.decide(dict(x.split("=", 1) for x in a.results))
+        json.dump(res, open(a.out, "w"), indent=1, default=str)
+        print(json.dumps({"gates": res["gates"], "verdict": res["verdict"]}))
+        return
+    if a.cmd == "rangecal":
+        from .investigate import rangecal
+        res = rangecal.run(a.population, a.seed, a.blocks, a.out, workers=a.workers, allow_confirm=a.confirm)
+        g = res["all"]
+        print(json.dumps({"n": g["n"], "check": res["logging_only_check"], "seconds": res["seconds"],
+                          "nll_F_minus_L": g.get("nll_F_minus_L"), "mae": [g.get("maeL"), g.get("maeF")],
+                          "allin": {k: res["facing_allin"].get(k) for k in ("n", "biasL", "biasF", "maeL", "maeF")}}))
+        return
     if a.cmd == "populations":
         for name, pop in POPULATIONS.items():
             res = resolve(name)

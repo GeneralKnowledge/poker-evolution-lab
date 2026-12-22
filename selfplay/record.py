@@ -46,10 +46,14 @@ def _truth(agent) -> dict:
 
 
 def play_recorded(lineup: list[str], seed: int, t: int, rotation: int, cfg: SNGConfig,
-                  allow_heldout: bool = False) -> dict:
+                  allow_heldout: bool = False, wrap=None) -> dict:
+    """wrap(e, agent) -> agent: optional logging-only wrapper around an entrant's receipt agent (it must forward
+    every call unchanged and expose `.receipts`); used by investigations that observe alongside an agent."""
     n = cfg.entrants
     agents = [make("receipt:" + spec, derive("sng-agent/1", seed, t, rotation, e) % (2**31), allow_heldout)
               for e, spec in enumerate(lineup)]
+    if wrap is not None:
+        agents = [wrap(e, a) for e, a in enumerate(agents)]
     hist = play_tournament(agents, seating_for(rotation, n), cfg, seed, t, rotation)
     hist["agents"] = list(lineup)
     hands = {hd["h"]: hd for hd in hist["hands"]}

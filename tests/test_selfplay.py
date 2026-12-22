@@ -111,3 +111,19 @@ def test_investigations_run(tiny):
     assert ok == 1  # probing deep copies leaves the replay identical
     instability.analyse(r, n, ok, 0.02, 6)
     assert adaptation.analyse(adaptation.collect(d, d, CURRENT))["all"]["switches"] == 0  # mirror has no switches
+
+
+def test_rangecal_read_only():
+    """O1: the observer wrapper leaves the tournament unchanged and its rows line up with the history."""
+    import random
+
+    from selfplay.investigate import rangecal
+    from sng.config import PRESETS
+    lineup = resolve("mixed_competent")["lineup"]
+    rows, checked, mism = rangecal._job((lineup, 302, 0, PRESETS["standard"].to_dict(), 0.1, 0.05, 100, 1, False))
+    assert checked == 1 and mism == 0
+    assert rows and all(0 <= r["c"] <= 1 and r["nllF"] > 0 for r in rows)
+    d = rangecal.l1_range(0.2, 0.5, ["2c", "7d", "9h"], {"As", "Ad", "2c", "7d", "9h"})
+    assert abs(sum(d.values()) - 1) < 1e-9
+    assert 0 <= rangecal.mixture_equity(["As", "Ad"], ["2c", "7d", "9h"], [d], 50, random.Random(1)) <= 1
+    assert rangecal.analyse(rows)["all"]["n"] == len(rows)
