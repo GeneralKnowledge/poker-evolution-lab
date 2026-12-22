@@ -34,6 +34,13 @@ populations the observer was validated on), miscalibrated (observer fed a delibe
   the restricted-Nash-response frontier by more than the result file shows as acceptable
   (`study/external/results/leduc_frontier.json`). If blending is clearly less safe than RNR at equal gain there,
   P5-RB1 is redesigned before any SNG run.
+  **Result (22 Dec, 1000 CFR+ iterations): triggered.** With an accurate model, a 25% range blend already earns 97% of
+  full best response's gain and is as exploitable (1.95 vs 2.40 chips/hand; equilibrium 0.0003); RNR earns 27% of the
+  gain at 0.035 and 72% at 0.19. With a wrong model, every blend weight above 0 loses ~0.74/hand (as much as full
+  trust) while RNR at p <= 0.25 loses nothing and at p = 0.5 loses 0.015. Shrinking the opponent MODEL gives no
+  safety when the decision rule best-responds to it; safety came only from the strategy-level constraint. Caveat:
+  Leduc, a pure best-response rule, one true and one wrong opponent; L1.1's margins and thresholds may damp this, which
+  only S2 can show.
 - S2 SNG exploiter table (`research/exploiter_sng.py`): exploiter edge against P5-RB1 minus against L1.1, every
   exploiter's upper bound < +10 bb/100-equivalent and pooled payout cost upper bound < 0.02 buy-ins.
 - S3 ABR, reported with the capacity check's recovery fraction beside it; never read as "safe" on its own.

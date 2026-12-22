@@ -1,0 +1,158 @@
+{
+ "iters": 1000,
+ "game_value_by_seat": [
+  -0.08560274571481127,
+  0.08560274571481127
+ ],
+ "equilibrium_exploitability": 8.18285200578639e-05,
+ "conditions": {
+  "accurate": [
+   {
+    "family": "RNR",
+    "weight": 0.0,
+    "gain_vs_true": -3.5697275399121375e-06,
+    "exploitability": 0.00030457963357859164
+   },
+   {
+    "family": "RNR",
+    "weight": 0.1,
+    "gain_vs_true": 2.232664567997089e-05,
+    "exploitability": 0.000284486425079139
+   },
+   {
+    "family": "RNR",
+    "weight": 0.25,
+    "gain_vs_true": 0.0006546622788110301,
+    "exploitability": 0.0003651707765236767
+   },
+   {
+    "family": "RNR",
+    "weight": 0.5,
+    "gain_vs_true": 0.05129278800528791,
+    "exploitability": 0.03532078135495206
+   },
+   {
+    "family": "RNR",
+    "weight": 0.75,
+    "gain_vs_true": 0.13829948635402903,
+    "exploitability": 0.18781147255144334
+   },
+   {
+    "family": "RNR",
+    "weight": 0.9,
+    "gain_vs_true": 0.16046435280043858,
+    "exploitability": 0.28148214788201154
+   },
+   {
+    "family": "RNR",
+    "weight": 1.0,
+    "gain_vs_true": 0.19303938323221254,
+    "exploitability": 2.399208338372752
+   },
+   {
+    "family": "BLEND",
+    "weight": 0.0,
+    "gain_vs_true": -0.011632318302727249,
+    "exploitability": 2.009452198580176
+   },
+   {
+    "family": "BLEND",
+    "weight": 0.25,
+    "gain_vs_true": 0.18811777740642427,
+    "exploitability": 1.9499694885013676
+   },
+   {
+    "family": "BLEND",
+    "weight": 0.5,
+    "gain_vs_true": 0.19044799190859013,
+    "exploitability": 2.266556320214186
+   },
+   {
+    "family": "BLEND",
+    "weight": 0.75,
+    "gain_vs_true": 0.19044884108930893,
+    "exploitability": 2.266592848539894
+   },
+   {
+    "family": "BLEND",
+    "weight": 1.0,
+    "gain_vs_true": 0.19303938323221254,
+    "exploitability": 2.399208338372752
+   }
+  ],
+  "wrong": [
+   {
+    "family": "RNR",
+    "weight": 0.0,
+    "gain_vs_true": -3.5697275399121375e-06,
+    "exploitability": 0.00030457963357859164
+   },
+   {
+    "family": "RNR",
+    "weight": 0.1,
+    "gain_vs_true": -4.920296762467302e-06,
+    "exploitability": 0.0002942898658462728
+   },
+   {
+    "family": "RNR",
+    "weight": 0.25,
+    "gain_vs_true": -1.7352313542190467e-05,
+    "exploitability": 0.0003788166147609545
+   },
+   {
+    "family": "RNR",
+    "weight": 0.5,
+    "gain_vs_true": -0.014988848772164998,
+    "exploitability": 0.020385009685654945
+   },
+   {
+    "family": "RNR",
+    "weight": 0.75,
+    "gain_vs_true": -0.5159589971225875,
+    "exploitability": 0.9547631211355594
+   },
+   {
+    "family": "RNR",
+    "weight": 0.9,
+    "gain_vs_true": -0.7166385342591385,
+    "exploitability": 1.855882581129015
+   },
+   {
+    "family": "RNR",
+    "weight": 1.0,
+    "gain_vs_true": -0.7427197228469468,
+    "exploitability": 3.025232542916841
+   },
+   {
+    "family": "BLEND",
+    "weight": 0.0,
+    "gain_vs_true": -0.011632318302727249,
+    "exploitability": 2.009452198580176
+   },
+   {
+    "family": "BLEND",
+    "weight": 0.25,
+    "gain_vs_true": -0.7437575240477063,
+    "exploitability": 3.783003884303816
+   },
+   {
+    "family": "BLEND",
+    "weight": 0.5,
+    "gain_vs_true": -0.7456842454643446,
+    "exploitability": 3.644709302973591
+   },
+   {
+    "family": "BLEND",
+    "weight": 0.75,
+    "gain_vs_true": -0.7427155728880652,
+    "exploitability": 3.026715955914649
+   },
+   {
+    "family": "BLEND",
+    "weight": 1.0,
+    "gain_vs_true": -0.7427197228469468,
+    "exploitability": 3.025232542916841
+   }
+  ]
+ }
+}
