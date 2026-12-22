@@ -1,0 +1,1326 @@
+shove_3bb_s4_h1_x0.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0018 | e1b_hu_sc: pick c best c regret +0.0022
+shove_3bb_s4_h1_x0.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0040 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x0.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0056 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x0.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0085 | e1b_hu_sc: pick c best c regret +0.0078
+shove_3bb_s4_h1_x0.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0036 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x0.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0039
+shove_3bb_s4_h1_x0.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x0.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0040 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x0.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0044 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x0.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0040 | e1b_hu_sc: pick c best c regret +0.0075
+shove_3bb_s4_h1_x0.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0063
+shove_3bb_s4_h1_x1.0       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0034 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x0.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0035 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x1.0       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0098 | e1b_hu_sc: pick c best c regret +0.0012
+shove_3bb_s4_h1_x1.0       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0036
+shove_3bb_s4_h1_x1.0       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0019
+shove_3bb_s4_h1_x1.0       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x1.0       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0081 | e1b_hu_sc: pick c best c regret +0.0163
+shove_3bb_s4_h1_x1.0       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0035
+shove_3bb_s4_h1_x1.0       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0048 | e1b_hu_sc: pick c best c regret +0.0221
+shove_3bb_s4_h1_x1.0       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0040 | e1b_hu_sc: pick c best c regret +0.0033
+shove_3bb_s4_h1_x1.0       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x1.0       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0119 | e1b_hu_sc: pick c best c regret +0.0024
+shove_3bb_s4_h1_x1.0       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0017 | e1b_hu_sc: pick c best c regret +0.0025
+shove_3bb_s4_h1_x1.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x1.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x1.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x1.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0042 | e1b_hu_sc: pick c best c regret +0.0031
+shove_3bb_s4_h1_x1.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0038 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x1.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0041 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x1.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0025
+shove_3bb_s4_h1_x1.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x1.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h1_x1.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0095 | e1b_hu_sc: pick c best c regret +0.0185
+shove_3bb_s4_h1_x1.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0033
+shove_3bb_s4_h1_x1.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0102
+shove_3bb_s5_h1_x0.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0053
+shove_3bb_s5_h1_x0.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0052 | e1b_hu_sc: pick c best c regret +0.0056
+shove_3bb_s5_h1_x0.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0061 | e1b_hu_sc: pick c best c regret +0.0024
+shove_3bb_s5_h1_x0.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0138 | e1b_hu_sc: pick c best c regret +0.0045
+shove_3bb_s5_h1_x0.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0034 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x0.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x0.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0039 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x0.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0051
+shove_3bb_s5_h1_x0.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0112 | e1b_hu_sc: pick c best c regret +0.0209
+shove_3bb_s5_h1_x0.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0232 | e1b_hu_sc: pick c best c regret +0.0066
+shove_3bb_s5_h1_x0.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0034 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x0.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0025
+shove_3bb_s5_h1_x1.0       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0009 | e1b_hu_sc: pick c best c regret +0.0047
+shove_3bb_s5_h1_x1.0       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0046 | e1b_hu_sc: pick c best c regret +0.0010
+shove_3bb_s5_h1_x1.0       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0032 | e1b_hu_sc: pick c best c regret +0.0064
+shove_3bb_s5_h1_x1.0       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0035 | e1b_hu_sc: pick c best c regret +0.0029
+shove_3bb_s5_h1_x1.0       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0040 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x1.0       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0081 | e1b_hu_sc: pick c best c regret +0.0086
+shove_3bb_s5_h1_x1.0       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x1.0       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0042 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x1.0       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0104 | e1b_hu_sc: pick c best c regret +0.0115
+shove_3bb_s5_h1_x1.0       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0184 | e1b_hu_sc: pick c best c regret +0.0096
+shove_3bb_s5_h1_x1.0       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0032 | e1b_hu_sc: pick c best c regret +0.0042
+shove_3bb_s5_h1_x1.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x1.0       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0082
+shove_3bb_s5_h1_x1.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0065 | e1b_hu_sc: pick c best c regret +0.0068
+shove_3bb_s5_h1_x1.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0085 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x1.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0072 | e1b_hu_sc: pick c best c regret +0.0043
+shove_3bb_s5_h1_x1.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0052 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x1.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0112 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x1.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0060 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x1.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x1.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0227 CLEAR | e1b_hu_sc: pick c best c regret +0.0212
+shove_3bb_s5_h1_x1.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0100 | e1b_hu_sc: pick c best c regret +0.0146
+shove_3bb_s5_h1_x1.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h1_x1.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0126 | e1b_hu_sc: pick c best c regret +0.0165
+shove_3bb_s4_h0_x0.6       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0249 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x0.6       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0152 | e1b_hu_sc: pick c best c regret +0.0043
+shove_3bb_s4_h0_x0.6       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0209 CLEAR | e1b_hu_sc: pick c best c regret +0.0020
+shove_3bb_s4_h0_x0.6       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0340 CLEAR | e1b_hu_sc: pick c best c regret +0.0096
+shove_3bb_s4_h0_x0.6       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x0.6       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0108 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x0.6       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0056 | e1b_hu_sc: pick c best c regret +0.0103
+shove_3bb_s4_h0_x0.6       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0108 | e1b_hu_sc: pick c best c regret +0.0109
+shove_3bb_s4_h0_x0.6       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0322 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x0.6       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0178 | e1b_hu_sc: pick c best c regret +0.0001
+shove_3bb_s4_h0_x0.6       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0067 | e1b_hu_sc: pick c best c regret +0.0009
+shove_3bb_s4_h0_x0.6       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0027 | e1b_hu_sc: pick c best c regret +0.0007
+shove_3bb_s4_h0_x1.0       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0298 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x1.0       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0065 | e1b_hu_sc: pick c best c regret +0.0121
+shove_3bb_s4_h0_x1.0       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0476 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x1.0       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0437 CLEAR | e1b_hu_sc: pick c best c regret +0.0227 CLEAR
+shove_3bb_s4_h0_x1.0       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0179 | e1b_hu_sc: pick c best c regret +0.0018
+shove_3bb_s4_h0_x1.0       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0425 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x1.0       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0048
+shove_3bb_s4_h0_x1.0       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0053 | e1b_hu_sc: pick c best c regret +0.0031
+shove_3bb_s4_h0_x1.0       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0439 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x1.0       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0114 | e1b_hu_sc: pick c best c regret +0.0028
+shove_3bb_s4_h0_x1.0       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0453 CLEAR | e1b_hu_sc: pick c best c regret +0.0024
+shove_3bb_s4_h0_x1.0       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0193 | e1b_hu_sc: pick c best c regret +0.0051
+shove_3bb_s4_h0_x1.6       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0240 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x1.6       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0197 CLEAR | e1b_hu_sc: pick c best c regret +0.0113
+shove_3bb_s4_h0_x1.6       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0417 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x1.6       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0343 CLEAR | e1b_hu_sc: pick c best c regret +0.0053
+shove_3bb_s4_h0_x1.6       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0302 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x1.6       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0141 | e1b_hu_sc: pick c best c regret +0.0098
+shove_3bb_s4_h0_x1.6       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0105 | e1b_hu_sc: pick c best c regret +0.0064
+shove_3bb_s4_h0_x1.6       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0097 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x1.6       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0248 CLEAR | e1b_hu_sc: pick c best c regret +0.0024
+shove_3bb_s4_h0_x1.6       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0287 CLEAR | e1b_hu_sc: pick c best c regret +0.0131
+shove_3bb_s4_h0_x1.6       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0323 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s4_h0_x1.6       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0204 CLEAR | e1b_hu_sc: pick c best c regret +0.0037
+shove_3bb_s5_h0_x0.6       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0213 CLEAR | e1b_hu_sc: pick c best c regret +0.0008
+shove_3bb_s5_h0_x0.6       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0076 | e1b_hu_sc: pick f best c regret +0.0045
+shove_3bb_s5_h0_x0.6       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0251 CLEAR | e1b_hu_sc: pick c best c regret +0.0111
+shove_3bb_s5_h0_x0.6       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0325 CLEAR | e1b_hu_sc: pick c best c regret +0.0105
+shove_3bb_s5_h0_x0.6       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0308 CLEAR | e1b_hu_sc: pick c best c regret +0.0185
+shove_3bb_s5_h0_x0.6       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0195 | e1b_hu_sc: pick c best c regret +0.0127
+shove_3bb_s5_h0_x0.6       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0063 | e1b_hu_sc: pick c best c regret +0.0034
+shove_3bb_s5_h0_x0.6       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0098 | e1b_hu_sc: pick c best c regret +0.0090
+shove_3bb_s5_h0_x0.6       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0240 CLEAR | e1b_hu_sc: pick c best c regret +0.0054
+shove_3bb_s5_h0_x0.6       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0023 | e1b_hu_sc: pick c best c regret +0.0038
+shove_3bb_s5_h0_x0.6       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0626 CLEAR | e1b_hu_sc: pick c best c regret +0.0082
+shove_3bb_s5_h0_x0.6       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0183 CLEAR | e1b_hu_sc: pick f best c regret +0.0119
+shove_3bb_s5_h0_x1.0       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0200 | e1b_hu_sc: pick f best c regret +0.0091
+shove_3bb_s5_h0_x1.0       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0143 | e1b_hu_sc: pick c best c regret +0.0085
+shove_3bb_s5_h0_x1.0       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0390 CLEAR | e1b_hu_sc: pick c best c regret +0.0159
+shove_3bb_s5_h0_x1.0       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0246 CLEAR | e1b_hu_sc: pick f best c regret +0.0189 CLEAR
+shove_3bb_s5_h0_x1.0       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0269 CLEAR | e1b_hu_sc: pick c best c regret +0.0061
+shove_3bb_s5_h0_x1.0       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0421 CLEAR | e1b_hu_sc: pick f best c regret +0.0360 CLEAR
+shove_3bb_s5_h0_x1.0       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0075 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s5_h0_x1.0       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0046 | e1b_hu_sc: pick c best c regret +0.0108
+shove_3bb_s5_h0_x1.0       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0334 CLEAR | e1b_hu_sc: pick c best c regret +0.0032
+shove_3bb_s5_h0_x1.0       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0117 | e1b_hu_sc: pick c best c regret +0.0036
+shove_3bb_s5_h0_x1.0       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0234 CLEAR | e1b_hu_sc: pick c best c regret +0.0046
+shove_3bb_s5_h0_x1.6       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0277 CLEAR | e1b_hu_sc: pick c best c regret +0.0163
+shove_3bb_s5_h0_x1.0       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0230 CLEAR | e1b_hu_sc: pick c best c regret +0.0023
+shove_3bb_s5_h0_x1.6       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0165 | e1b_hu_sc: pick c best c regret +0.0070
+shove_3bb_s5_h0_x1.6       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0382 CLEAR | e1b_hu_sc: pick c best c regret +0.0159
+shove_3bb_s5_h0_x1.6       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0267 CLEAR | e1b_hu_sc: pick c best c regret +0.0103
+shove_3bb_s5_h0_x1.6       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0113 | e1b_hu_sc: pick f best c regret +0.0190 CLEAR
+shove_3bb_s5_h0_x1.6       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0291 CLEAR | e1b_hu_sc: pick c best c regret +0.0099
+shove_3bb_s5_h0_x1.6       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0138 | e1b_hu_sc: pick c best c regret +0.0031
+shove_3bb_s5_h0_x1.6       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0096 | e1b_hu_sc: pick c best c regret +0.0171
+shove_3bb_s5_h0_x1.6       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0156 | e1b_hu_sc: pick c best c regret +0.0042
+shove_3bb_s5_h0_x1.6       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0288 CLEAR | e1b_hu_sc: pick c best c regret +0.0154
+shove_3bb_s5_h0_x1.6       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0213 CLEAR | e1b_hu_sc: pick c best c regret +0.0078
+shove_3bb_s0_h1_x0.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0084 | e1b_hu_sc: pick c best c regret +0.0161
+shove_3bb_s5_h0_x1.6       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0320 CLEAR | e1b_hu_sc: pick c best c regret +0.0118
+shove_3bb_s0_h1_x0.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0079 | e1b_hu_sc: pick c best c regret +0.0039
+shove_3bb_s0_h1_x0.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0122 | e1b_hu_sc: pick c best c regret +0.0038
+shove_3bb_s0_h1_x0.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0064 | e1b_hu_sc: pick c best c regret +0.0073
+shove_3bb_s0_h1_x0.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0043 | e1b_hu_sc: pick c best c regret +0.0029
+shove_3bb_s0_h1_x0.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0047 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s0_h1_x0.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0036
+shove_3bb_s0_h1_x0.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s0_h1_x0.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0251 CLEAR | e1b_hu_sc: pick f best c regret +0.0206 CLEAR
+shove_3bb_s0_h1_x0.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0147 CLEAR | e1b_hu_sc: pick f best c regret +0.0203 CLEAR
+shove_3bb_s0_h1_x0.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0031 | e1b_hu_sc: pick c best c regret +0.0042
+shove_3bb_s0_h1_x0.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0066 | e1b_hu_sc: pick c best c regret +0.0133
+shove_3bb_s0_h1_x1.0       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0116 | e1b_hu_sc: pick c best c regret +0.0060
+shove_3bb_s0_h1_x1.0       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0240 | e1b_hu_sc: pick c best c regret +0.0171
+shove_3bb_s0_h1_x1.0       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0252 | e1b_hu_sc: pick c best c regret +0.0187
+shove_3bb_s0_h1_x1.0       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0090 | e1b_hu_sc: pick c best c regret +0.0127
+shove_3bb_s0_h1_x1.0       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0038 | e1b_hu_sc: pick c best c regret +0.0086
+shove_3bb_s0_h1_x1.0       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0039 | e1b_hu_sc: pick c best c regret +0.0038
+shove_3bb_s0_h1_x1.0       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s0_h1_x1.0       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s0_h1_x1.0       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0163 | e1b_hu_sc: pick f best c regret +0.0178 CLEAR
+shove_3bb_s0_h1_x1.0       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0260 CLEAR | e1b_hu_sc: pick f best c regret +0.0076
+shove_3bb_s0_h1_x1.0       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0013
+shove_3bb_s0_h1_x1.0       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0054 | e1b_hu_sc: pick c best c regret +0.0031
+shove_3bb_s0_h1_x1.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0071 | e1b_hu_sc: pick c best c regret +0.0144
+shove_3bb_s0_h1_x1.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0131 | e1b_hu_sc: pick c best c regret +0.0082
+shove_3bb_s0_h1_x1.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0086 | e1b_hu_sc: pick c best c regret +0.0095
+shove_3bb_s0_h1_x1.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0059 | e1b_hu_sc: pick c best c regret +0.0077
+shove_3bb_s0_h1_x1.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0225 | e1b_hu_sc: pick c best c regret +0.0164
+shove_3bb_s0_h1_x1.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s0_h1_x1.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0033 | e1b_hu_sc: pick c best c regret +0.0068
+shove_3bb_s0_h1_x1.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_3bb_s0_h1_x1.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0211 CLEAR | e1b_hu_sc: pick f best c regret +0.0184 CLEAR
+shove_3bb_s0_h1_x1.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0286 CLEAR | e1b_hu_sc: pick f best c regret +0.0346 CLEAR
+shove_3bb_s0_h1_x1.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0031
+shove_3bb_s0_h1_x1.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0038 | e1b_hu_sc: pick c best c regret +0.0056
+shove_6bb_s4_h1_x0.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best f regret +0.0145 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h1_x0.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0131 | e1b_hu_sc: pick c best f regret +0.0024
+shove_6bb_s4_h1_x0.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0066 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h1_x0.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0063 | e1b_hu_sc: pick c best c regret +0.0017
+shove_6bb_s4_h1_x0.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0104 | e1b_hu_sc: pick c best c regret +0.0057
+shove_6bb_s4_h1_x0.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0031
+shove_6bb_s4_h1_x0.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0041 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h1_x0.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0130 | e1b_hu_sc: pick c best c regret +0.0033
+shove_6bb_s4_h1_x0.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0002 | e1b_hu_sc: pick c best f regret +0.0052
+shove_6bb_s4_h1_x0.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0082 | e1b_hu_sc: pick c best f regret +0.0083
+shove_6bb_s4_h1_x0.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0007 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h1_x0.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0012 | e1b_hu_sc: pick c best f regret +0.0022
+shove_6bb_s4_h1_x1.0       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0090 | e1b_hu_sc: pick c best f regret +0.0260
+shove_6bb_s4_h1_x1.0       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0013 | e1b_hu_sc: pick c best c regret +0.0016
+shove_6bb_s4_h1_x1.0       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0056 | e1b_hu_sc: pick c best c regret +0.0024
+shove_6bb_s4_h1_x1.0       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0077 | e1b_hu_sc: pick c best c regret +0.0141
+shove_6bb_s4_h1_x1.0       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0215 CLEAR | e1b_hu_sc: pick c best c regret +0.0110
+shove_6bb_s4_h1_x1.0       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0132 | e1b_hu_sc: pick c best c regret +0.0092
+shove_6bb_s4_h1_x1.0       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h1_x1.0       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0159 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h1_x1.0       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0096 | e1b_hu_sc: pick c best c regret +0.0065
+shove_6bb_s4_h1_x1.0       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0070 | e1b_hu_sc: pick c best f regret +0.0057
+shove_6bb_s4_h1_x1.0       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0249 CLEAR | e1b_hu_sc: pick c best f regret +0.0074
+shove_6bb_s4_h1_x1.0       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0241 | e1b_hu_sc: pick c best c regret +0.0030
+shove_6bb_s4_h1_x1.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0213 | e1b_hu_sc: pick c best c regret +0.0027
+shove_6bb_s4_h1_x1.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0151 | e1b_hu_sc: pick c best c regret +0.0050
+shove_6bb_s4_h1_x1.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0046 | e1b_hu_sc: pick c best f regret +0.0112
+shove_6bb_s4_h1_x1.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0097 | e1b_hu_sc: pick c best c regret +0.0051
+shove_6bb_s4_h1_x1.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0062 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h1_x1.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0059
+shove_6bb_s4_h1_x1.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0092 | e1b_hu_sc: pick c best c regret +0.0266
+shove_6bb_s4_h1_x1.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0162 | e1b_hu_sc: pick c best c regret +0.0238
+shove_6bb_s4_h1_x1.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0396 CLEAR | e1b_hu_sc: pick c best c regret +0.0041
+shove_6bb_s4_h1_x1.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0501 CLEAR | e1b_hu_sc: pick c best c regret +0.0043
+shove_6bb_s4_h1_x1.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0653 CLEAR | e1b_hu_sc: pick c best c regret +0.0151
+shove_6bb_s5_h1_x0.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0022 | e1b_hu_sc: pick f best c regret +0.0164
+shove_6bb_s4_h1_x1.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0252 CLEAR | e1b_hu_sc: pick c best c regret +0.0089
+shove_6bb_s5_h1_x0.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0009 | e1b_hu_sc: pick c best c regret +0.0090
+shove_6bb_s5_h1_x0.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0305 CLEAR | e1b_hu_sc: pick c best c regret +0.0057
+shove_6bb_s5_h1_x0.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0116 | e1b_hu_sc: pick c best c regret +0.0070
+shove_6bb_s5_h1_x0.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0115 | e1b_hu_sc: pick c best c regret +0.0073
+shove_6bb_s5_h1_x0.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0071 | e1b_hu_sc: pick c best c regret +0.0208
+shove_6bb_s5_h1_x0.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0210 | e1b_hu_sc: pick c best c regret +0.0078
+shove_6bb_s5_h1_x0.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0177 | e1b_hu_sc: pick c best c regret +0.0088
+shove_6bb_s5_h1_x0.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0120 | e1b_hu_sc: pick c best f regret +0.0076
+shove_6bb_s5_h1_x0.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0130 | e1b_hu_sc: pick c best c regret +0.0087
+shove_6bb_s5_h1_x0.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0005 | e1b_hu_sc: pick c best f regret +0.0007
+shove_6bb_s5_h1_x0.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0005 | e1b_hu_sc: pick c best c regret +0.0131
+shove_6bb_s5_h1_x1.0       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0020 | e1b_hu_sc: pick c best f regret +0.0023
+shove_6bb_s5_h1_x1.0       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0344 CLEAR | e1b_hu_sc: pick c best c regret +0.0052
+shove_6bb_s5_h1_x1.0       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0058 | e1b_hu_sc: pick f best c regret +0.0275 CLEAR
+shove_6bb_s5_h1_x1.0       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0323 CLEAR | e1b_hu_sc: pick c best c regret +0.0140
+shove_6bb_s5_h1_x1.0       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0053 | e1b_hu_sc: pick c best c regret +0.0186
+shove_6bb_s5_h1_x1.0       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0229 | e1b_hu_sc: pick f best c regret +0.0372 CLEAR
+shove_6bb_s5_h1_x1.0       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0083 | e1b_hu_sc: pick c best c regret +0.0060
+shove_6bb_s5_h1_x1.0       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0242 CLEAR | e1b_hu_sc: pick c best f regret +0.0077
+shove_6bb_s5_h1_x1.0       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0173 | e1b_hu_sc: pick c best c regret +0.0152
+shove_6bb_s5_h1_x1.0       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0254 CLEAR | e1b_hu_sc: pick c best c regret +0.0267
+shove_6bb_s5_h1_x1.0       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0510 CLEAR | e1b_hu_sc: pick c best c regret +0.0251
+shove_6bb_s5_h1_x1.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0048 | e1b_hu_sc: pick c best c regret +0.0035
+shove_6bb_s5_h1_x1.0       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0212 | e1b_hu_sc: pick c best c regret +0.0297
+shove_6bb_s5_h1_x1.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0081 | e1b_hu_sc: pick c best c regret +0.0159
+shove_6bb_s5_h1_x1.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0305 CLEAR | e1b_hu_sc: pick c best c regret +0.0092
+shove_6bb_s5_h1_x1.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0308 | e1b_hu_sc: pick c best c regret +0.0275
+shove_6bb_s5_h1_x1.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0217 | e1b_hu_sc: pick c best c regret +0.0175
+shove_6bb_s5_h1_x1.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0324 | e1b_hu_sc: pick c best c regret +0.0470
+shove_6bb_s5_h1_x1.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0476 CLEAR | e1b_hu_sc: pick f best c regret +0.0141
+shove_6bb_s5_h1_x1.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0114 | e1b_hu_sc: pick c best c regret +0.0109
+shove_6bb_s5_h1_x1.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0460 CLEAR | e1b_hu_sc: pick c best c regret +0.0224
+shove_6bb_s5_h1_x1.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0078 | e1b_hu_sc: pick f best c regret +0.0307 CLEAR
+shove_6bb_s5_h1_x1.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0610 CLEAR | e1b_hu_sc: pick c best c regret +0.0179
+shove_6bb_s5_h1_x1.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0388 CLEAR | e1b_hu_sc: pick c best c regret +0.0311
+shove_6bb_s4_h0_x0.6       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0094
+shove_6bb_s4_h0_x0.6       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x0.6       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0242 | e1b_hu_sc: pick c best f regret +0.0128
+shove_6bb_s4_h0_x0.6       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0250 | e1b_hu_sc: pick c best f regret +0.0010
+shove_6bb_s4_h0_x0.6       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0508 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x0.6       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0245 | e1b_hu_sc: pick c best c regret +0.0016
+shove_6bb_s4_h0_x0.6       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0213 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x0.6       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0457 CLEAR | e1b_hu_sc: pick c best c regret +0.0132
+shove_6bb_s4_h0_x0.6       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0263
+shove_6bb_s4_h0_x0.6       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0154
+shove_6bb_s4_h0_x0.6       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0256
+shove_6bb_s4_h0_x1.0       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0004
+shove_6bb_s4_h0_x0.6       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0043
+shove_6bb_s4_h0_x1.0       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0003
+shove_6bb_s4_h0_x1.0       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0149 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x1.0       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0188 | e1b_hu_sc: pick c best c regret +0.0037
+shove_6bb_s4_h0_x1.0       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0571 CLEAR | e1b_hu_sc: pick c best c regret +0.0033
+shove_6bb_s4_h0_x1.0       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0341 CLEAR | e1b_hu_sc: pick c best c regret +0.0088
+shove_6bb_s4_h0_x1.0       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0519 CLEAR | e1b_hu_sc: pick c best c regret +0.0148
+shove_6bb_s4_h0_x1.0       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0464 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x1.0       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0189 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x1.0       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0170
+shove_6bb_s4_h0_x1.0       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0078 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x1.0       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0099 | e1b_hu_sc: pick c best c regret +0.0212
+shove_6bb_s4_h0_x1.6       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0025
+shove_6bb_s4_h0_x1.6       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0073 | e1b_hu_sc: pick c best c regret +0.0013
+shove_6bb_s4_h0_x1.6       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0435 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x1.6       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0712 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x1.6       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0035 | e1b_hu_sc: pick c best c regret +0.0083
+shove_6bb_s4_h0_x1.6       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0439 CLEAR | e1b_hu_sc: pick c best c regret +0.0259
+shove_6bb_s4_h0_x1.6       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0252 CLEAR | e1b_hu_sc: pick c best c regret +0.0192
+shove_6bb_s4_h0_x1.6       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0526 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x1.6       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x1.6       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0113 | e1b_hu_sc: pick c best f regret +0.0059
+shove_6bb_s4_h0_x1.6       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0545 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_6bb_s4_h0_x1.6       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0567 CLEAR | e1b_hu_sc: pick c best c regret +0.0020
+shove_6bb_s5_h0_x0.6       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0016 | e1b_hu_sc: pick c best f regret +0.0040
+shove_6bb_s5_h0_x0.6       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0255 CLEAR
+shove_6bb_s5_h0_x0.6       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0108 | e1b_hu_sc: pick c best c regret +0.0052
+shove_6bb_s5_h0_x0.6       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0341 CLEAR | e1b_hu_sc: pick c best c regret +0.0099
+shove_6bb_s5_h0_x0.6       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0323 | e1b_hu_sc: pick c best c regret +0.0125
+shove_6bb_s5_h0_x0.6       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0181 | e1b_hu_sc: pick f best c regret +0.0148
+shove_6bb_s5_h0_x0.6       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0715 CLEAR | e1b_hu_sc: pick c best c regret +0.0121
+shove_6bb_s5_h0_x0.6       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0167
+shove_6bb_s5_h0_x0.6       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0208 | e1b_hu_sc: pick c best c regret +0.0317
+shove_6bb_s5_h0_x0.6       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0114 | e1b_hu_sc: pick c best c regret +0.0008
+shove_6bb_s5_h0_x0.6       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0195 | e1b_hu_sc: pick c best c regret +0.0024
+shove_6bb_s5_h0_x0.6       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0005
+shove_6bb_s5_h0_x1.0       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0037 | e1b_hu_sc: pick c best f regret +0.0182
+shove_6bb_s5_h0_x1.0       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0149 | e1b_hu_sc: pick c best f regret +0.0118
+shove_6bb_s5_h0_x1.0       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0103 | e1b_hu_sc: pick f best c regret +0.0274 CLEAR
+shove_6bb_s5_h0_x1.0       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0844 CLEAR | e1b_hu_sc: pick c best c regret +0.0148
+shove_6bb_s5_h0_x1.0       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0374 CLEAR | e1b_hu_sc: pick c best c regret +0.0243
+shove_6bb_s5_h0_x1.0       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0623 CLEAR | e1b_hu_sc: pick c best c regret +0.0064
+shove_6bb_s5_h0_x1.0       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0574 CLEAR | e1b_hu_sc: pick c best c regret +0.0172
+shove_6bb_s5_h0_x1.0       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0590 CLEAR | e1b_hu_sc: pick c best c regret +0.0285
+shove_6bb_s5_h0_x1.0       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0557 CLEAR | e1b_hu_sc: pick c best c regret +0.0027
+shove_6bb_s5_h0_x1.0       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0320 | e1b_hu_sc: pick c best c regret +0.0080
+shove_6bb_s5_h0_x1.0       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0102 | e1b_hu_sc: pick c best f regret +0.0089
+shove_6bb_s5_h0_x1.0       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0380 CLEAR | e1b_hu_sc: pick c best c regret +0.0049
+shove_6bb_s5_h0_x1.6       s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0123 | e1b_hu_sc: pick c best c regret +0.0069
+shove_6bb_s5_h0_x1.6       s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0654 CLEAR | e1b_hu_sc: pick c best c regret +0.0107
+shove_6bb_s5_h0_x1.6       s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0010 | e1b_hu_sc: pick c best f regret +0.0100
+shove_6bb_s5_h0_x1.6       s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0461 CLEAR | e1b_hu_sc: pick c best c regret +0.0243
+shove_6bb_s5_h0_x1.6       s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0735 CLEAR | e1b_hu_sc: pick c best c regret +0.0158
+shove_6bb_s5_h0_x1.6       s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0521 CLEAR | e1b_hu_sc: pick c best c regret +0.0092
+shove_6bb_s5_h0_x1.6       s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0711 CLEAR | e1b_hu_sc: pick c best c regret +0.0116
+shove_6bb_s5_h0_x1.6       s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.1109 CLEAR | e1b_hu_sc: pick c best c regret +0.0170
+shove_6bb_s5_h0_x1.6       s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0742 CLEAR | e1b_hu_sc: pick c best c regret +0.0037
+shove_6bb_s5_h0_x1.6       s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0264 | e1b_hu_sc: pick c best c regret +0.0067
+shove_6bb_s5_h0_x1.6       s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0682 CLEAR | e1b_hu_sc: pick c best c regret +0.0114
+shove_6bb_s5_h0_x1.6       s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0510 CLEAR | e1b_hu_sc: pick f best c regret +0.0390 CLEAR
+shove_6bb_s0_h1_x0.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0008 | e1b_hu_sc: pick f best f regret +0.0024
+shove_6bb_s0_h1_x0.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0005 | e1b_hu_sc: pick f best f regret +0.0050
+shove_6bb_s0_h1_x0.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0382 CLEAR | e1b_hu_sc: pick c best c regret +0.0236 CLEAR
+shove_6bb_s0_h1_x0.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0463 CLEAR | e1b_hu_sc: pick f best c regret +0.0282 CLEAR
+shove_6bb_s0_h1_x0.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0349 CLEAR | e1b_hu_sc: pick c best c regret +0.0343 CLEAR
+shove_6bb_s0_h1_x0.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0154 | e1b_hu_sc: pick c best c regret +0.0378 CLEAR
+shove_6bb_s0_h1_x0.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0352 CLEAR | e1b_hu_sc: pick c best c regret +0.0430
+shove_6bb_s0_h1_x0.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0377 | e1b_hu_sc: pick c best c regret +0.0153
+shove_6bb_s0_h1_x0.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0013 | e1b_hu_sc: pick f best f regret +0.0030
+shove_6bb_s0_h1_x0.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0048 | e1b_hu_sc: pick f best c regret +0.0215 CLEAR
+shove_6bb_s0_h1_x0.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0406 CLEAR | e1b_hu_sc: pick c best c regret +0.0161
+shove_6bb_s0_h1_x0.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0015 | e1b_hu_sc: pick f best c regret +0.0070
+shove_6bb_s0_h1_x1.0       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0142 | e1b_hu_sc: pick f best f regret +0.0024
+shove_6bb_s0_h1_x1.0       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0068 | e1b_hu_sc: pick f best f regret +0.0004
+shove_6bb_s0_h1_x1.0       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0512 CLEAR | e1b_hu_sc: pick f best c regret +0.0265 CLEAR
+shove_6bb_s0_h1_x1.0       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0074 | e1b_hu_sc: pick f best c regret +0.0270
+shove_6bb_s0_h1_x1.0       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0354 CLEAR | e1b_hu_sc: pick f best c regret +0.0621 CLEAR
+shove_6bb_s0_h1_x1.0       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0656 CLEAR | e1b_hu_sc: pick c best c regret +0.0362 CLEAR
+shove_6bb_s0_h1_x1.0       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0489 | e1b_hu_sc: pick c best c regret +0.0480
+shove_6bb_s0_h1_x1.0       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0263 | e1b_hu_sc: pick c best c regret +0.0319
+shove_6bb_s0_h1_x1.0       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0342 CLEAR | e1b_hu_sc: pick c best c regret +0.0126
+shove_6bb_s0_h1_x1.0       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0648 CLEAR | e1b_hu_sc: pick f best c regret +0.0500 CLEAR
+shove_6bb_s0_h1_x1.0       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0249 | e1b_hu_sc: pick f best c regret +0.0250 CLEAR
+shove_6bb_s0_h1_x1.0       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0391 CLEAR | e1b_hu_sc: pick f best c regret +0.0397 CLEAR
+shove_6bb_s0_h1_x1.6       s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0088 | e1b_hu_sc: pick f best c regret +0.0207
+shove_6bb_s0_h1_x1.6       s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0423 CLEAR | e1b_hu_sc: pick f best c regret +0.0414 CLEAR
+shove_6bb_s0_h1_x1.6       s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0179 | e1b_hu_sc: pick f best c regret +0.0240 CLEAR
+shove_6bb_s0_h1_x1.6       s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0436 CLEAR | e1b_hu_sc: pick f best c regret +0.0410 CLEAR
+shove_6bb_s0_h1_x1.6       s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0507 | e1b_hu_sc: pick f best c regret +0.0565 CLEAR
+shove_6bb_s0_h1_x1.6       s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0538 CLEAR | e1b_hu_sc: pick f best c regret +0.0368 CLEAR
+shove_6bb_s0_h1_x1.6       s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0575 | e1b_hu_sc: pick f best c regret +0.0748 CLEAR
+shove_6bb_s0_h1_x1.6       s1 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0613 CLEAR | e1b_hu_sc: pick c best c regret +0.0350
+shove_6bb_s0_h1_x1.6       s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0195 | e1b_hu_sc: pick f best c regret +0.0217 CLEAR
+shove_6bb_s0_h1_x1.6       s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0275 CLEAR | e1b_hu_sc: pick f best c regret +0.0172
+shove_6bb_s0_h1_x1.6       s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0577 CLEAR | e1b_hu_sc: pick f best c regret +0.0505 CLEAR
+shove_6bb_s0_h1_x1.6       s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0496 CLEAR | e1b_hu_sc: pick f best c regret +0.0366 CLEAR
+shove_10bb_s4_h1_x0.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0279 | e1b_hu_sc: pick f best f regret +0.0050
+shove_10bb_s4_h1_x0.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0097 | e1b_hu_sc: pick f best f regret +0.0020
+shove_10bb_s4_h1_x0.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0119 | e1b_hu_sc: pick c best f regret +0.0935 CLEAR
+shove_10bb_s4_h1_x0.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0096 | e1b_hu_sc: pick c best f regret +0.0062
+shove_10bb_s4_h1_x0.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0043 | e1b_hu_sc: pick c best f regret +0.0279
+shove_10bb_s4_h1_x0.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best f regret +0.0160 | e1b_hu_sc: pick c best f regret +0.0259
+shove_10bb_s4_h1_x0.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_10bb_s4_h1_x0.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0179 | e1b_hu_sc: pick c best c regret +0.0123
+shove_10bb_s4_h1_x0.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0085 | e1b_hu_sc: pick f best f regret +0.0000
+shove_10bb_s4_h1_x0.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0024 | e1b_hu_sc: pick f best f regret +0.0081
+shove_10bb_s4_h1_x0.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0048 | e1b_hu_sc: pick f best f regret +0.0317
+shove_10bb_s4_h1_x0.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0028 | e1b_hu_sc: pick c best f regret +0.0256 CLEAR
+shove_10bb_s4_h1_x1.0      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0034 | e1b_hu_sc: pick f best f regret +0.0099
+shove_10bb_s4_h1_x1.0      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0104 | e1b_hu_sc: pick f best f regret +0.0115
+shove_10bb_s4_h1_x1.0      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0168 | e1b_hu_sc: pick c best c regret +0.0047
+shove_10bb_s4_h1_x1.0      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0102 | e1b_hu_sc: pick c best f regret +0.0209
+shove_10bb_s4_h1_x1.0      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0013 | e1b_hu_sc: pick c best c regret +0.0032
+shove_10bb_s4_h1_x1.0      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0398 CLEAR | e1b_hu_sc: pick c best c regret +0.0019
+shove_10bb_s4_h1_x1.0      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0061 | e1b_hu_sc: pick c best c regret +0.0000
+shove_10bb_s4_h1_x1.0      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0205 | e1b_hu_sc: pick c best c regret +0.0146
+shove_10bb_s4_h1_x1.0      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_10bb_s4_h1_x1.0      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0013 | e1b_hu_sc: pick f best f regret +0.0075
+shove_10bb_s4_h1_x1.0      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0320 | e1b_hu_sc: pick f best f regret +0.0270
+shove_10bb_s4_h1_x1.0      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0057 | e1b_hu_sc: pick c best f regret +0.0056
+shove_10bb_s4_h1_x1.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0018 | e1b_hu_sc: pick f best f regret +0.0013
+shove_10bb_s4_h1_x1.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0118 | e1b_hu_sc: pick f best c regret +0.0052
+shove_10bb_s4_h1_x1.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0140 | e1b_hu_sc: pick c best c regret +0.0012
+shove_10bb_s4_h1_x1.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0008 | e1b_hu_sc: pick c best c regret +0.0042
+shove_10bb_s4_h1_x1.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best f regret +0.0011 | e1b_hu_sc: pick c best c regret +0.0178
+shove_10bb_s4_h1_x1.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0142 | e1b_hu_sc: pick c best c regret +0.0030
+shove_10bb_s4_h1_x1.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0071
+shove_10bb_s4_h1_x1.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0403 | e1b_hu_sc: pick c best c regret +0.0313
+shove_10bb_s4_h1_x1.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0005 | e1b_hu_sc: pick f best f regret +0.0026
+shove_10bb_s4_h1_x1.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0003
+shove_10bb_s4_h1_x1.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0023 | e1b_hu_sc: pick f best c regret +0.0193
+shove_10bb_s4_h1_x1.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0388 | e1b_hu_sc: pick f best c regret +0.0326
+shove_10bb_s5_h1_x0.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0078 | e1b_hu_sc: pick f best f regret +0.0168
+shove_10bb_s5_h1_x0.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0075 | e1b_hu_sc: pick f best f regret +0.0066
+shove_10bb_s5_h1_x0.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0031 | e1b_hu_sc: pick c best c regret +0.0022
+shove_10bb_s5_h1_x0.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0059 | e1b_hu_sc: pick c best f regret +0.0097
+shove_10bb_s5_h1_x0.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0047 | e1b_hu_sc: pick f best f regret +0.0279 CLEAR
+shove_10bb_s5_h1_x0.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0055 | e1b_hu_sc: pick c best c regret +0.0071
+shove_10bb_s5_h1_x0.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0527 CLEAR | e1b_hu_sc: pick f best c regret +0.0635 CLEAR
+shove_10bb_s5_h1_x0.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0250 | e1b_hu_sc: pick c best c regret +0.0055
+shove_10bb_s5_h1_x0.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0031 | e1b_hu_sc: pick c best f regret +0.0392 CLEAR
+shove_10bb_s5_h1_x0.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0103 | e1b_hu_sc: pick c best f regret +0.0426 CLEAR
+shove_10bb_s5_h1_x0.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0040 | e1b_hu_sc: pick c best f regret +0.0195
+shove_10bb_s5_h1_x0.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0022 | e1b_hu_sc: pick c best f regret +0.0218
+shove_10bb_s5_h1_x1.0      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0003 | e1b_hu_sc: pick f best f regret +0.0029
+shove_10bb_s5_h1_x1.0      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0076 | e1b_hu_sc: pick f best f regret +0.0255
+shove_10bb_s5_h1_x1.0      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0136 | e1b_hu_sc: pick c best f regret +0.0012
+shove_10bb_s5_h1_x1.0      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0160 | e1b_hu_sc: pick c best c regret +0.0016
+shove_10bb_s5_h1_x1.0      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0314 | e1b_hu_sc: pick c best c regret +0.0074
+shove_10bb_s5_h1_x1.0      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0051 | e1b_hu_sc: pick c best c regret +0.0008
+shove_10bb_s5_h1_x1.0      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0234 | e1b_hu_sc: pick c best c regret +0.0190
+shove_10bb_s5_h1_x1.0      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0174 | e1b_hu_sc: pick f best c regret +0.0548 CLEAR
+shove_10bb_s5_h1_x1.0      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0388 CLEAR | e1b_hu_sc: pick c best f regret +0.0072
+shove_10bb_s5_h1_x1.0      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0170 | e1b_hu_sc: pick c best c regret +0.0036
+shove_10bb_s5_h1_x1.0      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0454 | e1b_hu_sc: pick c best c regret +0.0108
+shove_10bb_s5_h1_x1.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0135 | e1b_hu_sc: pick f best c regret +0.0125
+shove_10bb_s5_h1_x1.0      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0589 CLEAR | e1b_hu_sc: pick c best f regret +0.0013
+shove_10bb_s5_h1_x1.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0122 | e1b_hu_sc: pick c best f regret +0.0175
+shove_10bb_s5_h1_x1.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0358 CLEAR | e1b_hu_sc: pick c best c regret +0.0147
+shove_10bb_s5_h1_x1.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0178 | e1b_hu_sc: pick c best c regret +0.0139
+shove_10bb_s5_h1_x1.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0587 CLEAR | e1b_hu_sc: pick f best c regret +0.0311 CLEAR
+shove_10bb_s5_h1_x1.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0174 | e1b_hu_sc: pick c best c regret +0.0344
+shove_10bb_s5_h1_x1.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0288 | e1b_hu_sc: pick c best c regret +0.0536
+shove_10bb_s5_h1_x1.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0462 CLEAR | e1b_hu_sc: pick c best c regret +0.0141
+shove_10bb_s5_h1_x1.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0407 | e1b_hu_sc: pick c best c regret +0.0473
+shove_10bb_s5_h1_x1.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0261 | e1b_hu_sc: pick c best c regret +0.0208
+shove_10bb_s5_h1_x1.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0517 CLEAR | e1b_hu_sc: pick c best c regret +0.0072
+shove_10bb_s5_h1_x1.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0807 CLEAR | e1b_hu_sc: pick f best c regret +0.0442 CLEAR
+shove_10bb_s4_h0_x0.6      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_10bb_s4_h0_x0.6      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0060
+shove_10bb_s4_h0_x0.6      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0393
+shove_10bb_s4_h0_x0.6      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0156
+shove_10bb_s4_h0_x0.6      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0418 | e1b_hu_sc: pick c best f regret +0.0202
+shove_10bb_s4_h0_x0.6      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0186
+shove_10bb_s4_h0_x0.6      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0809 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_10bb_s4_h0_x0.6      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0425 | e1b_hu_sc: pick c best f regret +0.0110
+shove_10bb_s4_h0_x0.6      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0045
+shove_10bb_s4_h0_x0.6      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_10bb_s4_h0_x0.6      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0380 CLEAR
+shove_10bb_s4_h0_x0.6      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0030
+shove_10bb_s4_h0_x1.0      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_10bb_s4_h0_x1.0      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0006
+shove_10bb_s4_h0_x1.0      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0012
+shove_10bb_s4_h0_x1.0      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0020
+shove_10bb_s4_h0_x1.0      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0227 | e1b_hu_sc: pick c best f regret +0.0276
+shove_10bb_s4_h0_x1.0      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0100
+shove_10bb_s4_h0_x1.0      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0604 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_10bb_s4_h0_x1.0      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0825 CLEAR | e1b_hu_sc: pick c best c regret +0.0080
+shove_10bb_s4_h0_x1.0      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_10bb_s4_h0_x1.0      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_10bb_s4_h0_x1.0      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0039
+shove_10bb_s4_h0_x1.0      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0053
+shove_10bb_s4_h0_x1.6      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0024
+shove_10bb_s4_h0_x1.6      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_10bb_s4_h0_x1.6      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0397 | e1b_hu_sc: pick c best c regret +0.0003
+shove_10bb_s4_h0_x1.6      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.1009 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_10bb_s4_h0_x1.6      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0137
+shove_10bb_s4_h0_x1.6      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0158 | e1b_hu_sc: pick c best c regret +0.0060
+shove_10bb_s4_h0_x1.6      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0848 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_10bb_s4_h0_x1.6      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_10bb_s4_h0_x1.6      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0033 | e1b_hu_sc: pick c best c regret +0.0229
+shove_10bb_s4_h0_x1.6      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0052 | e1b_hu_sc: pick f best f regret +0.0000
+shove_10bb_s4_h0_x1.6      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0199 | e1b_hu_sc: pick f best f regret +0.0006
+shove_10bb_s5_h0_x0.6      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0017
+shove_10bb_s4_h0_x1.6      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0373 | e1b_hu_sc: pick f best c regret +0.0338
+shove_10bb_s5_h0_x0.6      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0107
+shove_10bb_s5_h0_x0.6      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0090 | e1b_hu_sc: pick c best f regret +0.0190
+shove_10bb_s5_h0_x0.6      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0343 | e1b_hu_sc: pick c best c regret +0.0024
+shove_10bb_s5_h0_x0.6      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0011
+shove_10bb_s5_h0_x0.6      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0074
+shove_10bb_s5_h0_x0.6      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0001 | e1b_hu_sc: pick f best c regret +0.0297
+shove_10bb_s5_h0_x0.6      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0820 CLEAR | e1b_hu_sc: pick c best c regret +0.0011
+shove_10bb_s5_h0_x0.6      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0292
+shove_10bb_s5_h0_x0.6      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0348 CLEAR
+shove_10bb_s5_h0_x0.6      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0502 CLEAR
+shove_10bb_s5_h0_x1.0      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0150 | e1b_hu_sc: pick f best f regret +0.0026
+shove_10bb_s5_h0_x0.6      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0184
+shove_10bb_s5_h0_x1.0      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0250
+shove_10bb_s5_h0_x1.0      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0135 | e1b_hu_sc: pick c best c regret +0.0063
+shove_10bb_s5_h0_x1.0      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0104 | e1b_hu_sc: pick c best f regret +0.0203
+shove_10bb_s5_h0_x1.0      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0583 CLEAR | e1b_hu_sc: pick c best c regret +0.0041
+shove_10bb_s5_h0_x1.0      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0568 CLEAR | e1b_hu_sc: pick f best c regret +0.0006
+shove_10bb_s5_h0_x1.0      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.1392 CLEAR | e1b_hu_sc: pick c best c regret +0.0185
+shove_10bb_s5_h0_x1.0      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0592 CLEAR | e1b_hu_sc: pick c best c regret +0.0266
+shove_10bb_s5_h0_x1.0      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0039
+shove_10bb_s5_h0_x1.0      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0073
+shove_10bb_s5_h0_x1.0      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0172 | e1b_hu_sc: pick f best c regret +0.0128
+shove_10bb_s5_h0_x1.0      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0154 | e1b_hu_sc: pick c best c regret +0.0163
+shove_10bb_s5_h0_x1.6      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best c regret +0.0036
+shove_10bb_s5_h0_x1.6      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0072
+shove_10bb_s5_h0_x1.6      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0131 | e1b_hu_sc: pick c best c regret +0.0054
+shove_10bb_s5_h0_x1.6      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0009 | e1b_hu_sc: pick c best c regret +0.0073
+shove_10bb_s5_h0_x1.6      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0793 CLEAR | e1b_hu_sc: pick c best c regret +0.0151
+shove_10bb_s5_h0_x1.6      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0400 | e1b_hu_sc: pick f best c regret +0.0406 CLEAR
+shove_10bb_s5_h0_x1.6      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0964 CLEAR | e1b_hu_sc: pick f best c regret +0.0233
+shove_10bb_s5_h0_x1.6      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0648 CLEAR | e1b_hu_sc: pick c best c regret +0.0403
+shove_10bb_s5_h0_x1.6      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best c regret +0.0091
+shove_10bb_s5_h0_x1.6      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0519 CLEAR | e1b_hu_sc: pick c best c regret +0.0179
+shove_10bb_s5_h0_x1.6      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0787 CLEAR | e1b_hu_sc: pick c best c regret +0.0230
+shove_10bb_s0_h1_x0.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0035 | e1b_hu_sc: pick f best f regret +0.0012
+shove_10bb_s5_h0_x1.6      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0308 | e1b_hu_sc: pick c best c regret +0.0224
+shove_10bb_s0_h1_x0.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0031 | e1b_hu_sc: pick f best f regret +0.0065
+shove_10bb_s0_h1_x0.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0014 | e1b_hu_sc: pick c best c regret +0.0164
+shove_10bb_s0_h1_x0.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0299 | e1b_hu_sc: pick f best f regret +0.0043
+shove_10bb_s0_h1_x0.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0309 CLEAR | e1b_hu_sc: pick f best c regret +0.0454 CLEAR
+shove_10bb_s0_h1_x0.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0032 | e1b_hu_sc: pick f best c regret +0.0160
+shove_10bb_s0_h1_x0.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0554 | e1b_hu_sc: pick f best c regret +0.0598 CLEAR
+shove_10bb_s0_h1_x0.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0174 | e1b_hu_sc: pick c best c regret +0.0361
+shove_10bb_s0_h1_x0.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0020 | e1b_hu_sc: pick c best f regret +0.0072
+shove_10bb_s0_h1_x0.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0021 | e1b_hu_sc: pick f best f regret +0.0093
+shove_10bb_s0_h1_x0.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0028 | e1b_hu_sc: pick f best f regret +0.0188
+shove_10bb_s0_h1_x0.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0205 | e1b_hu_sc: pick c best f regret +0.0195
+shove_10bb_s0_h1_x1.0      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0257 | e1b_hu_sc: pick f best c regret +0.0195
+shove_10bb_s0_h1_x1.0      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0021 | e1b_hu_sc: pick f best f regret +0.0018
+shove_10bb_s0_h1_x1.0      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0766 CLEAR | e1b_hu_sc: pick f best c regret +0.0476 CLEAR
+shove_10bb_s0_h1_x1.0      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0463 CLEAR | e1b_hu_sc: pick f best c regret +0.0224
+shove_10bb_s0_h1_x1.0      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0242 | e1b_hu_sc: pick f best c regret +0.0381 CLEAR
+shove_10bb_s0_h1_x1.0      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0454 | e1b_hu_sc: pick f best c regret +0.0626 CLEAR
+shove_10bb_s0_h1_x1.0      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0320 CLEAR | e1b_hu_sc: pick f best c regret +0.0463 CLEAR
+shove_10bb_s0_h1_x1.0      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0655 CLEAR | e1b_hu_sc: pick f best c regret +0.0927 CLEAR
+shove_10bb_s0_h1_x1.0      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0627 CLEAR | e1b_hu_sc: pick f best c regret +0.0203
+shove_10bb_s0_h1_x1.0      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0279 | e1b_hu_sc: pick f best c regret +0.0076
+shove_10bb_s0_h1_x1.0      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0735 CLEAR | e1b_hu_sc: pick f best c regret +0.0574 CLEAR
+shove_10bb_s0_h1_x1.0      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0518 CLEAR | e1b_hu_sc: pick f best c regret +0.0460 CLEAR
+shove_10bb_s0_h1_x1.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0005 | e1b_hu_sc: pick f best f regret +0.0021
+shove_10bb_s0_h1_x1.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0010 | e1b_hu_sc: pick f best f regret +0.0038
+shove_10bb_s0_h1_x1.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0582 CLEAR | e1b_hu_sc: pick f best c regret +0.0417 CLEAR
+shove_10bb_s0_h1_x1.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0842 CLEAR | e1b_hu_sc: pick c best c regret +0.0565 CLEAR
+shove_10bb_s0_h1_x1.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.1661 CLEAR | e1b_hu_sc: pick f best c regret +0.0680 CLEAR
+shove_10bb_s0_h1_x1.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0475 CLEAR | e1b_hu_sc: pick f best c regret +0.0694 CLEAR
+shove_10bb_s0_h1_x1.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.1074 CLEAR | e1b_hu_sc: pick f best c regret +0.1176 CLEAR
+shove_10bb_s0_h1_x1.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0941 CLEAR | e1b_hu_sc: pick f best c regret +0.0966 CLEAR
+shove_10bb_s0_h1_x1.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best c regret +0.0139
+shove_10bb_s0_h1_x1.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0738 CLEAR | e1b_hu_sc: pick c best c regret +0.0201
+shove_10bb_s0_h1_x1.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0856 CLEAR | e1b_hu_sc: pick f best c regret +0.0765 CLEAR
+shove_10bb_s0_h1_x1.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.1047 CLEAR | e1b_hu_sc: pick f best c regret +0.0199
+shove_15bb_s4_h1_x0.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0091 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x0.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0254 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x0.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0209 | e1b_hu_sc: pick f best f regret +0.0174
+shove_15bb_s4_h1_x0.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0315 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x0.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best f regret +0.0523 CLEAR | e1b_hu_sc: pick c best f regret +0.0624 CLEAR
+shove_15bb_s4_h1_x0.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best f regret +0.0526 CLEAR | e1b_hu_sc: pick c best f regret +0.0287
+shove_15bb_s4_h1_x0.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0033 | e1b_hu_sc: pick c best c regret +0.0044
+shove_15bb_s4_h1_x0.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best f regret +0.0246 | e1b_hu_sc: pick c best c regret +0.0000
+shove_15bb_s4_h1_x0.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0092 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x0.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x0.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x0.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.0      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0142 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.0      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0198 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.0      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0020 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.0      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0079 | e1b_hu_sc: pick f best f regret +0.0019
+shove_15bb_s4_h1_x1.0      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best f regret +0.0032 | e1b_hu_sc: pick f best f regret +0.0153
+shove_15bb_s4_h1_x1.0      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0032 | e1b_hu_sc: pick c best c regret +0.0032
+shove_15bb_s4_h1_x1.0      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0082 | e1b_hu_sc: pick c best c regret +0.0000
+shove_15bb_s4_h1_x1.0      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0172 | e1b_hu_sc: pick c best c regret +0.0025
+shove_15bb_s4_h1_x1.0      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.0      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.0      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0102 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.0      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0021 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0175 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0122 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0109 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0133 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0110 | e1b_hu_sc: pick c best c regret +0.0025
+shove_15bb_s4_h1_x1.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0000
+shove_15bb_s4_h1_x1.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0000 | e1b_hu_sc: pick c best c regret +0.0001
+shove_15bb_s4_h1_x1.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0183 | e1b_hu_sc: pick c best c regret +0.0176
+shove_15bb_s4_h1_x1.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0052 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0034 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h1_x1.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best c regret +0.0198
+shove_15bb_s5_h1_x0.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0129 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x0.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0163 | e1b_hu_sc: pick f best f regret +0.0132
+shove_15bb_s5_h1_x0.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x0.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0142 | e1b_hu_sc: pick c best f regret +0.0595 CLEAR
+shove_15bb_s5_h1_x0.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0214 | e1b_hu_sc: pick c best f regret +0.0294
+shove_15bb_s5_h1_x0.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick c best f regret +0.0038 | e1b_hu_sc: pick c best f regret +0.0454 CLEAR
+shove_15bb_s5_h1_x0.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0219 | e1b_hu_sc: pick c best c regret +0.0072
+shove_15bb_s5_h1_x0.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0204 | e1b_hu_sc: pick c best c regret +0.0017
+shove_15bb_s5_h1_x0.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x0.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x0.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0338
+shove_15bb_s5_h1_x0.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0069 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x1.0      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0209 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x1.0      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0094 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x1.0      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0087 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x1.0      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0092 | e1b_hu_sc: pick f best f regret +0.0178
+shove_15bb_s5_h1_x1.0      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0193 | e1b_hu_sc: pick c best f regret +0.0381
+shove_15bb_s5_h1_x1.0      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0014 | e1b_hu_sc: pick c best f regret +0.0197
+shove_15bb_s5_h1_x1.0      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0394 | e1b_hu_sc: pick c best c regret +0.0398
+shove_15bb_s5_h1_x1.0      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0442 | e1b_hu_sc: pick f best c regret +0.0578 CLEAR
+shove_15bb_s5_h1_x1.0      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x1.0      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x1.0      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best c regret +0.0012
+shove_15bb_s5_h1_x1.0      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0072 | e1b_hu_sc: pick f best f regret +0.0100
+shove_15bb_s5_h1_x1.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x1.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0046 | e1b_hu_sc: pick f best c regret +0.0330
+shove_15bb_s5_h1_x1.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0035 | e1b_hu_sc: pick f best f regret +0.0043
+shove_15bb_s5_h1_x1.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0047 | e1b_hu_sc: pick c best c regret +0.0233
+shove_15bb_s5_h1_x1.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0430 | e1b_hu_sc: pick f best c regret +0.0294
+shove_15bb_s5_h1_x1.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0177 | e1b_hu_sc: pick c best c regret +0.0107
+shove_15bb_s5_h1_x1.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0549 | e1b_hu_sc: pick c best c regret +0.0260
+shove_15bb_s5_h1_x1.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick c best c regret +0.0272 | e1b_hu_sc: pick c best c regret +0.0646
+shove_15bb_s5_h1_x1.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best c regret +0.0269
+shove_15bb_s5_h1_x1.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0270 | e1b_hu_sc: pick f best c regret +0.0157
+shove_15bb_s5_h1_x1.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0005 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h1_x1.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0009 | e1b_hu_sc: pick f best c regret +0.0165
+shove_15bb_s4_h0_x0.6      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x0.6      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x0.6      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x0.6      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0076
+shove_15bb_s4_h0_x0.6      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0830 CLEAR
+shove_15bb_s4_h0_x0.6      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0374
+shove_15bb_s4_h0_x0.6      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0006 | e1b_hu_sc: pick c best c regret +0.0000
+shove_15bb_s4_h0_x0.6      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0562 | e1b_hu_sc: pick c best f regret +0.0124
+shove_15bb_s4_h0_x0.6      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x0.6      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x0.6      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x0.6      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.0      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.0      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.0      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.0      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.0      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0308 | e1b_hu_sc: pick f best f regret +0.0006
+shove_15bb_s4_h0_x1.0      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0290
+shove_15bb_s4_h0_x1.0      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0881 CLEAR | e1b_hu_sc: pick c best f regret +0.0116
+shove_15bb_s4_h0_x1.0      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0159 | e1b_hu_sc: pick c best f regret +0.0054
+shove_15bb_s4_h0_x1.0      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.0      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.0      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.0      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.6      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.6      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.6      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.6      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.6      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0143 | e1b_hu_sc: pick f best c regret +0.0172
+shove_15bb_s4_h0_x1.6      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0008 | e1b_hu_sc: pick c best f regret +0.0006
+shove_15bb_s4_h0_x1.6      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0508 | e1b_hu_sc: pick c best c regret +0.0126
+shove_15bb_s4_h0_x1.6      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.1261 CLEAR | e1b_hu_sc: pick c best c regret +0.0000
+shove_15bb_s4_h0_x1.6      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.6      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.6      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s4_h0_x1.6      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best c regret +0.0046
+shove_15bb_s5_h0_x0.6      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x0.6      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x0.6      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0027
+shove_15bb_s5_h0_x0.6      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0313
+shove_15bb_s5_h0_x0.6      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0220
+shove_15bb_s5_h0_x0.6      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0466 CLEAR
+shove_15bb_s5_h0_x0.6      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0387 | e1b_hu_sc: pick c best f regret +0.0274
+shove_15bb_s5_h0_x0.6      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0604 | e1b_hu_sc: pick c best f regret +0.0045
+shove_15bb_s5_h0_x0.6      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x0.6      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x0.6      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x0.6      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0057
+shove_15bb_s5_h0_x1.0      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x1.0      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x1.0      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x1.0      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0203 | e1b_hu_sc: pick f best f regret +0.0057
+shove_15bb_s5_h0_x1.0      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick c best f regret +0.0311
+shove_15bb_s5_h0_x1.0      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0208 | e1b_hu_sc: pick c best f regret +0.0053
+shove_15bb_s5_h0_x1.0      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x1.0      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0550 | e1b_hu_sc: pick c best c regret +0.0126
+shove_15bb_s5_h0_x1.0      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x1.0      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0446 | e1b_hu_sc: pick c best c regret +0.0178
+shove_15bb_s5_h0_x1.0      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x1.6      s0 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x1.0      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0134
+shove_15bb_s5_h0_x1.6      s0 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x1.6      s0 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0329 | e1b_hu_sc: pick f best f regret +0.0004
+shove_15bb_s5_h0_x1.6      s0 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0041
+shove_15bb_s5_h0_x1.6      s0 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0306 | e1b_hu_sc: pick c best f regret +0.0046
+shove_15bb_s5_h0_x1.6      s0 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0326 | e1b_hu_sc: pick c best f regret +0.0173
+shove_15bb_s5_h0_x1.6      s0 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.1245 CLEAR | e1b_hu_sc: pick c best c regret +0.0397
+shove_15bb_s5_h0_x1.6      s0 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0581 | e1b_hu_sc: pick c best c regret +0.0365
+shove_15bb_s5_h0_x1.6      s0 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x1.6      s0 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s5_h0_x1.6      s0 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0442 | e1b_hu_sc: pick f best c regret +0.0229
+shove_15bb_s5_h0_x1.6      s0 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0681 CLEAR | e1b_hu_sc: pick f best c regret +0.0096
+shove_15bb_s0_h1_x0.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0054 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s0_h1_x0.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0118 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s0_h1_x0.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0028 | e1b_hu_sc: pick f best f regret +0.0284
+shove_15bb_s0_h1_x0.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0062 | e1b_hu_sc: pick f best f regret +0.0077
+shove_15bb_s0_h1_x0.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0137 | e1b_hu_sc: pick f best f regret +0.0021
+shove_15bb_s0_h1_x0.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0193 | e1b_hu_sc: pick f best c regret +0.0026
+shove_15bb_s0_h1_x0.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick c best c regret +0.0578 | e1b_hu_sc: pick f best c regret +0.0627 CLEAR
+shove_15bb_s0_h1_x0.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0294 | e1b_hu_sc: pick f best c regret +0.0229
+shove_15bb_s0_h1_x0.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0180
+shove_15bb_s0_h1_x0.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0069
+shove_15bb_s0_h1_x0.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0015 | e1b_hu_sc: pick f best f regret +0.0072
+shove_15bb_s0_h1_x0.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0176
+shove_15bb_s0_h1_x1.0      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0034 | e1b_hu_sc: pick f best c regret +0.0099
+shove_15bb_s0_h1_x1.0      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0024 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s0_h1_x1.0      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0046 | e1b_hu_sc: pick f best c regret +0.0054
+shove_15bb_s0_h1_x1.0      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0029 | e1b_hu_sc: pick f best c regret +0.0192
+shove_15bb_s0_h1_x1.0      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0519 | e1b_hu_sc: pick c best c regret +0.0081
+shove_15bb_s0_h1_x1.0      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0222 | e1b_hu_sc: pick f best c regret +0.0109
+shove_15bb_s0_h1_x1.0      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0609 CLEAR | e1b_hu_sc: pick f best c regret +0.1312 CLEAR
+shove_15bb_s0_h1_x1.0      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0776 CLEAR | e1b_hu_sc: pick f best c regret +0.0640 CLEAR
+shove_15bb_s0_h1_x1.0      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0008
+shove_15bb_s0_h1_x1.0      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0036
+shove_15bb_s0_h1_x1.0      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0232 | e1b_hu_sc: pick c best f regret +0.0068
+shove_15bb_s0_h1_x1.0      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best c regret +0.0198
+shove_15bb_s0_h1_x1.6      s1 22   ante 0.125 bubble   style:tight      e1b_hu: pick f best f regret +0.0037 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s0_h1_x1.6      s1 55   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0071 | e1b_hu_sc: pick f best c regret +0.0222
+shove_15bb_s0_h1_x1.6      s1 22   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0000
+shove_15bb_s0_h1_x1.6      s1 55   ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best f regret +0.0118
+shove_15bb_s0_h1_x1.6      s1 77   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0379 | e1b_hu_sc: pick f best c regret +0.0716 CLEAR
+shove_15bb_s0_h1_x1.6      s1 99   ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0836 CLEAR | e1b_hu_sc: pick f best c regret +0.1086 CLEAR
+shove_15bb_s0_h1_x1.6      s1 99   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0910 CLEAR | e1b_hu_sc: pick f best c regret +0.0724 CLEAR
+shove_15bb_s0_h1_x1.6      s1 77   ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0374 | e1b_hu_sc: pick f best c regret +0.0010
+shove_15bb_s0_h1_x1.6      s1 A5o  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.0557 | e1b_hu_sc: pick f best f regret +0.0015
+shove_15bb_s0_h1_x1.6      s1 A5o  ante 0.125 six_left style:tight      e1b_hu: pick f best f regret +0.0000 | e1b_hu_sc: pick f best c regret +0.0438
+shove_15bb_s0_h1_x1.6      s1 KTs  ante 0.125 bubble   style:tight      e1b_hu: pick f best c regret +0.1142 CLEAR | e1b_hu_sc: pick c best c regret +0.0391
+shove_15bb_s0_h1_x1.6      s1 KTs  ante 0.125 six_left style:tight      e1b_hu: pick f best c regret +0.0828 CLEAR | e1b_hu_sc: pick f best c regret +0.0354
+{
+ "e1b_hu": {
+  "shove_3bb_s4_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0033
+  },
+  "shove_3bb_s4_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0036
+  },
+  "shove_3bb_s4_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0018
+  },
+  "shove_3bb_s5_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0059
+  },
+  "shove_3bb_s5_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.005
+  },
+  "shove_3bb_s5_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0075
+  },
+  "shove_3bb_s4_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 4,
+   "mean_regret_icm": 0.0151
+  },
+  "shove_3bb_s4_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 6,
+   "mean_regret_icm": 0.0261
+  },
+  "shove_3bb_s4_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 9,
+   "mean_regret_icm": 0.0242
+  },
+  "shove_3bb_s5_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 7,
+   "mean_regret_icm": 0.0217
+  },
+  "shove_3bb_s5_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 7,
+   "mean_regret_icm": 0.0225
+  },
+  "shove_3bb_s5_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 7,
+   "mean_regret_icm": 0.0226
+  },
+  "shove_3bb_s0_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0078
+  },
+  "shove_3bb_s0_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0104
+  },
+  "shove_3bb_s0_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0095
+  },
+  "shove_6bb_s4_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0065
+  },
+  "shove_6bb_s4_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 3,
+   "mean_regret_icm": 0.0117
+  },
+  "shove_6bb_s4_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 4,
+   "mean_regret_icm": 0.0219
+  },
+  "shove_6bb_s5_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0107
+  },
+  "shove_6bb_s5_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 5,
+   "mean_regret_icm": 0.0208
+  },
+  "shove_6bb_s5_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 5,
+   "mean_regret_icm": 0.0284
+  },
+  "shove_6bb_s4_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.016
+  },
+  "shove_6bb_s4_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 4,
+   "mean_regret_icm": 0.0216
+  },
+  "shove_6bb_s4_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 6,
+   "mean_regret_icm": 0.0308
+  },
+  "shove_6bb_s5_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0183
+  },
+  "shove_6bb_s5_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 7,
+   "mean_regret_icm": 0.0388
+  },
+  "shove_6bb_s5_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 9,
+   "mean_regret_icm": 0.0544
+  },
+  "shove_6bb_s0_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 5,
+   "mean_regret_icm": 0.0214
+  },
+  "shove_6bb_s0_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 6,
+   "mean_regret_icm": 0.0349
+  },
+  "shove_6bb_s0_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 7,
+   "mean_regret_icm": 0.0409
+  },
+  "shove_10bb_s4_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0097
+  },
+  "shove_10bb_s4_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0123
+  },
+  "shove_10bb_s4_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0105
+  },
+  "shove_10bb_s5_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.011
+  },
+  "shove_10bb_s5_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0229
+  },
+  "shove_10bb_s5_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 5,
+   "mean_regret_icm": 0.0358
+  },
+  "shove_10bb_s4_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0138
+  },
+  "shove_10bb_s4_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0138
+  },
+  "shove_10bb_s4_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0256
+  },
+  "shove_10bb_s5_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0105
+  },
+  "shove_10bb_s5_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 4,
+   "mean_regret_icm": 0.0321
+  },
+  "shove_10bb_s5_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 5,
+   "mean_regret_icm": 0.038
+  },
+  "shove_10bb_s0_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0143
+  },
+  "shove_10bb_s0_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 7,
+   "mean_regret_icm": 0.0445
+  },
+  "shove_10bb_s0_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 9,
+   "mean_regret_icm": 0.0686
+  },
+  "shove_15bb_s4_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0191
+  },
+  "shove_15bb_s4_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0073
+  },
+  "shove_15bb_s4_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0076
+  },
+  "shove_15bb_s5_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0098
+  },
+  "shove_15bb_s5_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0133
+  },
+  "shove_15bb_s5_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0153
+  },
+  "shove_15bb_s4_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0047
+  },
+  "shove_15bb_s4_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0112
+  },
+  "shove_15bb_s4_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.016
+  },
+  "shove_15bb_s5_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0083
+  },
+  "shove_15bb_s5_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0117
+  },
+  "shove_15bb_s5_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0326
+  },
+  "shove_15bb_s0_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0123
+  },
+  "shove_15bb_s0_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0208
+  },
+  "shove_15bb_s0_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 4,
+   "mean_regret_icm": 0.0428
+  }
+ },
+ "e1b_hu_sc": {
+  "shove_3bb_s4_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0023
+  },
+  "shove_3bb_s4_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0047
+  },
+  "shove_3bb_s4_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0031
+  },
+  "shove_3bb_s5_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0044
+  },
+  "shove_3bb_s5_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0048
+  },
+  "shove_3bb_s5_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0053
+  },
+  "shove_3bb_s4_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0032
+  },
+  "shove_3bb_s4_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0046
+  },
+  "shove_3bb_s4_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0043
+  },
+  "shove_3bb_s5_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0083
+  },
+  "shove_3bb_s5_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0099
+  },
+  "shove_3bb_s5_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0115
+  },
+  "shove_3bb_s0_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.008
+  },
+  "shove_3bb_s0_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0081
+  },
+  "shove_3bb_s0_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0104
+  },
+  "shove_6bb_s4_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0027
+  },
+  "shove_6bb_s4_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0072
+  },
+  "shove_6bb_s4_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0094
+  },
+  "shove_6bb_s5_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0094
+  },
+  "shove_6bb_s5_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0179
+  },
+  "shove_6bb_s5_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0206
+  },
+  "shove_6bb_s4_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0091
+  },
+  "shove_6bb_s4_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0058
+  },
+  "shove_6bb_s4_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0054
+  },
+  "shove_6bb_s5_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0113
+  },
+  "shove_6bb_s5_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0144
+  },
+  "shove_6bb_s5_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0139
+  },
+  "shove_6bb_s0_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 5,
+   "mean_regret_icm": 0.0198
+  },
+  "shove_6bb_s0_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 6,
+   "mean_regret_icm": 0.0301
+  },
+  "shove_6bb_s0_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 9,
+   "mean_regret_icm": 0.038
+  },
+  "shove_10bb_s4_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0199
+  },
+  "shove_10bb_s4_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0089
+  },
+  "shove_10bb_s4_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0105
+  },
+  "shove_10bb_s5_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 4,
+   "mean_regret_icm": 0.0219
+  },
+  "shove_10bb_s5_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0113
+  },
+  "shove_10bb_s5_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0259
+  },
+  "shove_10bb_s4_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.013
+  },
+  "shove_10bb_s4_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0049
+  },
+  "shove_10bb_s4_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0066
+  },
+  "shove_10bb_s5_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0171
+  },
+  "shove_10bb_s5_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.012
+  },
+  "shove_10bb_s5_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0179
+  },
+  "shove_10bb_s0_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.02
+  },
+  "shove_10bb_s0_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 7,
+   "mean_regret_icm": 0.0385
+  },
+  "shove_10bb_s0_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 7,
+   "mean_regret_icm": 0.0488
+  },
+  "shove_15bb_s4_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0094
+  },
+  "shove_15bb_s4_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0019
+  },
+  "shove_15bb_s4_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0033
+  },
+  "shove_15bb_s5_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0158
+  },
+  "shove_15bb_s5_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0154
+  },
+  "shove_15bb_s5_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0209
+  },
+  "shove_15bb_s4_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0117
+  },
+  "shove_15bb_s4_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0039
+  },
+  "shove_15bb_s4_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0029
+  },
+  "shove_15bb_s5_h0_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0117
+  },
+  "shove_15bb_s5_h0_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0072
+  },
+  "shove_15bb_s5_h0_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 0,
+   "mean_regret_icm": 0.0113
+  },
+  "shove_15bb_s0_h1_x0.6": {
+   "variants": 12,
+   "clear_mistakes": 1,
+   "mean_regret_icm": 0.0147
+  },
+  "shove_15bb_s0_h1_x1.0": {
+   "variants": 12,
+   "clear_mistakes": 2,
+   "mean_regret_icm": 0.0233
+  },
+  "shove_15bb_s0_h1_x1.6": {
+   "variants": 12,
+   "clear_mistakes": 3,
+   "mean_regret_icm": 0.034
+  }
+ }
+}
