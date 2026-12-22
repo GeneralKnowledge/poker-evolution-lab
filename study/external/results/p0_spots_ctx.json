@@ -1,0 +1,1243 @@
+[
+ {
+  "spot": [
+   "weak_fitfold",
+   5,
+   5,
+   21,
+   2
+  ],
+  "n": 4,
+  "hero": 0,
+  "button": 3,
+  "bb": 50,
+  "ante": 0,
+  "sb": 25,
+  "hole": [
+   "8s",
+   "8h"
+  ],
+  "board": [],
+  "stacks": [
+   2086,
+   2980,
+   2580,
+   1179
+  ],
+  "bets": [
+   25,
+   50,
+   50,
+   50
+  ],
+  "active": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "pot": 175,
+  "to_call": 25,
+  "history": [
+   [
+    0,
+    2,
+    "c",
+    50
+   ],
+   [
+    0,
+    3,
+    "c",
+    50
+   ]
+  ],
+  "act": [
+   "r",
+   250
+  ],
+  "lineup": [
+   "e1b_hu_sc",
+   "weak:fitfold",
+   "weak:fitfold",
+   "weak:fitfold"
+  ],
+  "all_holes": [
+   [
+    "8s",
+    "8h"
+   ],
+   [
+    "9h",
+    "9d"
+   ],
+   [
+    "2c",
+    "Ac"
+   ],
+   [
+    "Tc",
+    "9c"
+   ]
+  ],
+  "prizes": [
+   3.0,
+   1.7999999999999998,
+   1.2000000000000002,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "entrants": 6,
+  "why": {
+   "street": 0,
+   "rank": 0.973,
+   "pos": "SB",
+   "raises": 0,
+   "why": "open"
+  }
+ },
+ {
+  "spot": [
+   "weak_beginner",
+   3,
+   2,
+   8,
+   3
+  ],
+  "n": 4,
+  "hero": 1,
+  "button": 3,
+  "bb": 20,
+  "ante": 0,
+  "sb": 10,
+  "hole": [
+   "7h",
+   "7s"
+  ],
+  "board": [],
+  "stacks": [
+   4755,
+   1330,
+   1425,
+   1380
+  ],
+  "bets": [
+   70,
+   20,
+   0,
+   20
+  ],
+  "active": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "pot": 110,
+  "to_call": 50,
+  "history": [
+   [
+    0,
+    2,
+    "f",
+    0
+   ],
+   [
+    0,
+    3,
+    "c",
+    20
+   ],
+   [
+    0,
+    0,
+    "r",
+    70
+   ]
+  ],
+  "act": [
+   "c",
+   0
+  ],
+  "lineup": [
+   "weak:beginner",
+   "e1b_hu_sc",
+   "weak:beginner",
+   "weak:beginner"
+  ],
+  "all_holes": [
+   [
+    "9h",
+    "9s"
+   ],
+   [
+    "7h",
+    "7s"
+   ],
+   [
+    "Jd",
+    "7c"
+   ],
+   [
+    "Ac",
+    "3d"
+   ]
+  ],
+  "prizes": [
+   3.0,
+   1.7999999999999998,
+   1.2000000000000002,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "entrants": 6,
+  "why": {
+   "street": 0,
+   "rank": 0.956,
+   "pos": "BB",
+   "raises": 1,
+   "eq": 0.363,
+   "req": 0.312,
+   "widths": [
+    0.207,
+    0.25
+   ],
+   "why": "pot odds call"
+  }
+ },
+ {
+  "spot": [
+   "adv_deceivers",
+   5,
+   4,
+   4,
+   6
+  ],
+  "n": 5,
+  "hero": 4,
+  "button": 4,
+  "bb": 20,
+  "ante": 0,
+  "sb": 10,
+  "hole": [
+   "Qs",
+   "9d"
+  ],
+  "board": [],
+  "stacks": [
+   1910,
+   2835,
+   1025,
+   1440,
+   1460
+  ],
+  "bets": [
+   10,
+   70,
+   180,
+   0,
+   70
+  ],
+  "active": [
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  "pot": 330,
+  "to_call": 110,
+  "history": [
+   [
+    0,
+    2,
+    "c",
+    20
+   ],
+   [
+    0,
+    3,
+    "f",
+    0
+   ],
+   [
+    0,
+    4,
+    "r",
+    70
+   ],
+   [
+    0,
+    0,
+    "f",
+    0
+   ],
+   [
+    0,
+    1,
+    "c",
+    50
+   ],
+   [
+    0,
+    2,
+    "r",
+    180
+   ]
+  ],
+  "act": [
+   "c",
+   0
+  ],
+  "lineup": [
+   "adv:sizer",
+   "adv:sizer",
+   "adv:randomiser",
+   "adv:adapter",
+   "e1b_hu_sc"
+  ],
+  "all_holes": [
+   [
+    "7d",
+    "Js"
+   ],
+   [
+    "Ad",
+    "Qd"
+   ],
+   [
+    "4c",
+    "9h"
+   ],
+   [
+    "5s",
+    "2c"
+   ],
+   [
+    "Qs",
+    "9d"
+   ]
+  ],
+  "prizes": [
+   3.0,
+   1.7999999999999998,
+   1.2000000000000002,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "entrants": 6,
+  "why": {
+   "street": 0,
+   "rank": 0.709,
+   "pos": "BTN",
+   "raises": 2,
+   "eq": 0.287,
+   "req": 0.25,
+   "widths": [
+    0.292,
+    0.093
+   ],
+   "why": "pot odds call"
+  }
+ },
+ {
+  "spot": [
+   "adv_mixed",
+   1,
+   1,
+   34,
+   1
+  ],
+  "n": 4,
+  "hero": 3,
+  "button": 3,
+  "bb": 100,
+  "ante": 0,
+  "sb": 50,
+  "hole": [
+   "Kd",
+   "Th"
+  ],
+  "board": [],
+  "stacks": [
+   1466,
+   2635,
+   4123,
+   626
+  ],
+  "bets": [
+   50,
+   100,
+   0,
+   0
+  ],
+  "active": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "pot": 150,
+  "to_call": 100,
+  "history": [
+   [
+    0,
+    2,
+    "f",
+    0
+   ]
+  ],
+  "act": [
+   "r",
+   250
+  ],
+  "lineup": [
+   "adv:mistake",
+   "adv:tilt",
+   "adv:sizer",
+   "e1b_hu_sc"
+  ],
+  "all_holes": [
+   [
+    "Jc",
+    "4s"
+   ],
+   [
+    "Kh",
+    "Kc"
+   ],
+   [
+    "3s",
+    "9d"
+   ],
+   [
+    "Kd",
+    "Th"
+   ]
+  ],
+  "prizes": [
+   3.0,
+   1.7999999999999998,
+   1.2000000000000002,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "entrants": 6,
+  "why": {
+   "street": 0,
+   "rank": 0.869,
+   "pos": "BTN",
+   "raises": 0,
+   "why": "open"
+  }
+ },
+ {
+  "spot": [
+   "weak_fitfold",
+   0,
+   3,
+   50,
+   1
+  ],
+  "n": 4,
+  "hero": 3,
+  "button": 3,
+  "bb": 200,
+  "ante": 25,
+  "sb": 100,
+  "hole": [
+   "5c",
+   "Jd"
+  ],
+  "board": [],
+  "stacks": [
+   1580,
+   3314,
+   2685,
+   1021
+  ],
+  "bets": [
+   100,
+   200,
+   0,
+   0
+  ],
+  "active": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "pot": 400,
+  "to_call": 200,
+  "history": [
+   [
+    0,
+    2,
+    "f",
+    0
+   ]
+  ],
+  "act": [
+   "r",
+   500
+  ],
+  "lineup": [
+   "weak:fitfold",
+   "weak:fitfold",
+   "weak:fitfold",
+   "e1b_hu_sc"
+  ],
+  "all_holes": [
+   [
+    "Jc",
+    "6s"
+   ],
+   [
+    "Qh",
+    "Ah"
+   ],
+   [
+    "4s",
+    "Kd"
+   ],
+   [
+    "5c",
+    "Jd"
+   ]
+  ],
+  "prizes": [
+   3.0,
+   1.7999999999999998,
+   1.2000000000000002,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "entrants": 6,
+  "why": {
+   "street": 0,
+   "rank": 0.395,
+   "pos": "BTN",
+   "raises": 0,
+   "why": "open"
+  }
+ },
+ {
+  "spot": [
+   "competent",
+   1,
+   1,
+   49,
+   1
+  ],
+  "n": 4,
+  "hero": 3,
+  "button": 3,
+  "bb": 150,
+  "ante": 15,
+  "sb": 75,
+  "hole": [
+   "9s",
+   "5d"
+  ],
+  "board": [],
+  "stacks": [
+   2196,
+   3047,
+   1848,
+   1624
+  ],
+  "bets": [
+   75,
+   150,
+   0,
+   0
+  ],
+  "active": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "pot": 285,
+  "to_call": 150,
+  "history": [
+   [
+    0,
+    2,
+    "f",
+    0
+   ]
+  ],
+  "act": [
+   "r",
+   375
+  ],
+  "lineup": [
+   "style:tight",
+   "style:aggressive",
+   "style:positional",
+   "e1b_hu_sc"
+  ],
+  "all_holes": [
+   [
+    "3s",
+    "5s"
+   ],
+   [
+    "As",
+    "Jd"
+   ],
+   [
+    "9d",
+    "8s"
+   ],
+   [
+    "9s",
+    "5d"
+   ]
+  ],
+  "prizes": [
+   3.0,
+   1.7999999999999998,
+   1.2000000000000002,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "entrants": 6,
+  "why": {
+   "street": 0,
+   "rank": 0.281,
+   "pos": "BTN",
+   "raises": 0,
+   "why": "open"
+  }
+ },
+ {
+  "spot": [
+   "adv_mixed",
+   4,
+   0,
+   23,
+   9
+  ],
+  "n": 4,
+  "hero": 2,
+  "button": 3,
+  "bb": 50,
+  "ante": 0,
+  "sb": 25,
+  "hole": [
+   "As",
+   "3h"
+  ],
+  "board": [
+   "Ah",
+   "Qs",
+   "Qd",
+   "4h",
+   "8d"
+  ],
+  "stacks": [
+   1461,
+   0,
+   2577,
+   67
+  ],
+  "bets": [
+   0,
+   2584,
+   0,
+   0
+  ],
+  "active": [
+   false,
+   true,
+   true,
+   false
+  ],
+  "pot": 4895,
+  "to_call": 2577,
+  "history": [
+   [
+    0,
+    2,
+    "r",
+    125
+   ],
+   [
+    0,
+    3,
+    "f",
+    0
+   ],
+   [
+    0,
+    0,
+    "f",
+    0
+   ],
+   [
+    0,
+    1,
+    "c",
+    75
+   ],
+   [
+    1,
+    1,
+    "r",
+    261
+   ],
+   [
+    1,
+    2,
+    "c",
+    261
+   ],
+   [
+    2,
+    1,
+    "r",
+    757
+   ],
+   [
+    2,
+    2,
+    "c",
+    757
+   ],
+   [
+    3,
+    1,
+    "r",
+    2584
+   ]
+  ],
+  "act": [
+   "c",
+   0
+  ],
+  "lineup": [
+   "adv:switcher",
+   "adv:adapter",
+   "e1b_hu_sc",
+   "adv:mistake"
+  ],
+  "all_holes": [
+   [
+    "6c",
+    "8h"
+   ],
+   [
+    "Qh",
+    "Ks"
+   ],
+   [
+    "As",
+    "3h"
+   ],
+   [
+    "6h",
+    "Jd"
+   ]
+  ],
+  "prizes": [
+   3.0,
+   1.7999999999999998,
+   1.2000000000000002,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "entrants": 6,
+  "why": {
+   "street": 3,
+   "eq": 0.547,
+   "req": 0.345,
+   "spr": 0.0,
+   "n_opp": 1,
+   "fold_est": 0.438,
+   "widths": [
+    0.256
+   ],
+   "keeps": [
+    0.58
+   ],
+   "why": "pot odds call",
+   "e1b_extra_margin": 0.15
+  }
+ },
+ {
+  "spot": [
+   "competent",
+   4,
+   3,
+   28,
+   7
+  ],
+  "n": 4,
+  "hero": 3,
+  "button": 3,
+  "bb": 50,
+  "ante": 0,
+  "sb": 25,
+  "hole": [
+   "4s",
+   "As"
+  ],
+  "board": [
+   "2c",
+   "2d",
+   "7c",
+   "4d"
+  ],
+  "stacks": [
+   3553,
+   775,
+   1460,
+   1513
+  ],
+  "bets": [
+   0,
+   860,
+   0,
+   0
+  ],
+  "active": [
+   false,
+   true,
+   false,
+   true
+  ],
+  "pot": 1699,
+  "to_call": 860,
+  "history": [
+   [
+    0,
+    2,
+    "f",
+    0
+   ],
+   [
+    0,
+    3,
+    "r",
+    125
+   ],
+   [
+    0,
+    0,
+    "f",
+    0
+   ],
+   [
+    0,
+    1,
+    "c",
+    75
+   ],
+   [
+    1,
+    1,
+    "r",
+    282
+   ],
+   [
+    1,
+    3,
+    "c",
+    282
+   ],
+   [
+    2,
+    1,
+    "r",
+    860
+   ]
+  ],
+  "act": [
+   "c",
+   0
+  ],
+  "lineup": [
+   "style:aggressive",
+   "style:bluffer",
+   "style:positional",
+   "e1b_hu_sc"
+  ],
+  "all_holes": [
+   [
+    "Th",
+    "9h"
+   ],
+   [
+    "7s",
+    "Ah"
+   ],
+   [
+    "5d",
+    "8s"
+   ],
+   [
+    "4s",
+    "As"
+   ]
+  ],
+  "prizes": [
+   3.0,
+   1.7999999999999998,
+   1.2000000000000002,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "entrants": 6,
+  "why": {
+   "street": 2,
+   "eq": 0.643,
+   "req": 0.336,
+   "spr": 0.46,
+   "n_opp": 1,
+   "fold_est": 0.281,
+   "widths": [
+    0.354
+   ],
+   "keeps": [
+    0.64
+   ],
+   "why": "pot odds call",
+   "e1b_extra_margin": 0.032
+  }
+ },
+ {
+  "spot": [
+   "adv_deceivers",
+   4,
+   2,
+   15,
+   10
+  ],
+  "n": 5,
+  "hero": 3,
+  "button": 4,
+  "bb": 30,
+  "ante": 0,
+  "sb": 15,
+  "hole": [
+   "8c",
+   "8s"
+  ],
+  "board": [
+   "9d",
+   "7h",
+   "Qd",
+   "Jh",
+   "9s"
+  ],
+  "stacks": [
+   824,
+   0,
+   1620,
+   1457,
+   1551
+  ],
+  "bets": [
+   0,
+   2159,
+   0,
+   0,
+   0
+  ],
+  "active": [
+   false,
+   true,
+   false,
+   true,
+   false
+  ],
+  "pot": 3548,
+  "to_call": 1457,
+  "history": [
+   [
+    0,
+    2,
+    "f",
+    0
+   ],
+   [
+    0,
+    3,
+    "r",
+    75
+   ],
+   [
+    0,
+    4,
+    "f",
+    0
+   ],
+   [
+    0,
+    0,
+    "f",
+    0
+   ],
+   [
+    0,
+    1,
+    "c",
+    45
+   ],
+   [
+    1,
+    1,
+    "r",
+    157
+   ],
+   [
+    1,
+    3,
+    "c",
+    157
+   ],
+   [
+    2,
+    1,
+    "r",
+    455
+   ],
+   [
+    2,
+    3,
+    "c",
+    455
+   ],
+   [
+    3,
+    1,
+    "r",
+    2159
+   ]
+  ],
+  "act": [
+   "c",
+   0
+  ],
+  "lineup": [
+   "adv:sizer",
+   "adv:adapter",
+   "adv:feeder",
+   "e1b_hu_sc",
+   "adv:sizer"
+  ],
+  "all_holes": [
+   [
+    "7s",
+    "4d"
+   ],
+   [
+    "Qh",
+    "Ks"
+   ],
+   [
+    "2c",
+    "6h"
+   ],
+   [
+    "8c",
+    "8s"
+   ],
+   [
+    "7d",
+    "Kh"
+   ]
+  ],
+  "prizes": [
+   3.0,
+   1.7999999999999998,
+   1.2000000000000002,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "entrants": 6,
+  "why": {
+   "street": 3,
+   "eq": 0.473,
+   "req": 0.291,
+   "spr": 0.0,
+   "n_opp": 1,
+   "fold_est": 0.375,
+   "widths": [
+    0.257
+   ],
+   "keeps": [
+    0.56
+   ],
+   "why": "pot odds call",
+   "e1b_extra_margin": 0.05
+  }
+ },
+ {
+  "spot": [
+   "deceptive",
+   4,
+   4,
+   40,
+   9
+  ],
+  "n": 4,
+  "hero": 2,
+  "button": 3,
+  "bb": 150,
+  "ante": 15,
+  "sb": 75,
+  "hole": [
+   "Ad",
+   "9c"
+  ],
+  "board": [
+   "3h",
+   "9s",
+   "8h",
+   "Jh",
+   "7c"
+  ],
+  "stacks": [
+   0,
+   245,
+   1130,
+   1035
+  ],
+  "bets": [
+   590,
+   0,
+   0,
+   0
+  ],
+  "active": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "pot": 6590,
+  "to_call": 590,
+  "history": [
+   [
+    0,
+    2,
+    "r",
+    375
+   ],
+   [
+    0,
+    3,
+    "f",
+    0
+   ],
+   [
+    0,
+    0,
+    "c",
+    300
+   ],
+   [
+    0,
+    1,
+    "f",
+    0
+   ],
+   [
+    1,
+    0,
+    "r",
+    720
+   ],
+   [
+    1,
+    2,
+    "c",
+    720
+   ],
+   [
+    2,
+    0,
+    "r",
+    1800
+   ],
+   [
+    2,
+    2,
+    "c",
+    1800
+   ],
+   [
+    3,
+    0,
+    "r",
+    590
+   ]
+  ],
+  "act": [
+   "f",
+   0
+  ],
+  "lineup": [
+   "profile:bluffer",
+   "profile:switch",
+   "e1b_hu_sc",
+   "profile:value"
+  ],
+  "all_holes": [
+   [
+    "5c",
+    "Ac"
+   ],
+   [
+    "6h",
+    "3s"
+   ],
+   [
+    "Ad",
+    "9c"
+   ],
+   [
+    "4d",
+    "2c"
+   ]
+  ],
+  "prizes": [
+   3.0,
+   1.7999999999999998,
+   1.2000000000000002,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "entrants": 6,
+  "why": {
+   "street": 3,
+   "eq": 0.1,
+   "req": 0.082,
+   "spr": 0.0,
+   "n_opp": 1,
+   "fold_est": 0.45,
+   "widths": [
+    0.2
+   ],
+   "keeps": [
+    0.61
+   ],
+   "why": "equity below price",
+   "e1b_extra_margin": 0.133
+  }
+ }
+]

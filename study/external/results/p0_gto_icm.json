@@ -1,0 +1,386 @@
+[
+ {
+  "spot": {
+   "pop": "adv_mixed",
+   "t": 1,
+   "rot": 1,
+   "h": 34,
+   "k": 1,
+   "kind": "P0_open",
+   "m": 4,
+   "pos": "BTN",
+   "stage": "late",
+   "hole": [
+    "Kd",
+    "Th"
+   ],
+   "action": [
+    "r",
+    250
+   ],
+   "villain_hole": [
+    [
+     "Jc",
+     "4s"
+    ],
+    [
+     "Kh",
+     "Kc"
+    ],
+    [
+     "3s",
+     "9d"
+    ],
+    [
+     "Kd",
+     "Th"
+    ]
+   ]
+  },
+  "config": {
+   "positions": [
+    "CO",
+    "BTN",
+    "SB",
+    "BB"
+   ],
+   "stack": 41.23,
+   "stacks": [
+    41.23,
+    6.26,
+    15.16,
+    27.35
+   ],
+   "posts": [
+    0.0,
+    0.0,
+    0.5,
+    1.0
+   ],
+   "ante": 0.0,
+   "limp": false,
+   "open_raises": [
+    2.5
+   ],
+   "raise_mults": [
+    3.0
+   ],
+   "max_raises": 3,
+   "add_allin": true,
+   "realization": "leafnet",
+   "leaf_net": "v4",
+   "icm": {
+    "payouts": [
+     50,
+     30,
+     20
+    ],
+    "stack_off": 0.4
+   }
+  },
+  "solve": {
+   "secs": 36.0,
+   "iteration": 450,
+   "gap": null,
+   "status": {
+    "state": "done",
+    "gaps": [
+     0.0013363993015737177,
+     0.0004827335853225499,
+     0.0012869381578669726,
+     0.0012848701668110116
+    ]
+   }
+  },
+  "path": [
+   0
+  ],
+  "hero": {
+   "class": 115,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.724,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": 0.193
+    },
+    {
+     "label": "Raise 2.5",
+     "kind": "raise",
+     "to": 2.5,
+     "range_freq": 0.134,
+     "hero_class_freq": 0.531,
+     "hero_class_ev_bb": 0.237
+    },
+    {
+     "label": "All-in 6.3",
+     "kind": "jam",
+     "to": 6.26,
+     "range_freq": 0.142,
+     "hero_class_freq": 0.469,
+     "hero_class_ev_bb": 0.236
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "spot": {
+   "pop": "weak_fitfold",
+   "t": 0,
+   "rot": 3,
+   "h": 50,
+   "k": 1,
+   "kind": "P0_open",
+   "m": 4,
+   "pos": "BTN",
+   "stage": "late",
+   "hole": [
+    "5c",
+    "Jd"
+   ],
+   "action": [
+    "r",
+    500
+   ],
+   "villain_hole": [
+    [
+     "Jc",
+     "6s"
+    ],
+    [
+     "Qh",
+     "Ah"
+    ],
+    [
+     "4s",
+     "Kd"
+    ],
+    [
+     "5c",
+     "Jd"
+    ]
+   ]
+  },
+  "config": {
+   "positions": [
+    "CO",
+    "BTN",
+    "SB",
+    "BB"
+   ],
+   "stack": 17.57,
+   "stacks": [
+    13.425,
+    5.105,
+    8.4,
+    17.57
+   ],
+   "posts": [
+    0.0,
+    0.0,
+    0.5,
+    1.0
+   ],
+   "ante": 0.125,
+   "limp": false,
+   "open_raises": [
+    2.5
+   ],
+   "raise_mults": [
+    3.0
+   ],
+   "max_raises": 3,
+   "add_allin": true,
+   "realization": "leafnet",
+   "leaf_net": "v4",
+   "icm": {
+    "payouts": [
+     50,
+     30,
+     20
+    ],
+    "stack_off": 0.4
+   }
+  },
+  "solve": {
+   "secs": 14.0,
+   "iteration": 250,
+   "gap": null,
+   "status": {
+    "state": "done",
+    "gaps": [
+     0.0006669798638418364,
+     0.0013295797996724194,
+     0.0008728462865135352,
+     0.0008577452173896549
+    ]
+   }
+  },
+  "path": [
+   0
+  ],
+  "hero": {
+   "class": 48,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.697,
+     "hero_class_freq": 1.0,
+     "hero_class_ev_bb": 0.151
+    },
+    {
+     "label": "Raise 2.5",
+     "kind": "raise",
+     "to": 2.5,
+     "range_freq": 0.281,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.111
+    },
+    {
+     "label": "All-in 5.1",
+     "kind": "jam",
+     "to": 5.105,
+     "range_freq": 0.022,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.318
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "spot": {
+   "pop": "competent",
+   "t": 1,
+   "rot": 1,
+   "h": 49,
+   "k": 1,
+   "kind": "P0_open",
+   "m": 4,
+   "pos": "BTN",
+   "stage": "late",
+   "hole": [
+    "9s",
+    "5d"
+   ],
+   "action": [
+    "r",
+    375
+   ],
+   "villain_hole": [
+    [
+     "3s",
+     "5s"
+    ],
+    [
+     "As",
+     "Jd"
+    ],
+    [
+     "9d",
+     "8s"
+    ],
+    [
+     "9s",
+     "5d"
+    ]
+   ]
+  },
+  "config": {
+   "positions": [
+    "CO",
+    "BTN",
+    "SB",
+    "BB"
+   ],
+   "stack": 21.313,
+   "stacks": [
+    12.32,
+    10.827,
+    15.14,
+    21.313
+   ],
+   "posts": [
+    0.0,
+    0.0,
+    0.5,
+    1.0
+   ],
+   "ante": 0.1,
+   "limp": false,
+   "open_raises": [
+    2.5
+   ],
+   "raise_mults": [
+    3.0
+   ],
+   "max_raises": 3,
+   "add_allin": true,
+   "realization": "leafnet",
+   "leaf_net": "v4",
+   "icm": {
+    "payouts": [
+     50,
+     30,
+     20
+    ],
+    "stack_off": 0.4
+   }
+  },
+  "solve": {
+   "secs": 30.0,
+   "iteration": 300,
+   "gap": null,
+   "status": {
+    "state": "done",
+    "gaps": [
+     0.0011924057928643997,
+     0.0011039602287494371,
+     0.001074089672045535,
+     0.0012214242901295242
+    ]
+   }
+  },
+  "path": [
+   0
+  ],
+  "hero": {
+   "class": 46,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.765,
+     "hero_class_freq": 1.0,
+     "hero_class_ev_bb": 0.161
+    },
+    {
+     "label": "Raise 2.5",
+     "kind": "raise",
+     "to": 2.5,
+     "range_freq": 0.108,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": 0.129
+    },
+    {
+     "label": "All-in 10.8",
+     "kind": "jam",
+     "to": 10.827,
+     "range_freq": 0.128,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.043
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ }
+]
