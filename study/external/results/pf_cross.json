@@ -1,0 +1,76 @@
+{
+ "5": {
+  "ours_push": 0.7134410523657615,
+  "gto_push": 0.7100900761014299,
+  "ours_call": 0.6229249513012843,
+  "gto_call": 0.6184715791866214,
+  "ours_exploit_bb": 1.6405794051391198e-07,
+  "gtopen_strategy_exploit_in_our_model_bb": 5.992799006906274e-05,
+  "classes_push_diff_gt_0.5": [
+   "96o"
+  ],
+  "classes_call_diff_gt_0.5": [
+   "95s"
+  ],
+  "mean_abs_diff_push": 0.005734598349751585,
+  "mean_abs_diff_call": 0.00928478978631103
+ },
+ "8": {
+  "ours_push": 0.616662173836571,
+  "gto_push": 0.6213810720037467,
+  "ours_call": 0.45074291267528227,
+  "gto_call": 0.45077646838726093,
+  "ours_exploit_bb": 3.289414970079202e-07,
+  "gtopen_strategy_exploit_in_our_model_bb": 7.2947356394707e-05,
+  "classes_push_diff_gt_0.5": [
+   "43s"
+  ],
+  "classes_call_diff_gt_0.5": [],
+  "mean_abs_diff_push": 0.010902106026382726,
+  "mean_abs_diff_call": 0.00031254121042436153
+ },
+ "10": {
+  "ours_push": 0.5821669196846508,
+  "gto_push": 0.5851033583409894,
+  "ours_call": 0.3739216641619811,
+  "gto_call": 0.37352197548880545,
+  "ours_exploit_bb": 3.2557658415435786e-07,
+  "gtopen_strategy_exploit_in_our_model_bb": 7.004083904016759e-05,
+  "classes_push_diff_gt_0.5": [],
+  "classes_call_diff_gt_0.5": [],
+  "mean_abs_diff_push": 0.006010895841971321,
+  "mean_abs_diff_call": 0.0035019315983066475
+ },
+ "15": {
+  "ours_push": 0.45783090151466665,
+  "gto_push": 0.4570778274236682,
+  "ours_call": 0.2811145272546876,
+  "gto_call": 0.2846545316959819,
+  "ours_exploit_bb": 5.998058779238535e-07,
+  "gtopen_strategy_exploit_in_our_model_bb": 0.00014184680677932493,
+  "classes_push_diff_gt_0.5": [
+   "95s",
+   "87o"
+  ],
+  "classes_call_diff_gt_0.5": [
+   "22"
+  ],
+  "mean_abs_diff_push": 0.015580932453240224,
+  "mean_abs_diff_call": 0.004464223138816204
+ },
+ "20": {
+  "ours_push": 0.39365903634852756,
+  "gto_push": 0.3993381994359698,
+  "ours_call": 0.21719466655707279,
+  "gto_call": 0.21717207712560482,
+  "ours_exploit_bb": 2.555489377886744e-07,
+  "gtopen_strategy_exploit_in_our_model_bb": 0.00010081841172987493,
+  "classes_push_diff_gt_0.5": [
+   "Q5s",
+   "98o"
+  ],
+  "classes_call_diff_gt_0.5": [],
+  "mean_abs_diff_push": 0.01275187163538345,
+  "mean_abs_diff_call": 0.0001553571013707028
+ }
+}

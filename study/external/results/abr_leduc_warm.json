@@ -1,0 +1,78 @@
+{
+ "uniform": {
+  "exact_exploitability": 2.373611111111111,
+  "openspiel_exploitability": 2.373611111111111,
+  "budget_2000": {
+   "found_edge": 0.0647992889420146,
+   "exact_edge": 2.373611111111111,
+   "share_found": 0.02729987597323026
+  },
+  "budget_20000": {
+   "found_edge": 0.5267667366346541,
+   "exact_edge": 2.373611111111111,
+   "share_found": 0.22192630215152195
+  },
+  "budget_200000": {
+   "found_edge": 1.9235051676627435,
+   "exact_edge": 2.373611111111111,
+   "share_found": 0.8103708137607815
+  }
+ },
+ "cfr+3": {
+  "exact_exploitability": 1.7935440823803706,
+  "openspiel_exploitability": 1.7935440823803706,
+  "budget_2000": {
+   "found_edge": 0.09562701005705553,
+   "exact_edge": 1.7935440823803706,
+   "share_found": 0.05331734580515048
+  },
+  "budget_20000": {
+   "found_edge": 0.4679090573746268,
+   "exact_edge": 1.7935440823803706,
+   "share_found": 0.2608851725314849
+  },
+  "budget_200000": {
+   "found_edge": 1.3915828096940488,
+   "exact_edge": 1.7935440823803706,
+   "share_found": 0.7758843640169448
+  }
+ },
+ "cfr+30": {
+  "exact_exploitability": 0.0817692540896666,
+  "openspiel_exploitability": 0.08176925408966654,
+  "budget_2000": {
+   "found_edge": 3.106973514363509e-05,
+   "exact_edge": 0.0817692540896666,
+   "share_found": 0.00037996843054926996
+  },
+  "budget_20000": {
+   "found_edge": 0.0047318349896268985,
+   "exact_edge": 0.0817692540896666,
+   "share_found": 0.05786814423472739
+  },
+  "budget_200000": {
+   "found_edge": 0.028668805066748737,
+   "exact_edge": 0.0817692540896666,
+   "share_found": 0.350606170814657
+  }
+ },
+ "cfr+300": {
+  "exact_exploitability": 0.002329088416423597,
+  "openspiel_exploitability": 0.002329088416423583,
+  "budget_2000": {
+   "found_edge": -2.3042632768394133e-06,
+   "exact_edge": 0.002329088416423597,
+   "share_found": -0.000989341263556536
+  },
+  "budget_20000": {
+   "found_edge": -4.824342555831418e-06,
+   "exact_edge": 0.002329088416423597,
+   "share_found": -0.002071343673263971
+  },
+  "budget_200000": {
+   "found_edge": -7.45688142501505e-05,
+   "exact_edge": 0.002329088416423597,
+   "share_found": -0.032016308923408635
+  }
+ }
+}

@@ -1,0 +1,430 @@
+[
+ {
+  "key": [
+   "competent_lunatic",
+   59,
+   5,
+   37,
+   2
+  ],
+  "kind": "A_bad_call",
+  "hole": [
+   "Kd",
+   "Qs"
+  ],
+  "secs": 32.0,
+  "hero": {
+   "class": 141,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.792,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.5
+    },
+    {
+     "label": "Call 8.5",
+     "kind": "call",
+     "to": 8.46,
+     "range_freq": 0.039,
+     "hero_class_freq": 0.052,
+     "hero_class_ev_bb": 0.259
+    },
+    {
+     "label": "All-in 10.6",
+     "kind": "jam",
+     "to": 10.64,
+     "range_freq": 0.17,
+     "hero_class_freq": 0.948,
+     "hero_class_ev_bb": 0.259
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "key": [
+   "mixed_competent",
+   46,
+   0,
+   54,
+   1
+  ],
+  "kind": "A_bad_call",
+  "hole": [
+   "6s",
+   "Ad"
+  ],
+  "secs": 4.0,
+  "hero": {
+   "class": 64,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.774,
+     "hero_class_freq": 0.002,
+     "hero_class_ev_bb": -0.625
+    },
+    {
+     "label": "Call 9.5",
+     "kind": "call",
+     "to": 9.505,
+     "range_freq": 0.03,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.417
+    },
+    {
+     "label": "All-in 13.4",
+     "kind": "jam",
+     "to": 13.39,
+     "range_freq": 0.196,
+     "hero_class_freq": 0.998,
+     "hero_class_ev_bb": -0.404
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "key": [
+   "mixed_competent",
+   77,
+   3,
+   31,
+   2
+  ],
+  "kind": "A_bad_call",
+  "hole": [
+   "8d",
+   "Th"
+  ],
+  "secs": 4.0,
+  "hero": {
+   "class": 86,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.375,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -1.0
+    },
+    {
+     "label": "Call 5",
+     "kind": "call",
+     "to": 5.0,
+     "range_freq": 0.625,
+     "hero_class_freq": 1.0,
+     "hero_class_ev_bb": -0.681
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "key": [
+   "competent_lunatic",
+   31,
+   3,
+   50,
+   2
+  ],
+  "kind": "B_missed_call",
+  "hole": [
+   "3h",
+   "3d"
+  ],
+  "secs": 4.0,
+  "hero": {
+   "class": 14,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.594,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -1.125
+    },
+    {
+     "label": "Call 11.6",
+     "kind": "call",
+     "to": 11.575,
+     "range_freq": 0.406,
+     "hero_class_freq": 1.0,
+     "hero_class_ev_bb": 0.752
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "key": [
+   "competent_lunatic",
+   23,
+   2,
+   31,
+   3
+  ],
+  "kind": "B_missed_call",
+  "hole": [
+   "9s",
+   "Th"
+  ],
+  "secs": 46.0,
+  "hero": {
+   "class": 99,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.62,
+     "hero_class_freq": 0.992,
+     "hero_class_ev_bb": -1.0
+    },
+    {
+     "label": "Call 10.3",
+     "kind": "call",
+     "to": 10.26,
+     "range_freq": 0.38,
+     "hero_class_freq": 0.008,
+     "hero_class_ev_bb": -1.104
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "key": [
+   "competent_lunatic",
+   56,
+   4,
+   38,
+   3
+  ],
+  "kind": "B_missed_call",
+  "hole": [
+   "2s",
+   "Ac"
+  ],
+  "secs": 42.0,
+  "hero": {
+   "class": 12,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.601,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -1.0
+    },
+    {
+     "label": "Call 9.5",
+     "kind": "call",
+     "to": 9.49,
+     "range_freq": 0.399,
+     "hero_class_freq": 1.0,
+     "hero_class_ev_bb": 0.263
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "key": [
+   "lab_default",
+   0,
+   3,
+   29,
+   1
+  ],
+  "kind": "C_bubble_open",
+  "hole": [
+   "3h",
+   "3s"
+  ],
+  "secs": 48.0,
+  "hero": {
+   "class": 14,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.682,
+     "hero_class_freq": 0.01,
+     "hero_class_ev_bb": 0.0
+    },
+    {
+     "label": "Raise 2.5",
+     "kind": "raise",
+     "to": 2.5,
+     "range_freq": 0.318,
+     "hero_class_freq": 0.975,
+     "hero_class_ev_bb": 0.014
+    },
+    {
+     "label": "All-in 18.9",
+     "kind": "jam",
+     "to": 18.94,
+     "range_freq": 0.0,
+     "hero_class_freq": 0.016,
+     "hero_class_ev_bb": 0.013
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "key": [
+   "lab_default",
+   2,
+   4,
+   23,
+   1
+  ],
+  "kind": "C_bubble_open",
+  "hole": [
+   "Ac",
+   "2s"
+  ],
+  "secs": 54.0,
+  "hero": {
+   "class": 12,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.664,
+     "hero_class_freq": 1.0,
+     "hero_class_ev_bb": 0.0
+    },
+    {
+     "label": "Raise 2.5",
+     "kind": "raise",
+     "to": 2.5,
+     "range_freq": 0.336,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.049
+    },
+    {
+     "label": "All-in 25",
+     "kind": "jam",
+     "to": 25.0,
+     "range_freq": 0.0,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.645
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "key": [
+   "lab_default",
+   2,
+   4,
+   27,
+   1
+  ],
+  "kind": "C_bubble_open",
+  "hole": [
+   "Kc",
+   "3s"
+  ],
+  "secs": 56.0,
+  "hero": {
+   "class": 24,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.675,
+     "hero_class_freq": 1.0,
+     "hero_class_ev_bb": 0.0
+    },
+    {
+     "label": "Raise 2.5",
+     "kind": "raise",
+     "to": 2.5,
+     "range_freq": 0.325,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.152
+    },
+    {
+     "label": "All-in 21.5",
+     "kind": "jam",
+     "to": 21.5,
+     "range_freq": 0.0,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.733
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ },
+ {
+  "key": [
+   "lab_default",
+   22,
+   4,
+   31,
+   0
+  ],
+  "kind": "C_bubble_open",
+  "hole": [
+   "5h",
+   "Qh"
+  ],
+  "secs": 32.0,
+  "hero": {
+   "class": 133,
+   "actions": [
+    {
+     "label": "Fold",
+     "kind": "fold",
+     "to": 0.0,
+     "range_freq": 0.773,
+     "hero_class_freq": 1.0,
+     "hero_class_ev_bb": 0.0
+    },
+    {
+     "label": "Raise 2.5",
+     "kind": "raise",
+     "to": 2.5,
+     "range_freq": 0.227,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.04
+    },
+    {
+     "label": "All-in 21.8",
+     "kind": "jam",
+     "to": 21.78,
+     "range_freq": 0.0,
+     "hero_class_freq": 0.0,
+     "hero_class_ev_bb": -0.566
+    }
+   ],
+   "low_reach": false,
+   "note": null
+  }
+ }
+]
