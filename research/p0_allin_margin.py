@@ -1,7 +1,7 @@
 import sys
 import json,gzip,random
 from collections import defaultdict
-rows=[json.loads(x) for x in gzip.open('sys.argv[1]','rt')]
+rows=[json.loads(x) for x in gzip.open(sys.argv[1],'rt')]
 fa=[r for r in rows if r['type'] in('pre_facing_allin','post_facing_allin') and r.get('eq') is not None and r.get('req') is not None and 'fold' in r['alts'] and 'call' in r['alts']]
 print('facing all-in with receipt',len(fa))
 cl=sorted({(r['pop'],r['t'],r['rotation']) for r in rows}); N=len(cl)
@@ -26,4 +26,4 @@ for k in sorted(by):
                  'fold_minus_call_icm_per_sng':round(sum(per.values())/N,4),'ci':[round(vals[10],4),round(vals[389],4)],
                  'fold_minus_call_bb_per_sng':round(sum(perb.values())/N,3)}
     print(k,out[str(k)])
-json.dump(out,open('sys.argv[2]','w'),indent=1)
+json.dump(out,open(sys.argv[2],'w'),indent=1)

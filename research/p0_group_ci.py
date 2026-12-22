@@ -2,7 +2,7 @@ import json,gzip,random,sys
 from collections import defaultdict
 sys.path.insert(0,'.')
 from research.p0_loss_map import NORM,_norm_vals
-rows=[json.loads(x) for x in gzip.open('sys.argv[1]','rt')]
+rows=[json.loads(x) for x in gzip.open(sys.argv[1],'rt')]
 cl=defaultdict(list)
 for r in rows: cl[(r['pop'],r['t'],r['rotation'])].append(r)
 keys=sorted(cl); N=len(keys)
@@ -35,4 +35,4 @@ for g,alt in tests:
         pp[p]=round(sum(adv(cl[k],g,alt,1) for k in ks)/len(ks),4)
     out[f"{g[0]}|{g[1]}->{alt}"]={"n":n,"icm":icm_,"bb":bb,"icm_by_pop":pp}
     print(g,alt,n,'ICM',icm_,'bb',bb); print('   ',pp)
-json.dump(out,open('sys.argv[2]','w'),indent=1)
+json.dump(out,open(sys.argv[2],'w'),indent=1)

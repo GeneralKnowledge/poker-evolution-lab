@@ -68,3 +68,21 @@ its noise at feasible sample sizes. Preflop all-in decisions show no gain either
 One dev seed; wide intervals; end-of-hand ICM; bot fields only; leads 1, 3, 4 change sign across fields (don't
 optimise against one population); the receipt has no equity for first-in and checked-to decisions, so their error
 source is inferred from the action, not decomposed.
+
+## Replication on fresh dev seed 100 (same code, same settings, 387 SNGs, 10,3xx decisions)
+
+| # | group | switch to | seed 99 ICM | **seed 100 ICM** | seed 100 chips | fields below -0.05 on 100 | verdict |
+|---|---|---|---|---|---|---|---|
+| 1 | first-in, folded | open small | +0.124 [0.049, 0.202] | **-0.027 [-0.150, +0.070]** | +6.2 | adv_deceivers, adv_mixed, competent, fitfold, lag | **does not replicate; dropped** |
+| 2 | checked to, bet pot | all-in | +0.108 [0.055, 0.159] | **+0.132 [0.077, 0.181]** | +24.9 | none (min -0.016) | **replicates; robust across fields** |
+| 3 | facing a post-flop bet, called | fold | +0.087 [0.004, 0.183] | **+0.142 [0.049, 0.232]** | -2.5 [-9.5, +3.8] | weak_lag -0.12 | replicates in ICM; chips disagree |
+| 4 | checked to, checked | bet small | +0.060 [0.020, 0.097] | **+0.094 [0.053, 0.141]** | +5.4 | none (min -0.044) | replicates |
+| 5 | limped pot, checked | raise small | +0.021 [0.013, 0.031] | **+0.039 [0.028, 0.054]** | +2.9 | none | replicates, small |
+| - | preflop facing all-in | other action | both < 0 | both <= 0 | | | already correct |
+| - | post-flop facing all-in, called / folded | other action | -0.108 / -0.089 | -0.101 / -0.051 | | | right on average |
+
+Post-flop all-in calls at a stated margin of 0.05-0.20: folding them gains +0.011 (seed 100: 0.05-0.10 bin +0.009
+[0.003, 0.016], 0.10-0.20 bin +0.002 [-0.027, +0.024]). The model overestimate is real (stated 0.36 vs true 0.22) but
+the **decision value of correcting it is about +0.01 to +0.03 buy-ins per SNG**.
+
+Seed 100 results: `results/p0/ci100.json`, `allin_margin100.json`; rows `/mnt/project-files/poker-p0/run100.jsonl.gz`.

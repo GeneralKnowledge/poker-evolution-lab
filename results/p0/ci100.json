@@ -1,0 +1,362 @@
+{
+ "pre_first_in|fold->raise_small": {
+  "n": 387,
+  "icm": [
+   -0.0273,
+   [
+    -0.15,
+    0.0697
+   ]
+  ],
+  "bb": [
+   6.2086,
+   [
+    1.9979,
+    10.5566
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": -0.1612,
+   "adv_mixed": -0.2723,
+   "competent": -0.2826,
+   "deceptive": 0.3332,
+   "soft": 0.1065,
+   "weak_beginner": -0.0285,
+   "weak_fitfold": -0.1587,
+   "weak_lag": -0.0763,
+   "weak_mixed": 0.0447,
+   "weak_passive": 0.0513,
+   "weak_station": 0.154
+  }
+ },
+ "post_check_option|raise_big->allin": {
+  "n": 853,
+  "icm": [
+   0.1321,
+   [
+    0.0772,
+    0.181
+   ]
+  ],
+  "bb": [
+   24.8895,
+   [
+    18.7861,
+    31.0884
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": -0.0158,
+   "adv_mixed": 0.0236,
+   "competent": 0.0805,
+   "deceptive": 0.0587,
+   "soft": 0.0582,
+   "weak_beginner": 0.2706,
+   "weak_fitfold": 0.0052,
+   "weak_lag": 0.2243,
+   "weak_mixed": 0.1112,
+   "weak_passive": 0.3199,
+   "weak_station": 0.3227
+  }
+ },
+ "post_facing_bet|call->fold": {
+  "n": 527,
+  "icm": [
+   0.1423,
+   [
+    0.0492,
+    0.2324
+   ]
+  ],
+  "bb": [
+   -2.5405,
+   [
+    -9.4979,
+    3.7976
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": 0.0178,
+   "adv_mixed": 0.2483,
+   "competent": 0.3256,
+   "deceptive": 0.035,
+   "soft": 0.0091,
+   "weak_beginner": 0.3181,
+   "weak_fitfold": 0.1185,
+   "weak_lag": -0.1164,
+   "weak_mixed": 0.221,
+   "weak_passive": 0.2362,
+   "weak_station": 0.1437
+  }
+ },
+ "post_check_option|call->raise_small": {
+  "n": 2174,
+  "icm": [
+   0.0939,
+   [
+    0.0525,
+    0.1414
+   ]
+  ],
+  "bb": [
+   5.4016,
+   [
+    3.4948,
+    7.3073
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": 0.184,
+   "adv_mixed": 0.0976,
+   "competent": 0.022,
+   "deceptive": 0.1562,
+   "soft": 0.0187,
+   "weak_beginner": 0.0244,
+   "weak_fitfold": 0.5066,
+   "weak_lag": 0.0357,
+   "weak_mixed": -0.0081,
+   "weak_passive": 0.0368,
+   "weak_station": -0.044
+  }
+ },
+ "pre_limped|call->raise_small": {
+  "n": 561,
+  "icm": [
+   0.0394,
+   [
+    0.0276,
+    0.0535
+   ]
+  ],
+  "bb": [
+   2.8893,
+   [
+    2.2224,
+    3.5839
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": 0.0,
+   "adv_mixed": 0.0,
+   "competent": 0.0,
+   "deceptive": 0.1101,
+   "soft": 0.0077,
+   "weak_beginner": 0.0504,
+   "weak_fitfold": 0.1323,
+   "weak_lag": 0.0438,
+   "weak_mixed": 0.0606,
+   "weak_passive": 0.0582,
+   "weak_station": -0.03
+  }
+ },
+ "pre_facing_allin|call->fold": {
+  "n": 56,
+  "icm": [
+   -0.0134,
+   [
+    -0.0199,
+    -0.0079
+   ]
+  ],
+  "bb": [
+   -0.5277,
+   [
+    -0.8702,
+    -0.2692
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": -0.0143,
+   "adv_mixed": -0.0128,
+   "competent": -0.024,
+   "deceptive": -0.043,
+   "soft": -0.014,
+   "weak_beginner": -0.0011,
+   "weak_fitfold": -0.0189,
+   "weak_lag": -0.0031,
+   "weak_mixed": -0.0058,
+   "weak_passive": -0.0035,
+   "weak_station": -0.0071
+  }
+ },
+ "pre_facing_allin|fold->call": {
+  "n": 66,
+  "icm": [
+   -0.005,
+   [
+    -0.012,
+    0.0004
+   ]
+  ],
+  "bb": [
+   0.2724,
+   [
+    -0.1859,
+    0.9222
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": -0.0165,
+   "adv_mixed": -0.0045,
+   "competent": -0.0089,
+   "deceptive": -0.0156,
+   "soft": 0.002,
+   "weak_beginner": 0.0031,
+   "weak_fitfold": -0.0261,
+   "weak_lag": 0.0017,
+   "weak_mixed": -0.0023,
+   "weak_passive": -0.0005,
+   "weak_station": 0.0131
+  }
+ },
+ "post_facing_allin|call->fold": {
+  "n": 142,
+  "icm": [
+   -0.1013,
+   [
+    -0.1773,
+    -0.0326
+   ]
+  ],
+  "bb": [
+   -11.5618,
+   [
+    -17.5116,
+    -6.7212
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": -0.3466,
+   "adv_mixed": -0.0204,
+   "competent": 0.23,
+   "deceptive": -0.153,
+   "soft": -0.2981,
+   "weak_beginner": -0.0525,
+   "weak_fitfold": -0.1012,
+   "weak_lag": -0.2464,
+   "weak_mixed": -0.0376,
+   "weak_passive": -0.0271,
+   "weak_station": -0.0714
+  }
+ },
+ "post_facing_allin|fold->call": {
+  "n": 71,
+  "icm": [
+   -0.051,
+   [
+    -0.0857,
+    -0.0167
+   ]
+  ],
+  "bb": [
+   -1.1032,
+   [
+    -3.8887,
+    2.2905
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": -0.154,
+   "adv_mixed": -0.1805,
+   "competent": -0.145,
+   "deceptive": 0.0464,
+   "soft": -0.0506,
+   "weak_beginner": 0.0582,
+   "weak_fitfold": -0.0582,
+   "weak_lag": -0.0196,
+   "weak_mixed": -0.0402,
+   "weak_passive": -0.0083,
+   "weak_station": -0.004
+  }
+ },
+ "pre_facing_raise|call->fold": {
+  "n": 590,
+  "icm": [
+   -0.0138,
+   [
+    -0.0387,
+    0.0133
+   ]
+  ],
+  "bb": [
+   -7.68,
+   [
+    -10.3225,
+    -5.0903
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": -0.0066,
+   "adv_mixed": 0.0294,
+   "competent": 0.0467,
+   "deceptive": -0.0781,
+   "soft": -0.0734,
+   "weak_beginner": -0.0221,
+   "weak_fitfold": 0.0686,
+   "weak_lag": -0.0457,
+   "weak_mixed": -0.0382,
+   "weak_passive": 0.0142,
+   "weak_station": -0.0499
+  }
+ },
+ "pre_first_in|raise_small->fold": {
+  "n": 1958,
+  "icm": [
+   -0.2666,
+   [
+    -0.309,
+    -0.2266
+   ]
+  ],
+  "bb": [
+   -20.9111,
+   [
+    -23.7049,
+    -18.4216
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": -0.0635,
+   "adv_mixed": -0.0552,
+   "competent": -0.0965,
+   "deceptive": -0.5249,
+   "soft": -0.4447,
+   "weak_beginner": -0.2579,
+   "weak_fitfold": -0.4751,
+   "weak_lag": -0.084,
+   "weak_mixed": -0.2517,
+   "weak_passive": -0.3881,
+   "weak_station": -0.288
+  }
+ },
+ "pre_first_in|raise_small->allin": {
+  "n": 1958,
+  "icm": [
+   -0.51,
+   [
+    -0.5876,
+    -0.4396
+   ]
+  ],
+  "bb": [
+   -22.679,
+   [
+    -27.8587,
+    -18.0484
+   ]
+  ],
+  "icm_by_pop": {
+   "adv_deceivers": -0.1578,
+   "adv_mixed": -0.1782,
+   "competent": -0.0513,
+   "deceptive": -0.592,
+   "soft": -0.4622,
+   "weak_beginner": -0.8272,
+   "weak_fitfold": -0.8599,
+   "weak_lag": -0.718,
+   "weak_mixed": -0.5362,
+   "weak_passive": -0.8117,
+   "weak_station": -0.4204
+  }
+ }
+}
