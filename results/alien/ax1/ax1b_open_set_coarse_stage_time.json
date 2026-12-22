@@ -1,0 +1,149 @@
+{
+ "closed_bank_gain": [
+  0.0067,
+  0.005,
+  0.0082
+ ],
+ "open_bank_gain": [
+  -0.0043,
+  -0.0055,
+  -0.0032
+ ],
+ "open_escape_gain": [
+  0.0003,
+  -0.0004,
+  0.0008
+ ],
+ "per_spec": {
+  "adv:drifter": {
+   "closed": 0.0004,
+   "open": -0.0004,
+   "open_escape": 0.0008
+  },
+  "adv:drifter,fixed": {
+   "closed": 0.003,
+   "open": 0.0021,
+   "open_escape": 0.0023
+  },
+  "adv:tilt": {
+   "closed": 0.009,
+   "open": 0.0084,
+   "open_escape": 0.0059
+  },
+  "adv:tilt,fixed": {
+   "closed": 0.0029,
+   "open": 0.002,
+   "open_escape": 0.0016
+  },
+  "arch:ace_believer": {
+   "closed": 0.0057,
+   "open": 0.0013,
+   "open_escape": 0.0017
+  },
+  "arch:fit_or_fold_nit": {
+   "closed": 0.0032,
+   "open": 0.0019,
+   "open_escape": 0.0023
+  },
+  "arch:fit_or_fold_nit,shift=tilter@25": {
+   "closed": 0.0031,
+   "open": 0.0027,
+   "open_escape": 0.0026
+  },
+  "arch:impulsive_gambler": {
+   "closed": -0.007,
+   "open": -0.009,
+   "open_escape": -0.0034
+  },
+  "arch:mixed_human": {
+   "closed": -0.0047,
+   "open": -0.0183,
+   "open_escape": -0.0031
+  },
+  "arch:overconfident": {
+   "closed": 0.0379,
+   "open": 0.0043,
+   "open_escape": 0.0066
+  },
+  "arch:trapper": {
+   "closed": 0.0062,
+   "open": 0.0046,
+   "open_escape": 0.0041
+  },
+  "icm0": {
+   "closed": 0.0095,
+   "open": -0.0733,
+   "open_escape": -0.0253
+  },
+  "persona:A": {
+   "closed": 0.0084,
+   "open": 0.0062,
+   "open_escape": 0.0048
+  },
+  "persona:B": {
+   "closed": 0.0104,
+   "open": 0.0054,
+   "open_escape": 0.0054
+  },
+  "persona:C": {
+   "closed": -0.0027,
+   "open": -0.0039,
+   "open_escape": -0.001
+  },
+  "persona:D": {
+   "closed": 0.0192,
+   "open": 0.0031,
+   "open_escape": 0.0063
+  },
+  "persona:F": {
+   "closed": -0.0001,
+   "open": -0.0062,
+   "open_escape": -0.0025
+  },
+  "scn:overbettor": {
+   "closed": 0.0699,
+   "open": 0.01,
+   "open_escape": 0.0094
+  },
+  "scn:switcher3": {
+   "closed": -0.0025,
+   "open": -0.0055,
+   "open_escape": -0.0016
+  },
+  "scn:switcher3,fixed": {
+   "closed": 0.004,
+   "open": 0.0029,
+   "open_escape": 0.0028
+  },
+  "scn:tilt_spiral": {
+   "closed": 0.0308,
+   "open": 0.0036,
+   "open_escape": 0.0046
+  },
+  "scn:tilt_spiral,fixed": {
+   "closed": 0.0033,
+   "open": 0.0021,
+   "open_escape": 0.0026
+  },
+  "style:adaptive": {
+   "closed": -0.0026,
+   "open": -0.0035,
+   "open_escape": -0.0009
+  },
+  "style:aggressive": {
+   "closed": 0.0047,
+   "open": 0.0007,
+   "open_escape": 0.0034
+  },
+  "style:positional": {
+   "closed": -0.0017,
+   "open": -0.0035,
+   "open_escape": -0.0006
+  },
+  "style:tight": {
+   "closed": 0.0046,
+   "open": 0.0032,
+   "open_escape": 0.003
+  }
+ }
+}

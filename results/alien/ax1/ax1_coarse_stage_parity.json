@@ -1,0 +1,472 @@
+{
+ "context": "coarse_stage",
+ "halves": "parity",
+ "excluded": [
+  "e1b_hu_sc"
+ ],
+ "sessions": {
+  "fit": 8678,
+  "check": 4695
+ },
+ "by_k": {
+  "1": {
+   "nll": 0.8706,
+   "gain_vs_pooled": [
+    0.0002,
+    0.0001,
+    0.0003
+   ],
+   "share_of_oracle_gain": 0.014
+  },
+  "2": {
+   "nll": 0.8669,
+   "gain_vs_pooled": [
+    0.004,
+    0.0028,
+    0.0052
+   ],
+   "share_of_oracle_gain": 0.221
+  },
+  "3": {
+   "nll": 0.864,
+   "gain_vs_pooled": [
+    0.0069,
+    0.0053,
+    0.0084
+   ],
+   "share_of_oracle_gain": 0.378
+  },
+  "4": {
+   "nll": 0.8643,
+   "gain_vs_pooled": [
+    0.0066,
+    0.0048,
+    0.0083
+   ],
+   "share_of_oracle_gain": 0.362
+  },
+  "6": {
+   "nll": 0.8654,
+   "gain_vs_pooled": [
+    0.0055,
+    0.0036,
+    0.0074
+   ],
+   "share_of_oracle_gain": 0.302
+  },
+  "8": {
+   "nll": 0.8688,
+   "gain_vs_pooled": [
+    0.0021,
+    -0.0001,
+    0.0044
+   ],
+   "share_of_oracle_gain": 0.116
+  },
+  "12": {
+   "nll": 0.8693,
+   "gain_vs_pooled": [
+    0.0015,
+    -0.001,
+    0.0042
+   ],
+   "share_of_oracle_gain": 0.084
+  },
+  "16": {
+   "nll": 0.8724,
+   "gain_vs_pooled": [
+    -0.0015,
+    -0.0041,
+    0.0012
+   ],
+   "share_of_oracle_gain": -0.084
+  }
+ },
+ "pooled_nll": 0.8709,
+ "own_alpha": 100,
+ "own_counts": {
+  "nll": 0.8706,
+  "gain_vs_pooled": [
+   0.0003,
+   -0.0002,
+   0.0008
+  ],
+  "share_of_oracle_gain": 0.016
+ },
+ "label_oracle": {
+  "nll": 0.8527,
+  "gain_vs_pooled": [
+   0.0182,
+   0.0158,
+   0.0205
+  ],
+  "share_of_oracle_gain": 1.0
+ },
+ "rule_bank": {
+  "nll": 0.8622,
+  "gain_vs_pooled": [
+   0.0087,
+   0.007,
+   0.0105
+  ],
+  "share_of_oracle_gain": 0.477
+ },
+ "k_best": 3,
+ "per_spec": {
+  "adv:drifter": {
+   "sessions": 153,
+   "own_counts": -0.0008,
+   "rule_bank": -0.0002,
+   "K3": -0.0004,
+   "label_oracle": -0.0055
+  },
+  "adv:drifter,fixed": {
+   "sessions": 155,
+   "own_counts": -0.0012,
+   "rule_bank": 0.0004,
+   "K3": -0.0009,
+   "label_oracle": 0.0022
+  },
+  "adv:tilt": {
+   "sessions": 156,
+   "own_counts": -0.001,
+   "rule_bank": 0.0071,
+   "K3": 0.0065,
+   "label_oracle": 0.0087
+  },
+  "adv:tilt,fixed": {
+   "sessions": 157,
+   "own_counts": -0.0015,
+   "rule_bank": 0.0007,
+   "K3": 0.0015,
+   "label_oracle": 0.0051
+  },
+  "arch:ace_believer": {
+   "sessions": 150,
+   "own_counts": -0.0022,
+   "rule_bank": 0.0026,
+   "K3": 0.0021,
+   "label_oracle": 0.0227
+  },
+  "arch:fit_or_fold_nit": {
+   "sessions": 158,
+   "own_counts": -0.0011,
+   "rule_bank": 0.0021,
+   "K3": 0.0014,
+   "label_oracle": 0.0058
+  },
+  "arch:fit_or_fold_nit,shift=tilter@25": {
+   "sessions": 157,
+   "own_counts": -0.0023,
+   "rule_bank": 0.0004,
+   "K3": 0.0018,
+   "label_oracle": 0.0075
+  },
+  "arch:impulsive_gambler": {
+   "sessions": 146,
+   "own_counts": -0.0022,
+   "rule_bank": -0.0073,
+   "K3": -0.0052,
+   "label_oracle": -0.0024
+  },
+  "arch:mixed_human": {
+   "sessions": 150,
+   "own_counts": -0.0005,
+   "rule_bank": -0.0011,
+   "K3": -0.005,
+   "label_oracle": 0.009
+  },
+  "arch:overconfident": {
+   "sessions": 151,
+   "own_counts": 0.0065,
+   "rule_bank": 0.0481,
+   "K3": 0.0277,
+   "label_oracle": 0.0422
+  },
+  "arch:trapper": {
+   "sessions": 155,
+   "own_counts": -0.001,
+   "rule_bank": 0.001,
+   "K3": 0.0034,
+   "label_oracle": 0.0085
+  },
+  "icm0": {
+   "sessions": 298,
+   "own_counts": 0.008,
+   "rule_bank": 0.0545,
+   "K3": 0.0565,
+   "label_oracle": 0.0779
+  },
+  "persona:A": {
+   "sessions": 157,
+   "own_counts": -0.0002,
+   "rule_bank": 0.0036,
+   "K3": 0.0034,
+   "label_oracle": 0.0116
+  },
+  "persona:B": {
+   "sessions": 148,
+   "own_counts": 0.0014,
+   "rule_bank": 0.005,
+   "K3": 0.0091,
+   "label_oracle": 0.03
+  },
+  "persona:C": {
+   "sessions": 151,
+   "own_counts": -0.0012,
+   "rule_bank": -0.0022,
+   "K3": -0.0031,
+   "label_oracle": 0.0025
+  },
+  "persona:D": {
+   "sessions": 151,
+   "own_counts": 0.0014,
+   "rule_bank": 0.0237,
+   "K3": 0.0087,
+   "label_oracle": 0.0486
+  },
+  "persona:F": {
+   "sessions": 299,
+   "own_counts": -0.0019,
+   "rule_bank": -0.0017,
+   "K3": -0.0014,
+   "label_oracle": 0.0147
+  },
+  "scn:overbettor": {
+   "sessions": 132,
+   "own_counts": 0.0016,
+   "rule_bank": 0.0629,
+   "K3": 0.022,
+   "label_oracle": 0.1069
+  },
+  "scn:switcher3": {
+   "sessions": 152,
+   "own_counts": -0.0,
+   "rule_bank": 0.0013,
+   "K3": 0.0002,
+   "label_oracle": 0.0005
+  },
+  "scn:switcher3,fixed": {
+   "sessions": 151,
+   "own_counts": -0.0004,
+   "rule_bank": 0.0023,
+   "K3": 0.0042,
+   "label_oracle": 0.0062
+  },
+  "scn:tilt_spiral": {
+   "sessions": 154,
+   "own_counts": 0.0108,
+   "rule_bank": 0.0354,
+   "K3": 0.0302,
+   "label_oracle": 0.0296
+  },
+  "scn:tilt_spiral,fixed": {
+   "sessions": 157,
+   "own_counts": -0.0009,
+   "rule_bank": 0.0016,
+   "K3": 0.0035,
+   "label_oracle": 0.0032
+  },
+  "style:adaptive": {
+   "sessions": 297,
+   "own_counts": -0.0016,
+   "rule_bank": -0.0059,
+   "K3": -0.0038,
+   "label_oracle": 0.0023
+  },
+  "style:aggressive": {
+   "sessions": 145,
+   "own_counts": 0.0004,
+   "rule_bank": 0.0069,
+   "K3": 0.0088,
+   "label_oracle": 0.0239
+  },
+  "style:positional": {
+   "sessions": 305,
+   "own_counts": -0.0011,
+   "rule_bank": -0.0023,
+   "K3": -0.0035,
+   "label_oracle": 0.0101
+  },
+  "style:tight": {
+   "sessions": 310,
+   "own_counts": -0.0006,
+   "rule_bank": 0.0043,
+   "K3": 0.0054,
+   "label_oracle": 0.0111
+  }
+ },
+ "nmi_spec_vs_group": 0.134,
+ "spec_groups": {
+  "adv:drifter": {
+   "0": 0.82,
+   "1": 0.17
+  },
+  "adv:drifter,fixed": {
+   "0": 0.91,
+   "1": 0.08
+  },
+  "adv:tilt": {
+   "0": 0.85,
+   "1": 0.14
+  },
+  "adv:tilt,fixed": {
+   "0": 0.89,
+   "1": 0.1
+  },
+  "arch:ace_believer": {
+   "0": 0.91,
+   "1": 0.09
+  },
+  "arch:fit_or_fold_nit": {
+   "0": 0.88,
+   "1": 0.1
+  },
+  "arch:fit_or_fold_nit,shift=tilter@25": {
+   "0": 0.91,
+   "1": 0.07
+  },
+  "arch:impulsive_gambler": {
+   "0": 0.59,
+   "1": 0.39
+  },
+  "arch:mixed_human": {
+   "0": 0.49,
+   "1": 0.48
+  },
+  "arch:overconfident": {
+   "0": 0.33,
+   "1": 0.65
+  },
+  "arch:trapper": {
+   "0": 0.92,
+   "1": 0.07
+  },
+  "icm0": {
+   "0": 0.2,
+   "1": 0.14,
+   "2": 0.66
+  },
+  "persona:A": {
+   "0": 0.94
+  },
+  "persona:B": {
+   "0": 0.2,
+   "1": 0.78
+  },
+  "persona:C": {
+   "0": 0.6,
+   "1": 0.38
+  },
+  "persona:D": {
+   "0": 0.22,
+   "1": 0.77
+  },
+  "persona:F": {
+   "0": 0.88,
+   "1": 0.11
+  },
+  "scn:overbettor": {
+   "0": 0.11,
+   "1": 0.86
+  },
+  "scn:switcher3": {
+   "0": 0.76,
+   "1": 0.22
+  },
+  "scn:switcher3,fixed": {
+   "0": 0.92,
+   "1": 0.07
+  },
+  "scn:tilt_spiral": {
+   "0": 0.63,
+   "2": 0.33
+  },
+  "scn:tilt_spiral,fixed": {
+   "0": 0.89,
+   "1": 0.09
+  },
+  "style:adaptive": {
+   "0": 0.6,
+   "1": 0.36
+  },
+  "style:aggressive": {
+   "0": 0.22,
+   "1": 0.75
+  },
+  "style:positional": {
+   "0": 0.55,
+   "1": 0.44
+  },
+  "style:tight": {
+   "0": 0.95
+  }
+ },
+ "same_program_js": {
+  "persona:A ~ style:tight": 0.0,
+  "persona:B ~ style:aggressive": 0.001
+ },
+ "median_pair_js": 0.077,
+ "closest_spec_pairs": [
+  [
+   0.0,
+   "persona:A",
+   "style:tight"
+  ],
+  [
+   0.0,
+   "arch:fit_or_fold_nit,shift=tilter@25",
+   "scn:switcher3,fixed"
+  ],
+  [
+   0.0,
+   "arch:impulsive_gambler",
+   "persona:C"
+  ],
+  [
+   0.0,
+   "adv:drifter,fixed",
+   "arch:ace_believer"
+  ],
+  [
+   0.0,
+   "persona:F",
+   "scn:tilt_spiral,fixed"
+  ],
+  [
+   0.0,
+   "adv:tilt,fixed",
+   "persona:F"
+  ],
+  [
+   0.0,
+   "adv:tilt,fixed",
+   "scn:tilt_spiral,fixed"
+  ],
+  [
+   0.0,
+   "arch:fit_or_fold_nit",
+   "persona:F"
+  ],
+  [
+   0.0,
+   "arch:fit_or_fold_nit",
+   "scn:tilt_spiral,fixed"
+  ],
+  [
+   0.0,
+   "arch:trapper",
+   "scn:switcher3,fixed"
+  ],
+  [
+   0.0,
+   "adv:drifter,fixed",
+   "arch:trapper"
+  ],
+  [
+   0.001,
+   "persona:C",
+   "style:adaptive"
+  ]
+ ]
+}
