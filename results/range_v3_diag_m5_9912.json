@@ -1,0 +1,274 @@
+{
+ "seed": 9912,
+ "fieldset": "heldout_m5",
+ "instances": 269,
+ "corr_action_gain_vs_holding_gain": -0.089,
+ "corr_trust1_vs_holding_gain": 0.148,
+ "by_type": {
+  "adv:adapter": {
+   "n": 48,
+   "action_gain_nats": 0.1203,
+   "action_gain_sharp_nats": 0.1024,
+   "holding_gain_nats": 0.397,
+   "trust_tau1": 0.489,
+   "corr_action_vs_holding": -0.039
+  },
+  "adv:feeder": {
+   "n": 23,
+   "action_gain_nats": 0.1136,
+   "action_gain_sharp_nats": 0.0982,
+   "holding_gain_nats": 0.2626,
+   "trust_tau1": 0.446,
+   "corr_action_vs_holding": -0.239
+  },
+  "adv:mistake": {
+   "n": 24,
+   "action_gain_nats": 0.1105,
+   "action_gain_sharp_nats": 0.1112,
+   "holding_gain_nats": 0.3022,
+   "trust_tau1": 0.513,
+   "corr_action_vs_holding": -0.079
+  },
+  "adv:randomiser": {
+   "n": 18,
+   "action_gain_nats": 0.1405,
+   "action_gain_sharp_nats": 0.131,
+   "holding_gain_nats": 0.2151,
+   "trust_tau1": 0.52,
+   "corr_action_vs_holding": -0.28
+  },
+  "adv:sizer": {
+   "n": 69,
+   "action_gain_nats": 0.1205,
+   "action_gain_sharp_nats": 0.1139,
+   "holding_gain_nats": 0.1666,
+   "trust_tau1": 0.507,
+   "corr_action_vs_holding": -0.149
+  },
+  "adv:switcher": {
+   "n": 27,
+   "action_gain_nats": 0.1132,
+   "action_gain_sharp_nats": 0.1177,
+   "holding_gain_nats": 0.4586,
+   "trust_tau1": 0.56,
+   "corr_action_vs_holding": -0.121
+  },
+  "adv:tilt": {
+   "n": 16,
+   "action_gain_nats": 0.1219,
+   "action_gain_sharp_nats": 0.1157,
+   "holding_gain_nats": 0.3366,
+   "trust_tau1": 0.493,
+   "corr_action_vs_holding": -0.085
+  },
+  "e1b_hu_sc": {
+   "n": 44,
+   "action_gain_nats": 0.1222,
+   "action_gain_sharp_nats": 0.0967,
+   "holding_gain_nats": 0.3766,
+   "trust_tau1": 0.494,
+   "corr_action_vs_holding": 0.046
+  }
+ },
+ "trust_by_hands_seen": {
+  "0-10": {
+   "adv:adapter": [
+    0.377,
+    0.294,
+    0.21,
+    0.119
+   ],
+   "adv:feeder": [
+    0.374,
+    0.3,
+    0.22,
+    0.106
+   ],
+   "adv:mistake": [
+    0.389,
+    0.294,
+    0.197,
+    0.12
+   ],
+   "adv:randomiser": [
+    0.404,
+    0.3,
+    0.2,
+    0.096
+   ],
+   "adv:sizer": [
+    0.391,
+    0.293,
+    0.202,
+    0.114
+   ],
+   "adv:switcher": [
+    0.368,
+    0.304,
+    0.218,
+    0.109
+   ],
+   "adv:tilt": [
+    0.436,
+    0.302,
+    0.177,
+    0.085
+   ],
+   "e1b_hu_sc": [
+    0.414,
+    0.29,
+    0.194,
+    0.102
+   ]
+  },
+  "10-30": {
+   "adv:adapter": [
+    0.563,
+    0.281,
+    0.12,
+    0.036
+   ],
+   "adv:feeder": [
+    0.474,
+    0.276,
+    0.171,
+    0.08
+   ],
+   "adv:mistake": [
+    0.513,
+    0.3,
+    0.147,
+    0.039
+   ],
+   "adv:randomiser": [
+    0.538,
+    0.268,
+    0.133,
+    0.061
+   ],
+   "adv:sizer": [
+    0.529,
+    0.285,
+    0.138,
+    0.049
+   ],
+   "adv:switcher": [
+    0.558,
+    0.284,
+    0.119,
+    0.039
+   ],
+   "adv:tilt": [
+    0.547,
+    0.296,
+    0.125,
+    0.032
+   ],
+   "e1b_hu_sc": [
+    0.51,
+    0.258,
+    0.146,
+    0.086
+   ]
+  },
+  "30-60": {
+   "adv:adapter": [
+    0.459,
+    0.349,
+    0.179,
+    0.014
+   ],
+   "adv:feeder": [
+    0.492,
+    0.333,
+    0.152,
+    0.023
+   ],
+   "adv:mistake": [
+    0.53,
+    0.346,
+    0.116,
+    0.008
+   ],
+   "adv:randomiser": [
+    0.421,
+    0.253,
+    0.154,
+    0.172
+   ],
+   "adv:sizer": [
+    0.538,
+    0.333,
+    0.118,
+    0.011
+   ],
+   "adv:switcher": [
+    0.561,
+    0.267,
+    0.122,
+    0.05
+   ],
+   "adv:tilt": [
+    0.458,
+    0.29,
+    0.125,
+    0.127
+   ],
+   "e1b_hu_sc": [
+    0.569,
+    0.291,
+    0.129,
+    0.011
+   ]
+  },
+  "60-up": {
+   "adv:adapter": [
+    0.286,
+    0.341,
+    0.362,
+    0.011
+   ],
+   "adv:mistake": [
+    0.748,
+    0.243,
+    0.009,
+    0.0
+   ],
+   "adv:randomiser": [
+    0.143,
+    0.553,
+    0.303,
+    0.001
+   ],
+   "adv:sizer": [
+    0.386,
+    0.508,
+    0.106,
+    0.0
+   ],
+   "adv:switcher": [
+    0.321,
+    0.446,
+    0.213,
+    0.02
+   ],
+   "adv:tilt": [
+    0.603,
+    0.355,
+    0.041,
+    0.0
+   ],
+   "e1b_hu_sc": [
+    0.25,
+    0.487,
+    0.258,
+    0.005
+   ]
+  }
+ },
+ "sharpness": {
+  "mean_combos_in_80pct_set": 539.6,
+  "mean_live_combos": 1053.4,
+  "uniform_80pct_set": "0.8 x live combos"
+ }
+}

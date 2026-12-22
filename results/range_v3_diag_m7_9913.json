@@ -1,0 +1,152 @@
+{
+ "seed": 9913,
+ "fieldset": "heldout_m7",
+ "instances": 286,
+ "corr_action_gain_vs_holding_gain": 0.011,
+ "corr_trust1_vs_holding_gain": 0.085,
+ "by_type": {
+  "e1b_hu_sc": {
+   "n": 56,
+   "action_gain_nats": 0.0025,
+   "action_gain_sharp_nats": -0.0615,
+   "holding_gain_nats": 0.2098,
+   "trust_tau1": 0.372,
+   "corr_action_vs_holding": -0.12
+  },
+  "human": {
+   "n": 181,
+   "action_gain_nats": -0.0002,
+   "action_gain_sharp_nats": -0.038,
+   "holding_gain_nats": 0.2708,
+   "trust_tau1": 0.399,
+   "corr_action_vs_holding": 0.064
+  },
+  "style:tight": {
+   "n": 24,
+   "action_gain_nats": 0.0295,
+   "action_gain_sharp_nats": -0.0295,
+   "holding_gain_nats": 0.1966,
+   "trust_tau1": 0.368,
+   "corr_action_vs_holding": 0.032
+  },
+  "weak:station": {
+   "n": 25,
+   "action_gain_nats": 0.0142,
+   "action_gain_sharp_nats": -0.0289,
+   "holding_gain_nats": 0.3861,
+   "trust_tau1": 0.413,
+   "corr_action_vs_holding": -0.149
+  }
+ },
+ "trust_by_hands_seen": {
+  "0-10": {
+   "e1b_hu_sc": [
+    0.296,
+    0.261,
+    0.239,
+    0.205
+   ],
+   "human": [
+    0.368,
+    0.293,
+    0.217,
+    0.122
+   ],
+   "style:tight": [
+    0.342,
+    0.274,
+    0.234,
+    0.15
+   ],
+   "weak:station": [
+    0.33,
+    0.311,
+    0.242,
+    0.117
+   ]
+  },
+  "10-30": {
+   "e1b_hu_sc": [
+    0.392,
+    0.262,
+    0.194,
+    0.152
+   ],
+   "human": [
+    0.404,
+    0.287,
+    0.202,
+    0.107
+   ],
+   "style:tight": [
+    0.411,
+    0.271,
+    0.233,
+    0.085
+   ],
+   "weak:station": [
+    0.405,
+    0.307,
+    0.203,
+    0.085
+   ]
+  },
+  "30-60": {
+   "e1b_hu_sc": [
+    0.409,
+    0.277,
+    0.206,
+    0.107
+   ],
+   "human": [
+    0.415,
+    0.266,
+    0.208,
+    0.111
+   ],
+   "style:tight": [
+    0.469,
+    0.199,
+    0.217,
+    0.116
+   ],
+   "weak:station": [
+    0.466,
+    0.253,
+    0.185,
+    0.096
+   ]
+  },
+  "60-up": {
+   "e1b_hu_sc": [
+    0.225,
+    0.235,
+    0.37,
+    0.171
+   ],
+   "human": [
+    0.339,
+    0.22,
+    0.198,
+    0.243
+   ],
+   "style:tight": [
+    0.283,
+    0.375,
+    0.16,
+    0.182
+   ],
+   "weak:station": [
+    0.199,
+    0.531,
+    0.269,
+    0.001
+   ]
+  }
+ },
+ "sharpness": {
+  "mean_combos_in_80pct_set": 543.5,
+  "mean_live_combos": 1050.0,
+  "uniform_80pct_set": "0.8 x live combos"
+ }
+}
