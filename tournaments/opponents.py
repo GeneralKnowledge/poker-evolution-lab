@@ -111,7 +111,7 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         return ShoveCallAgent(seed, scale=float(args) if args else 1.0)
     if base == "e1b_hu_ar":  # candidate P1: opponent-conditioned post-flop shove ranges on top of L1.1
         from poker.agents.l1_allinrange import AllinRangeAgent
-        return AllinRangeAgent(seed, **({"table": args} if args else {}))
+        return AllinRangeAgent(seed, min_size=float(args) if args else 0.0)
     if base == "e1b_hu_f1":  # candidate F1 (milestone 5): short-stack first-in shove-or-fold on top of L1.1
         from poker.agents.l1_firstin import DEFAULT_MAX_BB, DEFAULT_SCALE, FirstInShoveAgent
         xs = args.split(":") if args else []

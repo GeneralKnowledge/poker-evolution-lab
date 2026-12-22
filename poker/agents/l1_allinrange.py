@@ -10,7 +10,8 @@ aggression in L1.1's own public opponent model; shove size vs pot; stage), backi
 The calling rule (equity vs price plus L1.1's margins) is L1.1's, unchanged: this is a range correction, not a
 calling-policy change. Every other decision is L1.1 (`e1b_hu_sc`).
 
-    make("e1b_hu_ar", seed)                      the frozen table poker/agents/data/p1_shover_keep_v0.json
+    make("e1b_hu_ar", seed)                      the table poker/agents/data/p1_shover_keep_v0.json
+    make("e1b_hu_ar:0.4", seed)                  same, but calls costing under 0.4 of the pot keep L1.1's range
 """
 from __future__ import annotations
 
@@ -69,8 +70,10 @@ def table_multiplier(table: dict, f: dict) -> float:
 class AllinRangeAgent(ShoveCallAgent):
     name = "e1b_hu_ar"
 
-    def __init__(self, seed: int = 0, table: str = TABLE, **kw):
+    def __init__(self, seed: int = 0, table: str = TABLE, min_size: float = 0.0, **kw):
         super().__init__(seed, **kw)
+        self.min_size = min_size  # price guard: when the amount to call is below this share of the pot before it,
+        # L1.1's range is kept (cheap calls are where an over-fold is most exploitable)
         with open(table) as fh:
             self.table = json.load(fh)
         self.counts["p1_spots"] = 0
@@ -83,6 +86,8 @@ class AllinRangeAgent(ShoveCallAgent):
         opp = [s for s in range(obs.n_players) if s != obs.seat and obs.active[s]]
         i = opp.index(v)
         f = shove_features(obs, v, self.model.get(obs.players[v]).est("agg"))
+        if obs.to_call / max(1, obs.pot - obs.to_call) < self.min_size:  # the price we are offered, as a pot share
+            return widths, keeps
         m = table_multiplier(self.table, f)
         keeps = list(keeps)
         keeps[i] = max(0.02, keeps[i] * m)
