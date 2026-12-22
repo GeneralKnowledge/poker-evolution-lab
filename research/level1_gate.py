@@ -33,7 +33,7 @@ sys.path.insert(0, ".")
 from poker.evaluation.metrics import mean_ci  # noqa: E402
 from research.level1_fields import FIELDS  # noqa: E402
 from research.slice_margins import compare  # noqa: E402
-from poker.reference import CURRENT, VERSION  # noqa: E402
+from poker.reference import CURRENT, VERSION, provenance  # noqa: E402
 from sng.runner import blocks_from_histories, run_sng  # noqa: E402
 
 GROUPS = {"original": ["soft", "competent", "deceptive"],
@@ -99,7 +99,7 @@ def main():
     comp = a.comparator or COMPARATOR[a.mode]
     os.makedirs(a.hist, exist_ok=True)
     C, R = a.cand.replace(":", "_").replace(",", "_"), comp.replace(":", "_").replace(",", "_")  # history names
-    rep = {"mode": a.mode, "preset": a.preset, "fieldset": a.fieldset, "cand": a.cand, "comparator": comp, "comparator_reference_version": VERSION.get(comp), "seed": a.seed, "blocks": a.blocks,
+    rep = {"mode": a.mode, "preset": a.preset, "fieldset": a.fieldset, "cand": a.cand, "comparator": comp, "comparator_reference_version": VERSION.get(comp), "provenance": {"comparator": provenance(comp), "candidate": provenance(a.cand)}, "seed": a.seed, "blocks": a.blocks,
            "margins": MARGIN, "fields": {}, "contract": "Level 1 contract, frozen 21 Dec 13:28; M1 definition 19:27"}
     pooled = {"payout": {}, "chips": {}}
     for field in FIELDS:

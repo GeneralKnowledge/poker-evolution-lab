@@ -5,6 +5,10 @@ redefined. A new version needs its own frozen confirmation and the user's decisi
 """
 from __future__ import annotations
 
+import hashlib
+import os
+import subprocess
+
 REFERENCES = [
     {"version": "L1.0", "spec": "e1b_hu", "since": "2026-12-21",
      "what": "E1-B + heads-up seat fix", "evidence": "experiments/level1 contract (PR 24)",
@@ -22,3 +26,27 @@ REFERENCES = [
 ]
 CURRENT = next(r["spec"] for r in REFERENCES if r["status"] == "current")
 VERSION = {r["spec"]: r["version"] for r in REFERENCES}
+
+# source files that define each version's play (a version's code hash covers all of them)
+SOURCES = {"e1b_hu": ["poker/agents/e1b_hu.py", "poker/agents/mathematical.py"],
+           "e1b_hu_sc": ["poker/agents/l1_shovecall.py", "poker/agents/e1b_hu.py", "poker/agents/mathematical.py",
+                         "poker/agents/icm0.py", "poker/agents/regime_agent.py"]}
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def provenance(spec: str) -> dict:
+    """Commit SHA of the checkout, whether it has uncommitted changes, and a SHA-256 of the spec's source files."""
+    def git(*a):
+        try:
+            return subprocess.run(["git", *a], cwd=_ROOT, capture_output=True, text=True, timeout=10).stdout.strip()
+        except Exception:  # noqa: BLE001
+            return None
+    out = {"spec": spec, "version": VERSION.get(spec), "commit": git("rev-parse", "HEAD"),
+           "dirty": bool(git("status", "--porcelain", "--untracked-files=no"))}
+    files = SOURCES.get(spec)
+    if files:
+        d = hashlib.sha256()
+        for f in files:
+            d.update(f.encode() + b"\0" + open(os.path.join(_ROOT, f), "rb").read())
+        out["source_sha256"] = d.hexdigest()
+    return out

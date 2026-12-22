@@ -30,3 +30,10 @@ def test_one_current_reference_and_old_versions_kept():
     assert CURRENT == "e1b_hu_sc" and VERSION == {"e1b_hu": "L1.0", "e1b_hu_sc": "L1.1"}
     assert [r["status"] for r in REFERENCES].count("current") == 1
     assert set(PINNED) == {r["spec"] for r in REFERENCES}
+
+
+def test_gate_provenance_names_commit_and_source_hash():
+    from poker.reference import provenance
+    p = provenance("e1b_hu_sc")
+    assert p["version"] == "L1.1" and len(p["source_sha256"]) == 64
+    assert p["commit"] is None or len(p["commit"]) == 40

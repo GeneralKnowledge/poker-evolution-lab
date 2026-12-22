@@ -2,7 +2,7 @@
 
 Every version stays runnable under its own spec, unchanged (`tests/test_reference.py` pins each one's play).
 Comparators in results are always named by exact spec; "the reference" in a result means the version it records
-(`comparator_reference_version` in level1_gate output from 22 Dec). Code: `poker/reference.py`.
+(`comparator_reference_version` in level1_gate output from 22 Dec, plus `provenance`: commit SHA, dirty flag and a SHA-256 of each version's source files). Code: `poker/reference.py`.
 
 ## L1.1 `e1b_hu_sc`, current since 2026-12-22 (user decision 10:58)
 Change: single-opponent pre-flop shove response only. Facing one all-in pre-flop raise with nobody else in
