@@ -24,6 +24,7 @@ top-X% sets. These are stated so a result is not over-read.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import itertools
 import json
 import random
@@ -92,6 +93,11 @@ OPPONENTS = ("style:tight", "weak:station", "style:aggressive")
 
 def _pct():
     return preflop_percentile_table()
+
+
+def stable_seed(*parts) -> int:
+    """Seed that is the same in every interpreter run (Python's hash() of a str is salted per process)."""
+    return int.from_bytes(hashlib.sha256(repr(parts).encode()).digest()[:4], "big")
 
 
 def hand_for(cls: str, dead: set, rng) -> list[str]:
@@ -208,7 +214,7 @@ def run_variant(job):
     ctx = {"entrants": 6, "left": n, "prizes": list(prizes), "paid": 3, "buy_in": 1.0, "level": 3, "hand_no": 30,
            "hands_per_level": 10, "hands_left_in_level": 10, "next_level": [BB, 2 * BB, int(ante * 2 * BB)],
            "total_chips": sum(stacks)}
-    rng = random.Random(hash((seed, name, hero_seat, cls, ante, stage, opp)) & 0xFFFFFFFF)
+    rng = random.Random(stable_seed(seed, name, hero_seat, cls, ante, stage, opp))
     prefix = sc.get("hero_prefix", [])
     icm_start = icm(stacks, list(prizes))[hero]
     out = {"scenario": name, "range_scale": scale, "shover_bb": [stacks_bb[s] for s in pre][0] if pre else None,
@@ -341,7 +347,7 @@ def main():
         for b in by.values():
             b["mean_regret_icm"] = round(b.pop("regret_icm") / b["variants"], 4)
         summary[spec] = by
-    res = {"seed": a.seed, "rollouts": a.rollouts, "choices": a.choices, "summary": summary, "rows": rows,
+    res = {"seed": a.seed, "seeding": "sha256/1", "rollouts": a.rollouts, "choices": a.choices, "summary": summary, "rows": rows,
            "limitations": ["end-of-hand ICM, not the rest of the tournament", "no player images",
                            "earlier actions' ranges are top-X% sets", "regret CI treats rollouts as independent"]}
     print(json.dumps(summary, indent=1))

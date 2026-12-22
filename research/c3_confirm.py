@@ -17,6 +17,27 @@ PAYOUT_FIELD_MARGIN = 0.05
 REF, CAND = "e1b_hu", "e1b_hu_sc"
 
 
+EXPECTED_FIELDS = 9
+EXPECTED_ROWS = 720
+
+
+def check_inputs(g, grid):
+    """Refuse a verdict on incomplete or wrong inputs. Full metadata/history checks: research/c3_verify_inputs.py."""
+    errs = []
+    if (g.get("cand"), g.get("comparator")) != (CAND, REF):
+        errs.append(f"gate compares {g.get('cand')} with {g.get('comparator')}")
+    if len(g.get("fields", {})) != EXPECTED_FIELDS:
+        errs.append(f"gate has {len(g.get('fields', {}))} fields, expected {EXPECTED_FIELDS}")
+    rows = grid.get("rows", [])
+    ids = {(r["scenario"], r["hero_seat"], r["hand"], r["ante_bb"], r["stage"], r["opponents"]) for r in rows}
+    if len(rows) != EXPECTED_ROWS or len(ids) != EXPECTED_ROWS:
+        errs.append(f"grid has {len(rows)} rows / {len(ids)} unique situations, expected {EXPECTED_ROWS}")
+    if any(set(r["agents"]) != {REF, CAND} for r in rows):
+        errs.append("a grid row lacks one of the two agents or has another")
+    if errs:
+        raise SystemExit("inputs refused: " + "; ".join(errs))
+
+
 def ci(v):
     m, lo, hi = mean_ci(v)
     return {"mean": round(m, 4), "ci95": [round(lo, 4), round(hi, 4)], "n": len(v)}
@@ -29,6 +50,7 @@ def main():
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     g, grid = json.load(open(a.gate)), json.load(open(a.grid))
+    check_inputs(g, grid)  # added after the confirmation ran (review 22 Dec); the confirmation inputs pass it
     pooled = g["pooled"]["payout"]
     fields = {f: v["payout_diff"] for f, v in g["fields"].items()}
     g1 = {"pooled_payout_diff": pooled, "fields": fields,

@@ -146,3 +146,12 @@ def test_twin_has_no_traits_and_shift_changes_profile():
 @pytest.mark.parametrize("spec", ["arch:mixed_human", "arch:ace_believer,shift=tilter@20"])
 def test_archetype_deterministic_fixture(spec):
     assert _digest(spec) == _digest(spec)
+
+
+def test_stack_suite_seeding_is_stable_across_interpreter_runs():
+    import subprocess
+    import sys
+    code = "from research.stack_suite import stable_seed; print(stable_seed(70, 'shove_3bb_s4_h0_x1.0', 0, 'KTs', 0.125, 'bubble', 'style:tight'))"
+    outs = {subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True,
+                           env={**__import__("os").environ, "PYTHONHASHSEED": h}).stdout for h in ("1", "2", "random")}
+    assert len(outs) == 1
