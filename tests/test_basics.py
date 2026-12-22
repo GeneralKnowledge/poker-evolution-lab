@@ -139,12 +139,58 @@ class _Slow:
 
 def test_timeout_never_leaves_an_unresolved_or_duplicated_action():
     from sng.situations import history_decisions
-    sup = SupervisedAgent(_Slow(), time_limit=0.05)
+    sup = SupervisedAgent(_Slow(), time_limit=0.05, factory=_Slow, max_retired=10_000)
     h = play_tournament([sup] + [make(s, 2) for s in FIELDS["soft"]], seating_for(0, 6), PRESETS["standard"], 62, 0, 0)
-    sup.finish()
+    assert sup.finish()["still_running"] == 0
     mine = [1 for _h, _k, e, _o, _s in history_decisions(h) if e == 0]
     assert sup.counts["timeouts"] > 0
     assert len(mine) == sup.counts["decisions"] == len(sup.played)  # one action per decision, none extra
     assert [p["decision"] for p in sup.played] == list(range(len(sup.played)))
-    sup_rec = [r for r in sup.inner.receipts if r.get("superseded_by_supervisor")]
+    sup_rec = [r for r in sup.all_receipts() if r.get("superseded_by_supervisor")]
     assert len(sup_rec) == sup.counts["timeouts"]  # every late decision's receipt is marked, not counted as played
+    assert sup.counts["retired"] == sup.counts["timeouts"]  # a timed-out instance is never reused
+
+
+class _Hang:
+    """Hangs for ever on its 2nd decision (until the test releases it); counts every call after that."""
+
+    def __init__(self, release):
+        self.release, self.n, self.hung, self.after = release, 0, False, 0
+
+    def new_hand(self, *a):
+        self.after += self.hung
+
+    def end_hand(self, *a):
+        self.after += self.hung
+
+    def explain(self):
+        return {}
+
+    def act(self, obs):
+        self.after += self.hung
+        self.n += 1
+        if self.n == 2:
+            self.hung = True
+            self.release.wait()
+        return Action(CALL)
+
+
+def test_a_permanently_hung_agent_is_retired_and_play_goes_on():
+    import threading
+    import time
+    release = threading.Event()
+    hung = _Hang(release)
+    sup = SupervisedAgent(hung, time_limit=0.05, factory=lambda: make("e1b_hu", 3))
+    t0 = time.time()
+    h = play_tournament([sup] + [make(s, 2) for s in FIELDS["soft"]], seating_for(0, 6), PRESETS["standard"], 62, 0, 0)
+    assert h is not None and time.time() - t0 < 60
+    assert sup.counts["timeouts"] == 1 and sup.counts["retired"] == 1 and sup.counts["replaced"] == 1
+    assert hung.after == 0  # the hung instance was never called again
+    assert sup.finish(wait_s=0.05)["still_running"] == 1  # finish() does not wait for ever either
+    release.set()
+    # without a factory: safe actions for the rest of play, and play still finishes
+    release2 = threading.Event()
+    sup2 = SupervisedAgent(_Hang(release2), time_limit=0.05)
+    play_tournament([sup2] + [make(s, 2) for s in FIELDS["soft"]], seating_for(0, 6), PRESETS["standard"], 62, 0, 0)
+    assert sup2.counts["safe_while_retired"] == sup2.counts["decisions"] - 2
+    release2.set()

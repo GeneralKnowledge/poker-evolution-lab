@@ -1,0 +1,44 @@
+{
+ "spec": "e1b_hu",
+ "seed": 72,
+ "limit_s": 0.5,
+ "faults": {
+  "crash": 0.01,
+  "stall": 0.005,
+  "stall_s": 0.8,
+  "illegal": 0.01
+ },
+ "sngs": 30,
+ "decisions": 2425,
+ "timeouts": 12,
+ "crashes": 13,
+ "illegal": 21,
+ "engine_errors": 0,
+ "receipts_complete": 30,
+ "retired": 12,
+ "replaced": 12,
+ "safe_while_retired": 5,
+ "still_running": 0,
+ "p99_s": 0.0067,
+ "max_s": 0.0097,
+ "pause_held_decisions": 0,
+ "stopped": true,
+ "decisions_after_stop": 0,
+ "hung_agent": {
+  "completed": true,
+  "wall_s": 0.78,
+  "calls_after_hang": 0,
+  "replaced": 1,
+  "timeouts": 1,
+  "still_running_at_finish": 1
+ },
+ "checks": {
+  "D1_no_illegal_at_table": true,
+  "D2_faults_handled": true,
+  "D3_time_limit": true,
+  "D4_receipts_complete": true,
+  "D5_pause_and_stop": true,
+  "D6_hung_agent_retired": true
+ },
+ "pass": true
+}

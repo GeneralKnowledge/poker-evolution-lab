@@ -33,9 +33,64 @@ def build(spec, seed, t, r, field, limit, faults):
     agents = [make(s, derive("sng-agent/1", seed, t, r, e) % (2**31)) for e, s in enumerate(lineup)]
     rec = agents[0]
     inj = FaultInjector(rec, seed=t * 10 + r, **faults)
-    sup = SupervisedAgent(inj, time_limit=limit)
+    k = [0]
+
+    def factory():  # a fresh instance after a timeout (the old one is retired, never reused)
+        k[0] += 1
+        return FaultInjector(make(lineup[0], derive("sng-agent/1", seed, t, r, 0, k[0]) % (2**31)),
+                             seed=t * 10 + r + 1000 * k[0], **faults)
+    sup = SupervisedAgent(inj, time_limit=limit, factory=factory)
     agents[0] = sup
     return agents, sup, rec, inj
+
+
+class _HangOnce:
+    """Test double: hangs for ever (until released) on its `at`-th decision, then counts any later call."""
+
+    def __init__(self, inner, at, release):
+        self.__dict__.update(inner=inner, at=at, n=0, hung=False, calls_after_hang=0, release=release)
+
+    def __getattr__(self, k):
+        return getattr(self.inner, k)
+
+    def new_hand(self, seat, n):
+        self.calls_after_hang += self.hung
+        self.inner.new_hand(seat, n)
+
+    def end_hand(self, res):
+        self.calls_after_hang += self.hung
+        self.inner.end_hand(res)
+
+    def explain(self):
+        return self.inner.explain()
+
+    def act(self, obs):
+        self.calls_after_hang += self.hung
+        self.n += 1
+        if self.n == self.at:
+            self.hung = True
+            self.release.wait()  # blocks until the check ends
+        return self.inner.act(obs)
+
+
+def _hung_check(a, cfg):
+    release = threading.Event()
+    first = _HangOnce(make(a.spec, 7), at=3, release=release)
+    sup = SupervisedAgent(first, time_limit=a.limit, factory=lambda: make(a.spec, 8))
+    agents = [sup] + [make(s, 9 + i) for i, s in enumerate(FIELDS["soft"])]
+    t0 = time.time()
+    try:
+        play_tournament(agents, seating_for(0, cfg.entrants), cfg, a.seed, 900, 0)
+        completed = True
+    except Exception:  # noqa: BLE001
+        completed = False
+    wall = time.time() - t0
+    fin = sup.finish(wait_s=0.1)
+    out = {"completed": completed, "wall_s": round(wall, 2), "calls_after_hang": first.calls_after_hang,
+           "replaced": sup.counts["replaced"], "timeouts": sup.counts["timeouts"],
+           "still_running_at_finish": fin["still_running"]}
+    release.set()
+    return out
 
 
 def main():
@@ -50,7 +105,7 @@ def main():
     cfg = PRESETS["standard"]
     faults = {"crash": 0.01, "stall": 0.005, "stall_s": a.limit + 0.3, "illegal": 0.01}
     tot = {"sngs": 0, "decisions": 0, "timeouts": 0, "crashes": 0, "illegal": 0, "engine_errors": 0,
-           "receipts_complete": 0}
+           "receipts_complete": 0, "retired": 0, "replaced": 0, "safe_while_retired": 0, "still_running": 0}
     times = []
     fields = list(FIELDS)
     for i in range(a.sngs):
@@ -67,11 +122,14 @@ def main():
             tot[k] += sup.counts[k]
         times += [x for x in sup.times if x < a.limit]
         mine = [1 for _h, _k, e, _o, _s in history_decisions(h) if e == 0]
-        if sup.pending is not None:
-            sup.pending.join()
-        # every decision that reached the agent left a receipt (injected crashes happen before it is reached)
-        tot["receipts_complete"] += len(mine) == sup.counts["decisions"] and \
-            len(rec.receipts) == sup.counts["decisions"] - sup.counts["crashes"]
+        fin = sup.finish(wait_s=a.limit + 1.0)
+        tot["still_running"] += fin["still_running"]
+        for k in ("retired", "replaced", "safe_while_retired"):
+            tot[k] += sup.counts[k]
+        # every decision that reached an agent left a receipt (injected crashes happen before it is reached);
+        # decisions taken while the instance was retired never reach an agent
+        tot["receipts_complete"] += len(mine) == sup.counts["decisions"] and len(sup.all_receipts()) == \
+            sup.counts["decisions"] - sup.counts["crashes"] - sup.counts["safe_while_retired"]
     # D5: pause / resume / stop through the control file, driven from another thread while SNGs are played
     import os
     import tempfile
@@ -108,18 +166,23 @@ def main():
             stopped = True
             break
     th.join()
+    # D6: an agent that hangs for ever on one decision; play must go on (no unbounded wait) and the hung instance
+    # must never be called again
+    hung = _hung_check(a, cfg)
     times.sort()
     res = {"spec": a.spec, "seed": a.seed, "limit_s": a.limit, "faults": faults, **tot,
            "p99_s": round(times[int(0.99 * (len(times) - 1))], 4) if times else None,
            "max_s": round(times[-1], 4) if times else None,
            "pause_held_decisions": paused_at.get("held"), "stopped": stopped,
-           "decisions_after_stop": total() - paused_at.get("stop_d", 0)}
+           "decisions_after_stop": total() - paused_at.get("stop_d", 0), "hung_agent": hung}
     res["checks"] = {
         "D1_no_illegal_at_table": tot["engine_errors"] == 0,
         "D2_faults_handled": tot["sngs"] == a.sngs,
         "D3_time_limit": res["max_s"] is not None and res["max_s"] < a.limit,
         "D4_receipts_complete": tot["receipts_complete"] == tot["sngs"],
         "D5_pause_and_stop": res["pause_held_decisions"] == 0 and stopped and res["decisions_after_stop"] <= 1,
+        "D6_hung_agent_retired": hung["completed"] and hung["calls_after_hang"] == 0 and hung["replaced"] >= 1
+        and hung["wall_s"] < 60,
     }
     res["pass"] = all(res["checks"].values())
     print(json.dumps(res, indent=1))

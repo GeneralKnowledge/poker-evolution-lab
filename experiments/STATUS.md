@@ -29,7 +29,7 @@ seeds, seatings and deals. The larger objective is one strong six-player SNG pla
 | M6 whole tournament | stage report (ICM, payout, chip EV, places) | research/stage_report.py | smoke-tested | ref vs E1-A dev 46: gain mostly heads-up |
 | M6 | deep six-player structures (150/200/300 bb) | sng/config.py | smoke-tested | deep200 ~118 hands per SNG vs ~60 standard |
 | M7 outside our bots | human-like opponents from real histories, split by player | fit_humanlike.py, humanlike.py | smoke-tested | unseen players log loss 0.595 vs 0.726 strength-blind |
-| M8 supervised table | supervisor, timeouts, faults, dry run | poker/supervisor.py, dry_run.py | smoke-tested | dry run 55: D1-D5 pass; timeout never leaves an unresolved or duplicated action |
+| M8 supervised table | supervisor, timeouts, faults, dry run | poker/supervisor.py, dry_run.py | smoke-tested | dry run 72: D1-D6 pass. A timed-out agent instance is retired (never joined or reused) and replaced at the next hand; a permanently hung agent no longer blocks play (D6). NOT ready for real tables: a hung thread cannot be killed, so decisions must move to a terminable process first |
 | H1-H3 | analysis (participant clusters, hashed pre-registration), power | research/human_study.py | implemented | no human data |
 
 No milestone M1-M8 is passed. Nothing here has been promoted.
