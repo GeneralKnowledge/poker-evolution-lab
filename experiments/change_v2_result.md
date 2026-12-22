@@ -14,6 +14,11 @@ trait mix (tilt and fear states included).
 | G3 late + heads-up / early false alarms | 0.80 (0.21 / 0.26 per 100) | <= 1.5 | PASS |
 | G4 false alarms on unchanged players | 0.237 per 100 hands | <= 0.30 | PASS |
 
+**Read this first (user, 15:06): a LOW-SENSITIVITY observer, not a reliable change alarm.** It detects 21% of
+large changes within 60 hands (unchanged twin 12.5%), almost only early in a player's history (onset 200: no
+excess at all), and when it detects it is slower than the existing detector (median 34 vs 20 hands). Tilt
+states remain an unresolved, separate problem. Its strength is that false alarms do not follow tournament stage.
+
 **Verdict: ACCEPTED under the narrower claim** (milestone 4, observer only): v2's false alarms do not depend
 on tournament stage, and its detection of large changes is not worse than the existing detector's at the same
 false-alarm rate. No claim of better or earlier detection; v2 reports a behaviour change, never its cause.
