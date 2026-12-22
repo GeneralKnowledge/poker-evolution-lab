@@ -1,0 +1,13 @@
+AX3 ablation, post-flop opponent decisions only (check tournaments, nats per decision; fit on fit tournaments)
+SH 0.6643  SHG 0.6192  grammar gain 0.0451
+feature                 alone on top of SH   dropped from SHG
+own_now                 0.0071               0.0001
+own_prev (last street)  0.0255               0.0001
+line (last 3 own)       0.0383               -0.0000
+la (last aggressor)     0.0050               0.0001
+las (its size)          0.0033               -0.0000
+nagg                    0.0001               0.0001
+prevhand                -0.0005              -0.0004
+la+las+la_las           0.0057               0.0050
+own_now+xr              0.0074               0.0002
+line+line_st            0.0401               0.0077

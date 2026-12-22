@@ -1,0 +1,340 @@
+{
+ "next_action": {
+  "n_fit": 611192,
+  "n_check": 324910,
+  "nll": {
+   "S": 0.6043,
+   "SH": 0.6018,
+   "SG": 0.5805,
+   "SHG": 0.579
+  },
+  "gain_vs_S": {
+   "SH": [
+    0.0026,
+    0.002,
+    0.0031
+   ],
+   "SG": [
+    0.0238,
+    0.0224,
+    0.0253
+   ],
+   "SHG": [
+    0.0253,
+    0.0241,
+    0.0268
+   ]
+  },
+  "grammar_beyond_stats": [
+   0.0228,
+   0.0215,
+   0.0242
+  ],
+  "stats_beyond_grammar": [
+   0.0015,
+   0.0011,
+   0.002
+  ],
+  "by_group": {
+   "street:00": {
+    "n": 158,
+    "grammar_beyond_stats": [
+     0.0007,
+     -0.0116,
+     0.0137
+    ],
+    "stats_beyond_S": [
+     -0.0145,
+     -0.0304,
+     0.0001
+    ]
+   },
+   "street:01": {
+    "n": 210082,
+    "grammar_beyond_stats": [
+     0.0076,
+     0.0065,
+     0.0088
+    ],
+    "stats_beyond_S": [
+     0.0028,
+     0.0023,
+     0.0034
+    ]
+   },
+   "street:10": {
+    "n": 78724,
+    "grammar_beyond_stats": [
+     0.038,
+     0.0346,
+     0.0412
+    ],
+    "stats_beyond_S": [
+     0.0031,
+     0.0019,
+     0.0042
+    ]
+   },
+   "street:11": {
+    "n": 35946,
+    "grammar_beyond_stats": [
+     0.0781,
+     0.0697,
+     0.0865
+    ],
+    "stats_beyond_S": [
+     -0.0001,
+     -0.0013,
+     0.0013
+    ]
+   },
+   "pop:changing": {
+    "n": 53676,
+    "grammar_beyond_stats": [
+     0.0227,
+     0.0209,
+     0.0247
+    ],
+    "stats_beyond_S": [
+     0.0015,
+     0.0006,
+     0.0024
+    ]
+   },
+   "pop:changing_fixed": {
+    "n": 55443,
+    "grammar_beyond_stats": [
+     0.0185,
+     0.0167,
+     0.0205
+    ],
+    "stats_beyond_S": [
+     0.0016,
+     0.0007,
+     0.0024
+    ]
+   },
+   "pop:competent_lunatic": {
+    "n": 48288,
+    "grammar_beyond_stats": [
+     0.0246,
+     0.0223,
+     0.0272
+    ],
+    "stats_beyond_S": [
+     0.0044,
+     0.0034,
+     0.0054
+    ]
+   },
+   "pop:lab_default": {
+    "n": 11066,
+    "grammar_beyond_stats": [
+     0.0232,
+     0.0197,
+     0.0267
+    ],
+    "stats_beyond_S": [
+     -0.0004,
+     -0.0017,
+     0.0012
+    ]
+   },
+   "pop:mixed_competent": {
+    "n": 50597,
+    "grammar_beyond_stats": [
+     0.0277,
+     0.0256,
+     0.0297
+    ],
+    "stats_beyond_S": [
+     0.0023,
+     0.0013,
+     0.0033
+    ]
+   },
+   "pop:overlapping": {
+    "n": 52241,
+    "grammar_beyond_stats": [
+     0.0181,
+     0.0156,
+     0.0204
+    ],
+    "stats_beyond_S": [
+     0.0036,
+     0.0024,
+     0.0049
+    ]
+   },
+   "pop:personalities": {
+    "n": 53599,
+    "grammar_beyond_stats": [
+     0.0253,
+     0.0231,
+     0.0275
+    ],
+    "stats_beyond_S": [
+     0.0029,
+     0.0021,
+     0.004
+    ]
+   }
+  }
+ },
+ "strength_when_aggressive": {
+  "n_fit": 137711,
+  "n_check": 73459,
+  "nll": {
+   "S": 0.6833,
+   "SH": 0.6772,
+   "SG": 0.6829,
+   "SHG": 0.6777
+  },
+  "gain_vs_S": {
+   "SH": [
+    0.0061,
+    0.0045,
+    0.0076
+   ],
+   "SG": [
+    0.0003,
+    -0.0007,
+    0.0014
+   ],
+   "SHG": [
+    0.0056,
+    0.0036,
+    0.0073
+   ]
+  },
+  "grammar_beyond_stats": [
+   -0.0005,
+   -0.0015,
+   0.0005
+  ],
+  "stats_beyond_grammar": [
+   0.0052,
+   0.0036,
+   0.0067
+  ],
+  "by_group": {
+   "street:0": {
+    "n": 39616,
+    "grammar_beyond_stats": [
+     0.0002,
+     -0.0004,
+     0.0008
+    ],
+    "stats_beyond_S": [
+     0.012,
+     0.0093,
+     0.0145
+    ]
+   },
+   "street:1": {
+    "n": 33843,
+    "grammar_beyond_stats": [
+     -0.0014,
+     -0.0032,
+     0.0005
+    ],
+    "stats_beyond_S": [
+     -0.0008,
+     -0.002,
+     0.0007
+    ]
+   },
+   "pop:changing": {
+    "n": 11049,
+    "grammar_beyond_stats": [
+     -0.001,
+     -0.0022,
+     0.0003
+    ],
+    "stats_beyond_S": [
+     0.0068,
+     0.0042,
+     0.0093
+    ]
+   },
+   "pop:changing_fixed": {
+    "n": 10685,
+    "grammar_beyond_stats": [
+     -0.0008,
+     -0.0026,
+     0.0009
+    ],
+    "stats_beyond_S": [
+     0.0143,
+     0.0109,
+     0.0172
+    ]
+   },
+   "pop:competent_lunatic": {
+    "n": 12367,
+    "grammar_beyond_stats": [
+     -0.0011,
+     -0.0029,
+     0.0006
+    ],
+    "stats_beyond_S": [
+     0.0013,
+     -0.0015,
+     0.0041
+    ]
+   },
+   "pop:lab_default": {
+    "n": 2340,
+    "grammar_beyond_stats": [
+     0.0006,
+     -0.0026,
+     0.004
+    ],
+    "stats_beyond_S": [
+     -0.0024,
+     -0.0094,
+     0.003
+    ]
+   },
+   "pop:mixed_competent": {
+    "n": 12432,
+    "grammar_beyond_stats": [
+     -0.0008,
+     -0.0022,
+     0.0007
+    ],
+    "stats_beyond_S": [
+     0.006,
+     0.0029,
+     0.0088
+    ]
+   },
+   "pop:overlapping": {
+    "n": 11619,
+    "grammar_beyond_stats": [
+     -0.0,
+     -0.0019,
+     0.002
+    ],
+    "stats_beyond_S": [
+     0.0015,
+     -0.0008,
+     0.0038
+    ]
+   },
+   "pop:personalities": {
+    "n": 12967,
+    "grammar_beyond_stats": [
+     0.0003,
+     -0.0008,
+     0.0014
+    ],
+    "stats_beyond_S": [
+     0.009,
+     0.0069,
+     0.0113
+    ]
+   }
+  }
+ }
+}

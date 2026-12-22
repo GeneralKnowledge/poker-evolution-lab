@@ -48,6 +48,7 @@ Seeds: dev 340-359, confirmation 9960-9969.
 | Round | Record | Outcome |
 |---|---|---|
 | Dev 1 (discovery records, o2-9942 reference arm) | `experiments/alien_dev1_results.md`, `results/alien/` | Fingerprints weak but real (K=3, 17% of oracle); identity read early misleads later; program bank >> counts on familiar opponents, harmful on unfamiliar (repeats PR 19); "after a loss" regime = position artefact; switcher3 switch found, twin clean |
+| Dev 2 (same records) | `experiments/alien_dev2_language.md`, `results/alien/ax3/` | Action line predicts next action 9x better than running stats (+0.023 nats; +0.078 facing post-flop bets), but it is initiative/line, a conventional variable; sequence says nothing about cards beyond action+size |
 
 ## Next programme (user, 21 December 18:49)
 

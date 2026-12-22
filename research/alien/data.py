@@ -31,7 +31,7 @@ from selfplay.detect import walk
 TOKENS = "FXCSLA"
 BOARD_N = {0: 0, 1: 3, 2: 4, 3: 5}
 FIELDS = ("pop", "t", "rot", "e", "spec", "h", "k", "street", "facing", "depth", "hu", "token", "stack_bb",
-          "pot_frac", "stage", "pos", "prev_net_bb", "strength")
+          "pot_frac", "stage", "pos", "prev_net_bb", "strength", "price", "raises", "n_in", "size_frac")
 STAGES = ("early", "middle", "bubble", "itm", "heads_up")
 POSITIONS = ("UTG", "HJ", "CO", "BTN", "SB", "BB")
 N_CONTEXT = 2 * 2 * 3 * 2
@@ -79,6 +79,7 @@ def _rows(args):
         hd = hands[d["h"]]
         kind, amt = d["action"]
         before, behind = after[(d["h"], d["k"])]
+        size = 0.0
         if kind == "f":
             tok = "F"
         elif kind == "c":
@@ -87,13 +88,15 @@ def _rows(args):
             tok = "A"
         else:
             face = d["pot"] + d["to_call"]
-            tok = "S" if (amt - max(before[1])) / max(1, face) < 0.6 else "L"
+            size = (amt - max(before[1])) / max(1, face)
+            tok = "S" if size < 0.6 else "L"
         board = hd["board"][:BOARD_N[d["street"]]]
         out.append((pop, rec["t"], rec["rotation"], d["e"], rec["lineup"][d["e"]], d["h"], d["k"], d["street"],
                     int(d["to_call"] > 0), depth_of(d["stack_bb"]), int(d["n_in_hand"] == 2), TOKENS.index(tok),
                     d["stack_bb"], d["pot"] / max(1, d["stack_bb"] * hd["bb"]), STAGES.index(d["stage"]),
                     POSITIONS.index(d["pos"]) if d["pos"] in POSITIONS else 0,
-                    prev_net.get((d["h"], d["e"]), 0.0), strength(hd["hole"][d["seat"]], board, d["street"])))
+                    prev_net.get((d["h"], d["e"]), 0.0), strength(hd["hole"][d["seat"]], board, d["street"]),
+                    d["pot_odds"], d["raises"], d["n_in_hand"], round(size, 3)))
     return out
 
 
@@ -101,7 +104,8 @@ def load(root: str, cache: str, arm: str = "reference", workers: int = 4) -> dic
     """All populations under root (root/<pop>/<arm>/records.jsonl.gz) -> dict of numpy columns, cached as npz."""
     if os.path.exists(cache):
         z = np.load(cache, allow_pickle=True)
-        return {k: z[k] for k in z.files}
+        if set(FIELDS) <= set(z.files):
+            return {k: z[k] for k in z.files}
     pops = sorted(p for p in os.listdir(root) if os.path.exists(os.path.join(root, p, arm, "records.jsonl.gz")))
     rows = []
     with mp.Pool(workers) as pool:
