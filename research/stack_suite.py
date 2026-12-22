@@ -307,9 +307,10 @@ def main():
     ap.add_argument("--antes", nargs="+", type=float, default=list(ANTES))
     ap.add_argument("--stages", nargs="+", default=list(STAGES))
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--confirm", action="store_true", help="frozen confirmation on a fresh confirm seed")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
-    check_seed(a.seed)
+    check_seed(a.seed, allow_confirm=a.confirm)
     if a.grid == "shove":
         a.scenarios = list(SHOVE_GRID)
     jobs = []
