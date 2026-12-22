@@ -39,7 +39,7 @@ No milestone M1-M8 is passed. Nothing here has been promoted.
 | Priority | Milestone | Exit condition | State |
 |---|---|---|---|
 | 1 | L1.1 baseline integrity | reproducible, version-pinned reference | done (046ba09, c0fe674, ce23647; regression experiments/l1_regression_22dec.md) |
-| 2 | Weighted-range v2 | beats uniform on held-out evaluation | NOT MET: v2 held-out NOT ACCEPTED (experiments/range_v2_result.md): beats uniform and current on m5, not on human-like m7; overconfident; randomiser +0.28 |
+| 2 | Weighted-range v2 | beats uniform on held-out evaluation | MET 22 Dec by range v3 (self-checking uncertainty, experiments/range_v3_result.md): held-out −0.28 vs uniform on both field sets, beats current, calibrated 80.2/94.9%, no held-out type harmed. Observer only. (v2 NOT ACCEPTED, experiments/range_v2_result.md) |
 | 3 | Trait observer v2 | recovers overlapping tendencies reliably | not started |
 | 4 | Change detection v2 | detects meaningful changes without confusing context | not started |
 | 5 | Tournament strategy v2 | frozen confirmation against L1.1; separate candidates (effective-stack shove ranges; SB response with BB to act) | not started |
