@@ -43,6 +43,7 @@ def provenance(spec: str) -> dict:
             return None
     out = {"spec": spec, "version": VERSION.get(spec), "commit": git("rev-parse", "HEAD"),
            "dirty": bool(git("status", "--porcelain", "--untracked-files=no"))}
+    out["code_sha256"] = code_sha256()
     files = SOURCES.get(spec)
     if files:
         d = hashlib.sha256()
@@ -50,3 +51,33 @@ def provenance(spec: str) -> dict:
             d.update(f.encode() + b"\0" + open(os.path.join(_ROOT, f), "rb").read())
         out["source_sha256"] = d.hexdigest()
     return out
+
+
+CODE_DIRS = ("poker", "sng", "tournaments")
+
+
+def code_sha256() -> str:
+    """SHA-256 over every .py file that can change how a game is played (poker/, sng/, tournaments/)."""
+    d = hashlib.sha256()
+    for top in CODE_DIRS:
+        for dp, dns, fns in sorted(os.walk(os.path.join(_ROOT, top))):
+            dns.sort()
+            for f in sorted(fns):
+                if f.endswith(".py"):
+                    rel = os.path.relpath(os.path.join(dp, f), _ROOT)
+                    d.update(rel.encode() + b"\0" + open(os.path.join(dp, f), "rb").read())
+    return d.hexdigest()
+
+
+class ProvenanceError(Exception):
+    pass
+
+
+def check_reuse(recorded: dict | None, spec: str) -> None:
+    """Refuse to reuse a stored history whose provenance is missing or differs from the code now running."""
+    if not recorded:
+        raise ProvenanceError(f"{spec}: stored history has no provenance record; delete it or rerun")
+    now = provenance(spec)
+    for k in ("spec", "code_sha256", "source_sha256"):
+        if recorded.get(k) != now.get(k):
+            raise ProvenanceError(f"{spec}: stored history {k} {recorded.get(k)!r} != current {now.get(k)!r}")

@@ -37,3 +37,17 @@ def test_gate_provenance_names_commit_and_source_hash():
     p = provenance("e1b_hu_sc")
     assert p["version"] == "L1.1" and len(p["source_sha256"]) == 64
     assert p["commit"] is None or len(p["commit"]) == 40
+
+
+def test_reused_histories_need_matching_provenance():
+    import pytest
+
+    from poker.reference import ProvenanceError, check_reuse, provenance
+    with pytest.raises(ProvenanceError):
+        check_reuse(None, "e1b_hu_sc")  # missing
+    rec = provenance("e1b_hu_sc")
+    check_reuse(rec, "e1b_hu_sc")  # same code: accepted
+    with pytest.raises(ProvenanceError):
+        check_reuse({**rec, "code_sha256": "0" * 64}, "e1b_hu_sc")  # game code changed
+    with pytest.raises(ProvenanceError):
+        check_reuse(rec, "e1b_hu")  # a different reference

@@ -33,7 +33,7 @@ sys.path.insert(0, ".")
 from poker.evaluation.metrics import mean_ci  # noqa: E402
 from research.level1_fields import FIELDS  # noqa: E402
 from research.slice_margins import compare  # noqa: E402
-from poker.reference import CURRENT, VERSION, provenance  # noqa: E402
+from poker.reference import CURRENT, VERSION, ProvenanceError, check_reuse, provenance  # noqa: E402
 from sng.runner import blocks_from_histories, run_sng  # noqa: E402
 
 GROUPS = {"original": ["soft", "competent", "deceptive"],
@@ -47,11 +47,23 @@ def hist_path(d, seed, field, name):
 
 
 def ensure(spec, name, field, a):
+    """Play the field unless a finished history exists; a reused history must carry provenance matching the code
+    now running (same spec, same game code, same reference source), the same blocks and preset, else refusal."""
     p = hist_path(a.hist, a.seed, field, name)
-    if not os.path.exists(p):
-        run_sng([spec] + FIELDS[field], a.seed, a.blocks, cfg=a.preset, workers=a.workers, histories=p + ".part",
-                allow_confirm=a.confirm)
-        os.replace(p + ".part", p)
+    side = p + ".prov.json"
+    want = {"blocks": a.blocks, "preset": a.preset, "field": field, "lineup": [spec] + FIELDS[field]}
+    if os.path.exists(p):
+        rec = json.load(open(side)) if os.path.exists(side) else None
+        check_reuse(rec, spec)
+        for k, v in want.items():
+            if rec.get(k) != v:
+                raise ProvenanceError(f"{p}: stored {k} {rec.get(k)!r} != {v!r}")
+        return p
+    run_sng([spec] + FIELDS[field], a.seed, a.blocks, cfg=a.preset, workers=a.workers, histories=p + ".part",
+            allow_confirm=a.confirm)
+    json.dump({**provenance(spec), **want}, open(side + ".part", "w"), indent=1)
+    os.replace(side + ".part", side)
+    os.replace(p + ".part", p)
     return p
 
 
@@ -97,6 +109,8 @@ def main():
     if a.confirm:
         assert 9906 <= a.seed <= 9999, "confirm seeds 9906-9999 (9900-9905 used)"
     comp = a.comparator or COMPARATOR[a.mode]
+    if a.confirm and provenance(comp)["dirty"]:
+        raise ProvenanceError("confirmation runs need a clean checkout (uncommitted changes would not be in the SHA)")
     os.makedirs(a.hist, exist_ok=True)
     C, R = a.cand.replace(":", "_").replace(",", "_"), comp.replace(":", "_").replace(",", "_")  # history names
     rep = {"mode": a.mode, "preset": a.preset, "fieldset": a.fieldset, "cand": a.cand, "comparator": comp, "comparator_reference_version": VERSION.get(comp), "provenance": {"comparator": provenance(comp), "candidate": provenance(a.cand)}, "seed": a.seed, "blocks": a.blocks,
