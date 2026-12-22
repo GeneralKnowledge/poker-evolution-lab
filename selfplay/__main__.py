@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import os
 
@@ -79,7 +80,33 @@ def main(argv=None):
     oe.add_argument("compare_dir")
     oe.add_argument("--out", required=True)
     oe.add_argument("--workers", type=int, default=4)
+    hi = sub.add_parser("hiit", help="Hidden Information Intelligence Test on a recorded run (slot 0)")
+    hi.add_argument("run_dir")
+    hi.add_argument("--out", required=True)
+    hi.add_argument("--rate", type=float, default=0.3)
+    hi.add_argument("--repeats", type=int, default=6)
+    hi.add_argument("--workers", type=int, default=4)
+    hi.add_argument("--reader", help="extra read-only reader arm, module:function (see hiit.HIITProbe._reader)")
     a = ap.parse_args(argv)
+    if a.cmd == "hiit":
+        from .investigate import hiit
+        rows, cf, same, n, unm = hiit.collect(a.run_dir, rate=a.rate, repeats=a.repeats, workers=a.workers,
+                                              reader=a.reader)
+        res = hiit.analyse(rows, cf, same, n, unm)
+        from poker.reference import CURRENT
+        res["fold_prediction"] = hiit.fold_prediction(a.run_dir, CURRENT)
+        res["run_dir"] = a.run_dir
+        with gzip.open(a.out.replace(".json", "_rows.jsonl.gz"), "wt") as f:
+            for x in rows:
+                f.write(json.dumps(x) + "\n")
+        with gzip.open(a.out.replace(".json", "_cf.jsonl.gz"), "wt") as f:
+            for x in cf:
+                f.write(json.dumps(x) + "\n")
+        json.dump(res, open(a.out, "w"), indent=1, default=str)
+        v = res["call_fold_value"]
+        print(json.dumps({"n": res["probed_decisions"], "identical": [same, n], "unmapped": unm,
+                          "behaviour_value": v["behaviour_value_A_minus_C_all"], "oracle_gap": v["oracle_gap_B_minus_A"]}))
+        return
     if a.cmd == "o2eval":
         from .investigate import o2eval
         ev = o2eval.evaluate(a.compare_dir, a.workers)

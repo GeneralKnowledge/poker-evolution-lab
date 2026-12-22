@@ -148,3 +148,17 @@ def test_o2_changes_only_its_own_equity():
     inputs = [d["why"].get("equity_input") for d in rec["decisions"] if d["e"] == 0 and isinstance(d["why"], dict)
               and "eq" in d["why"]]
     assert inputs and inputs.count("observer") >= 0.9 * len(inputs)
+
+
+def test_hiit_conditions(tiny):
+    """HIIT: probes leave the replay identical; the oracle's equity tracks the truth; size never moves L1.1."""
+    from selfplay.investigate import hiit
+    d, _ = tiny
+    rows, cf, same, n, unm = hiit.collect(d, rate=0.2, repeats=2, max_tournaments=2, workers=1)
+    assert same == n == 2 and rows
+    res = hiit.analyse(rows, cf, same, n, unm)
+    eq = res["equity_vs_truth_facing_bet"]
+    if eq["B"]["n"]:
+        assert eq["B"]["mae"] < eq["A"]["mae"]
+    size = res["behavioural_counterfactuals"].get("size", {})
+    assert size.get("n", 0) == 0 or size["share_changed"] == 0
