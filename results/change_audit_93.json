@@ -1,0 +1,1235 @@
+{
+ "fit": "/tmp/ca_92.json",
+ "input": "/tmp/ca_93.json",
+ "detectors": {
+  "D1@2.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.75,
+     "median_delay": 22,
+     "twin_same_window": 0.578
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.773,
+     "median_delay": 19,
+     "twin_same_window": 0.682
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.851,
+     "median_delay": 14,
+     "twin_same_window": 0.69
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.778,
+     "median_delay": 15,
+     "twin_same_window": 0.611
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.815,
+     "median_delay": 18,
+     "twin_same_window": 0.646
+    }
+   },
+   "by_onset": {
+    "30": 0.81,
+    "80": 0.79,
+    "150": 0.848,
+    "250": 0.657
+   },
+   "detected_all": 0.797,
+   "twin_same_window_all": 0.644,
+   "false_alarms_per_100_hands_twins": 1.848,
+   "twin_sessions_with_alarm": 0.524,
+   "fa_by_context_per_100": {
+    "early|10-20": 1.82,
+    "early|20-40": 1.68,
+    "early|40+": 1.59,
+    "early|<10": 1.59,
+    "early|na": 0.0,
+    "hu|10-20": 3.59,
+    "hu|20-40": 2.99,
+    "hu|40+": 2.31,
+    "hu|<10": 2.92,
+    "hu|na": 0.0,
+    "late|10-20": 2.08,
+    "late|20-40": 2.85,
+    "late|40+": 2.91,
+    "late|<10": 2.1,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 1.85,
+    "outside": 1.4
+   }
+  },
+  "D1@2.5": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.391,
+     "median_delay": 23,
+     "twin_same_window": 0.281
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.53,
+     "median_delay": 25,
+     "twin_same_window": 0.303
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.586,
+     "median_delay": 23,
+     "twin_same_window": 0.368
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.444,
+     "median_delay": 25,
+     "twin_same_window": 0.333
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.431,
+     "median_delay": 21,
+     "twin_same_window": 0.308
+    }
+   },
+   "by_onset": {
+    "30": 0.405,
+    "80": 0.516,
+    "150": 0.582,
+    "250": 0.4
+   },
+   "detected_all": 0.483,
+   "twin_same_window_all": 0.322,
+   "false_alarms_per_100_hands_twins": 0.684,
+   "twin_sessions_with_alarm": 0.246,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.6,
+    "early|20-40": 0.59,
+    "early|40+": 0.49,
+    "early|<10": 0.74,
+    "early|na": 0.0,
+    "hu|10-20": 1.3,
+    "hu|20-40": 1.41,
+    "hu|40+": 0.5,
+    "hu|<10": 1.26,
+    "hu|na": 0.0,
+    "late|10-20": 1.1,
+    "late|20-40": 1.09,
+    "late|40+": 1.15,
+    "late|<10": 0.75,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.61,
+    "outside": 0.42
+   }
+  },
+  "D1@3.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.141,
+     "median_delay": 27,
+     "twin_same_window": 0.094
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.197,
+     "median_delay": 36,
+     "twin_same_window": 0.152
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.333,
+     "median_delay": 23,
+     "twin_same_window": 0.218
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.153,
+     "median_delay": 28,
+     "twin_same_window": 0.125
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.169,
+     "median_delay": 16,
+     "twin_same_window": 0.154
+    }
+   },
+   "by_onset": {
+    "30": 0.181,
+    "80": 0.202,
+    "150": 0.266,
+    "250": 0.171
+   },
+   "detected_all": 0.206,
+   "twin_same_window_all": 0.153,
+   "false_alarms_per_100_hands_twins": 0.224,
+   "twin_sessions_with_alarm": 0.091,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.14,
+    "early|20-40": 0.17,
+    "early|40+": 0.16,
+    "early|<10": 0.27,
+    "early|na": 0.0,
+    "hu|10-20": 0.46,
+    "hu|20-40": 0.46,
+    "hu|40+": 0.06,
+    "hu|<10": 0.21,
+    "hu|na": 0.0,
+    "late|10-20": 0.4,
+    "late|20-40": 0.45,
+    "late|40+": 0.44,
+    "late|<10": 0.22,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.18,
+    "outside": 0.14
+   }
+  },
+  "D1@4.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.031,
+     "median_delay": 52,
+     "twin_same_window": 0.016
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.015,
+     "median_delay": 2,
+     "twin_same_window": 0.015
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.103,
+     "median_delay": 30,
+     "twin_same_window": 0.034
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.0,
+     "median_delay": null,
+     "twin_same_window": 0.014
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.015,
+     "median_delay": 22,
+     "twin_same_window": 0.031
+    }
+   },
+   "by_onset": {
+    "30": 0.009,
+    "80": 0.024,
+    "150": 0.076,
+    "250": 0.086
+   },
+   "detected_all": 0.037,
+   "twin_same_window_all": 0.023,
+   "false_alarms_per_100_hands_twins": 0.016,
+   "twin_sessions_with_alarm": 0.007,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.0,
+    "early|20-40": 0.02,
+    "early|40+": 0.01,
+    "early|<10": 0.0,
+    "early|na": 0.0,
+    "hu|10-20": 0.0,
+    "hu|20-40": 0.03,
+    "hu|40+": 0.0,
+    "hu|<10": 0.0,
+    "hu|na": 0.0,
+    "late|10-20": 0.05,
+    "late|20-40": 0.05,
+    "late|40+": 0.04,
+    "late|<10": 0.03,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.06,
+    "outside": 0.01
+   }
+  },
+  "D2@2.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.734,
+     "median_delay": 23,
+     "twin_same_window": 0.484
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.621,
+     "median_delay": 19,
+     "twin_same_window": 0.5
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.793,
+     "median_delay": 17,
+     "twin_same_window": 0.586
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.694,
+     "median_delay": 26,
+     "twin_same_window": 0.569
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.754,
+     "median_delay": 17,
+     "twin_same_window": 0.554
+    }
+   },
+   "by_onset": {
+    "30": 0.698,
+    "80": 0.734,
+    "150": 0.81,
+    "250": 0.571
+   },
+   "detected_all": 0.723,
+   "twin_same_window_all": 0.542,
+   "false_alarms_per_100_hands_twins": 1.402,
+   "twin_sessions_with_alarm": 0.438,
+   "fa_by_context_per_100": {
+    "early|10-20": 1.63,
+    "early|20-40": 1.55,
+    "early|40+": 1.34,
+    "early|<10": 1.51,
+    "early|na": 0.0,
+    "hu|10-20": 1.99,
+    "hu|20-40": 2.44,
+    "hu|40+": 2.31,
+    "hu|<10": 1.72,
+    "hu|na": 0.0,
+    "late|10-20": 1.51,
+    "late|20-40": 1.78,
+    "late|40+": 1.96,
+    "late|<10": 1.65,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 1.4,
+    "outside": 0.93
+   }
+  },
+  "D2@2.5": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.281,
+     "median_delay": 24,
+     "twin_same_window": 0.203
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.439,
+     "median_delay": 24,
+     "twin_same_window": 0.227
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.54,
+     "median_delay": 21,
+     "twin_same_window": 0.253
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.25,
+     "median_delay": 27,
+     "twin_same_window": 0.236
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.4,
+     "median_delay": 22,
+     "twin_same_window": 0.308
+    }
+   },
+   "by_onset": {
+    "30": 0.362,
+    "80": 0.395,
+    "150": 0.43,
+    "250": 0.371
+   },
+   "detected_all": 0.39,
+   "twin_same_window_all": 0.246,
+   "false_alarms_per_100_hands_twins": 0.501,
+   "twin_sessions_with_alarm": 0.19,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.67,
+    "early|20-40": 0.6,
+    "early|40+": 0.52,
+    "early|<10": 0.58,
+    "early|na": 0.0,
+    "hu|10-20": 0.6,
+    "hu|20-40": 0.84,
+    "hu|40+": 0.38,
+    "hu|<10": 0.6,
+    "hu|na": 0.0,
+    "late|10-20": 0.43,
+    "late|20-40": 0.68,
+    "late|40+": 0.75,
+    "late|<10": 0.31,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.48,
+    "outside": 0.31
+   }
+  },
+  "D2@3.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.172,
+     "median_delay": 20,
+     "twin_same_window": 0.031
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.106,
+     "median_delay": 23,
+     "twin_same_window": 0.136
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.241,
+     "median_delay": 32,
+     "twin_same_window": 0.138
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.056,
+     "median_delay": 48,
+     "twin_same_window": 0.125
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.154,
+     "median_delay": 20,
+     "twin_same_window": 0.154
+    }
+   },
+   "by_onset": {
+    "30": 0.112,
+    "80": 0.194,
+    "150": 0.152,
+    "250": 0.114
+   },
+   "detected_all": 0.15,
+   "twin_same_window_all": 0.119,
+   "false_alarms_per_100_hands_twins": 0.156,
+   "twin_sessions_with_alarm": 0.067,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.19,
+    "early|20-40": 0.2,
+    "early|40+": 0.17,
+    "early|<10": 0.23,
+    "early|na": 0.0,
+    "hu|10-20": 0.25,
+    "hu|20-40": 0.16,
+    "hu|40+": 0.06,
+    "hu|<10": 0.11,
+    "hu|na": 0.0,
+    "late|10-20": 0.14,
+    "late|20-40": 0.2,
+    "late|40+": 0.22,
+    "late|<10": 0.11,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.11,
+    "outside": 0.09
+   }
+  },
+  "D2@4.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.031,
+     "median_delay": 53,
+     "twin_same_window": 0.0
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.0,
+     "median_delay": null,
+     "twin_same_window": 0.0
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.023,
+     "median_delay": 53,
+     "twin_same_window": 0.011
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.0,
+     "median_delay": null,
+     "twin_same_window": 0.014
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.015,
+     "median_delay": 23,
+     "twin_same_window": 0.015
+    }
+   },
+   "by_onset": {
+    "30": 0.017,
+    "80": 0.008,
+    "150": 0.013,
+    "250": 0.029
+   },
+   "detected_all": 0.014,
+   "twin_same_window_all": 0.008,
+   "false_alarms_per_100_hands_twins": 0.01,
+   "twin_sessions_with_alarm": 0.004,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.0,
+    "early|20-40": 0.01,
+    "early|40+": 0.01,
+    "early|<10": 0.0,
+    "early|na": 0.0,
+    "hu|10-20": 0.05,
+    "hu|20-40": 0.0,
+    "hu|40+": 0.06,
+    "hu|<10": 0.0,
+    "hu|na": 0.0,
+    "late|10-20": 0.0,
+    "late|20-40": 0.01,
+    "late|40+": 0.0,
+    "late|<10": 0.0,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.0,
+    "outside": 0.01
+   }
+  },
+  "D2s@2.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.734,
+     "median_delay": 23,
+     "twin_same_window": 0.484
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.621,
+     "median_delay": 17,
+     "twin_same_window": 0.5
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.793,
+     "median_delay": 16,
+     "twin_same_window": 0.586
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.694,
+     "median_delay": 26,
+     "twin_same_window": 0.569
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.754,
+     "median_delay": 17,
+     "twin_same_window": 0.554
+    }
+   },
+   "by_onset": {
+    "30": 0.698,
+    "80": 0.734,
+    "150": 0.81,
+    "250": 0.571
+   },
+   "detected_all": 0.723,
+   "twin_same_window_all": 0.542,
+   "false_alarms_per_100_hands_twins": 1.412,
+   "twin_sessions_with_alarm": 0.439,
+   "fa_by_context_per_100": {
+    "early|10-20": 1.66,
+    "early|20-40": 1.54,
+    "early|40+": 1.34,
+    "early|<10": 1.51,
+    "early|na": 0.0,
+    "hu|10-20": 1.99,
+    "hu|20-40": 2.5,
+    "hu|40+": 2.31,
+    "hu|<10": 1.76,
+    "hu|na": 0.0,
+    "late|10-20": 1.57,
+    "late|20-40": 1.77,
+    "late|40+": 1.99,
+    "late|<10": 1.65,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 1.41,
+    "outside": 0.94
+   }
+  },
+  "D2s@2.5": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.281,
+     "median_delay": 24,
+     "twin_same_window": 0.203
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.439,
+     "median_delay": 24,
+     "twin_same_window": 0.242
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.54,
+     "median_delay": 21,
+     "twin_same_window": 0.264
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.264,
+     "median_delay": 27,
+     "twin_same_window": 0.236
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.4,
+     "median_delay": 22,
+     "twin_same_window": 0.308
+    }
+   },
+   "by_onset": {
+    "30": 0.362,
+    "80": 0.395,
+    "150": 0.43,
+    "250": 0.4
+   },
+   "detected_all": 0.393,
+   "twin_same_window_all": 0.251,
+   "false_alarms_per_100_hands_twins": 0.504,
+   "twin_sessions_with_alarm": 0.191,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.67,
+    "early|20-40": 0.6,
+    "early|40+": 0.52,
+    "early|<10": 0.58,
+    "early|na": 0.0,
+    "hu|10-20": 0.6,
+    "hu|20-40": 0.87,
+    "hu|40+": 0.38,
+    "hu|<10": 0.6,
+    "hu|na": 0.0,
+    "late|10-20": 0.45,
+    "late|20-40": 0.68,
+    "late|40+": 0.75,
+    "late|<10": 0.31,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.48,
+    "outside": 0.32
+   }
+  },
+  "D2s@3.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.172,
+     "median_delay": 20,
+     "twin_same_window": 0.031
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.106,
+     "median_delay": 23,
+     "twin_same_window": 0.136
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.241,
+     "median_delay": 32,
+     "twin_same_window": 0.138
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.056,
+     "median_delay": 48,
+     "twin_same_window": 0.125
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.154,
+     "median_delay": 20,
+     "twin_same_window": 0.154
+    }
+   },
+   "by_onset": {
+    "30": 0.112,
+    "80": 0.194,
+    "150": 0.152,
+    "250": 0.114
+   },
+   "detected_all": 0.15,
+   "twin_same_window_all": 0.119,
+   "false_alarms_per_100_hands_twins": 0.157,
+   "twin_sessions_with_alarm": 0.067,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.19,
+    "early|20-40": 0.2,
+    "early|40+": 0.18,
+    "early|<10": 0.23,
+    "early|na": 0.0,
+    "hu|10-20": 0.25,
+    "hu|20-40": 0.16,
+    "hu|40+": 0.06,
+    "hu|<10": 0.11,
+    "hu|na": 0.0,
+    "late|10-20": 0.14,
+    "late|20-40": 0.2,
+    "late|40+": 0.22,
+    "late|<10": 0.11,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.11,
+    "outside": 0.09
+   }
+  },
+  "D2s@4.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.031,
+     "median_delay": 53,
+     "twin_same_window": 0.0
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.0,
+     "median_delay": null,
+     "twin_same_window": 0.0
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.023,
+     "median_delay": 53,
+     "twin_same_window": 0.011
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.0,
+     "median_delay": null,
+     "twin_same_window": 0.014
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.015,
+     "median_delay": 23,
+     "twin_same_window": 0.015
+    }
+   },
+   "by_onset": {
+    "30": 0.017,
+    "80": 0.008,
+    "150": 0.013,
+    "250": 0.029
+   },
+   "detected_all": 0.014,
+   "twin_same_window_all": 0.008,
+   "false_alarms_per_100_hands_twins": 0.01,
+   "twin_sessions_with_alarm": 0.004,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.0,
+    "early|20-40": 0.01,
+    "early|40+": 0.01,
+    "early|<10": 0.0,
+    "early|na": 0.0,
+    "hu|10-20": 0.05,
+    "hu|20-40": 0.0,
+    "hu|40+": 0.06,
+    "hu|<10": 0.0,
+    "hu|na": 0.0,
+    "late|10-20": 0.0,
+    "late|20-40": 0.01,
+    "late|40+": 0.0,
+    "late|<10": 0.0,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.0,
+    "outside": 0.01
+   }
+  },
+  "D3@2.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.719,
+     "median_delay": 26,
+     "twin_same_window": 0.5
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.773,
+     "median_delay": 17,
+     "twin_same_window": 0.576
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.816,
+     "median_delay": 16,
+     "twin_same_window": 0.609
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.708,
+     "median_delay": 25,
+     "twin_same_window": 0.569
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.769,
+     "median_delay": 16,
+     "twin_same_window": 0.615
+    }
+   },
+   "by_onset": {
+    "30": 0.741,
+    "80": 0.782,
+    "150": 0.81,
+    "250": 0.629
+   },
+   "detected_all": 0.76,
+   "twin_same_window_all": 0.576,
+   "false_alarms_per_100_hands_twins": 1.497,
+   "twin_sessions_with_alarm": 0.456,
+   "fa_by_context_per_100": {
+    "early|10-20": 1.44,
+    "early|20-40": 1.64,
+    "early|40+": 1.43,
+    "early|<10": 1.51,
+    "early|na": 0.0,
+    "hu|10-20": 2.56,
+    "hu|20-40": 2.55,
+    "hu|40+": 2.63,
+    "hu|<10": 2.1,
+    "hu|na": 0.0,
+    "late|10-20": 1.69,
+    "late|20-40": 1.76,
+    "late|40+": 2.01,
+    "late|<10": 1.68,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 1.37,
+    "outside": 1.05
+   }
+  },
+  "D3@2.5": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.328,
+     "median_delay": 39,
+     "twin_same_window": 0.203
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.409,
+     "median_delay": 25,
+     "twin_same_window": 0.258
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.517,
+     "median_delay": 20,
+     "twin_same_window": 0.287
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.292,
+     "median_delay": 27,
+     "twin_same_window": 0.264
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.431,
+     "median_delay": 20,
+     "twin_same_window": 0.354
+    }
+   },
+   "by_onset": {
+    "30": 0.31,
+    "80": 0.411,
+    "150": 0.519,
+    "250": 0.4
+   },
+   "detected_all": 0.401,
+   "twin_same_window_all": 0.274,
+   "false_alarms_per_100_hands_twins": 0.56,
+   "twin_sessions_with_alarm": 0.208,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.74,
+    "early|20-40": 0.68,
+    "early|40+": 0.58,
+    "early|<10": 0.7,
+    "early|na": 0.0,
+    "hu|10-20": 0.92,
+    "hu|20-40": 0.87,
+    "hu|40+": 0.5,
+    "hu|<10": 0.84,
+    "hu|na": 0.0,
+    "late|10-20": 0.43,
+    "late|20-40": 0.68,
+    "late|40+": 0.69,
+    "late|<10": 0.28,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.46,
+    "outside": 0.37
+   }
+  },
+  "D3@3.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.141,
+     "median_delay": 41,
+     "twin_same_window": 0.062
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.152,
+     "median_delay": 36,
+     "twin_same_window": 0.152
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.287,
+     "median_delay": 22,
+     "twin_same_window": 0.138
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.056,
+     "median_delay": 48,
+     "twin_same_window": 0.139
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.2,
+     "median_delay": 17,
+     "twin_same_window": 0.138
+    }
+   },
+   "by_onset": {
+    "30": 0.147,
+    "80": 0.177,
+    "150": 0.228,
+    "250": 0.114
+   },
+   "detected_all": 0.172,
+   "twin_same_window_all": 0.127,
+   "false_alarms_per_100_hands_twins": 0.177,
+   "twin_sessions_with_alarm": 0.074,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.17,
+    "early|20-40": 0.21,
+    "early|40+": 0.19,
+    "early|<10": 0.35,
+    "early|na": 0.0,
+    "hu|10-20": 0.32,
+    "hu|20-40": 0.19,
+    "hu|40+": 0.13,
+    "hu|<10": 0.13,
+    "hu|na": 0.0,
+    "late|10-20": 0.17,
+    "late|20-40": 0.22,
+    "late|40+": 0.29,
+    "late|<10": 0.08,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.11,
+    "outside": 0.1
+   }
+  },
+  "D3@4.0": {
+   "by_kind": {
+    "trait_on": {
+     "judged": 64,
+     "detected": 0.047,
+     "median_delay": 19,
+     "twin_same_window": 0.0
+    },
+    "drift": {
+     "judged": 66,
+     "detected": 0.0,
+     "median_delay": null,
+     "twin_same_window": 0.0
+    },
+    "style_big": {
+     "judged": 87,
+     "detected": 0.034,
+     "median_delay": 38,
+     "twin_same_window": 0.011
+    },
+    "style_small": {
+     "judged": 72,
+     "detected": 0.0,
+     "median_delay": null,
+     "twin_same_window": 0.014
+    },
+    "temporary": {
+     "judged": 65,
+     "detected": 0.015,
+     "median_delay": 23,
+     "twin_same_window": 0.015
+    }
+   },
+   "by_onset": {
+    "30": 0.026,
+    "80": 0.008,
+    "150": 0.025,
+    "250": 0.029
+   },
+   "detected_all": 0.02,
+   "twin_same_window_all": 0.008,
+   "false_alarms_per_100_hands_twins": 0.011,
+   "twin_sessions_with_alarm": 0.005,
+   "fa_by_context_per_100": {
+    "early|10-20": 0.0,
+    "early|20-40": 0.01,
+    "early|40+": 0.01,
+    "early|<10": 0.0,
+    "early|na": 0.0,
+    "hu|10-20": 0.05,
+    "hu|20-40": 0.0,
+    "hu|40+": 0.0,
+    "hu|<10": 0.02,
+    "hu|na": 0.0,
+    "late|10-20": 0.0,
+    "late|20-40": 0.01,
+    "late|40+": 0.01,
+    "late|<10": 0.0,
+    "late|na": 0.0
+   },
+   "tilt_prone_alarms_per_100": {
+    "in_state_window": 0.0,
+    "outside": 0.01
+   }
+  }
+ },
+ "oracle_known_change_point": {
+  "public_30": {
+   "trait_on": {
+    "n": 58,
+    "changer": 0.086,
+    "twin_chance": 0.052
+   },
+   "drift": {
+    "n": 54,
+    "changer": 0.148,
+    "twin_chance": 0.167
+   },
+   "style_big": {
+    "n": 78,
+    "changer": 0.372,
+    "twin_chance": 0.154
+   },
+   "style_small": {
+    "n": 60,
+    "changer": 0.15,
+    "twin_chance": 0.083
+   },
+   "temporary": {
+    "n": 56,
+    "changer": 0.357,
+    "twin_chance": 0.196
+   }
+  },
+  "public_60": {
+   "style_big": {
+    "n": 64,
+    "changer": 0.375,
+    "twin_chance": 0.297
+   },
+   "drift": {
+    "n": 40,
+    "changer": 0.15,
+    "twin_chance": 0.2
+   },
+   "trait_on": {
+    "n": 48,
+    "changer": 0.208,
+    "twin_chance": 0.167
+   },
+   "style_small": {
+    "n": 51,
+    "changer": 0.333,
+    "twin_chance": 0.137
+   }
+  },
+  "public_120": {
+   "trait_on": {
+    "n": 31,
+    "changer": 0.129,
+    "twin_chance": 0.129
+   },
+   "style_big": {
+    "n": 34,
+    "changer": 0.412,
+    "twin_chance": 0.235
+   },
+   "style_small": {
+    "n": 23,
+    "changer": 0.391,
+    "twin_chance": 0.174
+   },
+   "drift": {
+    "n": 24,
+    "changer": 0.25,
+    "twin_chance": 0.167
+   }
+  },
+  "public_250": {
+   "style_small": {
+    "n": 2,
+    "changer": 0.0,
+    "twin_chance": 0.0
+   },
+   "drift": {
+    "n": 1,
+    "changer": 0.0,
+    "twin_chance": 0.0
+   },
+   "style_big": {
+    "n": 1,
+    "changer": 1.0,
+    "twin_chance": 0.0
+   },
+   "trait_on": {
+    "n": 2,
+    "changer": 0.5,
+    "twin_chance": 0.0
+   }
+  },
+  "full_30": {
+   "trait_on": {
+    "n": 58,
+    "changer": 0.121,
+    "twin_chance": 0.052
+   },
+   "drift": {
+    "n": 54,
+    "changer": 0.074,
+    "twin_chance": 0.111
+   },
+   "style_big": {
+    "n": 78,
+    "changer": 0.308,
+    "twin_chance": 0.064
+   },
+   "style_small": {
+    "n": 60,
+    "changer": 0.1,
+    "twin_chance": 0.05
+   },
+   "temporary": {
+    "n": 56,
+    "changer": 0.375,
+    "twin_chance": 0.089
+   }
+  },
+  "full_60": {
+   "style_big": {
+    "n": 64,
+    "changer": 0.281,
+    "twin_chance": 0.078
+   },
+   "drift": {
+    "n": 40,
+    "changer": 0.1,
+    "twin_chance": 0.175
+   },
+   "trait_on": {
+    "n": 48,
+    "changer": 0.104,
+    "twin_chance": 0.125
+   },
+   "style_small": {
+    "n": 51,
+    "changer": 0.157,
+    "twin_chance": 0.039
+   }
+  },
+  "full_120": {
+   "trait_on": {
+    "n": 31,
+    "changer": 0.161,
+    "twin_chance": 0.0
+   },
+   "style_big": {
+    "n": 34,
+    "changer": 0.353,
+    "twin_chance": 0.088
+   },
+   "style_small": {
+    "n": 23,
+    "changer": 0.217,
+    "twin_chance": 0.0
+   },
+   "drift": {
+    "n": 24,
+    "changer": 0.208,
+    "twin_chance": 0.0
+   }
+  },
+  "full_250": {
+   "style_small": {
+    "n": 2,
+    "changer": 0.0,
+    "twin_chance": 0.0
+   },
+   "drift": {
+    "n": 1,
+    "changer": 0.0,
+    "twin_chance": 0.0
+   },
+   "style_big": {
+    "n": 1,
+    "changer": 1.0,
+    "twin_chance": 0.0
+   },
+   "trait_on": {
+    "n": 2,
+    "changer": 0.0,
+    "twin_chance": 0.0
+   }
+  }
+ },
+ "hands_per_player_sng": 45.1
+}

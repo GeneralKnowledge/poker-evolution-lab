@@ -30,3 +30,10 @@ sessions. It is NOT evidence about human players or about traits whose mechanism
   overconfidence+sunk cost 0/84/16%. The observer ranks well and rarely invents traits, but at a decision
   threshold it usually commits to one trait of an overlapping pair and stays near the prior on the other. So
   "reliable" holds for ranking and false alarms, not yet for naming every trait a player has.
+
+## Milestone record (user, 22 Dec 13:29)
+Accepted as observer only. v2 ranks and calibrates evidence for the five gated traits after accumulated play; it
+does NOT recover a player's complete trait profile and must not be described that way. Joint naming is a
+documented limitation, not a failed gate (e.g. overconfidence + sunk cost: both named in none of the players
+carrying that pair at 0.5). Carried forward to change detection: consume posterior evidence and uncertainty, never
+a 0.5 label; a behaviour change may be reported without naming its cause; confounded explanations stay ambiguous.
