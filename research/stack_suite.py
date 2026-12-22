@@ -217,6 +217,15 @@ def shove_width_for(stack_bb, seat=None, n=6, scale=1.0):
     return shove_width(stack_bb, position(seat, n) if seat is not None else "BTN", scale)
 
 
+def _responder(opp, seat, r):
+    """`field:<name>` = each non-hero seat plays a spec drawn from that Level 1 field (milestone 5 re-check:
+    judge decisions against the populations L1.1 is actually measured on); otherwise opp itself."""
+    if opp.startswith("field:"):
+        from research.level1_fields import FIELDS
+        return r.choice(FIELDS[opp[6:]])
+    return opp
+
+
 def run_variant(job):
     (name, hero_seat, cls, ante, stage, opp, agents, R, choices, seed) = job
     sc = SCENARIOS[name]
@@ -249,7 +258,7 @@ def run_variant(job):
                 plans = prefix + ([root] if root is not None else [])
                 seats.append(Seat(plans, then, stop_at=len(prefix) if root is None else None))
             else:
-                seats.append(Seat([pre[s][0]] if s in pre else [], make(opp, r.randrange(2**31))))
+                seats.append(Seat([pre[s][0]] if s in pre else [], make(_responder(opp, s, r), r.randrange(2**31))))
         try:
             rec = play_hand(seats, deck, sb=BB // 2, bb=BB, ante=int(ante * BB), stacks=stacks, tournament=True,
                             context=ctx)

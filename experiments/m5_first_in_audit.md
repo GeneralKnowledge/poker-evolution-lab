@@ -36,3 +36,25 @@ shows it is the dominant first-in error, not only a reraise-response problem.
   dev. Everything else is L1.1.
 - F2: small blind first in with only the big blind left (complete / all in / fold), after F1.
 - O2 (opponent-model input) stays in the self-play thread, unbundled. Sizing, MC precision: later, separate.
+
+## Re-check against the Level 1 fields (dev seed 98, user card 16:22)
+Same grid, but every responder seat plays a spec drawn from one of the nine Level 1 fields
+(`--opponents field:<name>`; stack_suite `_responder`), 120 rollouts, 3,780 spots. Output
+results/m5_open_fields_98.json.
+
+**Validation against F1's real result.** Replaying F1 on the stored root values: value vs L1.1's own choice
+-0.008 (8 bb), -0.012 (11 bb), -0.017 (15 bb) buy-ins per spot, the same sign and order as F1's tournament
+payout (-0.018 / -0.037 / -0.047); the competent field is the one field where F1 gains (+0.06; SNG +0.01 to
++0.05), fit-or-fold among the worst (-0.037; SNG -0.06 to -0.14). The field grid ranks F1 correctly; the
+generic grid did not.
+
+**What survives.** First-in regret halves (0.024 per spot vs 0.047 on the generic grid) and changes shape:
+- open instead of all in: 39%, concentrated in the competent field (regret 0.066 there, 0.010-0.031 elsewhere);
+- **open instead of fold: 37%**, and 78% of that at the bubble, 67% from the cutoff, at every depth (5-20 bb),
+  in most fields (worst weak_lag); the weakest hands in L1.1's opening range (33, K3o, Q5s, A2o, T7s);
+- open instead of complete from the small blind: 9%.
+Opening is right far more often against these fields than the generic grid said (best in 47% of spots vs 22%).
+
+**Next candidate (proposed): F3, bubble open-range tightening.** First in at the bubble (four left, three
+paid), not from the small blind: fold the weakest part of L1.1's opening range; everything else unchanged.
+Screened on tournament payout first; the field grid is the pre-check, not the evidence.
