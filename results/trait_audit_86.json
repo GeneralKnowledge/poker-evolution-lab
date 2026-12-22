@@ -1,0 +1,1130 @@
+{
+ "seed": 86,
+ "preset": "deep200",
+ "blocks": 20,
+ "profiles": {
+  "ace_believer": {
+   "truth": [
+    "ace_attachment",
+    "fit_or_fold"
+   ],
+   "hands": 104.8,
+   "opps_per_session": {
+    "ace_attachment": 3.37,
+    "fit_or_fold": 1.92,
+    "concealment": 4.75,
+    "sunk_cost": 0.26,
+    "chase": 0.87,
+    "good_fold": 1.9,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "fires_per_session": {
+    "ace_attachment": 2.76,
+    "fit_or_fold": 1.38,
+    "concealment": 0.0,
+    "sunk_cost": 0.0,
+    "chase": 0.0,
+    "good_fold": 0.0,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "n_per_session": {
+    "ace_attachment": {
+     "pub": 4.9,
+     "full": 6.6
+    },
+    "fit_or_fold": {
+     "pub": 8.2,
+     "full": 5.9
+    },
+    "concealment": {
+     "pub": 2.7,
+     "full": 7.3
+    },
+    "sunk_cost": {
+     "pub": 6.3,
+     "full": 0.3
+    },
+    "chase": {
+     "pub": 6.3,
+     "full": 2.5
+    },
+    "good_fold": {
+     "pub": 0.0,
+     "full": 3.7
+    }
+   }
+  },
+  "wild_slowplayer": {
+   "truth": [
+    "concealment"
+   ],
+   "hands": 64.2,
+   "opps_per_session": {
+    "ace_attachment": 2.36,
+    "fit_or_fold": 1.52,
+    "concealment": 3.8,
+    "sunk_cost": 0.28,
+    "chase": 0.8,
+    "good_fold": 1.78,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "fires_per_session": {
+    "ace_attachment": 0.0,
+    "fit_or_fold": 0.0,
+    "concealment": 1.86,
+    "sunk_cost": 0.0,
+    "chase": 0.0,
+    "good_fold": 0.0,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "n_per_session": {
+    "ace_attachment": {
+     "pub": 3.2,
+     "full": 4.6
+    },
+    "fit_or_fold": {
+     "pub": 7.8,
+     "full": 4.7
+    },
+    "concealment": {
+     "pub": 2.7,
+     "full": 5.0
+    },
+    "sunk_cost": {
+     "pub": 5.7,
+     "full": 0.2
+    },
+    "chase": {
+     "pub": 5.7,
+     "full": 2.4
+    },
+    "good_fold": {
+     "pub": 0.0,
+     "full": 3.9
+    }
+   }
+  },
+  "frightened_tight": {
+   "truth": [
+    "fear"
+   ],
+   "hands": 99.4,
+   "opps_per_session": {
+    "ace_attachment": 3.33,
+    "fit_or_fold": 1.33,
+    "concealment": 4.16,
+    "sunk_cost": 0.35,
+    "chase": 0.72,
+    "good_fold": 1.49,
+    "tilt": 0.0,
+    "fear": 2.58,
+    "overconfidence": 0.0
+   },
+   "fires_per_session": {
+    "ace_attachment": 0.0,
+    "fit_or_fold": 0.0,
+    "concealment": 0.0,
+    "sunk_cost": 0.0,
+    "chase": 0.0,
+    "good_fold": 0.0,
+    "tilt": 0.0,
+    "fear": 1.9,
+    "overconfidence": 0.0
+   },
+   "n_per_session": {
+    "ace_attachment": {
+     "pub": 3.2,
+     "full": 6.2
+    },
+    "fit_or_fold": {
+     "pub": 5.8,
+     "full": 4.2
+    },
+    "concealment": {
+     "pub": 2.1,
+     "full": 5.7
+    },
+    "sunk_cost": {
+     "pub": 4.5,
+     "full": 0.2
+    },
+    "chase": {
+     "pub": 4.5,
+     "full": 1.8
+    },
+    "good_fold": {
+     "pub": 0.0,
+     "full": 2.7
+    }
+   }
+  },
+  "impulsive_gambler": {
+   "truth": [
+    "chase",
+    "sunk_cost"
+   ],
+   "hands": 74.6,
+   "opps_per_session": {
+    "ace_attachment": 2.77,
+    "fit_or_fold": 1.55,
+    "concealment": 3.83,
+    "sunk_cost": 0.2,
+    "chase": 0.94,
+    "good_fold": 2.04,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "fires_per_session": {
+    "ace_attachment": 0.0,
+    "fit_or_fold": 0.0,
+    "concealment": 0.0,
+    "sunk_cost": 0.16,
+    "chase": 0.6,
+    "good_fold": 0.45,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "n_per_session": {
+    "ace_attachment": {
+     "pub": 3.0,
+     "full": 5.1
+    },
+    "fit_or_fold": {
+     "pub": 6.4,
+     "full": 4.6
+    },
+    "concealment": {
+     "pub": 2.1,
+     "full": 5.0
+    },
+    "sunk_cost": {
+     "pub": 4.8,
+     "full": 0.2
+    },
+    "chase": {
+     "pub": 4.8,
+     "full": 2.4
+    },
+    "good_fold": {
+     "pub": 0.0,
+     "full": 3.6
+    }
+   }
+  },
+  "tilter": {
+   "truth": [
+    "tilt"
+   ],
+   "hands": 98.8,
+   "opps_per_session": {
+    "ace_attachment": 3.02,
+    "fit_or_fold": 1.35,
+    "concealment": 3.83,
+    "sunk_cost": 0.33,
+    "chase": 0.68,
+    "good_fold": 1.48,
+    "tilt": 3.78,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "fires_per_session": {
+    "ace_attachment": 0.0,
+    "fit_or_fold": 0.0,
+    "concealment": 0.0,
+    "sunk_cost": 0.0,
+    "chase": 0.0,
+    "good_fold": 0.0,
+    "tilt": 2.09,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "n_per_session": {
+    "ace_attachment": {
+     "pub": 3.2,
+     "full": 5.7
+    },
+    "fit_or_fold": {
+     "pub": 5.9,
+     "full": 4.2
+    },
+    "concealment": {
+     "pub": 2.0,
+     "full": 5.2
+    },
+    "sunk_cost": {
+     "pub": 4.5,
+     "full": 0.2
+    },
+    "chase": {
+     "pub": 4.5,
+     "full": 1.8
+    },
+    "good_fold": {
+     "pub": 0.0,
+     "full": 2.8
+    }
+   }
+  },
+  "overconfident": {
+   "truth": [
+    "overconfidence"
+   ],
+   "hands": 57.8,
+   "opps_per_session": {
+    "ace_attachment": 2.33,
+    "fit_or_fold": 1.41,
+    "concealment": 3.92,
+    "sunk_cost": 0.46,
+    "chase": 1.26,
+    "good_fold": 2.23,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 28.16
+   },
+   "fires_per_session": {
+    "ace_attachment": 0.0,
+    "fit_or_fold": 0.0,
+    "concealment": 0.0,
+    "sunk_cost": 0.0,
+    "chase": 0.0,
+    "good_fold": 0.0,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 13.82
+   },
+   "n_per_session": {
+    "ace_attachment": {
+     "pub": 3.9,
+     "full": 4.1
+    },
+    "fit_or_fold": {
+     "pub": 6.2,
+     "full": 4.0
+    },
+    "concealment": {
+     "pub": 2.4,
+     "full": 5.5
+    },
+    "sunk_cost": {
+     "pub": 5.9,
+     "full": 0.3
+    },
+    "chase": {
+     "pub": 5.9,
+     "full": 2.6
+    },
+    "good_fold": {
+     "pub": 0.0,
+     "full": 4.1
+    }
+   }
+  },
+  "sticky_with_big_folds": {
+   "truth": [
+    "good_fold",
+    "sunk_cost"
+   ],
+   "hands": 95.7,
+   "opps_per_session": {
+    "ace_attachment": 3.0,
+    "fit_or_fold": 2.07,
+    "concealment": 5.02,
+    "sunk_cost": 0.29,
+    "chase": 0.98,
+    "good_fold": 2.62,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "fires_per_session": {
+    "ace_attachment": 0.0,
+    "fit_or_fold": 0.0,
+    "concealment": 0.0,
+    "sunk_cost": 0.14,
+    "chase": 0.0,
+    "good_fold": 1.0,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "n_per_session": {
+    "ace_attachment": {
+     "pub": 3.5,
+     "full": 6.0
+    },
+    "fit_or_fold": {
+     "pub": 8.6,
+     "full": 6.2
+    },
+    "concealment": {
+     "pub": 2.5,
+     "full": 6.8
+    },
+    "sunk_cost": {
+     "pub": 5.9,
+     "full": 0.3
+    },
+    "chase": {
+     "pub": 5.9,
+     "full": 2.7
+    },
+    "good_fold": {
+     "pub": 0.0,
+     "full": 4.7
+    }
+   }
+  },
+  "fit_or_fold_nit": {
+   "truth": [
+    "fit_or_fold"
+   ],
+   "hands": 109.7,
+   "opps_per_session": {
+    "ace_attachment": 3.25,
+    "fit_or_fold": 1.77,
+    "concealment": 4.8,
+    "sunk_cost": 0.4,
+    "chase": 0.74,
+    "good_fold": 1.57,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "fires_per_session": {
+    "ace_attachment": 0.0,
+    "fit_or_fold": 1.62,
+    "concealment": 0.0,
+    "sunk_cost": 0.0,
+    "chase": 0.0,
+    "good_fold": 0.0,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "n_per_session": {
+    "ace_attachment": {
+     "pub": 3.5,
+     "full": 6.5
+    },
+    "fit_or_fold": {
+     "pub": 7.0,
+     "full": 5.6
+    },
+    "concealment": {
+     "pub": 2.3,
+     "full": 6.7
+    },
+    "sunk_cost": {
+     "pub": 4.7,
+     "full": 0.2
+    },
+    "chase": {
+     "pub": 4.7,
+     "full": 1.9
+    },
+    "good_fold": {
+     "pub": 0.0,
+     "full": 3.0
+    }
+   }
+  },
+  "trapper": {
+   "truth": [
+    "concealment"
+   ],
+   "hands": 101.7,
+   "opps_per_session": {
+    "ace_attachment": 3.21,
+    "fit_or_fold": 1.6,
+    "concealment": 5.18,
+    "sunk_cost": 0.33,
+    "chase": 0.88,
+    "good_fold": 1.79,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "fires_per_session": {
+    "ace_attachment": 0.0,
+    "fit_or_fold": 0.0,
+    "concealment": 3.44,
+    "sunk_cost": 0.0,
+    "chase": 0.0,
+    "good_fold": 0.0,
+    "tilt": 0.0,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "n_per_session": {
+    "ace_attachment": {
+     "pub": 4.2,
+     "full": 6.3
+    },
+    "fit_or_fold": {
+     "pub": 7.0,
+     "full": 4.8
+    },
+    "concealment": {
+     "pub": 3.0,
+     "full": 7.1
+    },
+    "sunk_cost": {
+     "pub": 5.9,
+     "full": 0.2
+    },
+    "chase": {
+     "pub": 5.9,
+     "full": 2.9
+    },
+    "good_fold": {
+     "pub": 0.0,
+     "full": 3.2
+    }
+   }
+  },
+  "mixed_human": {
+   "truth": [
+    "ace_attachment",
+    "sunk_cost",
+    "tilt"
+   ],
+   "hands": 77.0,
+   "opps_per_session": {
+    "ace_attachment": 2.28,
+    "fit_or_fold": 1.7,
+    "concealment": 4.03,
+    "sunk_cost": 0.23,
+    "chase": 0.73,
+    "good_fold": 2.15,
+    "tilt": 4.78,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "fires_per_session": {
+    "ace_attachment": 0.66,
+    "fit_or_fold": 0.0,
+    "concealment": 0.91,
+    "sunk_cost": 0.08,
+    "chase": 0.0,
+    "good_fold": 0.0,
+    "tilt": 1.49,
+    "fear": 0.0,
+    "overconfidence": 0.0
+   },
+   "n_per_session": {
+    "ace_attachment": {
+     "pub": 3.7,
+     "full": 4.7
+    },
+    "fit_or_fold": {
+     "pub": 7.1,
+     "full": 4.7
+    },
+    "concealment": {
+     "pub": 2.9,
+     "full": 5.9
+    },
+    "sunk_cost": {
+     "pub": 6.0,
+     "full": 0.2
+    },
+    "chase": {
+     "pub": 6.0,
+     "full": 2.5
+    },
+    "good_fold": {
+     "pub": 0.0,
+     "full": 3.9
+    }
+   }
+  }
+ },
+ "pool_rate": {
+  "pub": {
+   "ace_attachment": 0.2194,
+   "fit_or_fold": 0.4763,
+   "concealment": 0.4502,
+   "sunk_cost": 0.0162,
+   "chase": 0.0657,
+   "good_fold": 0.9091
+  },
+  "full": {
+   "ace_attachment": 0.4928,
+   "fit_or_fold": 0.6685,
+   "concealment": 0.2658,
+   "sunk_cost": 0.5427,
+   "chase": 0.6445,
+   "good_fold": 0.3822
+  }
+ },
+ "arms": {
+  "pub_pop": {
+   "one_session_detection": 0.205,
+   "one_session_false_flag": 0.045,
+   "per_signal_profile": {
+    "ace_attachment": {
+     "ace_believer": 0.25,
+     "wild_slowplayer": 0.0,
+     "frightened_tight": 0.0,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.0,
+     "overconfident": 0.048,
+     "sticky_with_big_folds": 0.059,
+     "fit_or_fold_nit": 0.03,
+     "trapper": 0.021,
+     "mixed_human": 0.105
+    },
+    "fit_or_fold": {
+     "ace_believer": 0.116,
+     "wild_slowplayer": 0.0,
+     "frightened_tight": 0.049,
+     "impulsive_gambler": 0.033,
+     "tilter": 0.033,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.042,
+     "fit_or_fold_nit": 0.306,
+     "trapper": 0.028,
+     "mixed_human": 0.014
+    },
+    "sunk_cost": {
+     "ace_believer": 0.058,
+     "wild_slowplayer": 0.088,
+     "frightened_tight": 0.102,
+     "impulsive_gambler": 0.18,
+     "tilter": 0.113,
+     "overconfident": 0.297,
+     "sticky_with_big_folds": 0.131,
+     "fit_or_fold_nit": 0.058,
+     "trapper": 0.09,
+     "mixed_human": 0.167
+    },
+    "chase": {
+     "ace_believer": 0.0,
+     "wild_slowplayer": 0.018,
+     "frightened_tight": 0.02,
+     "impulsive_gambler": 0.12,
+     "tilter": 0.038,
+     "overconfident": 0.062,
+     "sticky_with_big_folds": 0.082,
+     "fit_or_fold_nit": 0.019,
+     "trapper": 0.09,
+     "mixed_human": 0.033
+    },
+    "tilt": {
+     "ace_believer": 0.052,
+     "wild_slowplayer": 0.025,
+     "frightened_tight": 0.055,
+     "impulsive_gambler": 0.031,
+     "tilter": 0.235,
+     "overconfident": 0.066,
+     "sticky_with_big_folds": 0.053,
+     "fit_or_fold_nit": 0.022,
+     "trapper": 0.067,
+     "mixed_human": 0.104
+    },
+    "fear": {
+     "ace_believer": 0.018,
+     "wild_slowplayer": 0.014,
+     "frightened_tight": 0.151,
+     "impulsive_gambler": 0.038,
+     "tilter": 0.0,
+     "overconfident": 0.052,
+     "sticky_with_big_folds": 0.057,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.034
+    },
+    "overconfidence": {
+     "ace_believer": 0.028,
+     "wild_slowplayer": 0.106,
+     "frightened_tight": 0.032,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.032,
+     "overconfident": 0.54,
+     "sticky_with_big_folds": 0.043,
+     "fit_or_fold_nit": 0.016,
+     "trapper": 0.016,
+     "mixed_human": 0.0
+    },
+    "concealment": {
+     "ace_believer": 0.083,
+     "wild_slowplayer": 0.074,
+     "frightened_tight": 0.182,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.077,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.0,
+     "fit_or_fold_nit": 0.154,
+     "trapper": 0.393,
+     "mixed_human": 0.071
+    }
+   }
+  },
+  "pub_twin": {
+   "one_session_detection": 0.094,
+   "one_session_false_flag": 0.016,
+   "per_signal_profile": {
+    "fit_or_fold": {
+     "ace_believer": 0.044,
+     "wild_slowplayer": 0.0,
+     "frightened_tight": 0.027,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.0,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.021,
+     "fit_or_fold_nit": 0.147,
+     "trapper": 0.0,
+     "mixed_human": 0.047
+    },
+    "sunk_cost": {
+     "ace_believer": 0.0,
+     "wild_slowplayer": 0.0,
+     "frightened_tight": 0.0,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.0,
+     "overconfident": 0.031,
+     "sticky_with_big_folds": 0.0,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.0
+    },
+    "chase": {
+     "ace_believer": 0.0,
+     "wild_slowplayer": 0.0,
+     "frightened_tight": 0.0,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.0,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.0,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.0
+    },
+    "tilt": {
+     "ace_believer": 0.052,
+     "wild_slowplayer": 0.025,
+     "frightened_tight": 0.055,
+     "impulsive_gambler": 0.031,
+     "tilter": 0.235,
+     "overconfident": 0.066,
+     "sticky_with_big_folds": 0.053,
+     "fit_or_fold_nit": 0.022,
+     "trapper": 0.067,
+     "mixed_human": 0.104
+    },
+    "fear": {
+     "ace_believer": 0.018,
+     "wild_slowplayer": 0.014,
+     "frightened_tight": 0.151,
+     "impulsive_gambler": 0.038,
+     "tilter": 0.0,
+     "overconfident": 0.052,
+     "sticky_with_big_folds": 0.057,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.034
+    },
+    "overconfidence": {
+     "ace_believer": 0.028,
+     "wild_slowplayer": 0.106,
+     "frightened_tight": 0.032,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.032,
+     "overconfident": 0.54,
+     "sticky_with_big_folds": 0.043,
+     "fit_or_fold_nit": 0.016,
+     "trapper": 0.016,
+     "mixed_human": 0.0
+    },
+    "ace_attachment": {
+     "ace_believer": 0.091,
+     "wild_slowplayer": 0.0,
+     "frightened_tight": 0.0,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.0,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.0,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.077,
+     "mixed_human": 0.0
+    },
+    "concealment": {
+     "ace_believer": 0.0,
+     "wild_slowplayer": 0.0,
+     "frightened_tight": 0.0,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.0,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.0,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.0
+    }
+   }
+  },
+  "full_pop": {
+   "one_session_detection": 0.354,
+   "one_session_false_flag": 0.032,
+   "per_signal_profile": {
+    "ace_attachment": {
+     "ace_believer": 0.69,
+     "wild_slowplayer": 0.019,
+     "frightened_tight": 0.026,
+     "impulsive_gambler": 0.033,
+     "tilter": 0.015,
+     "overconfident": 0.02,
+     "sticky_with_big_folds": 0.039,
+     "fit_or_fold_nit": 0.038,
+     "trapper": 0.026,
+     "mixed_human": 0.14
+    },
+    "fit_or_fold": {
+     "ace_believer": 0.156,
+     "wild_slowplayer": 0.021,
+     "frightened_tight": 0.021,
+     "impulsive_gambler": 0.018,
+     "tilter": 0.021,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.0,
+     "fit_or_fold_nit": 0.377,
+     "trapper": 0.0,
+     "mixed_human": 0.0
+    },
+    "concealment": {
+     "ace_believer": 0.215,
+     "wild_slowplayer": 0.56,
+     "frightened_tight": 0.083,
+     "impulsive_gambler": 0.052,
+     "tilter": 0.074,
+     "overconfident": 0.018,
+     "sticky_with_big_folds": 0.078,
+     "fit_or_fold_nit": 0.069,
+     "trapper": 0.878,
+     "mixed_human": 0.246
+    },
+    "tilt": {
+     "ace_believer": 0.052,
+     "wild_slowplayer": 0.025,
+     "frightened_tight": 0.055,
+     "impulsive_gambler": 0.031,
+     "tilter": 0.235,
+     "overconfident": 0.066,
+     "sticky_with_big_folds": 0.053,
+     "fit_or_fold_nit": 0.022,
+     "trapper": 0.067,
+     "mixed_human": 0.104
+    },
+    "fear": {
+     "ace_believer": 0.018,
+     "wild_slowplayer": 0.014,
+     "frightened_tight": 0.151,
+     "impulsive_gambler": 0.038,
+     "tilter": 0.0,
+     "overconfident": 0.052,
+     "sticky_with_big_folds": 0.057,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.034
+    },
+    "overconfidence": {
+     "ace_believer": 0.028,
+     "wild_slowplayer": 0.106,
+     "frightened_tight": 0.032,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.032,
+     "overconfident": 0.54,
+     "sticky_with_big_folds": 0.043,
+     "fit_or_fold_nit": 0.016,
+     "trapper": 0.016,
+     "mixed_human": 0.0
+    },
+    "chase": {
+     "ace_believer": 0.0,
+     "wild_slowplayer": 0.053,
+     "frightened_tight": 0.0,
+     "impulsive_gambler": 0.125,
+     "tilter": 0.0,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.0,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.0
+    },
+    "good_fold": {
+     "ace_believer": 0.031,
+     "wild_slowplayer": 0.0,
+     "frightened_tight": 0.0,
+     "impulsive_gambler": 0.026,
+     "tilter": 0.0,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.296,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.077
+    }
+   }
+  },
+  "full_twin": {
+   "one_session_detection": 0.255,
+   "one_session_false_flag": 0.03,
+   "per_signal_profile": {
+    "fit_or_fold": {
+     "ace_believer": 0.125,
+     "wild_slowplayer": 0.037,
+     "frightened_tight": 0.056,
+     "impulsive_gambler": 0.043,
+     "tilter": 0.05,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.027,
+     "fit_or_fold_nit": 0.375,
+     "trapper": 0.04,
+     "mixed_human": 0.04
+    },
+    "concealment": {
+     "ace_believer": 0.095,
+     "wild_slowplayer": 0.333,
+     "frightened_tight": 0.033,
+     "impulsive_gambler": 0.031,
+     "tilter": 0.038,
+     "overconfident": 0.032,
+     "sticky_with_big_folds": 0.0,
+     "fit_or_fold_nit": 0.091,
+     "trapper": 0.5,
+     "mixed_human": 0.077
+    },
+    "tilt": {
+     "ace_believer": 0.052,
+     "wild_slowplayer": 0.025,
+     "frightened_tight": 0.055,
+     "impulsive_gambler": 0.031,
+     "tilter": 0.235,
+     "overconfident": 0.066,
+     "sticky_with_big_folds": 0.053,
+     "fit_or_fold_nit": 0.022,
+     "trapper": 0.067,
+     "mixed_human": 0.104
+    },
+    "fear": {
+     "ace_believer": 0.018,
+     "wild_slowplayer": 0.014,
+     "frightened_tight": 0.151,
+     "impulsive_gambler": 0.038,
+     "tilter": 0.0,
+     "overconfident": 0.052,
+     "sticky_with_big_folds": 0.057,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.034
+    },
+    "overconfidence": {
+     "ace_believer": 0.028,
+     "wild_slowplayer": 0.106,
+     "frightened_tight": 0.032,
+     "impulsive_gambler": 0.0,
+     "tilter": 0.032,
+     "overconfident": 0.54,
+     "sticky_with_big_folds": 0.043,
+     "fit_or_fold_nit": 0.016,
+     "trapper": 0.016,
+     "mixed_human": 0.0
+    },
+    "ace_attachment": {
+     "ace_believer": 0.417,
+     "wild_slowplayer": 0.032,
+     "frightened_tight": 0.024,
+     "impulsive_gambler": 0.094,
+     "tilter": 0.0,
+     "overconfident": 0.034,
+     "sticky_with_big_folds": 0.043,
+     "fit_or_fold_nit": 0.073,
+     "trapper": 0.026,
+     "mixed_human": 0.1
+    },
+    "good_fold": {
+     "ace_believer": 0.0,
+     "wild_slowplayer": 0.0,
+     "frightened_tight": 0.0,
+     "impulsive_gambler": 0.077,
+     "tilter": 0.0,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.179,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.0
+    },
+    "chase": {
+     "ace_believer": 0.0,
+     "frightened_tight": 0.0,
+     "impulsive_gambler": 0.0,
+     "overconfident": 0.0,
+     "sticky_with_big_folds": 0.0,
+     "fit_or_fold_nit": 0.0,
+     "trapper": 0.0,
+     "mixed_human": 0.0
+    }
+   }
+  }
+ },
+ "twin_false_flag": {
+  "full": {
+   "ace_attachment": 0.02,
+   "fit_or_fold": 0.003,
+   "concealment": 0.069,
+   "sunk_cost": 0.0,
+   "chase": 0.0,
+   "good_fold": 0.029,
+   "tilt": 0.033,
+   "fear": 0.033,
+   "overconfidence": 0.017
+  },
+  "pub": {
+   "ace_attachment": 0.062,
+   "fit_or_fold": 0.017,
+   "concealment": 0.006,
+   "sunk_cost": 0.107,
+   "chase": 0.047,
+   "good_fold": 0.0,
+   "tilt": 0.033,
+   "fear": 0.033,
+   "overconfidence": 0.017
+  }
+ },
+ "cross_talk": {
+  "pub_pop": {
+   "ace_attachment": {
+    "with": 0.177,
+    "worst_without": [
+     "sticky_with_big_folds",
+     0.059
+    ]
+   },
+   "fit_or_fold": {
+    "with": 0.211,
+    "worst_without": [
+     "frightened_tight",
+     0.049
+    ]
+   },
+   "concealment": {
+    "with": 0.234,
+    "worst_without": [
+     "frightened_tight",
+     0.182
+    ]
+   },
+   "sunk_cost": {
+    "with": 0.159,
+    "worst_without": [
+     "overconfident",
+     0.297
+    ]
+   },
+   "chase": {
+    "with": 0.12,
+    "worst_without": [
+     "trapper",
+     0.09
+    ]
+   },
+   "good_fold": {
+    "with": 0.0,
+    "worst_without": null
+   },
+   "tilt": {
+    "with": 0.169,
+    "worst_without": [
+     "trapper",
+     0.067
+    ]
+   },
+   "fear": {
+    "with": 0.151,
+    "worst_without": [
+     "sticky_with_big_folds",
+     0.057
+    ]
+   },
+   "overconfidence": {
+    "with": 0.54,
+    "worst_without": [
+     "wild_slowplayer",
+     0.106
+    ]
+   }
+  },
+  "full_twin": {
+   "ace_attachment": {
+    "with": 0.259,
+    "worst_without": [
+     "impulsive_gambler",
+     0.094
+    ]
+   },
+   "fit_or_fold": {
+    "with": 0.25,
+    "worst_without": [
+     "frightened_tight",
+     0.056
+    ]
+   },
+   "concealment": {
+    "with": 0.416,
+    "worst_without": [
+     "ace_believer",
+     0.095
+    ]
+   },
+   "sunk_cost": {
+    "with": 0.0,
+    "worst_without": null
+   },
+   "chase": {
+    "with": 0.0,
+    "worst_without": [
+     "ace_believer",
+     0.0
+    ]
+   },
+   "good_fold": {
+    "with": 0.179,
+    "worst_without": [
+     "impulsive_gambler",
+     0.077
+    ]
+   },
+   "tilt": {
+    "with": 0.169,
+    "worst_without": [
+     "trapper",
+     0.067
+    ]
+   },
+   "fear": {
+    "with": 0.151,
+    "worst_without": [
+     "sticky_with_big_folds",
+     0.057
+    ]
+   },
+   "overconfidence": {
+    "with": 0.54,
+    "worst_without": [
+     "wild_slowplayer",
+     0.106
+    ]
+   }
+  }
+ },
+ "tests_per_player": 9,
+ "expected_false_flags_per_player_at_z2": 0.21
+}
