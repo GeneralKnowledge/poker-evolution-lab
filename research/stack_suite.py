@@ -87,6 +87,20 @@ for _bb in (3, 6, 10, 15):
                 stacks=_st, heroes=[_hero], hands=["22", "55", "77", "99", "A5o", "KTs"],
                 pre={_sh: ("a", None)}, roots=["f", "c"], range_scale=_scale)
 SCENARIOS.update(SHOVE_GRID)
+# Milestone 5 audit grid (user 22 Dec 15:06): FIRST-IN decisions (everyone before the hero folds) across the
+# hero's effective stack, position, stage and responders. Covers open-shove / open / fold and, from the small
+# blind, the spot with the big blind still to act (roots include completing, "c").
+OPEN_HANDS = ["A2o", "A8o", "K7o", "K9s", "Q8o", "J9s", "T7s", "86s", "66", "33", "K3o", "Q5s"]
+OPEN_GRID = {}
+for _bb in (5, 8, 11, 15, 20):
+    for _hero in (3, 4, 5, 0):  # HJ, CO, BTN, SB
+        _st = [20, 25, 18, 22, 30, 16]
+        _st[_hero] = _bb
+        _roots = ["f", "c", "r2.2", "a"] if _hero == 0 else ["f", "r2.2", "a"]
+        OPEN_GRID[f"open_{_bb}bb_h{_hero}"] = dict(
+            stacks=_st, heroes=[_hero], hands=OPEN_HANDS, roots=_roots, first_in=True,
+            pre={s: ("f", 1.0) for s in ((2, 3, 4, 5)[: (2, 3, 4, 5).index(_hero)] if _hero else (2, 3, 4, 5))})
+SCENARIOS.update(OPEN_GRID)
 ANTES = (0.0, 0.125)
 STAGES = ("six_left", "bubble")
 OPPONENTS = ("style:tight", "weak:station", "style:aggressive")
@@ -175,6 +189,8 @@ def layout(sc, hero, stage):
     pre = dict(sc["pre"])
     if stage == "bubble":
         keep = [s for s in range(6) if s not in (2, 3)]
+        if sc.get("first_in"):  # seats 2 and 3 do not exist at the bubble: they simply never act
+            pre = {k: v for k, v in pre.items() if k not in (2, 3)}
         if hero in (2, 3) or any(s in (2, 3) for s in pre):
             return None
         m = {s: i for i, s in enumerate(keep)}
@@ -309,7 +325,7 @@ def main():
     ap.add_argument("--rollouts", type=int, default=200)
     ap.add_argument("--choices", type=int, default=20)
     ap.add_argument("--scenarios", nargs="+", default=DEFAULT_SCENARIOS)
-    ap.add_argument("--grid", choices=["shove"], help="run the generated C3 shove-response grid instead")
+    ap.add_argument("--grid", choices=["shove", "open"], help="run a generated grid: C3 shove response, or the milestone 5 first-in audit grid")
     ap.add_argument("--opponents", nargs="+", default=list(OPPONENTS))
     ap.add_argument("--antes", nargs="+", type=float, default=list(ANTES))
     ap.add_argument("--stages", nargs="+", default=list(STAGES))
@@ -320,6 +336,8 @@ def main():
     check_seed(a.seed, allow_confirm=a.confirm)
     if a.grid == "shove":
         a.scenarios = list(SHOVE_GRID)
+    elif a.grid == "open":
+        a.scenarios = list(OPEN_GRID)
     jobs = []
     for name in a.scenarios:
         sc = SCENARIOS[name]
