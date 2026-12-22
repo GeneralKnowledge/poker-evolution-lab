@@ -1,4 +1,4 @@
-# P5-RB1: confidence-weighted range blend — pre-registration DRAFT
+# P5-RB1: confidence-weighted range blend — WITHDRAWN 22 Dec (see p5_action_limit_prereg_draft.md)
 
 Status: **DRAFT, not frozen, nothing run.** Written 22 Dec 2026 in the external-projects study at the user's request
 (17:26Z: "a short P5 preregistration that explicitly separates range confidence, strategy safety and measured playing

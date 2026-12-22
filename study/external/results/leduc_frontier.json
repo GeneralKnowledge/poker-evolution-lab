@@ -78,6 +78,42 @@
     "weight": 1.0,
     "gain_vs_true": 0.19303938323221254,
     "exploitability": 2.399208338372752
+   },
+   {
+    "family": "MIX",
+    "weight": 0.0,
+    "gain_vs_true": 1.5265566588595902e-16,
+    "exploitability": 8.182852005778063e-05
+   },
+   {
+    "family": "MIX",
+    "weight": 0.1,
+    "gain_vs_true": 0.019303938323221283,
+    "exploitability": 0.17910317520007085
+   },
+   {
+    "family": "MIX",
+    "weight": 0.25,
+    "gain_vs_true": 0.04825984580805306,
+    "exploitability": 0.5077711609595654
+   },
+   {
+    "family": "MIX",
+    "weight": 0.5,
+    "gain_vs_true": 0.09651969161610632,
+    "exploitability": 1.1382444712141266
+   },
+   {
+    "family": "MIX",
+    "weight": 0.75,
+    "gain_vs_true": 0.1447795374241594,
+    "exploitability": 1.7687179348119317
+   },
+   {
+    "family": "MIX",
+    "weight": 1.0,
+    "gain_vs_true": 0.19303938323221254,
+    "exploitability": 2.399208338372752
    }
   ],
   "wrong": [
@@ -152,6 +188,42 @@
     "weight": 1.0,
     "gain_vs_true": -0.7427197228469468,
     "exploitability": 3.025232542916841
+   },
+   {
+    "family": "MIX",
+    "weight": 0.0,
+    "gain_vs_true": 1.5265566588595902e-16,
+    "exploitability": 8.182852005778063e-05
+   },
+   {
+    "family": "MIX",
+    "weight": 0.1,
+    "gain_vs_true": -0.07427197228469469,
+    "exploitability": 0.26029311515564635
+   },
+   {
+    "family": "MIX",
+    "weight": 0.25,
+    "gain_vs_true": -0.18567993071173675,
+    "exploitability": 0.6716463290601383
+   },
+   {
+    "family": "MIX",
+    "weight": 0.5,
+    "gain_vs_true": -0.3713598614234732,
+    "exploitability": 1.4097369773654855
+   },
+   {
+    "family": "MIX",
+    "weight": 0.75,
+    "gain_vs_true": -0.5570397921352099,
+    "exploitability": 2.187812247152867
+   },
+   {
+    "family": "MIX",
+    "weight": 1.0,
+    "gain_vs_true": -0.7427197228469471,
+    "exploitability": 3.025232542916842
    }
   ]
  }
