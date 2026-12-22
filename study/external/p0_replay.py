@@ -8,7 +8,7 @@ from sng.engine import derive
 from sng.runner import seating_for
 from tournaments.opponents import make
 from poker.strategy.equity import preflop_percentile_table
-sys.path.insert(0, "/home/user/study")
+sys.path.insert(0, os.environ.get("P0_TOOL_DIR", "/home/user/study"))  # p0_loss_map.py from claude/basics-m3-h
 import p0_loss_map as P
 
 SPOTS = [("weak_fitfold",5,5,21,2),("weak_beginner",3,2,8,3),("adv_deceivers",5,4,4,6),("adv_mixed",1,1,34,1),
@@ -63,4 +63,4 @@ for s in SPOTS:
         print(json.dumps(out[-1])[:600], flush=True)
     except Exception as e:
         print("FAIL", s, repr(e), flush=True)
-json.dump(out, open(os.environ.get("OUT", "/home/user/study/p0_spots_ctx.json"), "w"), indent=1)
+json.dump(out, open(os.environ.get("OUT", "study/external/results/p0_spots_ctx.json"), "w"), indent=1)
