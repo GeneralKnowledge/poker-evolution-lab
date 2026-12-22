@@ -1,0 +1,3933 @@
+{
+ "mode": "candidate",
+ "preset": "standard",
+ "fieldset": "l1",
+ "cand": "e1b_hu_f1:8:1.0",
+ "comparator": "e1b_hu_sc",
+ "comparator_reference_version": "L1.1",
+ "provenance": {
+  "comparator": {
+   "spec": "e1b_hu_sc",
+   "version": "L1.1",
+   "commit": "0b60d6a2ce4b1ddc5115450c5bbe4695690708e6",
+   "dirty": true,
+   "code_sha256": "6657d7ec303c06d26d4fbae8be99fdb95f60a352b695f0b1483c9d56d78aa232",
+   "source_sha256": "9ea7ace19575f5a009ff044795b7e44b05bc3737857d047f47ff49230ca46dcc"
+  },
+  "candidate": {
+   "spec": "e1b_hu_f1:8:1.0",
+   "version": null,
+   "commit": "0b60d6a2ce4b1ddc5115450c5bbe4695690708e6",
+   "dirty": true,
+   "code_sha256": "6657d7ec303c06d26d4fbae8be99fdb95f60a352b695f0b1483c9d56d78aa232"
+  }
+ },
+ "seed": 97,
+ "blocks": 100,
+ "margins": {
+  "pooled_payout": 0.02,
+  "pooled_chips_bb": 1.0,
+  "field_payout": 0.05,
+  "slice_bb100": 10.0
+ },
+ "fields": {
+  "soft": {
+   "cand_payout_return": {
+    "mean": 1.908,
+    "ci95": [
+     1.8056,
+     2.0104
+    ]
+   },
+   "payout_diff": {
+    "mean": -0.019,
+    "ci95": [
+     -0.0396,
+     0.0016
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": -0.137,
+    "ci95": [
+     -0.4259,
+     0.1518
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": -0.29,
+     "ci95": [
+      -0.9,
+      0.32
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -0.08,
+     "ci95": [
+      -2.91,
+      2.74
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:10-15": {
+     "diff_bb100": -4.33,
+     "ci95": [
+      -7.31,
+      -1.35
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:15-25": {
+     "diff_bb100": -0.13,
+     "ci95": [
+      -2.09,
+      1.83
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:25-40": {
+     "diff_bb100": 0.73,
+     "ci95": [
+      -0.58,
+      2.05
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:5-10": {
+     "diff_bb100": 0.81,
+     "ci95": [
+      -2.58,
+      4.19
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": 0.32,
+     "ci95": [
+      -2.04,
+      2.67
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:10-15": {
+     "diff_bb100": -2.94,
+     "ci95": [
+      -5.46,
+      -0.42
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:15-25": {
+     "diff_bb100": -0.22,
+     "ci95": [
+      -1.39,
+      0.95
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:25-40": {
+     "diff_bb100": 1.33,
+     "ci95": [
+      -1.16,
+      3.83
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:5-10": {
+     "diff_bb100": -0.86,
+     "ci95": [
+      -3.28,
+      1.56
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": 11.08,
+     "ci95": [
+      -14.07,
+      36.23
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 0.4,
+     "ci95": [
+      -3.54,
+      4.35
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -0.37,
+     "ci95": [
+      -2.3,
+      1.55
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": -0.2,
+     "ci95": [
+      -0.95,
+      0.56
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": -0.42,
+     "ci95": [
+      -0.92,
+      0.08
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 4.06,
+     "ci95": [
+      -7.97,
+      16.09
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": 6.23,
+     "ci95": [
+      -11.41,
+      23.86
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -13.17,
+     "ci95": [
+      -20.68,
+      -5.67
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 1.52,
+     "ci95": [
+      -3.86,
+      6.9
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 0.52,
+     "ci95": [
+      -2.99,
+      4.03
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": -0.08,
+     "ci95": [
+      -0.69,
+      0.53
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": 1.13,
+     "ci95": [
+      -8.79,
+      11.05
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 0.12,
+     "ci95": [
+      -0.11,
+      0.35
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:start:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": -0.07,
+     "ci95": [
+      -1.17,
+      1.03
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:3": {
+     "diff_bb100": -1.51,
+     "ci95": [
+      -2.6,
+      -0.41
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:4": {
+     "diff_bb100": 0.1,
+     "ci95": [
+      -1.47,
+      1.67
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:5": {
+     "diff_bb100": 2.01,
+     "ci95": [
+      -0.59,
+      4.61
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:6": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 0.55,
+     "ci95": [
+      -0.75,
+      1.86
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BTN": {
+     "diff_bb100": -1.4,
+     "ci95": [
+      -2.33,
+      -0.48
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:CO": {
+     "diff_bb100": -0.36,
+     "ci95": [
+      -1.69,
+      0.98
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:HJ": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": 0.03,
+     "ci95": [
+      -1.62,
+      1.69
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:UTG": {
+     "diff_bb100": 0.76,
+     "ci95": [
+      -0.86,
+      2.38
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.3999,
+      "bb_per_sng": 21.8488
+     },
+     "comp": {
+      "equity_at_entry": 0.3993,
+      "bb_per_sng": 21.8371
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0025,
+      "bb_per_sng": 0.0115
+     },
+     "comp": {
+      "equity_at_entry": 0.0025,
+      "bb_per_sng": 0.0115
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.3266,
+      "bb_per_sng": 30.9708
+     },
+     "comp": {
+      "equity_at_entry": 0.3411,
+      "bb_per_sng": 31.2108
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.1791,
+      "bb_per_sng": 7.1702
+     },
+     "comp": {
+      "equity_at_entry": 0.1841,
+      "bb_per_sng": 7.2349
+     }
+    }
+   }
+  },
+  "competent": {
+   "cand_payout_return": {
+    "mean": 1.209,
+    "ci95": [
+     1.1218,
+     1.2962
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.014,
+    "ci95": [
+     -0.0244,
+     0.0524
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 0.2673,
+    "ci95": [
+     -0.1923,
+     0.727
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 0.63,
+     "ci95": [
+      -0.45,
+      1.72
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": 4.81,
+     "ci95": [
+      -1.17,
+      10.79
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:10-15": {
+     "diff_bb100": 2.03,
+     "ci95": [
+      -3.08,
+      7.14
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:15-25": {
+     "diff_bb100": -0.92,
+     "ci95": [
+      -4.54,
+      2.71
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:25-40": {
+     "diff_bb100": -0.08,
+     "ci95": [
+      -1.99,
+      1.82
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:40-60": {
+     "diff_bb100": 0.03,
+     "ci95": [
+      -0.03,
+      0.1
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:5-10": {
+     "diff_bb100": 3.15,
+     "ci95": [
+      -4.31,
+      10.6
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": 4.87,
+     "ci95": [
+      0.68,
+      9.06
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:10-15": {
+     "diff_bb100": 1.32,
+     "ci95": [
+      -2.67,
+      5.3
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:15-25": {
+     "diff_bb100": -0.86,
+     "ci95": [
+      -3.98,
+      2.26
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:25-40": {
+     "diff_bb100": -0.81,
+     "ci95": [
+      -2.43,
+      0.8
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:40-60": {
+     "diff_bb100": 0.04,
+     "ci95": [
+      -0.04,
+      0.13
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:5-10": {
+     "diff_bb100": 1.79,
+     "ci95": [
+      -3.15,
+      6.73
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -12.57,
+     "ci95": [
+      -32.01,
+      6.87
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 2.33,
+     "ci95": [
+      -2.55,
+      7.21
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -0.21,
+     "ci95": [
+      -4.4,
+      3.97
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": -1.52,
+     "ci95": [
+      -4.02,
+      0.99
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 0.12,
+     "ci95": [
+      -0.11,
+      0.35
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": -4.63,
+     "ci95": [
+      -22.89,
+      13.64
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": 7.17,
+     "ci95": [
+      -2.94,
+      17.28
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -0.07,
+     "ci95": [
+      -7.28,
+      7.14
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 0.2,
+     "ci95": [
+      -6.69,
+      7.08
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 1.45,
+     "ci95": [
+      -1.45,
+      4.35
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": -0.35,
+     "ci95": [
+      -1.35,
+      0.65
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": 10.2,
+     "ci95": [
+      -1.0,
+      21.41
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:start:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 3.74,
+     "ci95": [
+      -0.03,
+      7.5
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:3": {
+     "diff_bb100": -1.44,
+     "ci95": [
+      -6.18,
+      3.31
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:4": {
+     "diff_bb100": 0.29,
+     "ci95": [
+      -2.02,
+      2.6
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:5": {
+     "diff_bb100": 0.46,
+     "ci95": [
+      -0.86,
+      1.77
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:6": {
+     "diff_bb100": -0.03,
+     "ci95": [
+      -0.67,
+      0.61
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": -1.16,
+     "ci95": [
+      -3.73,
+      1.4
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BTN": {
+     "diff_bb100": 3.38,
+     "ci95": [
+      0.69,
+      6.07
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:CO": {
+     "diff_bb100": 0.04,
+     "ci95": [
+      -1.96,
+      2.04
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:HJ": {
+     "diff_bb100": -0.3,
+     "ci95": [
+      -0.77,
+      0.17
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": -0.35,
+     "ci95": [
+      -1.82,
+      1.12
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:UTG": {
+     "diff_bb100": 1.04,
+     "ci95": [
+      -0.23,
+      2.31
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.0447,
+      "bb_per_sng": 2.4909
+     },
+     "comp": {
+      "equity_at_entry": 0.0439,
+      "bb_per_sng": 2.4344
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0003,
+      "bb_per_sng": -0.0647
+     },
+     "comp": {
+      "equity_at_entry": -0.0013,
+      "bb_per_sng": -0.0607
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.0658,
+      "bb_per_sng": 0.4713
+     },
+     "comp": {
+      "equity_at_entry": 0.07,
+      "bb_per_sng": 0.6515
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0983,
+      "bb_per_sng": 3.3336
+     },
+     "comp": {
+      "equity_at_entry": 0.0824,
+      "bb_per_sng": 2.9732
+     }
+    }
+   }
+  },
+  "deceptive": {
+   "cand_payout_return": {
+    "mean": 1.754,
+    "ci95": [
+     1.6431,
+     1.8649
+    ]
+   },
+   "payout_diff": {
+    "mean": -0.058,
+    "ci95": [
+     -0.0973,
+     -0.0187
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": -0.2725,
+    "ci95": [
+     -0.7584,
+     0.2133
+    ]
+   },
+   "non_inferior": false,
+   "slices": {
+    "all:all": {
+     "diff_bb100": -0.49,
+     "ci95": [
+      -1.36,
+      0.38
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -1.97,
+     "ci95": [
+      -4.6,
+      0.66
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:10-15": {
+     "diff_bb100": -0.32,
+     "ci95": [
+      -3.24,
+      2.6
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:15-25": {
+     "diff_bb100": 3.17,
+     "ci95": [
+      -0.65,
+      6.99
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:25-40": {
+     "diff_bb100": -0.02,
+     "ci95": [
+      -0.05,
+      0.01
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:5-10": {
+     "diff_bb100": -4.41,
+     "ci95": [
+      -7.75,
+      -1.08
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": -1.12,
+     "ci95": [
+      -3.76,
+      1.52
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:10-15": {
+     "diff_bb100": -0.01,
+     "ci95": [
+      -2.56,
+      2.55
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:15-25": {
+     "diff_bb100": 1.21,
+     "ci95": [
+      -1.24,
+      3.65
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:25-40": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:5-10": {
+     "diff_bb100": -2.27,
+     "ci95": [
+      -4.87,
+      0.34
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": 13.64,
+     "ci95": [
+      -0.7,
+      27.98
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 1.03,
+     "ci95": [
+      -3.05,
+      5.12
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -0.32,
+     "ci95": [
+      -3.01,
+      2.37
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 0.38,
+     "ci95": [
+      -0.73,
+      1.49
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": -0.58,
+     "ci95": [
+      -1.12,
+      -0.03
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 2.57,
+     "ci95": [
+      -6.69,
+      11.82
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -10.04,
+     "ci95": [
+      -19.87,
+      -0.21
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -2.92,
+     "ci95": [
+      -7.94,
+      2.11
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 2.95,
+     "ci95": [
+      -3.19,
+      9.09
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 0.15,
+     "ci95": [
+      -2.48,
+      2.78
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 1.47,
+     "ci95": [
+      -0.15,
+      3.09
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -7.18,
+     "ci95": [
+      -11.88,
+      -2.48
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:start:60+": {
+     "diff_bb100": -0.01,
+     "ci95": [
+      -0.03,
+      0.01
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": -1.48,
+     "ci95": [
+      -3.38,
+      0.41
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:3": {
+     "diff_bb100": -0.49,
+     "ci95": [
+      -2.68,
+      1.7
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:4": {
+     "diff_bb100": -0.26,
+     "ci95": [
+      -1.19,
+      0.67
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:5": {
+     "diff_bb100": 0.08,
+     "ci95": [
+      -0.3,
+      0.46
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:6": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 0.48,
+     "ci95": [
+      -1.2,
+      2.16
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BTN": {
+     "diff_bb100": -2.29,
+     "ci95": [
+      -3.35,
+      -1.23
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:CO": {
+     "diff_bb100": -0.57,
+     "ci95": [
+      -1.83,
+      0.68
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:HJ": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": 0.67,
+     "ci95": [
+      -0.69,
+      2.03
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:UTG": {
+     "diff_bb100": 0.12,
+     "ci95": [
+      -1.11,
+      1.36
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.2637,
+      "bb_per_sng": 14.7085
+     },
+     "comp": {
+      "equity_at_entry": 0.2639,
+      "bb_per_sng": 14.7135
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0131,
+      "bb_per_sng": 0.0642
+     },
+     "comp": {
+      "equity_at_entry": 0.0135,
+      "bb_per_sng": 0.0786
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.3138,
+      "bb_per_sng": 14.5453
+     },
+     "comp": {
+      "equity_at_entry": 0.3487,
+      "bb_per_sng": 14.6308
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.1635,
+      "bb_per_sng": 3.8472
+     },
+     "comp": {
+      "equity_at_entry": 0.1859,
+      "bb_per_sng": 4.1529
+     }
+    }
+   }
+  },
+  "weak_station": {
+   "cand_payout_return": {
+    "mean": 1.877,
+    "ci95": [
+     1.7836,
+     1.9704
+    ]
+   },
+   "payout_diff": {
+    "mean": -0.003,
+    "ci95": [
+     -0.0232,
+     0.0172
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 0.2366,
+    "ci95": [
+     -0.2472,
+     0.7203
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 0.65,
+     "ci95": [
+      -0.68,
+      1.99
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -0.38,
+     "ci95": [
+      -6.51,
+      5.74
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:10-15": {
+     "diff_bb100": 0.71,
+     "ci95": [
+      -3.96,
+      5.38
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:15-25": {
+     "diff_bb100": 3.77,
+     "ci95": [
+      -1.59,
+      9.12
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:25-40": {
+     "diff_bb100": 0.75,
+     "ci95": [
+      -4.07,
+      5.56
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:40-60": {
+     "diff_bb100": 0.28,
+     "ci95": [
+      -3.16,
+      3.73
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:5-10": {
+     "diff_bb100": 0.97,
+     "ci95": [
+      -7.03,
+      8.96
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:60+": {
+     "diff_bb100": -0.28,
+     "ci95": [
+      -0.78,
+      0.21
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": -1.86,
+     "ci95": [
+      -6.75,
+      3.02
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:10-15": {
+     "diff_bb100": 1.92,
+     "ci95": [
+      -2.75,
+      6.58
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:15-25": {
+     "diff_bb100": 2.94,
+     "ci95": [
+      0.23,
+      5.66
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:25-40": {
+     "diff_bb100": 0.55,
+     "ci95": [
+      -3.4,
+      4.51
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:40-60": {
+     "diff_bb100": -1.64,
+     "ci95": [
+      -4.49,
+      1.21
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:5-10": {
+     "diff_bb100": 1.9,
+     "ci95": [
+      -4.95,
+      8.76
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:60+": {
+     "diff_bb100": -0.08,
+     "ci95": [
+      -0.42,
+      0.27
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -9.09,
+     "ci95": [
+      -25.35,
+      7.17
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 1.14,
+     "ci95": [
+      -1.12,
+      3.4
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": 5.82,
+     "ci95": [
+      -3.3,
+      14.95
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 4.77,
+     "ci95": [
+      -3.23,
+      12.77
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 0.74,
+     "ci95": [
+      -2.43,
+      3.91
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 21.03,
+     "ci95": [
+      -33.68,
+      75.73
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": 2.73,
+     "ci95": [
+      -9.94,
+      15.41
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": 4.92,
+     "ci95": [
+      -4.27,
+      14.1
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 6.41,
+     "ci95": [
+      -10.86,
+      23.67
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 0.64,
+     "ci95": [
+      -7.62,
+      8.91
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": -0.08,
+     "ci95": [
+      -8.64,
+      8.48
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -9.32,
+     "ci95": [
+      -25.35,
+      6.7
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": -1.12,
+     "ci95": [
+      -3.23,
+      0.99
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:start:60+": {
+     "diff_bb100": -0.06,
+     "ci95": [
+      -0.24,
+      0.12
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 0.47,
+     "ci95": [
+      -1.8,
+      2.73
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:3": {
+     "diff_bb100": 1.82,
+     "ci95": [
+      -1.37,
+      5.01
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:4": {
+     "diff_bb100": -2.32,
+     "ci95": [
+      -4.25,
+      -0.39
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:5": {
+     "diff_bb100": 1.18,
+     "ci95": [
+      -0.51,
+      2.86
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:6": {
+     "diff_bb100": 1.37,
+     "ci95": [
+      -1.29,
+      4.02
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 0.53,
+     "ci95": [
+      -1.62,
+      2.67
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BTN": {
+     "diff_bb100": 0.63,
+     "ci95": [
+      -1.76,
+      3.03
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:CO": {
+     "diff_bb100": 1.97,
+     "ci95": [
+      -2.42,
+      6.36
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:HJ": {
+     "diff_bb100": -0.1,
+     "ci95": [
+      -0.3,
+      0.1
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": 0.34,
+     "ci95": [
+      -0.75,
+      1.42
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:UTG": {
+     "diff_bb100": 0.31,
+     "ci95": [
+      -0.52,
+      1.15
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.5001,
+      "bb_per_sng": 47.6001
+     },
+     "comp": {
+      "equity_at_entry": 0.496,
+      "bb_per_sng": 47.4192
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0242,
+      "bb_per_sng": 0.5143
+     },
+     "comp": {
+      "equity_at_entry": 0.0245,
+      "bb_per_sng": 0.4939
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.2145,
+      "bb_per_sng": 23.3691
+     },
+     "comp": {
+      "equity_at_entry": 0.2229,
+      "bb_per_sng": 23.5222
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.1382,
+      "bb_per_sng": 9.9026
+     },
+     "comp": {
+      "equity_at_entry": 0.1366,
+      "bb_per_sng": 9.8518
+     }
+    }
+   }
+  },
+  "weak_passive": {
+   "cand_payout_return": {
+    "mean": 1.588,
+    "ci95": [
+     1.4831,
+     1.6929
+    ]
+   },
+   "payout_diff": {
+    "mean": -0.007,
+    "ci95": [
+     -0.0373,
+     0.0233
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": -0.2054,
+    "ci95": [
+     -0.6104,
+     0.1996
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": -0.46,
+     "ci95": [
+      -1.38,
+      0.45
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -1.42,
+     "ci95": [
+      -6.83,
+      3.98
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:10-15": {
+     "diff_bb100": -0.06,
+     "ci95": [
+      -5.26,
+      5.13
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:15-25": {
+     "diff_bb100": -2.59,
+     "ci95": [
+      -5.53,
+      0.36
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:25-40": {
+     "diff_bb100": 1.03,
+     "ci95": [
+      -0.34,
+      2.39
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:5-10": {
+     "diff_bb100": -1.04,
+     "ci95": [
+      -7.5,
+      5.42
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": -3.55,
+     "ci95": [
+      -7.47,
+      0.37
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:10-15": {
+     "diff_bb100": 1.06,
+     "ci95": [
+      -2.32,
+      4.44
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:15-25": {
+     "diff_bb100": -0.89,
+     "ci95": [
+      -3.02,
+      1.25
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:25-40": {
+     "diff_bb100": 1.06,
+     "ci95": [
+      -0.35,
+      2.48
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:5-10": {
+     "diff_bb100": -0.91,
+     "ci95": [
+      -5.11,
+      3.28
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": 42.4,
+     "ci95": [
+      4.27,
+      80.53
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 0.34,
+     "ci95": [
+      -14.15,
+      14.83
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": 1.76,
+     "ci95": [
+      -4.23,
+      7.74
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": -1.15,
+     "ci95": [
+      -2.81,
+      0.51
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": -0.0,
+     "ci95": [
+      -0.14,
+      0.14
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 8.7,
+     "ci95": [
+      -9.26,
+      26.66
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -9.72,
+     "ci95": [
+      -22.69,
+      3.24
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -2.2,
+     "ci95": [
+      -12.19,
+      7.78
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": -5.67,
+     "ci95": [
+      -11.35,
+      0.01
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 2.01,
+     "ci95": [
+      -1.3,
+      5.32
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 0.25,
+     "ci95": [
+      -0.78,
+      1.28
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -4.4,
+     "ci95": [
+      -15.33,
+      6.53
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": -0.07,
+     "ci95": [
+      -0.22,
+      0.07
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:start:60+": {
+     "diff_bb100": 0.01,
+     "ci95": [
+      -0.01,
+      0.04
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 0.84,
+     "ci95": [
+      -1.44,
+      3.13
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:3": {
+     "diff_bb100": -2.87,
+     "ci95": [
+      -6.2,
+      0.46
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:4": {
+     "diff_bb100": -0.61,
+     "ci95": [
+      -2.7,
+      1.48
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:5": {
+     "diff_bb100": -0.12,
+     "ci95": [
+      -1.18,
+      0.93
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:6": {
+     "diff_bb100": 0.02,
+     "ci95": [
+      -0.15,
+      0.2
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": -0.54,
+     "ci95": [
+      -2.71,
+      1.63
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BTN": {
+     "diff_bb100": -1.2,
+     "ci95": [
+      -3.62,
+      1.23
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:CO": {
+     "diff_bb100": 0.47,
+     "ci95": [
+      -1.4,
+      2.34
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:HJ": {
+     "diff_bb100": -0.7,
+     "ci95": [
+      -1.53,
+      0.14
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": -0.06,
+     "ci95": [
+      -1.61,
+      1.5
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:UTG": {
+     "diff_bb100": 0.14,
+     "ci95": [
+      -0.81,
+      1.09
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.2844,
+      "bb_per_sng": 22.6918
+     },
+     "comp": {
+      "equity_at_entry": 0.2851,
+      "bb_per_sng": 22.7112
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": -0.0135,
+      "bb_per_sng": -0.1788
+     },
+     "comp": {
+      "equity_at_entry": -0.0161,
+      "bb_per_sng": -0.1942
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.1731,
+      "bb_per_sng": 12.7015
+     },
+     "comp": {
+      "equity_at_entry": 0.18,
+      "bb_per_sng": 12.8714
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.1441,
+      "bb_per_sng": 5.0581
+     },
+     "comp": {
+      "equity_at_entry": 0.146,
+      "bb_per_sng": 5.0284
+     }
+    }
+   }
+  },
+  "weak_lag": {
+   "cand_payout_return": {
+    "mean": 1.708,
+    "ci95": [
+     1.6142,
+     1.8018
+    ]
+   },
+   "payout_diff": {
+    "mean": -0.005,
+    "ci95": [
+     -0.0156,
+     0.0056
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": -0.1274,
+    "ci95": [
+     -0.3588,
+     0.1039
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": -0.35,
+     "ci95": [
+      -0.99,
+      0.29
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": 0.49,
+     "ci95": [
+      -5.22,
+      6.19
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:10-15": {
+     "diff_bb100": -4.01,
+     "ci95": [
+      -9.22,
+      1.19
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:15-25": {
+     "diff_bb100": 0.07,
+     "ci95": [
+      -1.76,
+      1.91
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:25-40": {
+     "diff_bb100": 0.22,
+     "ci95": [
+      -0.05,
+      0.49
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:5-10": {
+     "diff_bb100": -1.46,
+     "ci95": [
+      -6.3,
+      3.39
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": -0.67,
+     "ci95": [
+      -3.65,
+      2.31
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:10-15": {
+     "diff_bb100": -3.54,
+     "ci95": [
+      -7.54,
+      0.47
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:15-25": {
+     "diff_bb100": 0.7,
+     "ci95": [
+      -0.77,
+      2.17
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:25-40": {
+     "diff_bb100": 0.17,
+     "ci95": [
+      -0.06,
+      0.4
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:5-10": {
+     "diff_bb100": -0.97,
+     "ci95": [
+      -4.4,
+      2.47
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -3.47,
+     "ci95": [
+      -15.6,
+      8.67
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": -4.39,
+     "ci95": [
+      -9.8,
+      1.01
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -1.41,
+     "ci95": [
+      -6.78,
+      3.97
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 0.22,
+     "ci95": [
+      -0.21,
+      0.65
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 7.46,
+     "ci95": [
+      -7.98,
+      22.9
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": 2.4,
+     "ci95": [
+      -9.51,
+      14.32
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -2.7,
+     "ci95": [
+      -10.71,
+      5.3
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": -0.23,
+     "ci95": [
+      -6.16,
+      5.7
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": -0.28,
+     "ci95": [
+      -1.97,
+      1.4
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": -0.13,
+     "ci95": [
+      -0.39,
+      0.13
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -3.43,
+     "ci95": [
+      -9.83,
+      2.97
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:start:60+": {
+     "diff_bb100": -0.14,
+     "ci95": [
+      -0.4,
+      0.13
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": -0.03,
+     "ci95": [
+      -0.89,
+      0.83
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:3": {
+     "diff_bb100": -1.0,
+     "ci95": [
+      -3.12,
+      1.11
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:4": {
+     "diff_bb100": -0.49,
+     "ci95": [
+      -2.78,
+      1.8
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:5": {
+     "diff_bb100": -0.2,
+     "ci95": [
+      -0.47,
+      0.08
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:6": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 0.08,
+     "ci95": [
+      -0.75,
+      0.9
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BTN": {
+     "diff_bb100": -1.08,
+     "ci95": [
+      -2.64,
+      0.48
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:CO": {
+     "diff_bb100": -0.32,
+     "ci95": [
+      -1.52,
+      0.88
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:HJ": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": 0.21,
+     "ci95": [
+      -0.67,
+      1.1
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:UTG": {
+     "diff_bb100": -0.02,
+     "ci95": [
+      -0.95,
+      0.9
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.2735,
+      "bb_per_sng": 8.8036
+     },
+     "comp": {
+      "equity_at_entry": 0.2738,
+      "bb_per_sng": 8.8099
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0001,
+      "bb_per_sng": -0.0008
+     },
+     "comp": {
+      "equity_at_entry": 0.0001,
+      "bb_per_sng": -0.0008
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.3388,
+      "bb_per_sng": 14.2157
+     },
+     "comp": {
+      "equity_at_entry": 0.3407,
+      "bb_per_sng": 14.4118
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0955,
+      "bb_per_sng": 7.5896
+     },
+     "comp": {
+      "equity_at_entry": 0.0984,
+      "bb_per_sng": 7.624
+     }
+    }
+   }
+  },
+  "weak_fitfold": {
+   "cand_payout_return": {
+    "mean": 1.475,
+    "ci95": [
+     1.3637,
+     1.5863
+    ]
+   },
+   "payout_diff": {
+    "mean": -0.059,
+    "ci95": [
+     -0.1009,
+     -0.0171
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": -0.3933,
+    "ci95": [
+     -0.8738,
+     0.0872
+    ]
+   },
+   "non_inferior": false,
+   "slices": {
+    "all:all": {
+     "diff_bb100": -0.69,
+     "ci95": [
+      -1.54,
+      0.15
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -1.61,
+     "ci95": [
+      -4.34,
+      1.13
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:10-15": {
+     "diff_bb100": 1.79,
+     "ci95": [
+      -1.1,
+      4.69
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:15-25": {
+     "diff_bb100": 1.61,
+     "ci95": [
+      -0.71,
+      3.92
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:25-40": {
+     "diff_bb100": 0.21,
+     "ci95": [
+      -0.15,
+      0.56
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:5-10": {
+     "diff_bb100": -6.65,
+     "ci95": [
+      -10.17,
+      -3.12
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "band:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": -2.05,
+     "ci95": [
+      -4.08,
+      -0.03
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:10-15": {
+     "diff_bb100": 1.69,
+     "ci95": [
+      -0.63,
+      4.01
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:15-25": {
+     "diff_bb100": 0.51,
+     "ci95": [
+      -1.3,
+      2.32
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:25-40": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      -0.11,
+      0.11
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:5-10": {
+     "diff_bb100": -2.65,
+     "ci95": [
+      -5.16,
+      -0.14
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -4.75,
+     "ci95": [
+      -18.33,
+      8.84
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 2.05,
+     "ci95": [
+      -2.53,
+      6.64
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -0.24,
+     "ci95": [
+      -2.5,
+      2.02
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": -0.43,
+     "ci95": [
+      -1.25,
+      0.39
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 0.2,
+     "ci95": [
+      -0.23,
+      0.64
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": -8.47,
+     "ci95": [
+      -16.66,
+      -0.28
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -10.1,
+     "ci95": [
+      -19.16,
+      -1.03
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -0.95,
+     "ci95": [
+      -5.82,
+      3.92
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 0.18,
+     "ci95": [
+      -3.92,
+      4.28
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 1.29,
+     "ci95": [
+      -1.38,
+      3.96
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 1.3,
+     "ci95": [
+      -0.07,
+      2.66
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -3.01,
+     "ci95": [
+      -9.38,
+      3.35
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:60+": {
+     "diff_bb100": -0.46,
+     "ci95": [
+      -1.11,
+      0.18
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:start:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": -0.38,
+     "ci95": [
+      -2.73,
+      1.97
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:3": {
+     "diff_bb100": -2.94,
+     "ci95": [
+      -6.02,
+      0.14
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:4": {
+     "diff_bb100": -0.84,
+     "ci95": [
+      -2.66,
+      0.98
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:5": {
+     "diff_bb100": -0.1,
+     "ci95": [
+      -0.89,
+      0.68
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:6": {
+     "diff_bb100": 0.23,
+     "ci95": [
+      -0.33,
+      0.79
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": -1.2,
+     "ci95": [
+      -2.48,
+      0.09
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BTN": {
+     "diff_bb100": -1.39,
+     "ci95": [
+      -3.48,
+      0.7
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:CO": {
+     "diff_bb100": 0.06,
+     "ci95": [
+      -1.5,
+      1.61
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:HJ": {
+     "diff_bb100": -0.4,
+     "ci95": [
+      -1.01,
+      0.21
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": 0.25,
+     "ci95": [
+      -1.2,
+      1.7
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:UTG": {
+     "diff_bb100": -0.16,
+     "ci95": [
+      -1.28,
+      0.95
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.0798,
+      "bb_per_sng": 4.7258
+     },
+     "comp": {
+      "equity_at_entry": 0.0793,
+      "bb_per_sng": 4.715
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0536,
+      "bb_per_sng": 0.7641
+     },
+     "comp": {
+      "equity_at_entry": 0.0535,
+      "bb_per_sng": 0.7551
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.1719,
+      "bb_per_sng": 4.4269
+     },
+     "comp": {
+      "equity_at_entry": 0.2282,
+      "bb_per_sng": 4.9467
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.1697,
+      "bb_per_sng": 3.4687
+     },
+     "comp": {
+      "equity_at_entry": 0.1731,
+      "bb_per_sng": 3.3985
+     }
+    }
+   }
+  },
+  "weak_beginner": {
+   "cand_payout_return": {
+    "mean": 1.854,
+    "ci95": [
+     1.766,
+     1.942
+    ]
+   },
+   "payout_diff": {
+    "mean": -0.015,
+    "ci95": [
+     -0.0311,
+     0.0011
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": -0.2887,
+    "ci95": [
+     -0.5782,
+     0.0008
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": -0.72,
+     "ci95": [
+      -1.43,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -1.11,
+     "ci95": [
+      -5.98,
+      3.75
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:10-15": {
+     "diff_bb100": -1.68,
+     "ci95": [
+      -6.21,
+      2.85
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:15-25": {
+     "diff_bb100": -1.47,
+     "ci95": [
+      -4.2,
+      1.26
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:25-40": {
+     "diff_bb100": 0.63,
+     "ci95": [
+      -0.7,
+      1.96
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:40-60": {
+     "diff_bb100": -0.02,
+     "ci95": [
+      -0.07,
+      0.02
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:5-10": {
+     "diff_bb100": -5.11,
+     "ci95": [
+      -9.73,
+      -0.49
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": -0.9,
+     "ci95": [
+      -4.05,
+      2.25
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:10-15": {
+     "diff_bb100": -1.7,
+     "ci95": [
+      -5.41,
+      2.02
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:15-25": {
+     "diff_bb100": -1.67,
+     "ci95": [
+      -3.7,
+      0.37
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:25-40": {
+     "diff_bb100": 0.58,
+     "ci95": [
+      -0.64,
+      1.79
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:5-10": {
+     "diff_bb100": -2.0,
+     "ci95": [
+      -5.32,
+      1.32
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -2.69,
+     "ci95": [
+      -19.77,
+      14.39
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": -3.76,
+     "ci95": [
+      -10.89,
+      3.38
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -0.57,
+     "ci95": [
+      -1.4,
+      0.25
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 0.05,
+     "ci95": [
+      -0.54,
+      0.64
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 0.03,
+     "ci95": [
+      -0.03,
+      0.09
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 13.02,
+     "ci95": [
+      -3.28,
+      29.32
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -3.63,
+     "ci95": [
+      -16.71,
+      9.45
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -3.07,
+     "ci95": [
+      -13.15,
+      7.01
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": -1.81,
+     "ci95": [
+      -8.97,
+      5.34
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 1.0,
+     "ci95": [
+      -2.03,
+      4.04
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": -2.93,
+     "ci95": [
+      -7.99,
+      2.12
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -13.21,
+     "ci95": [
+      -22.82,
+      -3.59
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "cause:pots:60+": {
+     "diff_bb100": -0.01,
+     "ci95": [
+      -0.03,
+      0.01
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:start:60+": {
+     "diff_bb100": 0.32,
+     "ci95": [
+      -0.31,
+      0.96
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": -1.52,
+     "ci95": [
+      -3.02,
+      -0.02
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:3": {
+     "diff_bb100": -1.39,
+     "ci95": [
+      -3.13,
+      0.34
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:4": {
+     "diff_bb100": 0.24,
+     "ci95": [
+      -0.77,
+      1.24
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:5": {
+     "diff_bb100": -0.21,
+     "ci95": [
+      -0.51,
+      0.08
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:6": {
+     "diff_bb100": 0.6,
+     "ci95": [
+      -0.57,
+      1.77
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": -0.36,
+     "ci95": [
+      -1.64,
+      0.91
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BTN": {
+     "diff_bb100": -1.5,
+     "ci95": [
+      -2.92,
+      -0.09
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:CO": {
+     "diff_bb100": -0.71,
+     "ci95": [
+      -1.83,
+      0.42
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:HJ": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": -0.55,
+     "ci95": [
+      -1.3,
+      0.19
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:UTG": {
+     "diff_bb100": 1.21,
+     "ci95": [
+      -1.46,
+      3.89
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.3279,
+      "bb_per_sng": 18.0345
+     },
+     "comp": {
+      "equity_at_entry": 0.3285,
+      "bb_per_sng": 18.0504
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0014,
+      "bb_per_sng": 0.0116
+     },
+     "comp": {
+      "equity_at_entry": 0.0016,
+      "bb_per_sng": 0.0116
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.3716,
+      "bb_per_sng": 22.0196
+     },
+     "comp": {
+      "equity_at_entry": 0.3822,
+      "bb_per_sng": 22.2168
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.1531,
+      "bb_per_sng": 7.4205
+     },
+     "comp": {
+      "equity_at_entry": 0.1567,
+      "bb_per_sng": 7.558
+     }
+    }
+   }
+  },
+  "weak_mixed": {
+   "cand_payout_return": {
+    "mean": 1.713,
+    "ci95": [
+     1.6153,
+     1.8107
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.002,
+    "ci95": [
+     -0.0216,
+     0.0256
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 0.0805,
+    "ci95": [
+     -0.3656,
+     0.5265
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 0.18,
+     "ci95": [
+      -0.82,
+      1.18
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -3.56,
+     "ci95": [
+      -10.16,
+      3.04
+     ],
+     "powered": true,
+     "pass": false
+    },
+    "band:10-15": {
+     "diff_bb100": 3.56,
+     "ci95": [
+      -1.83,
+      8.95
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:15-25": {
+     "diff_bb100": -0.06,
+     "ci95": [
+      -3.13,
+      3.01
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:25-40": {
+     "diff_bb100": 0.19,
+     "ci95": [
+      -0.31,
+      0.69
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:5-10": {
+     "diff_bb100": 0.61,
+     "ci95": [
+      -4.7,
+      5.92
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": -3.15,
+     "ci95": [
+      -7.69,
+      1.39
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:10-15": {
+     "diff_bb100": 2.51,
+     "ci95": [
+      -1.65,
+      6.68
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:15-25": {
+     "diff_bb100": -0.58,
+     "ci95": [
+      -1.96,
+      0.81
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:25-40": {
+     "diff_bb100": 0.16,
+     "ci95": [
+      -0.17,
+      0.49
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:40-60": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:5-10": {
+     "diff_bb100": 2.09,
+     "ci95": [
+      -1.9,
+      6.08
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -18.66,
+     "ci95": [
+      -36.13,
+      -1.18
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": -2.71,
+     "ci95": [
+      -8.59,
+      3.18
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -0.54,
+     "ci95": [
+      -2.71,
+      1.62
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": -0.39,
+     "ci95": [
+      -1.06,
+      0.27
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 0.11,
+     "ci95": [
+      -0.3,
+      0.51
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 1.19,
+     "ci95": [
+      -17.2,
+      19.57
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -7.89,
+     "ci95": [
+      -27.77,
+      12.0
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": 8.61,
+     "ci95": [
+      -2.89,
+      20.12
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 3.23,
+     "ci95": [
+      -1.51,
+      7.96
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": -1.91,
+     "ci95": [
+      -5.14,
+      1.32
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 1.03,
+     "ci95": [
+      -4.47,
+      6.53
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": 0.6,
+     "ci95": [
+      -9.48,
+      10.68
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:start:60+": {
+     "diff_bb100": -0.04,
+     "ci95": [
+      -0.11,
+      0.04
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 0.54,
+     "ci95": [
+      -0.61,
+      1.7
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:3": {
+     "diff_bb100": -0.12,
+     "ci95": [
+      -3.44,
+      3.2
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:4": {
+     "diff_bb100": -0.15,
+     "ci95": [
+      -1.43,
+      1.13
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:5": {
+     "diff_bb100": 0.47,
+     "ci95": [
+      -0.48,
+      1.43
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:6": {
+     "diff_bb100": 0.08,
+     "ci95": [
+      -0.08,
+      0.24
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 0.63,
+     "ci95": [
+      -1.22,
+      2.48
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BTN": {
+     "diff_bb100": -0.63,
+     "ci95": [
+      -2.43,
+      1.18
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:CO": {
+     "diff_bb100": -0.2,
+     "ci95": [
+      -3.03,
+      2.63
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:HJ": {
+     "diff_bb100": 0.49,
+     "ci95": [
+      -0.47,
+      1.44
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": 0.87,
+     "ci95": [
+      -1.06,
+      2.8
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:UTG": {
+     "diff_bb100": 0.64,
+     "ci95": [
+      -1.21,
+      2.5
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.2647,
+      "bb_per_sng": 14.7063
+     },
+     "comp": {
+      "equity_at_entry": 0.2655,
+      "bb_per_sng": 14.726
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0004,
+      "bb_per_sng": 0.0245
+     },
+     "comp": {
+      "equity_at_entry": 0.0004,
+      "bb_per_sng": 0.0245
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.3102,
+      "bb_per_sng": 19.5276
+     },
+     "comp": {
+      "equity_at_entry": 0.3144,
+      "bb_per_sng": 19.5125
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.1376,
+      "bb_per_sng": 5.2598
+     },
+     "comp": {
+      "equity_at_entry": 0.1306,
+      "bb_per_sng": 5.177
+     }
+    }
+   }
+  }
+ },
+ "contract": "Level 1 contract, frozen 21 Dec 13:28; M1 definition 19:27",
+ "pooled": {
+  "payout": {
+   "mean": -0.0177,
+   "ci95": [
+    -0.029,
+    -0.0065
+   ]
+  },
+  "chips": {
+   "mean": -0.0819,
+   "ci95": [
+    -0.2263,
+    0.0626
+   ]
+  }
+ },
+ "probes": {
+  "P1": false,
+  "P2": true,
+  "P3": false,
+  "P4": "not measurable"
+ },
+ "improvement_claim": false,
+ "checks": {
+  "pooled_payout_non_inferior": false,
+  "pooled_chips_non_inferior": true,
+  "every_field_non_inferior": false,
+  "powered_slices_non_inferior": false,
+  "probes_non_inferior": true
+ },
+ "slice_failures": [
+  "deceptive/cause:pots:0-5",
+  "deceptive/cause:pots:5-10",
+  "soft/cause:pots:10-15",
+  "weak_beginner/cause:clock:10-15",
+  "weak_beginner/cause:pots:5-10",
+  "weak_fitfold/band:5-10",
+  "weak_fitfold/cause:clock:5-10",
+  "weak_fitfold/cause:pots:0-5",
+  "weak_lag/cause:pots:10-15",
+  "weak_mixed/band:0-5",
+  "weak_passive/cause:pots:10-15",
+  "weak_passive/cause:pots:15-25"
+ ],
+ "pass": false
+}
