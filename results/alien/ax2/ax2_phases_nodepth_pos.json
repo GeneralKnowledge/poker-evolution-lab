@@ -1,0 +1,3720 @@
+{
+ "adv:drifter": {
+  "stack_bb": {
+   "decisions": 30445,
+   "aggr_rate": 0.219,
+   "smooth_gain_mnats": [
+    1.786,
+    0.591,
+    2.957
+   ],
+   "step1": {
+    "cuts": [
+     39.38
+    ],
+    "jumps_logodds": [
+     -0.19
+    ],
+    "gain_mnats": [
+     0.864,
+     -0.196,
+     1.885
+    ],
+    "vs_smooth_mnats": [
+     -0.922,
+     -1.735,
+     -0.062
+    ]
+   },
+   "step2": {
+    "cuts": [
+     5.0,
+     39.38
+    ],
+    "jumps_logodds": [
+     0.11,
+     -0.3
+    ],
+    "gain_mnats": [
+     1.772,
+     0.461,
+     3.013
+    ],
+    "vs_smooth_mnats": [
+     -0.014,
+     -0.779,
+     0.717
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 30445,
+   "aggr_rate": 0.219,
+   "smooth_gain_mnats": [
+    3.294,
+    1.872,
+    4.647
+   ],
+   "step1": {
+    "cuts": [
+     37.0
+    ],
+    "jumps_logodds": [
+     0.24
+    ],
+    "gain_mnats": [
+     1.57,
+     0.719,
+     2.486
+    ],
+    "vs_smooth_mnats": [
+     -1.724,
+     -2.482,
+     -0.768
+    ]
+   },
+   "step2": {
+    "cuts": [
+     2.0,
+     33.0
+    ],
+    "jumps_logodds": [
+     -0.12,
+     0.33
+    ],
+    "gain_mnats": [
+     2.347,
+     0.761,
+     3.8
+    ],
+    "vs_smooth_mnats": [
+     -0.947,
+     -1.937,
+     0.107
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 30445,
+   "aggr_rate": 0.219,
+   "smooth_gain_mnats": [
+    0.069,
+    -0.097,
+    0.228
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.06
+    ],
+    "gain_mnats": [
+     -0.126,
+     -0.648,
+     0.373
+    ],
+    "vs_smooth_mnats": [
+     -0.194,
+     -0.709,
+     0.314
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -1.84,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.41,
+     -0.47
+    ],
+    "gain_mnats": [
+     0.09,
+     -1.201,
+     1.244
+    ],
+    "vs_smooth_mnats": [
+     0.022,
+     -1.242,
+     1.215
+    ]
+   }
+  }
+ },
+ "adv:drifter,fixed": {
+  "stack_bb": {
+   "decisions": 31757,
+   "aggr_rate": 0.19,
+   "smooth_gain_mnats": [
+    0.277,
+    0.052,
+    0.507
+   ],
+   "step1": {
+    "cuts": [
+     43.33
+    ],
+    "jumps_logodds": [
+     -0.06
+    ],
+    "gain_mnats": [
+     0.219,
+     0.01,
+     0.43
+    ],
+    "vs_smooth_mnats": [
+     -0.058,
+     -0.232,
+     0.129
+    ]
+   },
+   "step2": {
+    "cuts": [
+     13.36,
+     43.33
+    ],
+    "jumps_logodds": [
+     0.09,
+     -0.15
+    ],
+    "gain_mnats": [
+     0.72,
+     0.205,
+     1.242
+    ],
+    "vs_smooth_mnats": [
+     0.443,
+     -0.035,
+     0.925
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 31757,
+   "aggr_rate": 0.19,
+   "smooth_gain_mnats": [
+    0.232,
+    -0.032,
+    0.469
+   ],
+   "step1": {
+    "cuts": [
+     47.0
+    ],
+    "jumps_logodds": [
+     0.06
+    ],
+    "gain_mnats": [
+     0.234,
+     0.002,
+     0.481
+    ],
+    "vs_smooth_mnats": [
+     0.003,
+     -0.246,
+     0.293
+    ]
+   },
+   "step2": {
+    "cuts": [
+     47.0,
+     53.0
+    ],
+    "jumps_logodds": [
+     0.16,
+     -0.14
+    ],
+    "gain_mnats": [
+     0.196,
+     -0.167,
+     0.529
+    ],
+    "vs_smooth_mnats": [
+     -0.035,
+     -0.375,
+     0.311
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 31757,
+   "aggr_rate": 0.19,
+   "smooth_gain_mnats": [
+    -0.124,
+    -0.325,
+    0.083
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.03
+    ],
+    "gain_mnats": [
+     -0.116,
+     -0.313,
+     0.07
+    ],
+    "vs_smooth_mnats": [
+     0.008,
+     -0.314,
+     0.286
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.62,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.19,
+     -0.22
+    ],
+    "gain_mnats": [
+     0.178,
+     -0.317,
+     0.658
+    ],
+    "vs_smooth_mnats": [
+     0.302,
+     -0.206,
+     0.81
+    ]
+   }
+  }
+ },
+ "adv:tilt": {
+  "stack_bb": {
+   "decisions": 30560,
+   "aggr_rate": 0.185,
+   "smooth_gain_mnats": [
+    0.314,
+    -0.051,
+    0.668
+   ],
+   "step1": {
+    "cuts": [
+     47.0
+    ],
+    "jumps_logodds": [
+     -0.09
+    ],
+    "gain_mnats": [
+     0.327,
+     -0.047,
+     0.699
+    ],
+    "vs_smooth_mnats": [
+     0.013,
+     -0.293,
+     0.319
+    ]
+   },
+   "step2": {
+    "cuts": [
+     47.0,
+     91.77
+    ],
+    "jumps_logodds": [
+     -0.12,
+     0.19
+    ],
+    "gain_mnats": [
+     0.157,
+     -0.377,
+     0.641
+    ],
+    "vs_smooth_mnats": [
+     -0.158,
+     -0.514,
+     0.186
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 30560,
+   "aggr_rate": 0.185,
+   "smooth_gain_mnats": [
+    -0.088,
+    -0.521,
+    0.297
+   ],
+   "step1": {
+    "cuts": [
+     44.0
+    ],
+    "jumps_logodds": [
+     0.09
+    ],
+    "gain_mnats": [
+     -0.068,
+     -0.336,
+     0.217
+    ],
+    "vs_smooth_mnats": [
+     0.02,
+     -0.361,
+     0.462
+    ]
+   },
+   "step2": {
+    "cuts": [
+     54.0,
+     66.0
+    ],
+    "jumps_logodds": [
+     0.22,
+     -0.25
+    ],
+    "gain_mnats": [
+     -0.371,
+     -0.657,
+     -0.072
+    ],
+    "vs_smooth_mnats": [
+     -0.282,
+     -0.821,
+     0.334
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 30560,
+   "aggr_rate": 0.185,
+   "smooth_gain_mnats": [
+    -0.116,
+    -0.315,
+    0.069
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.03
+    ],
+    "gain_mnats": [
+     0.089,
+     -0.166,
+     0.356
+    ],
+    "vs_smooth_mnats": [
+     0.204,
+     -0.077,
+     0.505
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.58,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.7,
+     -0.73
+    ],
+    "gain_mnats": [
+     -0.189,
+     -0.476,
+     0.126
+    ],
+    "vs_smooth_mnats": [
+     -0.074,
+     -0.381,
+     0.236
+    ]
+   }
+  }
+ },
+ "adv:tilt,fixed": {
+  "stack_bb": {
+   "decisions": 32561,
+   "aggr_rate": 0.189,
+   "smooth_gain_mnats": [
+    -0.221,
+    -0.575,
+    0.172
+   ],
+   "step1": {
+    "cuts": [
+     43.17
+    ],
+    "jumps_logodds": [
+     -0.07
+    ],
+    "gain_mnats": [
+     0.232,
+     -0.068,
+     0.51
+    ],
+    "vs_smooth_mnats": [
+     0.454,
+     -0.042,
+     0.846
+    ]
+   },
+   "step2": {
+    "cuts": [
+     71.25,
+     88.05
+    ],
+    "jumps_logodds": [
+     -0.14,
+     0.21
+    ],
+    "gain_mnats": [
+     0.344,
+     -0.057,
+     0.692
+    ],
+    "vs_smooth_mnats": [
+     0.565,
+     -0.068,
+     1.106
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 32561,
+   "aggr_rate": 0.189,
+   "smooth_gain_mnats": [
+    0.249,
+    -0.186,
+    0.636
+   ],
+   "step1": {
+    "cuts": [
+     36.0
+    ],
+    "jumps_logodds": [
+     0.08
+    ],
+    "gain_mnats": [
+     0.068,
+     -0.213,
+     0.361
+    ],
+    "vs_smooth_mnats": [
+     -0.181,
+     -0.609,
+     0.294
+    ]
+   },
+   "step2": {
+    "cuts": [
+     2.0,
+     33.0
+    ],
+    "jumps_logodds": [
+     -0.06,
+     0.14
+    ],
+    "gain_mnats": [
+     0.349,
+     -0.015,
+     0.711
+    ],
+    "vs_smooth_mnats": [
+     0.1,
+     -0.299,
+     0.556
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 32561,
+   "aggr_rate": 0.189,
+   "smooth_gain_mnats": [
+    -0.079,
+    -0.571,
+    0.33
+   ],
+   "step1": {
+    "cuts": [
+     1.8
+    ],
+    "jumps_logodds": [
+     0.12
+    ],
+    "gain_mnats": [
+     -0.226,
+     -0.446,
+     -0.001
+    ],
+    "vs_smooth_mnats": [
+     -0.147,
+     -0.624,
+     0.397
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.62,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.23,
+     -0.26
+    ],
+    "gain_mnats": [
+     0.344,
+     -0.086,
+     0.744
+    ],
+    "vs_smooth_mnats": [
+     0.423,
+     -0.084,
+     1.031
+    ]
+   }
+  }
+ },
+ "arch:ace_believer": {
+  "stack_bb": {
+   "decisions": 31733,
+   "aggr_rate": 0.169,
+   "smooth_gain_mnats": [
+    0.573,
+    0.261,
+    0.947
+   ],
+   "step1": {
+    "cuts": [
+     68.76
+    ],
+    "jumps_logodds": [
+     -0.13
+    ],
+    "gain_mnats": [
+     0.22,
+     -0.337,
+     0.713
+    ],
+    "vs_smooth_mnats": [
+     -0.352,
+     -0.908,
+     0.118
+    ]
+   },
+   "step2": {
+    "cuts": [
+     57.7,
+     68.76
+    ],
+    "jumps_logodds": [
+     0.24,
+     -0.36
+    ],
+    "gain_mnats": [
+     0.467,
+     -0.157,
+     1.042
+    ],
+    "vs_smooth_mnats": [
+     -0.106,
+     -0.731,
+     0.516
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 31733,
+   "aggr_rate": 0.169,
+   "smooth_gain_mnats": [
+    0.222,
+    -0.264,
+    0.692
+   ],
+   "step1": {
+    "cuts": [
+     35.0
+    ],
+    "jumps_logodds": [
+     0.08
+    ],
+    "gain_mnats": [
+     0.187,
+     -0.144,
+     0.54
+    ],
+    "vs_smooth_mnats": [
+     -0.035,
+     -0.509,
+     0.442
+    ]
+   },
+   "step2": {
+    "cuts": [
+     2.0,
+     23.0
+    ],
+    "jumps_logodds": [
+     -0.07,
+     0.13
+    ],
+    "gain_mnats": [
+     0.273,
+     -0.187,
+     0.745
+    ],
+    "vs_smooth_mnats": [
+     0.05,
+     -0.359,
+     0.573
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 31733,
+   "aggr_rate": 0.169,
+   "smooth_gain_mnats": [
+    -0.207,
+    -0.472,
+    0.059
+   ],
+   "step1": {
+    "cuts": [
+     2.6
+    ],
+    "jumps_logodds": [
+     0.1
+    ],
+    "gain_mnats": [
+     -0.09,
+     -0.261,
+     0.066
+    ],
+    "vs_smooth_mnats": [
+     0.117,
+     -0.171,
+     0.403
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.62,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.2,
+     -0.23
+    ],
+    "gain_mnats": [
+     0.16,
+     -0.324,
+     0.606
+    ],
+    "vs_smooth_mnats": [
+     0.367,
+     -0.28,
+     0.925
+    ]
+   }
+  }
+ },
+ "arch:fit_or_fold_nit": {
+  "stack_bb": {
+   "decisions": 31979,
+   "aggr_rate": 0.198,
+   "smooth_gain_mnats": [
+    0.153,
+    -0.353,
+    0.742
+   ],
+   "step1": {
+    "cuts": [
+     84.92
+    ],
+    "jumps_logodds": [
+     0.14
+    ],
+    "gain_mnats": [
+     -0.126,
+     -0.39,
+     0.138
+    ],
+    "vs_smooth_mnats": [
+     -0.279,
+     -0.894,
+     0.293
+    ]
+   },
+   "step2": {
+    "cuts": [
+     63.7,
+     84.92
+    ],
+    "jumps_logodds": [
+     -0.09,
+     0.24
+    ],
+    "gain_mnats": [
+     -0.105,
+     -0.38,
+     0.166
+    ],
+    "vs_smooth_mnats": [
+     -0.258,
+     -0.893,
+     0.347
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 31979,
+   "aggr_rate": 0.198,
+   "smooth_gain_mnats": [
+    0.09,
+    -0.132,
+    0.286
+   ],
+   "step1": {
+    "cuts": [
+     32.0
+    ],
+    "jumps_logodds": [
+     0.05
+    ],
+    "gain_mnats": [
+     0.108,
+     -0.075,
+     0.307
+    ],
+    "vs_smooth_mnats": [
+     0.018,
+     -0.212,
+     0.28
+    ]
+   },
+   "step2": {
+    "cuts": [
+     20.0,
+     32.0
+    ],
+    "jumps_logodds": [
+     -0.13,
+     0.18
+    ],
+    "gain_mnats": [
+     -0.353,
+     -0.984,
+     0.207
+    ],
+    "vs_smooth_mnats": [
+     -0.443,
+     -1.066,
+     0.163
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 31979,
+   "aggr_rate": 0.198,
+   "smooth_gain_mnats": [
+    -0.068,
+    -0.158,
+    0.021
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.03
+    ],
+    "gain_mnats": [
+     -0.079,
+     -0.332,
+     0.127
+    ],
+    "vs_smooth_mnats": [
+     -0.011,
+     -0.246,
+     0.187
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.5,
+     0.0
+    ],
+    "jumps_logodds": [
+     -0.11,
+     0.11
+    ],
+    "gain_mnats": [
+     -0.156,
+     -0.469,
+     0.157
+    ],
+    "vs_smooth_mnats": [
+     -0.088,
+     -0.409,
+     0.242
+    ]
+   }
+  }
+ },
+ "arch:fit_or_fold_nit,shift=tilter@25": {
+  "stack_bb": {
+   "decisions": 30996,
+   "aggr_rate": 0.187,
+   "smooth_gain_mnats": [
+    0.154,
+    -0.296,
+    0.583
+   ],
+   "step1": {
+    "cuts": [
+     65.8
+    ],
+    "jumps_logodds": [
+     -0.06
+    ],
+    "gain_mnats": [
+     0.072,
+     -0.132,
+     0.249
+    ],
+    "vs_smooth_mnats": [
+     -0.082,
+     -0.477,
+     0.327
+    ]
+   },
+   "step2": {
+    "cuts": [
+     65.8,
+     85.13
+    ],
+    "jumps_logodds": [
+     -0.1,
+     0.22
+    ],
+    "gain_mnats": [
+     0.118,
+     -0.163,
+     0.413
+    ],
+    "vs_smooth_mnats": [
+     -0.036,
+     -0.532,
+     0.484
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 30996,
+   "aggr_rate": 0.187,
+   "smooth_gain_mnats": [
+    0.154,
+    -0.111,
+    0.394
+   ],
+   "step1": {
+    "cuts": [
+     45.0
+    ],
+    "jumps_logodds": [
+     0.1
+    ],
+    "gain_mnats": [
+     0.275,
+     -0.005,
+     0.569
+    ],
+    "vs_smooth_mnats": [
+     0.121,
+     -0.161,
+     0.419
+    ]
+   },
+   "step2": {
+    "cuts": [
+     19.0,
+     45.0
+    ],
+    "jumps_logodds": [
+     -0.06,
+     0.16
+    ],
+    "gain_mnats": [
+     0.049,
+     -0.397,
+     0.513
+    ],
+    "vs_smooth_mnats": [
+     -0.105,
+     -0.522,
+     0.329
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 30996,
+   "aggr_rate": 0.187,
+   "smooth_gain_mnats": [
+    -0.187,
+    -0.337,
+    -0.039
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.04
+    ],
+    "gain_mnats": [
+     -0.136,
+     -0.414,
+     0.165
+    ],
+    "vs_smooth_mnats": [
+     0.052,
+     -0.268,
+     0.355
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.62,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.23,
+     -0.26
+    ],
+    "gain_mnats": [
+     -0.071,
+     -0.638,
+     0.568
+    ],
+    "vs_smooth_mnats": [
+     0.116,
+     -0.445,
+     0.769
+    ]
+   }
+  }
+ },
+ "arch:impulsive_gambler": {
+  "stack_bb": {
+   "decisions": 29199,
+   "aggr_rate": 0.246,
+   "smooth_gain_mnats": [
+    0.635,
+    -0.258,
+    1.533
+   ],
+   "step1": {
+    "cuts": [
+     47.5
+    ],
+    "jumps_logodds": [
+     -0.12
+    ],
+    "gain_mnats": [
+     0.626,
+     -0.07,
+     1.344
+    ],
+    "vs_smooth_mnats": [
+     -0.009,
+     -0.694,
+     0.712
+    ]
+   },
+   "step2": {
+    "cuts": [
+     9.26,
+     27.56
+    ],
+    "jumps_logodds": [
+     0.2,
+     -0.28
+    ],
+    "gain_mnats": [
+     0.333,
+     -0.669,
+     1.394
+    ],
+    "vs_smooth_mnats": [
+     -0.301,
+     -1.145,
+     0.459
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 29199,
+   "aggr_rate": 0.246,
+   "smooth_gain_mnats": [
+    1.353,
+    0.706,
+    2.033
+   ],
+   "step1": {
+    "cuts": [
+     41.0
+    ],
+    "jumps_logodds": [
+     0.21
+    ],
+    "gain_mnats": [
+     0.42,
+     -0.284,
+     1.116
+    ],
+    "vs_smooth_mnats": [
+     -0.933,
+     -1.508,
+     -0.365
+    ]
+   },
+   "step2": {
+    "cuts": [
+     1.0,
+     24.0
+    ],
+    "jumps_logodds": [
+     -0.11,
+     0.24
+    ],
+    "gain_mnats": [
+     0.812,
+     -0.179,
+     1.78
+    ],
+    "vs_smooth_mnats": [
+     -0.541,
+     -1.255,
+     0.134
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 29199,
+   "aggr_rate": 0.246,
+   "smooth_gain_mnats": [
+    -0.056,
+    -0.312,
+    0.205
+   ],
+   "step1": {
+    "cuts": [
+     1.5
+    ],
+    "jumps_logodds": [
+     0.09
+    ],
+    "gain_mnats": [
+     -0.035,
+     -0.338,
+     0.243
+    ],
+    "vs_smooth_mnats": [
+     0.021,
+     -0.386,
+     0.426
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -1.0,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.29,
+     -0.33
+    ],
+    "gain_mnats": [
+     0.148,
+     -0.393,
+     0.648
+    ],
+    "vs_smooth_mnats": [
+     0.203,
+     -0.393,
+     0.75
+    ]
+   }
+  }
+ },
+ "arch:mixed_human": {
+  "stack_bb": {
+   "decisions": 30608,
+   "aggr_rate": 0.239,
+   "smooth_gain_mnats": [
+    0.762,
+    0.496,
+    1.05
+   ],
+   "step1": {
+    "cuts": [
+     98.17
+    ],
+    "jumps_logodds": [
+     0.23
+    ],
+    "gain_mnats": [
+     0.0,
+     -0.621,
+     0.72
+    ],
+    "vs_smooth_mnats": [
+     -0.762,
+     -1.473,
+     0.012
+    ]
+   },
+   "step2": {
+    "cuts": [
+     46.8,
+     98.17
+    ],
+    "jumps_logodds": [
+     -0.12,
+     0.35
+    ],
+    "gain_mnats": [
+     0.394,
+     -0.481,
+     1.356
+    ],
+    "vs_smooth_mnats": [
+     -0.368,
+     -1.218,
+     0.6
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 30608,
+   "aggr_rate": 0.239,
+   "smooth_gain_mnats": [
+    1.534,
+    0.979,
+    2.192
+   ],
+   "step1": {
+    "cuts": [
+     37.0
+    ],
+    "jumps_logodds": [
+     0.13
+    ],
+    "gain_mnats": [
+     0.821,
+     0.302,
+     1.268
+    ],
+    "vs_smooth_mnats": [
+     -0.712,
+     -1.237,
+     -0.211
+    ]
+   },
+   "step2": {
+    "cuts": [
+     1.0,
+     14.0
+    ],
+    "jumps_logodds": [
+     -0.12,
+     0.17
+    ],
+    "gain_mnats": [
+     1.145,
+     0.548,
+     1.815
+    ],
+    "vs_smooth_mnats": [
+     -0.389,
+     -0.753,
+     0.012
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 30608,
+   "aggr_rate": 0.239,
+   "smooth_gain_mnats": [
+    -0.255,
+    -0.491,
+    -0.035
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.03
+    ],
+    "gain_mnats": [
+     -0.064,
+     -0.313,
+     0.171
+    ],
+    "vs_smooth_mnats": [
+     0.191,
+     -0.155,
+     0.508
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.62,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.23,
+     -0.26
+    ],
+    "gain_mnats": [
+     0.491,
+     0.023,
+     0.92
+    ],
+    "vs_smooth_mnats": [
+     0.746,
+     0.218,
+     1.201
+    ]
+   }
+  }
+ },
+ "arch:overconfident": {
+  "stack_bb": {
+   "decisions": 28841,
+   "aggr_rate": 0.296,
+   "smooth_gain_mnats": [
+    0.252,
+    -0.484,
+    0.905
+   ],
+   "step1": {
+    "cuts": [
+     87.07
+    ],
+    "jumps_logodds": [
+     0.3
+    ],
+    "gain_mnats": [
+     0.28,
+     -0.534,
+     1.215
+    ],
+    "vs_smooth_mnats": [
+     0.028,
+     -0.741,
+     0.835
+    ]
+   },
+   "step2": {
+    "cuts": [
+     69.5,
+     87.07
+    ],
+    "jumps_logodds": [
+     -0.2,
+     0.5
+    ],
+    "gain_mnats": [
+     1.838,
+     0.795,
+     2.873
+    ],
+    "vs_smooth_mnats": [
+     1.586,
+     0.573,
+     2.638
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 28841,
+   "aggr_rate": 0.296,
+   "smooth_gain_mnats": [
+    1.675,
+    0.807,
+    2.498
+   ],
+   "step1": {
+    "cuts": [
+     21.0
+    ],
+    "jumps_logodds": [
+     0.09
+    ],
+    "gain_mnats": [
+     -0.2,
+     -0.934,
+     0.642
+    ],
+    "vs_smooth_mnats": [
+     -1.875,
+     -2.573,
+     -1.165
+    ]
+   },
+   "step2": {
+    "cuts": [
+     1.0,
+     13.0
+    ],
+    "jumps_logodds": [
+     -0.13,
+     0.19
+    ],
+    "gain_mnats": [
+     0.998,
+     0.248,
+     1.743
+    ],
+    "vs_smooth_mnats": [
+     -0.677,
+     -1.213,
+     -0.177
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 28841,
+   "aggr_rate": 0.296,
+   "smooth_gain_mnats": [
+    0.128,
+    -0.426,
+    0.689
+   ],
+   "step1": {
+    "cuts": [
+     0.5
+    ],
+    "jumps_logodds": [
+     0.15
+    ],
+    "gain_mnats": [
+     -0.656,
+     -1.539,
+     0.241
+    ],
+    "vs_smooth_mnats": [
+     -0.783,
+     -1.513,
+     0.007
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.5,
+     0.5
+    ],
+    "jumps_logodds": [
+     -0.17,
+     0.32
+    ],
+    "gain_mnats": [
+     1.447,
+     0.432,
+     2.427
+    ],
+    "vs_smooth_mnats": [
+     1.319,
+     0.323,
+     2.348
+    ]
+   }
+  }
+ },
+ "arch:trapper": {
+  "stack_bb": {
+   "decisions": 30771,
+   "aggr_rate": 0.17,
+   "smooth_gain_mnats": [
+    -0.021,
+    -0.302,
+    0.251
+   ],
+   "step1": {
+    "cuts": [
+     93.2
+    ],
+    "jumps_logodds": [
+     0.14
+    ],
+    "gain_mnats": [
+     -0.171,
+     -0.47,
+     0.119
+    ],
+    "vs_smooth_mnats": [
+     -0.15,
+     -0.419,
+     0.088
+    ]
+   },
+   "step2": {
+    "cuts": [
+     31.14,
+     36.73
+    ],
+    "jumps_logodds": [
+     -0.19,
+     0.19
+    ],
+    "gain_mnats": [
+     -0.292,
+     -0.648,
+     0.07
+    ],
+    "vs_smooth_mnats": [
+     -0.271,
+     -0.748,
+     0.223
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 30771,
+   "aggr_rate": 0.17,
+   "smooth_gain_mnats": [
+    0.118,
+    -0.315,
+    0.476
+   ],
+   "step1": {
+    "cuts": [
+     48.0
+    ],
+    "jumps_logodds": [
+     0.09
+    ],
+    "gain_mnats": [
+     0.121,
+     -0.086,
+     0.32
+    ],
+    "vs_smooth_mnats": [
+     0.003,
+     -0.35,
+     0.477
+    ]
+   },
+   "step2": {
+    "cuts": [
+     10.0,
+     48.0
+    ],
+    "jumps_logodds": [
+     -0.02,
+     0.1
+    ],
+    "gain_mnats": [
+     0.047,
+     -0.168,
+     0.259
+    ],
+    "vs_smooth_mnats": [
+     -0.071,
+     -0.44,
+     0.368
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 30771,
+   "aggr_rate": 0.17,
+   "smooth_gain_mnats": [
+    -0.806,
+    -1.579,
+    -0.168
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.03
+    ],
+    "gain_mnats": [
+     0.047,
+     -0.156,
+     0.251
+    ],
+    "vs_smooth_mnats": [
+     0.853,
+     0.188,
+     1.602
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.6,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.17,
+     -0.2
+    ],
+    "gain_mnats": [
+     0.308,
+     -0.053,
+     0.7
+    ],
+    "vs_smooth_mnats": [
+     1.114,
+     0.441,
+     1.86
+    ]
+   }
+  }
+ },
+ "icm0": {
+  "stack_bb": {
+   "decisions": 57211,
+   "aggr_rate": 0.276,
+   "smooth_gain_mnats": [
+    7.706,
+    6.257,
+    9.344
+   ],
+   "step1": {
+    "cuts": [
+     41.83
+    ],
+    "jumps_logodds": [
+     -0.17
+    ],
+    "gain_mnats": [
+     2.001,
+     1.09,
+     2.912
+    ],
+    "vs_smooth_mnats": [
+     -5.705,
+     -7.384,
+     -4.007
+    ]
+   },
+   "step2": {
+    "cuts": [
+     8.44,
+     10.99
+    ],
+    "jumps_logodds": [
+     0.48,
+     -0.57
+    ],
+    "gain_mnats": [
+     3.55,
+     2.076,
+     5.24
+    ],
+    "vs_smooth_mnats": [
+     -4.155,
+     -5.401,
+     -2.782
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 57211,
+   "aggr_rate": 0.276,
+   "smooth_gain_mnats": [
+    5.124,
+    3.761,
+    6.573
+   ],
+   "step1": {
+    "cuts": [
+     57.0
+    ],
+    "jumps_logodds": [
+     0.65
+    ],
+    "gain_mnats": [
+     3.405,
+     2.3,
+     4.724
+    ],
+    "vs_smooth_mnats": [
+     -1.719,
+     -3.118,
+     -0.26
+    ]
+   },
+   "step2": {
+    "cuts": [
+     31.0,
+     57.0
+    ],
+    "jumps_logodds": [
+     0.16,
+     0.49
+    ],
+    "gain_mnats": [
+     4.387,
+     3.181,
+     5.613
+    ],
+    "vs_smooth_mnats": [
+     -0.737,
+     -1.627,
+     0.195
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 57211,
+   "aggr_rate": 0.276,
+   "smooth_gain_mnats": [
+    0.237,
+    0.079,
+    0.442
+   ],
+   "step1": {
+    "cuts": [
+     0.5
+    ],
+    "jumps_logodds": [
+     0.06
+    ],
+    "gain_mnats": [
+     0.135,
+     -0.071,
+     0.338
+    ],
+    "vs_smooth_mnats": [
+     -0.101,
+     -0.337,
+     0.127
+    ]
+   },
+   "step2": {
+    "cuts": [
+     0.7,
+     1.5
+    ],
+    "jumps_logodds": [
+     0.54,
+     -0.55
+    ],
+    "gain_mnats": [
+     0.54,
+     -0.064,
+     1.188
+    ],
+    "vs_smooth_mnats": [
+     0.303,
+     -0.267,
+     0.901
+    ]
+   }
+  }
+ },
+ "persona:A": {
+  "stack_bb": {
+   "decisions": 31748,
+   "aggr_rate": 0.168,
+   "smooth_gain_mnats": [
+    0.255,
+    -0.203,
+    0.755
+   ],
+   "step1": {
+    "cuts": [
+     72.0
+    ],
+    "jumps_logodds": [
+     -0.21
+    ],
+    "gain_mnats": [
+     0.421,
+     -0.142,
+     0.955
+    ],
+    "vs_smooth_mnats": [
+     0.165,
+     -0.236,
+     0.54
+    ]
+   },
+   "step2": {
+    "cuts": [
+     4.45,
+     72.0
+    ],
+    "jumps_logodds": [
+     0.04,
+     -0.25
+    ],
+    "gain_mnats": [
+     0.754,
+     0.158,
+     1.29
+    ],
+    "vs_smooth_mnats": [
+     0.499,
+     -0.032,
+     0.961
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 31748,
+   "aggr_rate": 0.168,
+   "smooth_gain_mnats": [
+    0.321,
+    -0.253,
+    0.876
+   ],
+   "step1": {
+    "cuts": [
+     40.0
+    ],
+    "jumps_logodds": [
+     0.1
+    ],
+    "gain_mnats": [
+     0.443,
+     0.114,
+     0.734
+    ],
+    "vs_smooth_mnats": [
+     0.122,
+     -0.399,
+     0.694
+    ]
+   },
+   "step2": {
+    "cuts": [
+     2.0,
+     30.0
+    ],
+    "jumps_logodds": [
+     -0.06,
+     0.13
+    ],
+    "gain_mnats": [
+     0.405,
+     0.02,
+     0.75
+    ],
+    "vs_smooth_mnats": [
+     0.084,
+     -0.343,
+     0.522
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 31748,
+   "aggr_rate": 0.168,
+   "smooth_gain_mnats": [
+    0.038,
+    -0.248,
+    0.332
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.05
+    ],
+    "gain_mnats": [
+     -0.36,
+     -0.697,
+     -0.003
+    ],
+    "vs_smooth_mnats": [
+     -0.398,
+     -0.863,
+     0.091
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.62,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.36,
+     -0.41
+    ],
+    "gain_mnats": [
+     -0.236,
+     -0.972,
+     0.563
+    ],
+    "vs_smooth_mnats": [
+     -0.274,
+     -1.101,
+     0.547
+    ]
+   }
+  }
+ },
+ "persona:B": {
+  "stack_bb": {
+   "decisions": 29422,
+   "aggr_rate": 0.314,
+   "smooth_gain_mnats": [
+    0.31,
+    0.085,
+    0.509
+   ],
+   "step1": {
+    "cuts": [
+     68.31
+    ],
+    "jumps_logodds": [
+     -0.08
+    ],
+    "gain_mnats": [
+     0.451,
+     0.102,
+     0.855
+    ],
+    "vs_smooth_mnats": [
+     0.141,
+     -0.179,
+     0.45
+    ]
+   },
+   "step2": {
+    "cuts": [
+     68.31,
+     83.45
+    ],
+    "jumps_logodds": [
+     -0.13,
+     0.15
+    ],
+    "gain_mnats": [
+     0.565,
+     0.171,
+     0.996
+    ],
+    "vs_smooth_mnats": [
+     0.254,
+     -0.152,
+     0.714
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 29422,
+   "aggr_rate": 0.314,
+   "smooth_gain_mnats": [
+    0.821,
+    0.314,
+    1.37
+   ],
+   "step1": {
+    "cuts": [
+     23.0
+    ],
+    "jumps_logodds": [
+     0.1
+    ],
+    "gain_mnats": [
+     0.266,
+     -0.316,
+     0.947
+    ],
+    "vs_smooth_mnats": [
+     -0.554,
+     -1.02,
+     -0.136
+    ]
+   },
+   "step2": {
+    "cuts": [
+     1.0,
+     23.0
+    ],
+    "jumps_logodds": [
+     -0.08,
+     0.18
+    ],
+    "gain_mnats": [
+     0.514,
+     -0.088,
+     1.18
+    ],
+    "vs_smooth_mnats": [
+     -0.307,
+     -0.861,
+     0.194
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 29422,
+   "aggr_rate": 0.314,
+   "smooth_gain_mnats": [
+    -0.272,
+    -0.531,
+    0.003
+   ],
+   "step1": {
+    "cuts": [
+     3.0
+    ],
+    "jumps_logodds": [
+     0.1
+    ],
+    "gain_mnats": [
+     -0.349,
+     -0.684,
+     0.028
+    ],
+    "vs_smooth_mnats": [
+     -0.077,
+     -0.337,
+     0.219
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -1.0,
+     -0.58
+    ],
+    "jumps_logodds": [
+     0.29,
+     -0.31
+    ],
+    "gain_mnats": [
+     -0.303,
+     -0.806,
+     0.243
+    ],
+    "vs_smooth_mnats": [
+     -0.03,
+     -0.639,
+     0.57
+    ]
+   }
+  }
+ },
+ "persona:C": {
+  "stack_bb": {
+   "decisions": 31104,
+   "aggr_rate": 0.238,
+   "smooth_gain_mnats": [
+    1.032,
+    0.509,
+    1.612
+   ],
+   "step1": {
+    "cuts": [
+     68.67
+    ],
+    "jumps_logodds": [
+     -0.16
+    ],
+    "gain_mnats": [
+     1.015,
+     0.55,
+     1.525
+    ],
+    "vs_smooth_mnats": [
+     -0.016,
+     -0.621,
+     0.56
+    ]
+   },
+   "step2": {
+    "cuts": [
+     5.64,
+     43.33
+    ],
+    "jumps_logodds": [
+     0.1,
+     -0.21
+    ],
+    "gain_mnats": [
+     1.121,
+     0.25,
+     1.968
+    ],
+    "vs_smooth_mnats": [
+     0.09,
+     -0.529,
+     0.656
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 31104,
+   "aggr_rate": 0.238,
+   "smooth_gain_mnats": [
+    2.168,
+    0.994,
+    3.255
+   ],
+   "step1": {
+    "cuts": [
+     31.0
+    ],
+    "jumps_logodds": [
+     0.18
+    ],
+    "gain_mnats": [
+     0.922,
+     -0.233,
+     2.021
+    ],
+    "vs_smooth_mnats": [
+     -1.246,
+     -1.96,
+     -0.533
+    ]
+   },
+   "step2": {
+    "cuts": [
+     2.0,
+     31.0
+    ],
+    "jumps_logodds": [
+     -0.1,
+     0.29
+    ],
+    "gain_mnats": [
+     1.356,
+     0.102,
+     2.544
+    ],
+    "vs_smooth_mnats": [
+     -0.812,
+     -1.463,
+     -0.146
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 31104,
+   "aggr_rate": 0.238,
+   "smooth_gain_mnats": [
+    0.308,
+    -0.077,
+    0.672
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.04
+    ],
+    "gain_mnats": [
+     -0.009,
+     -0.325,
+     0.336
+    ],
+    "vs_smooth_mnats": [
+     -0.317,
+     -0.672,
+     0.049
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.6,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.55,
+     -0.59
+    ],
+    "gain_mnats": [
+     0.633,
+     -0.306,
+     1.615
+    ],
+    "vs_smooth_mnats": [
+     0.325,
+     -0.852,
+     1.411
+    ]
+   }
+  }
+ },
+ "persona:D": {
+  "stack_bb": {
+   "decisions": 30681,
+   "aggr_rate": 0.294,
+   "smooth_gain_mnats": [
+    0.166,
+    -0.375,
+    0.646
+   ],
+   "step1": {
+    "cuts": [
+     65.56
+    ],
+    "jumps_logodds": [
+     -0.09
+    ],
+    "gain_mnats": [
+     0.522,
+     0.121,
+     0.926
+    ],
+    "vs_smooth_mnats": [
+     0.356,
+     -0.156,
+     0.928
+    ]
+   },
+   "step2": {
+    "cuts": [
+     65.56,
+     97.67
+    ],
+    "jumps_logodds": [
+     -0.15,
+     0.32
+    ],
+    "gain_mnats": [
+     0.43,
+     -0.221,
+     1.098
+    ],
+    "vs_smooth_mnats": [
+     0.264,
+     -0.455,
+     1.061
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 30681,
+   "aggr_rate": 0.294,
+   "smooth_gain_mnats": [
+    1.555,
+    0.613,
+    2.47
+   ],
+   "step1": {
+    "cuts": [
+     28.0
+    ],
+    "jumps_logodds": [
+     0.16
+    ],
+    "gain_mnats": [
+     0.554,
+     -0.173,
+     1.393
+    ],
+    "vs_smooth_mnats": [
+     -1.001,
+     -1.714,
+     -0.249
+    ]
+   },
+   "step2": {
+    "cuts": [
+     1.0,
+     28.0
+    ],
+    "jumps_logodds": [
+     -0.08,
+     0.24
+    ],
+    "gain_mnats": [
+     0.902,
+     0.011,
+     1.86
+    ],
+    "vs_smooth_mnats": [
+     -0.653,
+     -1.349,
+     0.124
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 30681,
+   "aggr_rate": 0.294,
+   "smooth_gain_mnats": [
+    -0.097,
+    -0.303,
+    0.102
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.04
+    ],
+    "gain_mnats": [
+     0.135,
+     -0.196,
+     0.478
+    ],
+    "vs_smooth_mnats": [
+     0.232,
+     -0.113,
+     0.582
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.62,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.44,
+     -0.48
+    ],
+    "gain_mnats": [
+     1.001,
+     0.013,
+     2.079
+    ],
+    "vs_smooth_mnats": [
+     1.099,
+     0.107,
+     2.147
+    ]
+   }
+  }
+ },
+ "persona:F": {
+  "stack_bb": {
+   "decisions": 64233,
+   "aggr_rate": 0.207,
+   "smooth_gain_mnats": [
+    7.975,
+    6.19,
+    9.761
+   ],
+   "step1": {
+    "cuts": [
+     43.93
+    ],
+    "jumps_logodds": [
+     -0.43
+    ],
+    "gain_mnats": [
+     5.213,
+     3.46,
+     6.771
+    ],
+    "vs_smooth_mnats": [
+     -2.763,
+     -3.735,
+     -1.828
+    ]
+   },
+   "step2": {
+    "cuts": [
+     5.34,
+     43.93
+    ],
+    "jumps_logodds": [
+     0.24,
+     -0.67
+    ],
+    "gain_mnats": [
+     6.826,
+     4.77,
+     8.829
+    ],
+    "vs_smooth_mnats": [
+     -1.149,
+     -2.223,
+     0.106
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 64233,
+   "aggr_rate": 0.207,
+   "smooth_gain_mnats": [
+    6.685,
+    5.022,
+    8.305
+   ],
+   "step1": {
+    "cuts": [
+     30.0
+    ],
+    "jumps_logodds": [
+     0.33
+    ],
+    "gain_mnats": [
+     2.628,
+     1.677,
+     3.679
+    ],
+    "vs_smooth_mnats": [
+     -4.057,
+     -5.156,
+     -2.774
+    ]
+   },
+   "step2": {
+    "cuts": [
+     2.0,
+     22.0
+    ],
+    "jumps_logodds": [
+     -0.35,
+     0.6
+    ],
+    "gain_mnats": [
+     6.035,
+     4.127,
+     7.885
+    ],
+    "vs_smooth_mnats": [
+     -0.651,
+     -1.93,
+     0.879
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 64233,
+   "aggr_rate": 0.207,
+   "smooth_gain_mnats": [
+    0.01,
+    -0.171,
+    0.201
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.09
+    ],
+    "gain_mnats": [
+     0.616,
+     0.249,
+     0.956
+    ],
+    "vs_smooth_mnats": [
+     0.605,
+     0.147,
+     1.009
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.62,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.63,
+     -0.73
+    ],
+    "gain_mnats": [
+     1.9,
+     0.122,
+     3.656
+    ],
+    "vs_smooth_mnats": [
+     1.89,
+     -0.019,
+     3.744
+    ]
+   }
+  }
+ },
+ "scn:overbettor": {
+  "stack_bb": {
+   "decisions": 22696,
+   "aggr_rate": 0.36,
+   "smooth_gain_mnats": [
+    0.228,
+    -0.219,
+    0.635
+   ],
+   "step1": {
+    "cuts": [
+     74.0
+    ],
+    "jumps_logodds": [
+     -0.1
+    ],
+    "gain_mnats": [
+     0.532,
+     0.129,
+     0.962
+    ],
+    "vs_smooth_mnats": [
+     0.304,
+     -0.146,
+     0.79
+    ]
+   },
+   "step2": {
+    "cuts": [
+     74.0,
+     91.2
+    ],
+    "jumps_logodds": [
+     -0.22,
+     0.34
+    ],
+    "gain_mnats": [
+     1.244,
+     0.379,
+     2.162
+    ],
+    "vs_smooth_mnats": [
+     1.017,
+     0.074,
+     1.986
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 22696,
+   "aggr_rate": 0.36,
+   "smooth_gain_mnats": [
+    2.078,
+    0.422,
+    3.73
+   ],
+   "step1": {
+    "cuts": [
+     28.0
+    ],
+    "jumps_logodds": [
+     0.27
+    ],
+    "gain_mnats": [
+     0.663,
+     -0.991,
+     2.3
+    ],
+    "vs_smooth_mnats": [
+     -1.416,
+     -2.584,
+     -0.192
+    ]
+   },
+   "step2": {
+    "cuts": [
+     1.0,
+     18.0
+    ],
+    "jumps_logodds": [
+     -0.18,
+     0.37
+    ],
+    "gain_mnats": [
+     1.385,
+     -0.146,
+     2.918
+    ],
+    "vs_smooth_mnats": [
+     -0.693,
+     -1.245,
+     -0.151
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 22696,
+   "aggr_rate": 0.36,
+   "smooth_gain_mnats": [
+    0.073,
+    -0.147,
+    0.274
+   ],
+   "step1": {
+    "cuts": [
+     0.62
+    ],
+    "jumps_logodds": [
+     0.07
+    ],
+    "gain_mnats": [
+     -0.232,
+     -0.591,
+     0.111
+    ],
+    "vs_smooth_mnats": [
+     -0.305,
+     -0.575,
+     -0.026
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -1.0,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.37,
+     -0.4
+    ],
+    "gain_mnats": [
+     0.201,
+     -0.594,
+     1.054
+    ],
+    "vs_smooth_mnats": [
+     0.128,
+     -0.734,
+     1.077
+    ]
+   }
+  }
+ },
+ "scn:switcher3": {
+  "stack_bb": {
+   "decisions": 30048,
+   "aggr_rate": 0.226,
+   "smooth_gain_mnats": [
+    6.448,
+    4.697,
+    8.296
+   ],
+   "step1": {
+    "cuts": [
+     45.83
+    ],
+    "jumps_logodds": [
+     -0.33
+    ],
+    "gain_mnats": [
+     3.856,
+     2.471,
+     5.433
+    ],
+    "vs_smooth_mnats": [
+     -2.592,
+     -3.657,
+     -1.589
+    ]
+   },
+   "step2": {
+    "cuts": [
+     13.02,
+     39.55
+    ],
+    "jumps_logodds": [
+     0.29,
+     -0.6
+    ],
+    "gain_mnats": [
+     5.843,
+     3.782,
+     7.969
+    ],
+    "vs_smooth_mnats": [
+     -0.605,
+     -1.999,
+     0.715
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 30048,
+   "aggr_rate": 0.226,
+   "smooth_gain_mnats": [
+    9.028,
+    7.244,
+    10.867
+   ],
+   "step1": {
+    "cuts": [
+     32.0
+    ],
+    "jumps_logodds": [
+     0.38
+    ],
+    "gain_mnats": [
+     5.84,
+     3.798,
+     7.852
+    ],
+    "vs_smooth_mnats": [
+     -3.188,
+     -5.1,
+     -1.272
+    ]
+   },
+   "step2": {
+    "cuts": [
+     2.0,
+     24.0
+    ],
+    "jumps_logodds": [
+     -0.37,
+     0.68
+    ],
+    "gain_mnats": [
+     9.191,
+     6.64,
+     11.786
+    ],
+    "vs_smooth_mnats": [
+     0.163,
+     -1.49,
+     1.958
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 30048,
+   "aggr_rate": 0.226,
+   "smooth_gain_mnats": [
+    0.317,
+    -0.018,
+    0.646
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.08
+    ],
+    "gain_mnats": [
+     0.286,
+     -0.268,
+     0.842
+    ],
+    "vs_smooth_mnats": [
+     -0.031,
+     -0.766,
+     0.651
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.6,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.72,
+     -0.79
+    ],
+    "gain_mnats": [
+     1.296,
+     -0.092,
+     2.58
+    ],
+    "vs_smooth_mnats": [
+     0.979,
+     -0.509,
+     2.431
+    ]
+   }
+  }
+ },
+ "scn:switcher3,fixed": {
+  "stack_bb": {
+   "decisions": 31787,
+   "aggr_rate": 0.18,
+   "smooth_gain_mnats": [
+    -0.094,
+    -0.558,
+    0.321
+   ],
+   "step1": {
+    "cuts": [
+     70.7
+    ],
+    "jumps_logodds": [
+     -0.13
+    ],
+    "gain_mnats": [
+     0.592,
+     0.213,
+     0.946
+    ],
+    "vs_smooth_mnats": [
+     0.686,
+     0.232,
+     1.191
+    ]
+   },
+   "step2": {
+    "cuts": [
+     13.26,
+     42.66
+    ],
+    "jumps_logodds": [
+     0.1,
+     -0.18
+    ],
+    "gain_mnats": [
+     0.401,
+     -0.298,
+     1.131
+    ],
+    "vs_smooth_mnats": [
+     0.495,
+     -0.232,
+     1.274
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 31787,
+   "aggr_rate": 0.18,
+   "smooth_gain_mnats": [
+    0.444,
+    0.065,
+    0.818
+   ],
+   "step1": {
+    "cuts": [
+     54.0
+    ],
+    "jumps_logodds": [
+     0.08
+    ],
+    "gain_mnats": [
+     0.115,
+     -0.086,
+     0.349
+    ],
+    "vs_smooth_mnats": [
+     -0.329,
+     -0.658,
+     -0.003
+    ]
+   },
+   "step2": {
+    "cuts": [
+     4.0,
+     15.0
+    ],
+    "jumps_logodds": [
+     -0.11,
+     0.13
+    ],
+    "gain_mnats": [
+     0.318,
+     -0.113,
+     0.798
+    ],
+    "vs_smooth_mnats": [
+     -0.126,
+     -0.505,
+     0.246
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 31787,
+   "aggr_rate": 0.18,
+   "smooth_gain_mnats": [
+    0.12,
+    -0.08,
+    0.331
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.04
+    ],
+    "gain_mnats": [
+     -0.096,
+     -0.409,
+     0.261
+    ],
+    "vs_smooth_mnats": [
+     -0.216,
+     -0.608,
+     0.17
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.62,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.27,
+     -0.32
+    ],
+    "gain_mnats": [
+     0.43,
+     -0.289,
+     1.161
+    ],
+    "vs_smooth_mnats": [
+     0.31,
+     -0.458,
+     1.121
+    ]
+   }
+  }
+ },
+ "scn:tilt_spiral": {
+  "stack_bb": {
+   "decisions": 30667,
+   "aggr_rate": 0.212,
+   "smooth_gain_mnats": [
+    1.505,
+    0.442,
+    2.423
+   ],
+   "step1": {
+    "cuts": [
+     72.0
+    ],
+    "jumps_logodds": [
+     -0.2
+    ],
+    "gain_mnats": [
+     0.956,
+     0.361,
+     1.555
+    ],
+    "vs_smooth_mnats": [
+     -0.549,
+     -1.464,
+     0.42
+    ]
+   },
+   "step2": {
+    "cuts": [
+     4.92,
+     29.06
+    ],
+    "jumps_logodds": [
+     0.12,
+     -0.23
+    ],
+    "gain_mnats": [
+     1.27,
+     0.36,
+     2.144
+    ],
+    "vs_smooth_mnats": [
+     -0.235,
+     -0.747,
+     0.31
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 30667,
+   "aggr_rate": 0.212,
+   "smooth_gain_mnats": [
+    1.234,
+    0.364,
+    2.055
+   ],
+   "step1": {
+    "cuts": [
+     24.0
+    ],
+    "jumps_logodds": [
+     0.09
+    ],
+    "gain_mnats": [
+     0.844,
+     0.212,
+     1.484
+    ],
+    "vs_smooth_mnats": [
+     -0.39,
+     -0.983,
+     0.278
+    ]
+   },
+   "step2": {
+    "cuts": [
+     2.0,
+     24.0
+    ],
+    "jumps_logodds": [
+     -0.1,
+     0.18
+    ],
+    "gain_mnats": [
+     1.277,
+     0.524,
+     2.063
+    ],
+    "vs_smooth_mnats": [
+     0.043,
+     -0.627,
+     0.802
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 30667,
+   "aggr_rate": 0.212,
+   "smooth_gain_mnats": [
+    0.318,
+    -0.122,
+    0.886
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.04
+    ],
+    "gain_mnats": [
+     -0.136,
+     -0.449,
+     0.165
+    ],
+    "vs_smooth_mnats": [
+     -0.454,
+     -1.264,
+     0.13
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.62,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.22,
+     -0.26
+    ],
+    "gain_mnats": [
+     -0.025,
+     -0.526,
+     0.538
+    ],
+    "vs_smooth_mnats": [
+     -0.343,
+     -1.179,
+     0.442
+    ]
+   }
+  }
+ },
+ "scn:tilt_spiral,fixed": {
+  "stack_bb": {
+   "decisions": 31851,
+   "aggr_rate": 0.195,
+   "smooth_gain_mnats": [
+    -0.004,
+    -0.14,
+    0.121
+   ],
+   "step1": {
+    "cuts": [
+     84.9
+    ],
+    "jumps_logodds": [
+     0.06
+    ],
+    "gain_mnats": [
+     0.019,
+     -0.089,
+     0.13
+    ],
+    "vs_smooth_mnats": [
+     0.023,
+     -0.148,
+     0.198
+    ]
+   },
+   "step2": {
+    "cuts": [
+     12.72,
+     14.99
+    ],
+    "jumps_logodds": [
+     -0.19,
+     0.2
+    ],
+    "gain_mnats": [
+     -0.1,
+     -0.342,
+     0.137
+    ],
+    "vs_smooth_mnats": [
+     -0.096,
+     -0.321,
+     0.153
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 31851,
+   "aggr_rate": 0.195,
+   "smooth_gain_mnats": [
+    -0.233,
+    -0.535,
+    0.056
+   ],
+   "step1": {
+    "cuts": [
+     29.0
+    ],
+    "jumps_logodds": [
+     -0.03
+    ],
+    "gain_mnats": [
+     -0.274,
+     -0.417,
+     -0.139
+    ],
+    "vs_smooth_mnats": [
+     -0.041,
+     -0.303,
+     0.267
+    ]
+   },
+   "step2": {
+    "cuts": [
+     29.0,
+     36.0
+    ],
+    "jumps_logodds": [
+     -0.13,
+     0.13
+    ],
+    "gain_mnats": [
+     -0.542,
+     -0.84,
+     -0.251
+    ],
+    "vs_smooth_mnats": [
+     -0.309,
+     -0.711,
+     0.12
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 31851,
+   "aggr_rate": 0.195,
+   "smooth_gain_mnats": [
+    0.002,
+    -0.034,
+    0.034
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.02
+    ],
+    "gain_mnats": [
+     -0.034,
+     -0.147,
+     0.075
+    ],
+    "vs_smooth_mnats": [
+     -0.036,
+     -0.165,
+     0.079
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.58,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.31,
+     -0.33
+    ],
+    "gain_mnats": [
+     0.08,
+     -0.28,
+     0.457
+    ],
+    "vs_smooth_mnats": [
+     0.079,
+     -0.281,
+     0.443
+    ]
+   }
+  }
+ },
+ "style:adaptive": {
+  "stack_bb": {
+   "decisions": 57085,
+   "aggr_rate": 0.238,
+   "smooth_gain_mnats": [
+    1.077,
+    0.523,
+    1.599
+   ],
+   "step1": {
+    "cuts": [
+     56.18
+    ],
+    "jumps_logodds": [
+     -0.12
+    ],
+    "gain_mnats": [
+     0.698,
+     0.144,
+     1.218
+    ],
+    "vs_smooth_mnats": [
+     -0.379,
+     -0.746,
+     -0.004
+    ]
+   },
+   "step2": {
+    "cuts": [
+     9.27,
+     46.33
+    ],
+    "jumps_logodds": [
+     0.11,
+     -0.22
+    ],
+    "gain_mnats": [
+     1.27,
+     0.644,
+     1.883
+    ],
+    "vs_smooth_mnats": [
+     0.193,
+     -0.204,
+     0.601
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 57085,
+   "aggr_rate": 0.238,
+   "smooth_gain_mnats": [
+    2.83,
+    1.673,
+    3.824
+   ],
+   "step1": {
+    "cuts": [
+     29.0
+    ],
+    "jumps_logodds": [
+     0.2
+    ],
+    "gain_mnats": [
+     1.397,
+     0.541,
+     2.216
+    ],
+    "vs_smooth_mnats": [
+     -1.433,
+     -2.123,
+     -0.736
+    ]
+   },
+   "step2": {
+    "cuts": [
+     1.0,
+     29.0
+    ],
+    "jumps_logodds": [
+     -0.11,
+     0.31
+    ],
+    "gain_mnats": [
+     2.162,
+     1.138,
+     3.201
+    ],
+    "vs_smooth_mnats": [
+     -0.668,
+     -1.26,
+     0.032
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 57085,
+   "aggr_rate": 0.238,
+   "smooth_gain_mnats": [
+    0.013,
+    -0.039,
+    0.066
+   ],
+   "step1": {
+    "cuts": [
+     -0.5
+    ],
+    "jumps_logodds": [
+     -0.04
+    ],
+    "gain_mnats": [
+     0.091,
+     -0.162,
+     0.336
+    ],
+    "vs_smooth_mnats": [
+     0.078,
+     -0.155,
+     0.303
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -1.0,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.32,
+     -0.36
+    ],
+    "gain_mnats": [
+     0.978,
+     0.318,
+     1.633
+    ],
+    "vs_smooth_mnats": [
+     0.966,
+     0.306,
+     1.61
+    ]
+   }
+  }
+ },
+ "style:aggressive": {
+  "stack_bb": {
+   "decisions": 29240,
+   "aggr_rate": 0.312,
+   "smooth_gain_mnats": [
+    0.362,
+    0.031,
+    0.691
+   ],
+   "step1": {
+    "cuts": [
+     110.22
+    ],
+    "jumps_logodds": [
+     0.26
+    ],
+    "gain_mnats": [
+     -0.015,
+     -0.51,
+     0.503
+    ],
+    "vs_smooth_mnats": [
+     -0.377,
+     -0.841,
+     0.116
+    ]
+   },
+   "step2": {
+    "cuts": [
+     48.83,
+     110.22
+    ],
+    "jumps_logodds": [
+     -0.09,
+     0.35
+    ],
+    "gain_mnats": [
+     0.254,
+     -0.524,
+     0.954
+    ],
+    "vs_smooth_mnats": [
+     -0.108,
+     -0.841,
+     0.615
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 29240,
+   "aggr_rate": 0.312,
+   "smooth_gain_mnats": [
+    0.805,
+    0.231,
+    1.394
+   ],
+   "step1": {
+    "cuts": [
+     35.0
+    ],
+    "jumps_logodds": [
+     0.2
+    ],
+    "gain_mnats": [
+     0.379,
+     -0.391,
+     1.128
+    ],
+    "vs_smooth_mnats": [
+     -0.426,
+     -0.983,
+     0.14
+    ]
+   },
+   "step2": {
+    "cuts": [
+     1.0,
+     35.0
+    ],
+    "jumps_logodds": [
+     -0.06,
+     0.26
+    ],
+    "gain_mnats": [
+     0.302,
+     -0.481,
+     1.157
+    ],
+    "vs_smooth_mnats": [
+     -0.503,
+     -1.074,
+     0.159
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 29240,
+   "aggr_rate": 0.312,
+   "smooth_gain_mnats": [
+    0.012,
+    -0.198,
+    0.24
+   ],
+   "step1": {
+    "cuts": [
+     0.49
+    ],
+    "jumps_logodds": [
+     0.06
+    ],
+    "gain_mnats": [
+     0.087,
+     -0.178,
+     0.344
+    ],
+    "vs_smooth_mnats": [
+     0.075,
+     -0.095,
+     0.226
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -1.0,
+     -0.5
+    ],
+    "jumps_logodds": [
+     0.27,
+     -0.3
+    ],
+    "gain_mnats": [
+     -0.827,
+     -1.56,
+     -0.163
+    ],
+    "vs_smooth_mnats": [
+     -0.839,
+     -1.687,
+     -0.085
+    ]
+   }
+  }
+ },
+ "style:positional": {
+  "stack_bb": {
+   "decisions": 58890,
+   "aggr_rate": 0.248,
+   "smooth_gain_mnats": [
+    0.685,
+    0.255,
+    1.086
+   ],
+   "step1": {
+    "cuts": [
+     64.25
+    ],
+    "jumps_logodds": [
+     -0.15
+    ],
+    "gain_mnats": [
+     0.651,
+     0.166,
+     1.14
+    ],
+    "vs_smooth_mnats": [
+     -0.034,
+     -0.341,
+     0.282
+    ]
+   },
+   "step2": {
+    "cuts": [
+     9.04,
+     64.25
+    ],
+    "jumps_logodds": [
+     0.07,
+     -0.21
+    ],
+    "gain_mnats": [
+     0.974,
+     0.435,
+     1.538
+    ],
+    "vs_smooth_mnats": [
+     0.289,
+     -0.158,
+     0.726
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 58890,
+   "aggr_rate": 0.248,
+   "smooth_gain_mnats": [
+    1.393,
+    0.719,
+    2.079
+   ],
+   "step1": {
+    "cuts": [
+     32.0
+    ],
+    "jumps_logodds": [
+     0.2
+    ],
+    "gain_mnats": [
+     0.422,
+     -0.105,
+     1.006
+    ],
+    "vs_smooth_mnats": [
+     -0.971,
+     -1.431,
+     -0.545
+    ]
+   },
+   "step2": {
+    "cuts": [
+     1.0,
+     24.0
+    ],
+    "jumps_logodds": [
+     -0.12,
+     0.28
+    ],
+    "gain_mnats": [
+     0.82,
+     0.071,
+     1.652
+    ],
+    "vs_smooth_mnats": [
+     -0.573,
+     -0.958,
+     -0.214
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 58890,
+   "aggr_rate": 0.248,
+   "smooth_gain_mnats": [
+    -0.051,
+    -0.214,
+    0.123
+   ],
+   "step1": {
+    "cuts": [
+     0.5
+    ],
+    "jumps_logodds": [
+     0.11
+    ],
+    "gain_mnats": [
+     -0.027,
+     -0.28,
+     0.241
+    ],
+    "vs_smooth_mnats": [
+     0.023,
+     -0.242,
+     0.28
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.5,
+     0.5
+    ],
+    "jumps_logodds": [
+     -0.09,
+     0.2
+    ],
+    "gain_mnats": [
+     -0.058,
+     -0.489,
+     0.436
+    ],
+    "vs_smooth_mnats": [
+     -0.007,
+     -0.412,
+     0.436
+    ]
+   }
+  }
+ },
+ "style:tight": {
+  "stack_bb": {
+   "decisions": 59989,
+   "aggr_rate": 0.169,
+   "smooth_gain_mnats": [
+    0.638,
+    0.056,
+    1.229
+   ],
+   "step1": {
+    "cuts": [
+     72.0
+    ],
+    "jumps_logodds": [
+     -0.21
+    ],
+    "gain_mnats": [
+     0.593,
+     0.151,
+     1.012
+    ],
+    "vs_smooth_mnats": [
+     -0.045,
+     -0.402,
+     0.338
+    ]
+   },
+   "step2": {
+    "cuts": [
+     4.75,
+     66.75
+    ],
+    "jumps_logodds": [
+     0.06,
+     -0.24
+    ],
+    "gain_mnats": [
+     1.006,
+     0.315,
+     1.617
+    ],
+    "vs_smooth_mnats": [
+     0.368,
+     -0.094,
+     0.867
+    ]
+   }
+  },
+  "hand_no": {
+   "decisions": 59989,
+   "aggr_rate": 0.169,
+   "smooth_gain_mnats": [
+    0.762,
+    0.066,
+    1.379
+   ],
+   "step1": {
+    "cuts": [
+     35.0
+    ],
+    "jumps_logodds": [
+     0.09
+    ],
+    "gain_mnats": [
+     0.478,
+     0.253,
+     0.721
+    ],
+    "vs_smooth_mnats": [
+     -0.283,
+     -0.836,
+     0.298
+    ]
+   },
+   "step2": {
+    "cuts": [
+     4.0,
+     15.0
+    ],
+    "jumps_logodds": [
+     -0.13,
+     0.18
+    ],
+    "gain_mnats": [
+     0.406,
+     -0.162,
+     0.941
+    ],
+    "vs_smooth_mnats": [
+     -0.356,
+     -0.795,
+     0.15
+    ]
+   }
+  },
+  "prev_net_bb": {
+   "decisions": 59989,
+   "aggr_rate": 0.169,
+   "smooth_gain_mnats": [
+    0.035,
+    -0.044,
+    0.121
+   ],
+   "step1": {
+    "cuts": [
+     0.62
+    ],
+    "jumps_logodds": [
+     0.07
+    ],
+    "gain_mnats": [
+     0.103,
+     -0.095,
+     0.325
+    ],
+    "vs_smooth_mnats": [
+     0.068,
+     -0.093,
+     0.246
+    ]
+   },
+   "step2": {
+    "cuts": [
+     -0.5,
+     -0.1
+    ],
+    "jumps_logodds": [
+     -0.15,
+     0.16
+    ],
+    "gain_mnats": [
+     -0.201,
+     -0.494,
+     0.111
+    ],
+    "vs_smooth_mnats": [
+     -0.237,
+     -0.57,
+     0.097
+    ]
+   }
+  }
+ }
+}
