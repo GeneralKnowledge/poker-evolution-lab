@@ -1,0 +1,304 @@
+{
+ "kind": "instability",
+ "run_dir": "/home/user/p7runs/inv301/mirror",
+ "spec": "e1b_hu_sc",
+ "tournaments": 120,
+ "replays_identical": 120,
+ "probed_decisions": 1873,
+ "all": {
+  "n": 1873,
+  "unstable_share": 0.1687,
+  "unstable_ci": [
+   0.152,
+   0.1855
+  ],
+  "mean_flip_rate": 0.057,
+  "mean_disagree_with_precise": 0.0606,
+  "eq_sd": 0.0344,
+  "callfold_n": 1116,
+  "mean_regret_bb": 0.0323,
+  "chip_regret_noisy_bb": 0.1141,
+  "chip_regret_precise_bb": 0.0818,
+  "regret_ci": [
+   0.0139,
+   0.0534
+  ]
+ },
+ "by_street": {
+  "pre-flop": {
+   "n": 1554,
+   "unstable_share": 0.1654,
+   "unstable_ci": [
+    0.1478,
+    0.1845
+   ],
+   "mean_flip_rate": 0.0559,
+   "mean_disagree_with_precise": 0.059,
+   "eq_sd": 0.0342,
+   "callfold_n": 826,
+   "mean_regret_bb": 0.0127,
+   "chip_regret_noisy_bb": 0.0217,
+   "chip_regret_precise_bb": 0.009,
+   "regret_ci": [
+    0.0101,
+    0.0154
+   ]
+  },
+  "flop": {
+   "n": 207,
+   "unstable_share": 0.1498,
+   "unstable_ci": [
+    0.0974,
+    0.199
+   ],
+   "mean_flip_rate": 0.0499,
+   "mean_disagree_with_precise": 0.0551,
+   "eq_sd": 0.0324,
+   "callfold_n": 185,
+   "mean_regret_bb": 0.0078,
+   "chip_regret_noisy_bb": 0.2644,
+   "chip_regret_precise_bb": 0.2566,
+   "regret_ci": [
+    -0.0349,
+    0.0484
+   ]
+  },
+  "turn": {
+   "n": 80,
+   "unstable_share": 0.2625,
+   "unstable_ci": [
+    0.1818,
+    0.35
+   ],
+   "mean_flip_rate": 0.0904,
+   "mean_disagree_with_precise": 0.0946,
+   "eq_sd": 0.0373,
+   "callfold_n": 74,
+   "mean_regret_bb": 0.2875,
+   "chip_regret_noisy_bb": 0.54,
+   "chip_regret_precise_bb": 0.2525,
+   "regret_ci": [
+    0.1067,
+    0.53
+   ]
+  },
+  "river": {
+   "n": 32,
+   "unstable_share": 0.2188,
+   "unstable_ci": [
+    0.0909,
+    0.375
+   ],
+   "mean_flip_rate": 0.0687,
+   "mean_disagree_with_precise": 0.0917,
+   "eq_sd": 0.0441,
+   "callfold_n": 31,
+   "mean_regret_bb": 0.0931,
+   "chip_regret_noisy_bb": 0.6637,
+   "chip_regret_precise_bb": 0.5706,
+   "regret_ci": [
+    -0.1403,
+    0.3496
+   ]
+  }
+ },
+ "by_price": {
+  "<0.20": {
+   "n": 60,
+   "unstable_share": 0.25,
+   "unstable_ci": [
+    0.1296,
+    0.3833
+   ],
+   "mean_flip_rate": 0.0761,
+   "mean_disagree_with_precise": 0.0839,
+   "eq_sd": 0.0346,
+   "callfold_n": 57,
+   "mean_regret_bb": 0.0041,
+   "chip_regret_noisy_bb": 0.3361,
+   "chip_regret_precise_bb": 0.332,
+   "regret_ci": [
+    -0.1034,
+    0.1042
+   ]
+  },
+  "0.20-0.30": {
+   "n": 578,
+   "unstable_share": 0.346,
+   "unstable_ci": [
+    0.3082,
+    0.3846
+   ],
+   "mean_flip_rate": 0.1182,
+   "mean_disagree_with_precise": 0.1252,
+   "eq_sd": 0.0356,
+   "callfold_n": 404,
+   "mean_regret_bb": 0.0567,
+   "chip_regret_noisy_bb": 0.1162,
+   "chip_regret_precise_bb": 0.0595,
+   "regret_ci": [
+    0.0206,
+    0.1046
+   ]
+  },
+  "0.30-0.40": {
+   "n": 766,
+   "unstable_share": 0.1319,
+   "unstable_ci": [
+    0.1075,
+    0.1569
+   ],
+   "mean_flip_rate": 0.0442,
+   "mean_disagree_with_precise": 0.0472,
+   "eq_sd": 0.0336,
+   "callfold_n": 649,
+   "mean_regret_bb": 0.0199,
+   "chip_regret_noisy_bb": 0.0943,
+   "chip_regret_precise_bb": 0.0744,
+   "regret_ci": [
+    0.0045,
+    0.0362
+   ]
+  },
+  ">=0.40": {
+   "n": 469,
+   "unstable_share": 0.0,
+   "unstable_ci": [
+    0.0,
+    0.0
+   ],
+   "mean_flip_rate": 0.0,
+   "mean_disagree_with_precise": 0.0,
+   "eq_sd": 0.0283,
+   "callfold_n": 6,
+   "mean_regret_bb": 0.0,
+   "chip_regret_noisy_bb": 0.0,
+   "chip_regret_precise_bb": 0.0,
+   "regret_ci": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "by_gap": {
+  "<0.02": {
+   "n": 112,
+   "unstable_share": 0.8036,
+   "unstable_ci": [
+    0.7227,
+    0.8774
+   ],
+   "mean_flip_rate": 0.2446,
+   "mean_disagree_with_precise": 0.2589,
+   "eq_sd": 0.0363,
+   "callfold_n": 112,
+   "mean_regret_bb": -0.0102,
+   "chip_regret_noisy_bb": 0.0424,
+   "chip_regret_precise_bb": 0.0527,
+   "regret_ci": [
+    -0.0166,
+    -0.0042
+   ]
+  },
+  "0.02-0.05": {
+   "n": 159,
+   "unstable_share": 0.6478,
+   "unstable_ci": [
+    0.5759,
+    0.7214
+   ],
+   "mean_flip_rate": 0.2459,
+   "mean_disagree_with_precise": 0.2706,
+   "eq_sd": 0.0355,
+   "callfold_n": 159,
+   "mean_regret_bb": 0.0372,
+   "chip_regret_noisy_bb": 0.0897,
+   "chip_regret_precise_bb": 0.0526,
+   "regret_ci": [
+    0.0197,
+    0.0607
+   ]
+  },
+  "0.05-0.10": {
+   "n": 302,
+   "unstable_share": 0.2185,
+   "unstable_ci": [
+    0.1757,
+    0.2605
+   ],
+   "mean_flip_rate": 0.0688,
+   "mean_disagree_with_precise": 0.0701,
+   "eq_sd": 0.0357,
+   "callfold_n": 302,
+   "mean_regret_bb": 0.0271,
+   "chip_regret_noisy_bb": 0.1376,
+   "chip_regret_precise_bb": 0.1105,
+   "regret_ci": [
+    0.0071,
+    0.0452
+   ]
+  },
+  ">=0.10": {
+   "n": 543,
+   "unstable_share": 0.0387,
+   "unstable_ci": [
+    0.0227,
+    0.0564
+   ],
+   "mean_flip_rate": 0.0139,
+   "mean_disagree_with_precise": 0.0149,
+   "eq_sd": 0.0326,
+   "callfold_n": 543,
+   "mean_regret_bb": 0.0426,
+   "chip_regret_noisy_bb": 0.1229,
+   "chip_regret_precise_bb": 0.0804,
+   "regret_ci": [
+    0.0126,
+    0.0813
+   ]
+  }
+ },
+ "by_mode": {
+  "e1": {
+   "n": 1868,
+   "unstable_share": 0.1692,
+   "unstable_ci": [
+    0.1527,
+    0.1862
+   ],
+   "mean_flip_rate": 0.0571,
+   "mean_disagree_with_precise": 0.0608,
+   "eq_sd": 0.0344,
+   "callfold_n": 1111,
+   "mean_regret_bb": 0.0325,
+   "chip_regret_noisy_bb": 0.1146,
+   "chip_regret_precise_bb": 0.0822,
+   "regret_ci": [
+    0.014,
+    0.0536
+   ]
+  },
+  "shove response": {
+   "n": 5,
+   "unstable_share": 0.0,
+   "unstable_ci": [
+    0.0,
+    0.0
+   ],
+   "mean_flip_rate": 0.0,
+   "mean_disagree_with_precise": 0.0,
+   "eq_sd": 0.0151,
+   "callfold_n": 5,
+   "mean_regret_bb": 0.0,
+   "chip_regret_noisy_bb": 0.0,
+   "chip_regret_precise_bb": 0.0,
+   "regret_ci": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "total_regret_bb_in_probed": 36.0592,
+ "est_regret_per_agent_per_tournament_bb": 1.0016,
+ "note": "noise cost is against the agent's own model at high precision, chip terms, call/fold spots only; per-tournament figure scales the sampled spots by the sampling rate"
+}
