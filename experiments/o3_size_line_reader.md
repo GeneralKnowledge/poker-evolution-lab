@@ -46,3 +46,48 @@ and uncalled excess.
 - Caveat fixed in advance: fit and evaluation use the same opponent programs (familiar opponents). A pass here is a
   dev lead; a confirmation would need a fresh confirmation seed and unfamiliar opponents, and only then a separate
   decision candidate.
+
+## Result (dev seed 307, scored after the plan above was pushed at 2696231)
+
+Fit: 199,563 actions by non-L1.1 players on dev seeds 305–306. Evaluation: 4,929 L1.1 call/fold decisions facing a
+post-flop bet on dev seed 307 (5 populations, 20 blocks each), every opponent still in. 95% cluster bootstrap CIs.
+
+| Ranges | Log loss (nats) | 80% coverage | Equity bias | Equity MAE | Threshold-swap value, bb/decision |
+|---|---|---|---|---|---|
+| Any two cards | 6.96 | 1.00 | +0.193 | 0.284 | 2.07 |
+| **L1.1 (its own widths/keeps)** | **8.63** | **0.48** | +0.043 | 0.215 | 3.13 |
+| P (preflop action) | 6.73 | 0.83 | +0.134 | 0.252 | 2.42 |
+| T (+ action type) | 6.47 | 0.81 | +0.038 | 0.208 | 3.53 |
+| TS (+ size) | 6.29 | 0.82 | +0.041 | 0.165 | 3.89 |
+| TSL (+ line) | 6.29 | 0.82 | +0.042 | 0.167 | 3.84 |
+
+L1.1's actual stated equity (its own Monte Carlo, from the record) has MAE 0.214, the same as its explicit ranges.
+
+- **R1 passes, but it is all size.** TSL − T log loss −0.182 [−0.206, −0.159]. Size alone (TS − T): −0.182
+  [−0.209, −0.157], equity MAE −0.042. Line adds nothing (TSL − TS log loss +0.000 [−0.007, +0.007]; equity MAE
+  slightly worse, +0.002), so initiative and check-raise, as coded here, carry no extra hand information.
+- **R2 passes.** TSL − L1.1 equity MAE −0.048 [−0.054, −0.042]; against L1.1's stated equity −0.048
+  [−0.054, −0.042]. Log loss is 2.34 nats better than L1.1's ranges, and 0.68 better than any two cards
+  (L1.1's ranges are 1.66 worse than any two cards).
+- Threshold-swap value, TSL vs L1.1: +0.70 bb per decision [+0.51, +0.89] (TS +0.75). An indication only (see above).
+- By street, size helps everywhere (TS − T log loss: flop −0.21, turn −0.13, river −0.15). Facing an all-in, the
+  equity bias falls from +0.152 (L1.1) to +0.053 (TS), consistent with the main lab's P1 shover table.
+- **By population**: size helps in four of five (TS − T −0.17 to −0.28) and not at all in `personalities`
+  (+0.06 [−0.02, +0.15]), whose context-dependent personas use sizes differently. The tables are pooled over all
+  opponents; a size reading that is right on average can be wrong for one player. TSL still beats L1.1's equity
+  there (−0.024 [−0.041, −0.008]).
+- Opponents' size tells are strong in these fields: a small flop bet is 74% air (all players, fit data), a big one 17%;
+  a small turn bet 50% air, a big one 9%.
+
+## What this shows and doesn't
+
+- Opponents' bet sizes carry real hand information that L1.1 throws away, and a simple reader that uses them is much
+  better calibrated than L1.1's ranges and gives more accurate equity at L1.1's facing-bet decisions.
+- Dev, familiar opponents only (fit and evaluation use the same opponent programs on different deals). Not shown:
+  that it holds on a fresh confirmation seed, against unfamiliar opponents, or that it wins chips or payout in play.
+  The value column ignores raises, later streets and ICM.
+- Next, each a separate step: (1) a read-only confirmation on a fresh confirmation seed with unfamiliar opponent
+  fields; (2) only then a decision candidate that uses the size-aware ranges as L1.1's equity input, with the main lab's
+  price guard and the exploiter gate, because a size-reading agent invites size manipulation.
+
+Files: `results/p7/o3/` (fitted model, per-population and pooled scores).
