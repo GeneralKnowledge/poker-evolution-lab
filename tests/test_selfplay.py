@@ -180,3 +180,18 @@ def test_o3read_reader(tiny):
             assert 0.0 <= v["eq"] <= 1.0 and v["nll"] > 0
     if rows:
         assert o3read.analyse(rows)["all"]["n"] == len(rows)
+
+
+def test_o3read_confirm_gates(tiny):
+    """O3 confirmation: per-opponent rows are recorded and the decision table always returns one outcome."""
+    import json as _json
+    from selfplay.investigate import o3read
+    d, _ = tiny
+    m = _json.loads(_json.dumps(o3read.fit([d], workers=1, exclude=None)))
+    rows = o3read.score(d, m, samples=50, workers=1)
+    assert all(len(r["opps"]) == r["n_opp"] for r in rows)
+    res = o3read.confirm_analysis({"a": rows}, {"x"}, min_opp=1, min_hu=1)
+    dec = o3read.decide(res)
+    assert dec["outcome"].split(":")[0] in ("generalises across unfamiliar fields",
+                                            "pooled improvement but individual regressions",
+                                            "helps only certain personalities", "no meaningful improvement")

@@ -97,16 +97,35 @@ def main(argv=None):
     o3e.add_argument("--model", required=True)
     o3e.add_argument("--out", required=True)
     o3e.add_argument("--samples", type=int, default=600)
+    o3e.add_argument("--confirm", action="store_true", help="allow a confirmation seed (never held-out)")
+    o3c = o3s.add_parser("confirm", help="gates over scored confirmation fields (FIELD=rows.jsonl.gz ...)")
+    o3c.add_argument("results", nargs="+")
+    o3c.add_argument("--model", required=True)
+    o3c.add_argument("--out", required=True)
+    o3f.add_argument("--confirm", action="store_true", help=argparse.SUPPRESS)
     for x in (o3f, o3e):
         x.add_argument("--workers", type=int, default=4)
     a = ap.parse_args(argv)
     if a.cmd == "o3read":
         from experience.seeds import purpose_of_seed as classify
         from .investigate import o3read
+        if a.o3cmd == "confirm":
+            model = json.load(open(a.model))
+            rows = {}
+            for x in a.results:
+                f, path = x.split("=", 1)
+                with gzip.open(path, "rt") as fh:
+                    rows[f] = [json.loads(ln) for ln in fh]
+            res = o3read.confirm_analysis(rows, o3read.fitted_specs(model))
+            res["decision"] = o3read.decide(res)
+            json.dump(res, open(a.out, "w"), indent=1)
+            print(json.dumps(res["decision"], indent=1))
+            return
         for d in ([a.run_dir] if a.o3cmd == "score" else a.run_dirs):
             seed = json.load(open(os.path.join(d, "run.json")))["seed"]
-            if classify(seed) != "dev":
-                raise SystemExit(f"o3read uses dev seeds only (seed {seed} is {classify(seed)})")
+            ok = ("dev", "confirm") if (a.o3cmd == "score" and a.confirm) else ("dev",)
+            if classify(seed) not in ok:
+                raise SystemExit(f"o3read: seed {seed} is {classify(seed)} (allowed here: {ok})")
         if a.o3cmd == "fit":
             m = o3read.fit(a.run_dirs, a.workers)
             json.dump(m, open(a.out, "w"))
@@ -173,7 +192,7 @@ def main(argv=None):
         from .record import run
         from .report import write
         from .viewer import export
-        pops = a.populations or [k for k, v in POPULATIONS.items() if v["purpose"] != "adversarial"
+        pops = a.populations or [k for k, v in POPULATIONS.items() if v["purpose"] not in ("adversarial", "generalisation")
                                  and not (k == "ref5_cand" and not a.candidate)]  # = mirror without a candidate
         summary = {}
         for name in pops:

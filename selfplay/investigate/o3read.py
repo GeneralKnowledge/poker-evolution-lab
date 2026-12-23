@@ -323,8 +323,12 @@ def _score_rows(args):
                "req": w["req"], "eq_stated": w.get("eq"), "act": d["action"][0], "to_call": d["to_call"],
                "pot": d["pot"], "bb": hd["bb"], "facing_allin": bool(d.get("facing_allin")),
                "agg": live.index(d["last_aggressor"]) if d.get("last_aggressor") in live else None, "r": {}}
+        row["opps"] = [{"spec": rec["lineup"][hd["entrants"][s]], "nll": {}, "cov80": {}} for s in live]
         for name, ds in dists.items():
             sc = [_score(ds[i], idx[frozenset(hd["hole"][s])]) for i, s in enumerate(live)]
+            for i, (x, b) in enumerate(sc):
+                row["opps"][i]["nll"][name] = x
+                row["opps"][i]["cov80"][name] = float(b)
             eq = range_equity(hd["hole"][seat], board, ds, samples, random.Random(derive("p7-o3eq/1", rec["seed"],
                               rec["t"], rec["rotation"], d["h"], k)))
             row["r"][name] = {"nll": mean(x for x, _ in sc), "cov80": mean(float(b) for _, b in sc), "eq": eq,
@@ -396,3 +400,130 @@ def analyse(rows: list) -> dict:
     out["facing_allin"] = block([r for r in rows if r["facing_allin"]])
     out["not_allin"] = block([r for r in rows if not r["facing_allin"]])
     return out
+
+
+# ----------------------------------------------------------------------- confirmation (seed 9941, frozen reader)
+
+# opponent programs in the frozen model's fit records (dev 305-306, the five gated PUB populations)
+FIT_SPECS = {"adv:drifter", "adv:tilt", "arch:ace_believer", "arch:fit_or_fold_nit,shift=tilter@25",
+             "arch:impulsive_gambler", "arch:mixed_human", "arch:overconfident", "arch:trapper", "icm0", "persona:A",
+             "persona:B", "persona:C", "persona:D", "persona:F", "scn:overbettor", "scn:switcher3", "scn:tilt_spiral",
+             "style:adaptive", "style:aggressive", "style:positional", "style:tight"}
+
+
+def fitted_specs(model: dict) -> set:
+    """Opponent programs the reader was fitted on (from the fit runs when present, else FIT_SPECS)."""
+    specs = set()
+    for d in model["sources"]:
+        meta = json.load(open(os.path.join(d, "run.json"))) if os.path.exists(os.path.join(d, "run.json")) else None
+        if meta:
+            specs |= set(meta["population"]["lineup"])
+    return (specs - {REF}) or set(FIT_SPECS)
+
+
+def _ci(cl, f):
+    return [r4(f([r for v in cl.values() for r in v])), boot_ci(cl, f, 1000)]
+
+
+def confirm_analysis(rows_by_field: dict, familiar: set, min_opp: int = 150, min_hu: int = 100) -> dict:
+    """Gates of experiments/o3_confirm_prereg.md over the frozen TS reader (rows tagged with their field)."""
+    rows = [dict(r, field=f, cluster=[f] + list(r["cluster"])) for f, rs in rows_by_field.items() for r in rs]
+    cl = defaultdict(list)
+    for r in rows:
+        cl[tuple(r["cluster"])].append(r)
+    nll = lambda a, b: (lambda x: mean(r["r"][a]["nll"] - r["r"][b]["nll"] for r in x))  # noqa: E731
+    mae = lambda a, b: (lambda x: mean(abs(r["r"][a]["eq"] - r["c"]) - abs(r["r"][b]["eq"] - r["c"])  # noqa: E731
+                                       for r in x))
+    bias = lambda a: (lambda x: mean(r["r"][a]["eq"] - r["c"] for r in x))  # noqa: E731
+    absbias_gain = lambda x: (abs(bias("TS")(x)) - abs(bias("L1")(x))) if x else None  # noqa: E731
+
+    def field_block(cl_f):
+        alls = [r for v in cl_f.values() for r in v]
+        ai = defaultdict(list)
+        for k, v in cl_f.items():
+            ai[k] = [r for r in v if r["facing_allin"]]
+        return {"n": len(alls), "n_allin": sum(len(v) for v in ai.values()),
+                "size_info_TS_minus_T_nll": _ci(cl_f, nll("TS", "T")),
+                "TS_minus_prior_nll": _ci(cl_f, nll("TS", "prior")),
+                "TS_minus_L1_eq_mae": _ci(cl_f, mae("TS", "L1")),
+                "TSL_minus_TS_nll": _ci(cl_f, nll("TSL", "TS")),
+                "allin_bias": {"L1": _ci(ai, bias("L1")), "TS": _ci(ai, bias("TS")),
+                               "abs_TS_minus_abs_L1": _ci(ai, absbias_gain)},
+                "levels": {nm: {"nll": r4(mean(r["r"][nm]["nll"] for r in alls)),
+                                "cov80": r4(mean(r["r"][nm]["cov80"] for r in alls)),
+                                "eq_bias": r4(mean(r["r"][nm]["eq"] - r["c"] for r in alls)),
+                                "eq_mae": r4(mean(abs(r["r"][nm]["eq"] - r["c"]) for r in alls))}
+                           for nm in ("prior", "L1", "P", "T", "TS", "TSL")}}
+
+    out = {"pooled": field_block(cl), "fields": {}}
+    for f in rows_by_field:
+        out["fields"][f] = field_block({k: v for k, v in cl.items() if k[0] == f})
+    # per opponent program (personality): every opponent-instance for ranges, heads-up rows for equity
+    per = {}
+    specs = sorted({o["spec"] for r in rows for o in r.get("opps", [])})
+    for sp in specs:
+        oc, hc = defaultdict(list), defaultdict(list)
+        for k, v in cl.items():
+            for r in v:
+                for o in r.get("opps", []):
+                    if o["spec"] == sp:
+                        oc[k].append(o)
+                if r["n_opp"] == 1 and r["opps"][0]["spec"] == sp:
+                    hc[k].append(r)
+        n_o = sum(len(v) for v in oc.values())
+        n_h = sum(len(v) for v in hc.values())
+        e = {"familiar": sp in familiar, "n_opp_instances": n_o, "n_heads_up": n_h}
+        if n_o >= min_opp:
+            e["size_info_TS_minus_T_nll"] = _ci(oc, lambda x: mean(o["nll"]["TS"] - o["nll"]["T"] for o in x))
+            e["TS_minus_prior_nll"] = _ci(oc, lambda x: mean(o["nll"]["TS"] - o["nll"]["prior"] for o in x))
+            e["TS_minus_L1_nll"] = _ci(oc, lambda x: mean(o["nll"]["TS"] - o["nll"]["L1"] for o in x))
+        if n_h >= min_hu:
+            e["TS_minus_L1_eq_mae_hu"] = _ci(hc, mae("TS", "L1"))
+        reg = []
+        if "size_info_TS_minus_T_nll" in e and (e["size_info_TS_minus_T_nll"][1][0] or 0) > 0:
+            reg.append("size makes its range worse")
+        if "TS_minus_prior_nll" in e and (e["TS_minus_prior_nll"][1][0] or 0) > 0:
+            reg.append("worse than any two cards")
+        if "TS_minus_L1_eq_mae_hu" in e and (e["TS_minus_L1_eq_mae_hu"][1][0] or 0) > 0.01:
+            reg.append("equity worse than L1.1")
+        e["serious_regression"] = reg
+        e["significant_size_gain"] = bool("size_info_TS_minus_T_nll" in e and
+                                          (e["size_info_TS_minus_T_nll"][1][1] or 0) < 0)
+        per[sp] = e
+    out["personalities"] = per
+    return out
+
+
+def decide(res: dict) -> dict:
+    """The user's decision table (23 Dec 09:11), with the gates fixed in experiments/o3_confirm_prereg.md."""
+    P = res["pooled"]
+    fields = res["fields"]
+    up = lambda x: x[1][1] if x[1][1] is not None else 1.0  # noqa: E731
+    lo = lambda x: x[1][0] if x[1][0] is not None else -1.0  # noqa: E731
+    g_size = up(P["size_info_TS_minus_T_nll"]) < 0
+    size_fields_neg = sum(1 for f in fields.values() if f["size_info_TS_minus_T_nll"][0] < 0)
+    size_field_sig_worse = [k for k, f in fields.items() if lo(f["size_info_TS_minus_T_nll"]) > 0]
+    g_size_fields = size_fields_neg >= len(fields) - 2 and not size_field_sig_worse
+    g_l1 = up(P["TS_minus_L1_eq_mae"]) < 0 and not [k for k, f in fields.items() if lo(f["TS_minus_L1_eq_mae"]) > 0]
+    g_any2 = up(P["TS_minus_prior_nll"]) < 0 and not [k for k, f in fields.items() if lo(f["TS_minus_prior_nll"]) > 0]
+    g_allin = up(P["allin_bias"]["abs_TS_minus_abs_L1"]) < 0
+    regress = {k: v["serious_regression"] for k, v in res["personalities"].items() if v["serious_regression"]}
+    gains = [k for k, v in res["personalities"].items() if v["significant_size_gain"]]
+    no_gain = [k for k, v in res["personalities"].items() if "size_info_TS_minus_T_nll" in v
+               and v["size_info_TS_minus_T_nll"][0] >= 0]
+    untested = [k for k, v in res["personalities"].items() if "size_info_TS_minus_T_nll" not in v]
+    gates = {"G1_size_pooled": g_size, "G2_size_across_fields": g_size_fields, "G3_equity_vs_L1": g_l1,
+             "G4_beats_any_two_cards": g_any2, "G5_allin_optimism_lower": g_allin,
+             "fields_with_size_gain": size_fields_neg, "fields_size_significantly_worse": size_field_sig_worse,
+             "personality_regressions": regress, "personalities_with_significant_size_gain": gains,
+             "personalities_without_size_gain": no_gain, "personalities_too_few_to_judge": untested}
+    if g_size and g_size_fields and g_l1 and g_any2 and g_allin and not regress:
+        out = "generalises across unfamiliar fields: proceed to candidate design"
+    elif (g_size or g_l1) and regress:
+        out = "pooled improvement but individual regressions: no promotion"
+    elif gains:
+        out = "helps only certain personalities: investigate player-conditioned sizing"
+    else:
+        out = "no meaningful improvement: park O3"
+    gates["outcome"] = out
+    return gates

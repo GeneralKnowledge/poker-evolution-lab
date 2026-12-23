@@ -55,6 +55,20 @@ POPULATIONS = {
         "slots": [CAND, "x1", "x2", "x3", "adv:adapter", "scn:targeter"], "purpose": "adversarial",
         "what": "exploitative agents that target known weaknesses (size reader, over-fold attacker, trap, "
                 "adapter, per-opponent targeter)"},
+    # O3 generalisation fields: opponents the O3 reader was never fitted on (copied from research/level1_fields.py
+    # and research/m5_fields.py; the held-out M5 fields are for frozen confirmation runs only)
+    "gen_soft": {"slots": [CAND, "random", "station", "tight", "aggressive", "balanced"], "purpose": "generalisation",
+                 "what": "Level 1 'soft' field (E1 fixtures)"},
+    "gen_deceptive": {"slots": [CAND, "profile:value", "profile:bluffer", "profile:switch", "baitswitch", "showbluffer"],
+                      "purpose": "generalisation", "what": "Level 1 'deceptive' field"},
+    "gen_weak_mixed": {"slots": [CAND, "weak:station", "weak:passive", "weak:lag", "weak:fitfold", "weak:beginner"],
+                       "purpose": "generalisation", "what": "Level 1 'weak_mixed' field (Weak Player League)"},
+    "gen_adv_deceivers": {"slots": [CAND, "adv:sizer", "adv:sizer", "adv:randomiser", "adv:adapter", "adv:feeder"],
+                          "purpose": "generalisation", "what": "M5 'adv_deceivers' field (size and line deceivers)"},
+    "gen_heldout_a": {"slots": [CAND, "baitswitch", "showbluffer", "adv:tilt", "weak:lag", "profile:switch"],
+                      "purpose": "generalisation", "what": "M5 held-out field A (confirmation runs only)"},
+    "gen_heldout_b": {"slots": [CAND, "profile:value", "adv:drifter", "weak:station", "baitswitch", "adv:mistake"],
+                      "purpose": "generalisation", "what": "M5 held-out field B (confirmation runs only)"},
 }
 
 
