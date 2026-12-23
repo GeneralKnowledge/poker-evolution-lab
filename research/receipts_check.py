@@ -24,6 +24,7 @@ from multiprocessing import Pool
 
 sys.path.insert(0, ".")
 from research.level1_fields import FIELDS  # noqa: E402
+from poker.reference import CURRENT  # noqa: E402
 from sng.config import PRESETS  # noqa: E402
 from sng.engine import derive, digest, play_tournament  # noqa: E402
 from sng.runner import check_seed, seating_for  # noqa: E402
@@ -76,7 +77,7 @@ def one(job):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--spec", default="e1b_hu")
+    ap.add_argument("--spec", default=CURRENT)
     ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--blocks", type=int, default=20)
     ap.add_argument("--fields", nargs="+", default=list(FIELDS))

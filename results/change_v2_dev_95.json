@@ -1,0 +1,220 @@
+{
+ "input": "/tmp/cv2_95.json",
+ "calibration": {
+  "v2": {
+   "threshold": 16,
+   "fa_per_100": 0.18,
+   "curve": [
+    [
+     12,
+     0.41
+    ],
+    [
+     13,
+     0.317
+    ],
+    [
+     14,
+     0.264
+    ],
+    [
+     15,
+     0.215
+    ],
+    [
+     16,
+     0.18
+    ],
+    [
+     17,
+     0.145
+    ],
+    [
+     18,
+     0.112
+    ],
+    [
+     20,
+     0.076
+    ]
+   ]
+  },
+  "d1": {
+   "threshold": 3.1,
+   "fa_per_100": 0.174,
+   "curve": [
+    [
+     2.9,
+     0.303
+    ],
+    [
+     2.95,
+     0.267
+    ],
+    [
+     3.0,
+     0.24
+    ],
+    [
+     3.05,
+     0.212
+    ],
+    [
+     3.1,
+     0.174
+    ],
+    [
+     3.15,
+     0.152
+    ],
+    [
+     3.2,
+     0.128
+    ],
+    [
+     3.3,
+     0.095
+    ]
+   ]
+  }
+ },
+ "pairs_judged": 303,
+ "v2": {
+  "summary": {
+   "all": {
+    "n": 303,
+    "detected": 0.294,
+    "twin": 0.135,
+    "excess": 0.158,
+    "median_delay": 29
+   },
+   "episode": {
+    "n": 170,
+    "detected": 0.271,
+    "twin": 0.118,
+    "excess": 0.153,
+    "median_delay": 29
+   },
+   "onset 150": {
+    "n": 52,
+    "detected": 0.385,
+    "twin": 0.154,
+    "excess": 0.231,
+    "median_delay": 24
+   },
+   "onset 250": {
+    "n": 8,
+    "detected": 0.25,
+    "twin": 0.125,
+    "excess": 0.125,
+    "median_delay": 14
+   },
+   "onset 30": {
+    "n": 124,
+    "detected": 0.226,
+    "twin": 0.137,
+    "excess": 0.089,
+    "median_delay": 34
+   },
+   "onset 80": {
+    "n": 119,
+    "detected": 0.328,
+    "twin": 0.126,
+    "excess": 0.202,
+    "median_delay": 24
+   },
+   "shift": {
+    "n": 133,
+    "detected": 0.323,
+    "twin": 0.158,
+    "excess": 0.165,
+    "median_delay": 29
+   }
+  },
+  "false_alarms": {
+   "per_100": 0.215,
+   "early_per_100": 0.206,
+   "late_hu_per_100": 0.224,
+   "late_over_early": 1.09
+  },
+  "tilt_prone": {
+   "in_state_window_per_100": 0.142,
+   "outside_per_100": 0.106
+  },
+  "excess_ci": [
+   0.099,
+   0.218
+  ]
+ },
+ "d1": {
+  "summary": {
+   "all": {
+    "n": 303,
+    "detected": 0.241,
+    "twin": 0.116,
+    "excess": 0.125,
+    "median_delay": 19
+   },
+   "episode": {
+    "n": 170,
+    "detected": 0.247,
+    "twin": 0.124,
+    "excess": 0.124,
+    "median_delay": 21
+   },
+   "onset 150": {
+    "n": 52,
+    "detected": 0.308,
+    "twin": 0.096,
+    "excess": 0.212,
+    "median_delay": 25
+   },
+   "onset 250": {
+    "n": 8,
+    "detected": 0.5,
+    "twin": 0.125,
+    "excess": 0.375,
+    "median_delay": 21
+   },
+   "onset 30": {
+    "n": 124,
+    "detected": 0.218,
+    "twin": 0.097,
+    "excess": 0.121,
+    "median_delay": 19
+   },
+   "onset 80": {
+    "n": 119,
+    "detected": 0.218,
+    "twin": 0.143,
+    "excess": 0.076,
+    "median_delay": 14
+   },
+   "shift": {
+    "n": 133,
+    "detected": 0.233,
+    "twin": 0.105,
+    "excess": 0.128,
+    "median_delay": 18
+   }
+  },
+  "false_alarms": {
+   "per_100": 0.196,
+   "early_per_100": 0.11,
+   "late_hu_per_100": 0.285,
+   "late_over_early": 2.58
+  },
+  "tilt_prone": {
+   "in_state_window_per_100": 0.151,
+   "outside_per_100": 0.121
+  },
+  "excess_ci": [
+   0.066,
+   0.185
+  ]
+ },
+ "v2_minus_d1_excess_ci": [
+  -0.04,
+  0.102
+ ]
+}

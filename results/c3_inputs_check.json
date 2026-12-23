@@ -1,0 +1,71 @@
+{
+ "pass": true,
+ "failures": [],
+ "history_blocks": {
+  "soft/e1b_hu": 600,
+  "soft/e1b_hu_sc": 600,
+  "competent/e1b_hu": 600,
+  "competent/e1b_hu_sc": 600,
+  "deceptive/e1b_hu": 600,
+  "deceptive/e1b_hu_sc": 600,
+  "weak_station/e1b_hu": 600,
+  "weak_station/e1b_hu_sc": 600,
+  "weak_passive/e1b_hu": 600,
+  "weak_passive/e1b_hu_sc": 600,
+  "weak_lag/e1b_hu": 600,
+  "weak_lag/e1b_hu_sc": 600,
+  "weak_fitfold/e1b_hu": 600,
+  "weak_fitfold/e1b_hu_sc": 600,
+  "weak_beginner/e1b_hu": 600,
+  "weak_beginner/e1b_hu_sc": 600,
+  "weak_mixed/e1b_hu": 600,
+  "weak_mixed/e1b_hu_sc": 600
+ },
+ "probes_vs_reference": {
+  "ci95": {
+   "P1": {
+    "0.4-0.6": [
+     -0.001,
+     0.001
+    ],
+    "0.85-1.15": [
+     -0.0,
+     0.001
+    ],
+    "allin": [
+     -0.001,
+     0.0
+    ]
+   },
+   "P3": {
+    "0.6-0.85": [
+     -0.002,
+     0.001
+    ],
+    "0.85-1.15": [
+     -0.002,
+     0.001
+    ],
+    "0.4-0.6": [
+     -0.001,
+     0.001
+    ],
+    "<0.4": [
+     -0.001,
+     0.002
+    ],
+    ">1.15": [
+     -0.001,
+     0.001
+    ]
+   },
+   "blocks": 600,
+   "reps": 1000
+  },
+  "P1_pass": true,
+  "P3_pass": true,
+  "rule": "upper 95% bound of candidate - reference <= 0.02 per bin / bucket"
+ },
+ "grid_rows": 720,
+ "grid_unique": 720
+}

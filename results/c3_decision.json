@@ -1,0 +1,205 @@
+{
+ "G1_payout_non_inferiority": {
+  "pooled_payout_diff": {
+   "mean": -0.0001,
+   "ci95": [
+    -0.0031,
+    0.0029
+   ]
+  },
+  "fields": {
+   "soft": {
+    "mean": 0.0037,
+    "ci95": [
+     -0.0044,
+     0.0117
+    ]
+   },
+   "competent": {
+    "mean": -0.0027,
+    "ci95": [
+     -0.014,
+     0.0087
+    ]
+   },
+   "deceptive": {
+    "mean": -0.0003,
+    "ci95": [
+     -0.0088,
+     0.0081
+    ]
+   },
+   "weak_station": {
+    "mean": 0.001,
+    "ci95": [
+     -0.0016,
+     0.0036
+    ]
+   },
+   "weak_passive": {
+    "mean": -0.0012,
+    "ci95": [
+     -0.0055,
+     0.0032
+    ]
+   },
+   "weak_lag": {
+    "mean": 0.0015,
+    "ci95": [
+     -0.0039,
+     0.0069
+    ]
+   },
+   "weak_fitfold": {
+    "mean": 0.001,
+    "ci95": [
+     -0.0081,
+     0.0101
+    ]
+   },
+   "weak_beginner": {
+    "mean": -0.0018,
+    "ci95": [
+     -0.0073,
+     0.0036
+    ]
+   },
+   "weak_mixed": {
+    "mean": -0.0028,
+    "ci95": [
+     -0.008,
+     0.0023
+    ]
+   }
+  },
+  "pooled_ok": true,
+  "every_field_ok": true,
+  "pass": true
+ },
+ "G2_situation_regret": {
+  "icm_regret_diff": {
+   "mean": -0.0065,
+   "ci95": [
+    -0.0081,
+    -0.0048
+   ],
+   "n": 720
+  },
+  "ref_icm_regret": {
+   "mean": 0.0193,
+   "ci95": [
+    0.0176,
+    0.0211
+   ],
+   "n": 720
+  },
+  "cand_icm_regret": {
+   "mean": 0.0129,
+   "ci95": [
+    0.0116,
+    0.0141
+   ],
+   "n": 720
+  },
+  "clear_mistakes": {
+   "e1b_hu": 165,
+   "e1b_hu_sc": 76
+  },
+  "pass": true
+ },
+ "G3_chips": {
+  "chips_regret_diff_bb": {
+   "mean": -0.3711,
+   "ci95": [
+    -0.4308,
+    -0.3114
+   ],
+   "n": 720
+  },
+  "sng_chips_diff_bb": {
+   "mean": 0.0705,
+   "ci95": [
+    -0.029,
+    0.1701
+   ]
+  },
+  "fields_chips": {
+   "soft": {
+    "mean": 0.0847,
+    "ci95": [
+     -0.2971,
+     0.4664
+    ]
+   },
+   "competent": {
+    "mean": 0.1799,
+    "ci95": [
+     -0.1535,
+     0.5133
+    ]
+   },
+   "deceptive": {
+    "mean": 0.0706,
+    "ci95": [
+     -0.0978,
+     0.239
+    ]
+   },
+   "weak_station": {
+    "mean": 0.0711,
+    "ci95": [
+     0.0063,
+     0.1359
+    ]
+   },
+   "weak_passive": {
+    "mean": 0.014,
+    "ci95": [
+     -0.1381,
+     0.1661
+    ]
+   },
+   "weak_lag": {
+    "mean": -0.0274,
+    "ci95": [
+     -0.3782,
+     0.3233
+    ]
+   },
+   "weak_fitfold": {
+    "mean": -0.0562,
+    "ci95": [
+     -0.2061,
+     0.0936
+    ]
+   },
+   "weak_beginner": {
+    "mean": 0.0742,
+    "ci95": [
+     -0.1448,
+     0.2932
+    ]
+   },
+   "weak_mixed": {
+    "mean": 0.1001,
+    "ci95": [
+     -0.1129,
+     0.3131
+    ]
+   }
+  },
+  "gate": "reported"
+ },
+ "G4_probes": {
+  "probes_no_worse_than_reference": true,
+  "probes": {
+   "P1": false,
+   "P2": true,
+   "P3": false,
+   "P4": "not measurable"
+  },
+  "pass": true
+ },
+ "verdict": "CONFIRMED as a candidate (not promoted; user decides)",
+ "note": "No tuning on these results."
+}

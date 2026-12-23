@@ -1,0 +1,132 @@
+{
+ "('pos', '.05-.10')": {
+  "n": 16,
+  "called": 3,
+  "stated": 0.227,
+  "true": 0.086,
+  "req": 0.156,
+  "fold_minus_call_icm_per_sng": 0.0085,
+  "ci": [
+   0.0027,
+   0.0164
+  ],
+  "fold_minus_call_bb_per_sng": 0.52
+ },
+ "('pos', '.10-.20')": {
+  "n": 25,
+  "called": 24,
+  "stated": 0.357,
+  "true": 0.221,
+  "req": 0.203,
+  "fold_minus_call_icm_per_sng": 0.0023,
+  "ci": [
+   -0.0267,
+   0.024
+  ],
+  "fold_minus_call_bb_per_sng": -0.578
+ },
+ "('pos', '0-.05')": {
+  "n": 5,
+  "called": 1,
+  "stated": 0.249,
+  "true": 0.273,
+  "req": 0.232,
+  "fold_minus_call_icm_per_sng": -0.0072,
+  "ci": [
+   -0.0266,
+   0.0039
+  ],
+  "fold_minus_call_bb_per_sng": -1.044
+ },
+ "('pos', '<0')": {
+  "n": 52,
+  "called": 1,
+  "stated": 0.108,
+  "true": 0.094,
+  "req": 0.251,
+  "fold_minus_call_icm_per_sng": 0.0532,
+  "ci": [
+   0.0263,
+   0.0855
+  ],
+  "fold_minus_call_bb_per_sng": 1.928
+ },
+ "('pos', '>=.20')": {
+  "n": 115,
+  "called": 113,
+  "stated": 0.661,
+  "true": 0.418,
+  "req": 0.163,
+  "fold_minus_call_icm_per_sng": -0.107,
+  "ci": [
+   -0.1827,
+   -0.0396
+  ],
+  "fold_minus_call_bb_per_sng": -11.285
+ },
+ "('pre', '.05-.10')": {
+  "n": 10,
+  "called": 10,
+  "stated": 0.265,
+  "true": 0.278,
+  "req": 0.19,
+  "fold_minus_call_icm_per_sng": -0.0033,
+  "ci": [
+   -0.0084,
+   -0.0
+  ],
+  "fold_minus_call_bb_per_sng": -0.248
+ },
+ "('pre', '.10-.20')": {
+  "n": 5,
+  "called": 5,
+  "stated": 0.279,
+  "true": 0.213,
+  "req": 0.149,
+  "fold_minus_call_icm_per_sng": -0.0005,
+  "ci": [
+   -0.002,
+   0.0008
+  ],
+  "fold_minus_call_bb_per_sng": -0.084
+ },
+ "('pre', '0-.05')": {
+  "n": 5,
+  "called": 3,
+  "stated": 0.224,
+  "true": 0.291,
+  "req": 0.199,
+  "fold_minus_call_icm_per_sng": 0.0,
+  "ci": [
+   -0.0007,
+   0.001
+  ],
+  "fold_minus_call_bb_per_sng": -0.029
+ },
+ "('pre', '<0')": {
+  "n": 32,
+  "called": 0,
+  "stated": 0.208,
+  "true": 0.243,
+  "req": 0.317,
+  "fold_minus_call_icm_per_sng": 0.0049,
+  "ci": [
+   0.0002,
+   0.0121
+  ],
+  "fold_minus_call_bb_per_sng": -0.064
+ },
+ "('pre', '>=.20')": {
+  "n": 2,
+  "called": 2,
+  "stated": 0.522,
+  "true": 0.576,
+  "req": 0.2,
+  "fold_minus_call_icm_per_sng": -0.0011,
+  "ci": [
+   -0.0036,
+   0.0002
+  ],
+  "fold_minus_call_bb_per_sng": -0.028
+ }
+}

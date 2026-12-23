@@ -1,0 +1,293 @@
+{
+ "input": "results/trait_v2_heldout_9914_collect.json",
+ "tables": "results/trait_v2_tables.json",
+ "settings": {
+  "prior0": 0.6666666666666666,
+  "temper": 0.5,
+  "min_cell_players": 20
+ },
+ "evidence_per_player": {
+  "ace_attachment": 11.18,
+  "fit_or_fold": 10.66,
+  "concealment": 23.94,
+  "sunk_cost": 1.4,
+  "chase": 3.14,
+  "good_fold": 11.43,
+  "tilt": 50.3,
+  "fear": 41.48,
+  "overconfidence": 143.0
+ },
+ "gated": [
+  "ace_attachment",
+  "concealment",
+  "tilt",
+  "fear",
+  "overconfidence"
+ ],
+ "by_sessions": {
+  "1": {
+   "pooled_auroc": {
+    "v2": 0.72,
+    "style": 0.587,
+    "v1": 0.635
+   },
+   "ece": 0.073,
+   "twin_false_presence": 0.015,
+   "per_trait": {
+    "ace_attachment": {
+     "auroc_v2": 0.65,
+     "auroc_style": 0.548,
+     "auroc_v1": 0.581,
+     "present": 97,
+     "twin_false_presence": 0.01
+    },
+    "fit_or_fold": {
+     "auroc_v2": 0.72,
+     "auroc_style": 0.659,
+     "auroc_v1": 0.643,
+     "present": 83,
+     "twin_false_presence": 0.0
+    },
+    "concealment": {
+     "auroc_v2": 0.766,
+     "auroc_style": 0.608,
+     "auroc_v1": 0.666,
+     "present": 94,
+     "twin_false_presence": 0.027
+    },
+    "sunk_cost": {
+     "auroc_v2": 0.549,
+     "auroc_style": 0.398,
+     "auroc_v1": 0.573,
+     "present": 84,
+     "twin_false_presence": 0.0
+    },
+    "chase": {
+     "auroc_v2": 0.558,
+     "auroc_style": 0.556,
+     "auroc_v1": 0.592,
+     "present": 29,
+     "twin_false_presence": 0.0
+    },
+    "good_fold": {
+     "auroc_v2": 0.5,
+     "auroc_style": 0.571,
+     "auroc_v1": 0.5,
+     "present": 33,
+     "twin_false_presence": 0.0
+    },
+    "tilt": {
+     "auroc_v2": 0.665,
+     "auroc_style": 0.581,
+     "auroc_v1": 0.608,
+     "present": 92,
+     "twin_false_presence": 0.013
+    },
+    "fear": {
+     "auroc_v2": 0.697,
+     "auroc_style": 0.558,
+     "auroc_v1": 0.617,
+     "present": 150,
+     "twin_false_presence": 0.01
+    },
+    "overconfidence": {
+     "auroc_v2": 0.833,
+     "auroc_style": 0.658,
+     "auroc_v1": 0.819,
+     "present": 88,
+     "twin_false_presence": 0.013
+    }
+   }
+  },
+  "3": {
+   "pooled_auroc": {
+    "v2": 0.845,
+    "style": 0.663,
+    "v1": 0.635
+   },
+   "ece": 0.079,
+   "twin_false_presence": 0.036,
+   "per_trait": {
+    "ace_attachment": {
+     "auroc_v2": 0.692,
+     "auroc_style": 0.493,
+     "auroc_v1": 0.581,
+     "present": 97,
+     "twin_false_presence": 0.033
+    },
+    "fit_or_fold": {
+     "auroc_v2": 0.788,
+     "auroc_style": 0.691,
+     "auroc_v1": 0.643,
+     "present": 83,
+     "twin_false_presence": 0.0
+    },
+    "concealment": {
+     "auroc_v2": 0.9,
+     "auroc_style": 0.606,
+     "auroc_v1": 0.666,
+     "present": 94,
+     "twin_false_presence": 0.07
+    },
+    "sunk_cost": {
+     "auroc_v2": 0.508,
+     "auroc_style": 0.33,
+     "auroc_v1": 0.573,
+     "present": 84,
+     "twin_false_presence": 0.0
+    },
+    "chase": {
+     "auroc_v2": 0.601,
+     "auroc_style": 0.639,
+     "auroc_v1": 0.592,
+     "present": 29,
+     "twin_false_presence": 0.003
+    },
+    "good_fold": {
+     "auroc_v2": 0.498,
+     "auroc_style": 0.598,
+     "auroc_v1": 0.5,
+     "present": 33,
+     "twin_false_presence": 0.0
+    },
+    "tilt": {
+     "auroc_v2": 0.823,
+     "auroc_style": 0.738,
+     "auroc_v1": 0.608,
+     "present": 92,
+     "twin_false_presence": 0.023
+    },
+    "fear": {
+     "auroc_v2": 0.823,
+     "auroc_style": 0.623,
+     "auroc_v1": 0.617,
+     "present": 150,
+     "twin_false_presence": 0.037
+    },
+    "overconfidence": {
+     "auroc_v2": 0.925,
+     "auroc_style": 0.85,
+     "auroc_v1": 0.819,
+     "present": 88,
+     "twin_false_presence": 0.017
+    }
+   }
+  },
+  "5": {
+   "pooled_auroc": {
+    "v2": 0.892,
+    "style": 0.693,
+    "v1": 0.635
+   },
+   "ece": 0.068,
+   "twin_false_presence": 0.043,
+   "per_trait": {
+    "ace_attachment": {
+     "auroc_v2": 0.774,
+     "auroc_style": 0.516,
+     "auroc_v1": 0.581,
+     "present": 97,
+     "twin_false_presence": 0.067
+    },
+    "fit_or_fold": {
+     "auroc_v2": 0.824,
+     "auroc_style": 0.73,
+     "auroc_v1": 0.643,
+     "present": 83,
+     "twin_false_presence": 0.003
+    },
+    "concealment": {
+     "auroc_v2": 0.934,
+     "auroc_style": 0.646,
+     "auroc_v1": 0.666,
+     "present": 94,
+     "twin_false_presence": 0.067
+    },
+    "sunk_cost": {
+     "auroc_v2": 0.501,
+     "auroc_style": 0.265,
+     "auroc_v1": 0.573,
+     "present": 84,
+     "twin_false_presence": 0.0
+    },
+    "chase": {
+     "auroc_v2": 0.618,
+     "auroc_style": 0.628,
+     "auroc_v1": 0.592,
+     "present": 29,
+     "twin_false_presence": 0.037
+    },
+    "good_fold": {
+     "auroc_v2": 0.498,
+     "auroc_style": 0.642,
+     "auroc_v1": 0.5,
+     "present": 33,
+     "twin_false_presence": 0.0
+    },
+    "tilt": {
+     "auroc_v2": 0.886,
+     "auroc_style": 0.794,
+     "auroc_v1": 0.608,
+     "present": 92,
+     "twin_false_presence": 0.03
+    },
+    "fear": {
+     "auroc_v2": 0.873,
+     "auroc_style": 0.645,
+     "auroc_v1": 0.617,
+     "present": 150,
+     "twin_false_presence": 0.03
+    },
+    "overconfidence": {
+     "auroc_v2": 0.959,
+     "auroc_style": 0.915,
+     "auroc_v1": 0.819,
+     "present": 88,
+     "twin_false_presence": 0.02
+    }
+   },
+   "v2_minus_style_ci": [
+    0.177,
+    0.222
+   ],
+   "v2_minus_v1_ci": [
+    0.221,
+    0.267
+   ],
+   "overlap": {
+    "fear->fit_or_fold": {
+     "players": 84,
+     "false_presence": 0.0
+    },
+    "fit_or_fold->fear": {
+     "players": 12,
+     "false_presence": 0.0
+    },
+    "overconfidence->sunk_cost": {
+     "players": 23,
+     "false_presence": 0.0
+    },
+    "sunk_cost->overconfidence": {
+     "players": 20,
+     "false_presence": 0.0
+    },
+    "concealment->fear": {
+     "players": 17,
+     "false_presence": 0.059
+    },
+    "fear->concealment": {
+     "players": 77,
+     "false_presence": 0.078
+    },
+    "tilt->ace_attachment": {
+     "players": 24,
+     "false_presence": 0.042
+    },
+    "ace_attachment->tilt": {
+     "players": 37,
+     "false_presence": 0.0
+    }
+   }
+  }
+ }
+}

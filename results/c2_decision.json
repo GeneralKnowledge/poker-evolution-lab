@@ -1,0 +1,294 @@
+{
+ "G1_payout_non_inferiority": {
+  "pooled_payout_diff": {
+   "mean": -0.0407,
+   "ci95": [
+    -0.0493,
+    -0.032
+   ]
+  },
+  "pooled_lower_above_minus_margin": false,
+  "fields": {
+   "soft": {
+    "mean": -0.0203,
+    "ci95": [
+     -0.0438,
+     0.0031
+    ]
+   },
+   "competent": {
+    "mean": -0.0303,
+    "ci95": [
+     -0.0603,
+     -0.0004
+    ]
+   },
+   "deceptive": {
+    "mean": -0.0395,
+    "ci95": [
+     -0.0617,
+     -0.0173
+    ]
+   },
+   "weak_station": {
+    "mean": -0.059,
+    "ci95": [
+     -0.0869,
+     -0.0311
+    ]
+   },
+   "weak_passive": {
+    "mean": -0.0802,
+    "ci95": [
+     -0.1097,
+     -0.0506
+    ]
+   },
+   "weak_lag": {
+    "mean": -0.0347,
+    "ci95": [
+     -0.0508,
+     -0.0185
+    ]
+   },
+   "weak_fitfold": {
+    "mean": -0.0422,
+    "ci95": [
+     -0.0638,
+     -0.0205
+    ]
+   },
+   "weak_beginner": {
+    "mean": -0.0595,
+    "ci95": [
+     -0.0834,
+     -0.0356
+    ]
+   },
+   "weak_mixed": {
+    "mean": -0.032,
+    "ci95": [
+     -0.0568,
+     -0.0072
+    ]
+   }
+  },
+  "every_field_lower_above_minus_margin": false,
+  "pass": false
+ },
+ "G2_exploitability": {
+  "P1_pass": true,
+  "P1": {
+   "base": {
+    "weak": 0.118,
+    "medium": 0.336,
+    "value": 0.545
+   },
+   "bins": {
+    "0.4-0.6": {
+     "n": 97414,
+     "share": {
+      "weak": 0.129,
+      "medium": 0.355,
+      "value": 0.517
+     },
+     "max_excess": 0.018,
+     "tested": true,
+     "pass": true,
+     "ci95": [
+      0.016,
+      0.021
+     ]
+    },
+    "0.85-1.15": {
+     "n": 96483,
+     "share": {
+      "weak": 0.127,
+      "medium": 0.354,
+      "value": 0.519
+     },
+     "max_excess": 0.018,
+     "tested": true,
+     "pass": true,
+     "ci95": [
+      0.015,
+      0.02
+     ]
+    },
+    "allin": {
+     "n": 67012,
+     "share": {
+      "weak": 0.091,
+      "medium": 0.284,
+      "value": 0.625
+     },
+     "max_excess": 0.079,
+     "tested": true,
+     "pass": true,
+     "ci95": [
+      0.076,
+      0.083
+     ]
+    }
+   },
+   "pass": true
+  },
+  "x1_cost_chips": {
+   "diff": -0.8542,
+   "ci95": [
+    -2.2211,
+    0.5128
+   ],
+   "blocks": 900
+  },
+  "x1_cost_payout": {
+   "diff": -0.0531,
+   "ci95": [
+    -0.0853,
+    -0.0209
+   ],
+   "blocks": 900
+  },
+  "x1_chips_upper_below_ceiling": true,
+  "x1_payout_upper_below_ceiling": true,
+  "x1_chips_mean_below_1bb": true,
+  "reference_x1_same_seed": {
+   "payout": {
+    "diff": -0.0112,
+    "ci95": [
+     -0.0429,
+     0.0204
+    ],
+    "blocks": 900
+   },
+   "chips": {
+    "diff": 3.32,
+    "ci95": [
+     1.9099,
+     4.7301
+    ],
+    "blocks": 900
+   }
+  },
+  "x2_cost_candidate": {
+   "payout": {
+    "diff": 0.0214,
+    "ci95": [
+     -0.0086,
+     0.0515
+    ],
+    "blocks": 900
+   },
+   "chips": {
+    "diff": 1.0542,
+    "ci95": [
+     -0.1866,
+     2.2949
+    ],
+    "blocks": 900
+   }
+  },
+  "x2_cost_reference": {
+   "payout": {
+    "diff": 0.0263,
+    "ci95": [
+     -0.004,
+     0.0567
+    ],
+    "blocks": 900
+   },
+   "chips": {
+    "diff": 1.7299,
+    "ci95": [
+     0.4313,
+     3.0285
+    ],
+    "blocks": 900
+   }
+  },
+  "pass": true
+ },
+ "G3_chips": {
+  "pooled_chips_diff_bb": {
+   "mean": -5.0712,
+   "ci95": [
+    -5.5042,
+    -4.6382
+   ]
+  },
+  "gate": "none: reported as a trade-off",
+  "fields_chips": {
+   "soft": {
+    "mean": -6.4945,
+    "ci95": [
+     -7.9519,
+     -5.0372
+    ]
+   },
+   "competent": {
+    "mean": -1.204,
+    "ci95": [
+     -2.159,
+     -0.2489
+    ]
+   },
+   "deceptive": {
+    "mean": -2.9469,
+    "ci95": [
+     -3.8928,
+     -2.001
+    ]
+   },
+   "weak_station": {
+    "mean": -10.5726,
+    "ci95": [
+     -12.3249,
+     -8.8203
+    ]
+   },
+   "weak_passive": {
+    "mean": -7.5776,
+    "ci95": [
+     -8.754,
+     -6.4012
+    ]
+   },
+   "weak_lag": {
+    "mean": -4.5807,
+    "ci95": [
+     -5.7749,
+     -3.3866
+    ]
+   },
+   "weak_fitfold": {
+    "mean": -1.5516,
+    "ci95": [
+     -2.0622,
+     -1.0409
+    ]
+   },
+   "weak_beginner": {
+    "mean": -8.6476,
+    "ci95": [
+     -10.182,
+     -7.1131
+    ]
+   },
+   "weak_mixed": {
+    "mean": -6.6336,
+    "ci95": [
+     -7.9518,
+     -5.3155
+    ]
+   }
+  }
+ },
+ "mix_audit": {
+  "half_pot_share": 0.5024,
+  "within_band": true,
+  "P2_pass": true,
+  "P3_pass_for_info": false
+ },
+ "verdict": "NOT CONFIRMED",
+ "note": "No tuning on these results. A failure is diagnosed and becomes a new candidate."
+}

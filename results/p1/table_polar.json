@@ -1,0 +1,421 @@
+{
+ "grid": [
+  1.0,
+  0.8,
+  0.65,
+  0.5,
+  0.4,
+  0.3,
+  0.22,
+  0.15,
+  0.1,
+  0.06
+ ],
+ "levels": [
+  [
+   "street"
+  ],
+  [
+   "street",
+   "how"
+  ],
+  [
+   "street",
+   "how",
+   "agg"
+  ],
+  [
+   "street",
+   "how",
+   "agg",
+   "size"
+  ],
+  [
+   "street",
+   "how",
+   "agg",
+   "size",
+   "stage"
+  ]
+ ],
+ "min_n": 60,
+ "cells": {
+  "street=2": {
+   "m": 0.4,
+   "beta": 0.4,
+   "n": 1984
+  },
+  "street=3": {
+   "m": 0.4,
+   "beta": 0.3,
+   "n": 1459
+  },
+  "street=1": {
+   "m": 0.15,
+   "beta": 0.5,
+   "n": 2227
+  },
+  "street=2|how=raise": {
+   "m": 0.3,
+   "beta": 0.0,
+   "n": 362
+  },
+  "street=3|how=bet": {
+   "m": 0.65,
+   "beta": 0.2,
+   "n": 1301
+  },
+  "street=2|how=bet": {
+   "m": 0.4,
+   "beta": 0.5,
+   "n": 1606
+  },
+  "street=1|how=bet": {
+   "m": 0.3,
+   "beta": 0.5,
+   "n": 1718
+  },
+  "street=1|how=raise": {
+   "m": 0.15,
+   "beta": 0.2,
+   "n": 480
+  },
+  "street=3|how=raise": {
+   "m": 0.3,
+   "beta": 0.1,
+   "n": 150
+  },
+  "street=2|how=raise|agg=high": {
+   "m": 0.22,
+   "beta": 0.2,
+   "n": 93
+  },
+  "street=3|how=bet|agg=high": {
+   "m": 0.65,
+   "beta": 0.3,
+   "n": 317
+  },
+  "street=2|how=bet|agg=mid": {
+   "m": 0.4,
+   "beta": 0.4,
+   "n": 900
+  },
+  "street=3|how=bet|agg=low": {
+   "m": 0.22,
+   "beta": 0.3,
+   "n": 103
+  },
+  "street=2|how=raise|agg=mid": {
+   "m": 0.3,
+   "beta": 0.0,
+   "n": 244
+  },
+  "street=1|how=bet|agg=mid": {
+   "m": 0.15,
+   "beta": 0.5,
+   "n": 838
+  },
+  "street=1|how=raise|agg=high": {
+   "m": 0.1,
+   "beta": 0.3,
+   "n": 222
+  },
+  "street=1|how=bet|agg=low": {
+   "m": 0.22,
+   "beta": 0.4,
+   "n": 77
+  },
+  "street=2|how=bet|agg=low": {
+   "m": 0.5,
+   "beta": 0.2,
+   "n": 80
+  },
+  "street=1|how=raise|agg=mid": {
+   "m": 0.15,
+   "beta": 0.2,
+   "n": 244
+  },
+  "street=3|how=bet|agg=mid": {
+   "m": 0.5,
+   "beta": 0.3,
+   "n": 881
+  },
+  "street=1|how=bet|agg=high": {
+   "m": 0.5,
+   "beta": 0.4,
+   "n": 803
+  },
+  "street=2|how=bet|agg=high": {
+   "m": 0.65,
+   "beta": 0.3,
+   "n": 626
+  },
+  "street=3|how=raise|agg=mid": {
+   "m": 0.3,
+   "beta": 0.1,
+   "n": 120
+  },
+  "street=3|how=bet|agg=high|size=small": {
+   "m": 0.8,
+   "beta": 0.3,
+   "n": 201
+  },
+  "street=2|how=bet|agg=mid|size=small": {
+   "m": 0.4,
+   "beta": 0.4,
+   "n": 581
+  },
+  "street=3|how=bet|agg=low|size=small": {
+   "m": 0.22,
+   "beta": 0.3,
+   "n": 93
+  },
+  "street=2|how=raise|agg=mid|size=pot": {
+   "m": 0.3,
+   "beta": 0.0,
+   "n": 139
+  },
+  "street=1|how=bet|agg=mid|size=small": {
+   "m": 0.3,
+   "beta": 0.5,
+   "n": 470
+  },
+  "street=1|how=raise|agg=high|size=pot": {
+   "m": 0.15,
+   "beta": 0.2,
+   "n": 101
+  },
+  "street=2|how=bet|agg=low|size=small": {
+   "m": 0.5,
+   "beta": 0.3,
+   "n": 69
+  },
+  "street=1|how=raise|agg=mid|size=over": {
+   "m": 0.15,
+   "beta": 0.2,
+   "n": 107
+  },
+  "street=1|how=raise|agg=mid|size=pot": {
+   "m": 0.1,
+   "beta": 0.4,
+   "n": 96
+  },
+  "street=1|how=bet|agg=mid|size=pot": {
+   "m": 0.3,
+   "beta": 0.5,
+   "n": 184
+  },
+  "street=2|how=bet|agg=mid|size=pot": {
+   "m": 0.4,
+   "beta": 0.5,
+   "n": 207
+  },
+  "street=3|how=bet|agg=mid|size=small": {
+   "m": 0.4,
+   "beta": 0.4,
+   "n": 623
+  },
+  "street=1|how=bet|agg=high|size=small": {
+   "m": 0.65,
+   "beta": 0.4,
+   "n": 425
+  },
+  "street=1|how=bet|agg=high|size=pot": {
+   "m": 0.5,
+   "beta": 0.2,
+   "n": 150
+  },
+  "street=2|how=bet|agg=high|size=pot": {
+   "m": 0.4,
+   "beta": 0.5,
+   "n": 125
+  },
+  "street=2|how=bet|agg=high|size=over": {
+   "m": 0.4,
+   "beta": 0.1,
+   "n": 106
+  },
+  "street=1|how=bet|agg=high|size=over": {
+   "m": 0.4,
+   "beta": 0.2,
+   "n": 228
+  },
+  "street=3|how=bet|agg=mid|size=pot": {
+   "m": 0.65,
+   "beta": 0.1,
+   "n": 191
+  },
+  "street=3|how=bet|agg=mid|size=over": {
+   "m": 0.4,
+   "beta": 0.2,
+   "n": 67
+  },
+  "street=2|how=raise|agg=mid|size=over": {
+   "m": 0.4,
+   "beta": 0.0,
+   "n": 65
+  },
+  "street=1|how=raise|agg=high|size=over": {
+   "m": 0.1,
+   "beta": 0.2,
+   "n": 97
+  },
+  "street=1|how=bet|agg=mid|size=over": {
+   "m": 0.1,
+   "beta": 0.3,
+   "n": 184
+  },
+  "street=3|how=raise|agg=mid|size=pot": {
+   "m": 0.3,
+   "beta": 0.0,
+   "n": 79
+  },
+  "street=2|how=bet|agg=high|size=small": {
+   "m": 0.8,
+   "beta": 0.0,
+   "n": 395
+  },
+  "street=2|how=bet|agg=mid|size=over": {
+   "m": 0.5,
+   "beta": 0.2,
+   "n": 112
+  },
+  "street=3|how=bet|agg=high|size=pot": {
+   "m": 0.5,
+   "beta": 0.2,
+   "n": 63
+  },
+  "street=3|how=bet|agg=high|size=small|stage=late": {
+   "m": 0.8,
+   "beta": 0.3,
+   "n": 94
+  },
+  "street=2|how=bet|agg=mid|size=small|stage=late": {
+   "m": 0.22,
+   "beta": 0.5,
+   "n": 281
+  },
+  "street=1|how=bet|agg=mid|size=small|stage=late": {
+   "m": 0.3,
+   "beta": 0.5,
+   "n": 241
+  },
+  "street=2|how=bet|agg=mid|size=small|stage=early": {
+   "m": 0.4,
+   "beta": 0.3,
+   "n": 181
+  },
+  "street=1|how=bet|agg=mid|size=pot|stage=late": {
+   "m": 0.3,
+   "beta": 0.5,
+   "n": 104
+  },
+  "street=2|how=bet|agg=mid|size=pot|stage=early": {
+   "m": 0.5,
+   "beta": 0.4,
+   "n": 100
+  },
+  "street=2|how=raise|agg=mid|size=pot|stage=early": {
+   "m": 0.3,
+   "beta": 0.0,
+   "n": 84
+  },
+  "street=3|how=bet|agg=mid|size=small|stage=hu": {
+   "m": 0.8,
+   "beta": 0.0,
+   "n": 85
+  },
+  "street=1|how=bet|agg=mid|size=small|stage=early": {
+   "m": 0.4,
+   "beta": 0.4,
+   "n": 119
+  },
+  "street=1|how=bet|agg=high|size=small|stage=late": {
+   "m": 0.5,
+   "beta": 0.5,
+   "n": 203
+  },
+  "street=1|how=bet|agg=high|size=small|stage=hu": {
+   "m": 0.65,
+   "beta": 0.4,
+   "n": 197
+  },
+  "street=3|how=bet|agg=high|size=small|stage=hu": {
+   "m": 0.65,
+   "beta": 0.3,
+   "n": 77
+  },
+  "street=3|how=bet|agg=mid|size=pot|stage=early": {
+   "m": 0.65,
+   "beta": 0.1,
+   "n": 122
+  },
+  "street=3|how=bet|agg=mid|size=small|stage=late": {
+   "m": 0.4,
+   "beta": 0.5,
+   "n": 255
+  },
+  "street=1|how=bet|agg=mid|size=over|stage=late": {
+   "m": 0.22,
+   "beta": 0.2,
+   "n": 92
+  },
+  "street=2|how=bet|agg=mid|size=pot|stage=late": {
+   "m": 0.8,
+   "beta": 0.2,
+   "n": 76
+  },
+  "street=1|how=bet|agg=high|size=over|stage=late": {
+   "m": 0.3,
+   "beta": 0.2,
+   "n": 113
+  },
+  "street=1|how=bet|agg=high|size=over|stage=hu": {
+   "m": 0.5,
+   "beta": 0.1,
+   "n": 82
+  },
+  "street=2|how=bet|agg=high|size=small|stage=hu": {
+   "m": 0.8,
+   "beta": 0.0,
+   "n": 170
+  },
+  "street=2|how=bet|agg=mid|size=small|stage=hu": {
+   "m": 0.22,
+   "beta": 0.5,
+   "n": 119
+  },
+  "street=3|how=bet|agg=mid|size=small|stage=early": {
+   "m": 0.5,
+   "beta": 0.2,
+   "n": 283
+  },
+  "street=2|how=bet|agg=high|size=small|stage=late": {
+   "m": 0.8,
+   "beta": 0.1,
+   "n": 182
+  },
+  "street=1|how=bet|agg=mid|size=small|stage=hu": {
+   "m": 0.15,
+   "beta": 0.5,
+   "n": 110
+  },
+  "street=1|how=bet|agg=mid|size=over|stage=early": {
+   "m": 0.15,
+   "beta": 0.3,
+   "n": 64
+  },
+  "street=1|how=bet|agg=high|size=pot|stage=hu": {
+   "m": 0.4,
+   "beta": 0.3,
+   "n": 79
+  }
+ },
+ "n_rows": 5670,
+ "fit_files": [
+  "/tmp/p1/c101.jsonl.gz",
+  "/tmp/p1/c102.jsonl.gz"
+ ],
+ "model": "polar",
+ "objective": "mse"
+}

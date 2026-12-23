@@ -1,0 +1,4757 @@
+{
+ "mode": "candidate",
+ "fieldset": "lunatic",
+ "cand": "evr",
+ "comparator": "e1b_hu",
+ "seed": 63,
+ "blocks": 20,
+ "margins": {
+  "pooled_payout": 0.02,
+  "pooled_chips_bb": 1.0,
+  "field_payout": 0.05,
+  "slice_bb100": 10.0
+ },
+ "fields": {
+  "lunatic_premium_jammer": {
+   "cand_payout_return": {
+    "mean": 1.095,
+    "ci95": [
+     0.8839,
+     1.3061
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.145,
+    "ci95": [
+     -0.0374,
+     0.3274
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 3.9642,
+    "ci95": [
+     0.0795,
+     7.8489
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 9.97,
+     "ci95": [
+      0.2,
+      19.73
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -19.03,
+     "ci95": [
+      -37.03,
+      -1.02
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": 12.21,
+     "ci95": [
+      -24.24,
+      48.66
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": 2.3,
+     "ci95": [
+      -31.39,
+      36.0
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": 23.24,
+     "ci95": [
+      -14.5,
+      60.98
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 17.16,
+     "ci95": [
+      -0.14,
+      34.46
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": 7.36,
+     "ci95": [
+      -18.16,
+      32.89
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": 7.53,
+     "ci95": [
+      -5.45,
+      20.51
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:0-5": {
+     "diff_bb100": 4.55,
+     "ci95": [
+      -11.52,
+      20.61
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": 15.7,
+     "ci95": [
+      -12.85,
+      44.25
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": 7.64,
+     "ci95": [
+      -39.46,
+      54.73
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": 25.5,
+     "ci95": [
+      -3.83,
+      54.83
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": 18.65,
+     "ci95": [
+      3.29,
+      34.01
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:5-10": {
+     "diff_bb100": 1.8,
+     "ci95": [
+      -24.89,
+      28.49
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -18.05,
+     "ci95": [
+      -69.77,
+      33.66
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": -38.0,
+     "ci95": [
+      -111.75,
+      35.75
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": 2.21,
+     "ci95": [
+      -49.68,
+      54.11
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 29.4,
+     "ci95": [
+      -12.92,
+      71.72
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 5.26,
+     "ci95": [
+      -18.09,
+      28.61
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 1.93,
+     "ci95": [
+      -62.44,
+      66.29
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -6.99,
+     "ci95": [
+      -36.85,
+      22.87
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": 20.75,
+     "ci95": [
+      -21.26,
+      62.77
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 18.57,
+     "ci95": [
+      -48.76,
+      85.9
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 19.91,
+     "ci95": [
+      -53.76,
+      93.57
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 31.82,
+     "ci95": [
+      -39.04,
+      102.67
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -4.44,
+     "ci95": [
+      -34.11,
+      25.22
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 15.61,
+     "ci95": [
+      -45.15,
+      76.36
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": 5.0,
+     "ci95": [
+      -0.92,
+      10.92
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 2.59,
+     "ci95": [
+      -31.95,
+      37.13
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": 28.89,
+     "ci95": [
+      1.4,
+      56.39
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": 27.54,
+     "ci95": [
+      -8.21,
+      63.28
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": 6.91,
+     "ci95": [
+      -6.88,
+      20.7
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": -0.2,
+     "ci95": [
+      -4.61,
+      4.2
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 22.57,
+     "ci95": [
+      -2.83,
+      47.97
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": 13.96,
+     "ci95": [
+      -3.57,
+      31.48
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": 2.28,
+     "ci95": [
+      -12.18,
+      16.74
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": 3.21,
+     "ci95": [
+      -18.05,
+      24.47
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:SB": {
+     "diff_bb100": 1.7,
+     "ci95": [
+      -12.57,
+      15.98
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": 0.31,
+     "ci95": [
+      -10.29,
+      10.91
+     ],
+     "powered": false,
+     "pass": null
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.0473,
+      "bb_per_sng": 6.2802
+     },
+     "comp": {
+      "equity_at_entry": 0.0467,
+      "bb_per_sng": 6.2361
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": -0.0536,
+      "bb_per_sng": -0.4969
+     },
+     "comp": {
+      "equity_at_entry": -0.052,
+      "bb_per_sng": -0.7052
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.073,
+      "bb_per_sng": 2.8207
+     },
+     "comp": {
+      "equity_at_entry": -0.1074,
+      "bb_per_sng": -1.8018
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0283,
+      "bb_per_sng": 1.2174
+     },
+     "comp": {
+      "equity_at_entry": 0.0628,
+      "bb_per_sng": 2.3251
+     }
+    }
+   }
+  },
+  "lunatic_premium_jammer_gradual": {
+   "cand_payout_return": {
+    "mean": 1.085,
+    "ci95": [
+     0.8828,
+     1.2872
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.11,
+    "ci95": [
+     -0.113,
+     0.333
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 4.4567,
+    "ci95": [
+     0.732,
+     8.1814
+    ]
+   },
+   "non_inferior": false,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 11.2,
+     "ci95": [
+      1.84,
+      20.56
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -22.76,
+     "ci95": [
+      -47.38,
+      1.86
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": 4.74,
+     "ci95": [
+      -37.85,
+      47.32
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": 9.17,
+     "ci95": [
+      -22.73,
+      41.07
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": 28.98,
+     "ci95": [
+      -9.17,
+      67.13
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 17.16,
+     "ci95": [
+      -0.14,
+      34.46
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": 11.04,
+     "ci95": [
+      -19.52,
+      41.6
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": 7.53,
+     "ci95": [
+      -5.45,
+      20.51
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:0-5": {
+     "diff_bb100": -6.98,
+     "ci95": [
+      -29.76,
+      15.8
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": 6.08,
+     "ci95": [
+      -25.37,
+      37.53
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": 20.48,
+     "ci95": [
+      -22.92,
+      63.89
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": 23.74,
+     "ci95": [
+      -6.24,
+      53.73
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": 18.65,
+     "ci95": [
+      3.29,
+      34.01
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:5-10": {
+     "diff_bb100": 12.38,
+     "ci95": [
+      -23.4,
+      48.17
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -7.27,
+     "ci95": [
+      -35.45,
+      20.91
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": -23.14,
+     "ci95": [
+      -98.87,
+      52.59
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -8.26,
+     "ci95": [
+      -54.55,
+      38.04
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 31.64,
+     "ci95": [
+      -11.45,
+      74.73
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 6.95,
+     "ci95": [
+      -16.85,
+      30.75
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": -10.36,
+     "ci95": [
+      -76.31,
+      55.6
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -16.52,
+     "ci95": [
+      -47.23,
+      14.19
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": 17.97,
+     "ci95": [
+      -32.76,
+      68.69
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 12.82,
+     "ci95": [
+      -52.5,
+      78.14
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 41.54,
+     "ci95": [
+      -19.7,
+      102.77
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 31.7,
+     "ci95": [
+      -35.05,
+      98.44
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": 6.34,
+     "ci95": [
+      -36.17,
+      48.85
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 15.61,
+     "ci95": [
+      -45.15,
+      76.36
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": 5.0,
+     "ci95": [
+      -0.92,
+      10.92
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 0.66,
+     "ci95": [
+      -37.41,
+      38.73
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": 35.23,
+     "ci95": [
+      4.55,
+      65.92
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": 36.08,
+     "ci95": [
+      3.53,
+      68.62
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": 2.87,
+     "ci95": [
+      -10.74,
+      16.47
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": -0.03,
+     "ci95": [
+      -4.35,
+      4.3
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 25.66,
+     "ci95": [
+      1.27,
+      50.04
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": 13.32,
+     "ci95": [
+      -4.51,
+      31.15
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": 0.15,
+     "ci95": [
+      -13.81,
+      14.1
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": 3.21,
+     "ci95": [
+      -18.05,
+      24.47
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:SB": {
+     "diff_bb100": 7.65,
+     "ci95": [
+      -4.77,
+      20.06
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": -1.54,
+     "ci95": [
+      -12.55,
+      9.46
+     ],
+     "powered": false,
+     "pass": null
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.0457,
+      "bb_per_sng": 6.2302
+     },
+     "comp": {
+      "equity_at_entry": 0.0463,
+      "bb_per_sng": 6.2319
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": -0.0647,
+      "bb_per_sng": -0.7608
+     },
+     "comp": {
+      "equity_at_entry": -0.038,
+      "bb_per_sng": -0.4984
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.0916,
+      "bb_per_sng": 3.2718
+     },
+     "comp": {
+      "equity_at_entry": -0.0976,
+      "bb_per_sng": -1.923
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0123,
+      "bb_per_sng": 0.946
+     },
+     "comp": {
+      "equity_at_entry": 0.0643,
+      "bb_per_sng": 2.0962
+     }
+    }
+   }
+  },
+  "lunatic_short_shover": {
+   "cand_payout_return": {
+    "mean": 1.125,
+    "ci95": [
+     0.9687,
+     1.2813
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.13,
+    "ci95": [
+     -0.0347,
+     0.2947
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 0.8827,
+    "ci95": [
+     -3.2599,
+     5.0253
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 2.09,
+     "ci95": [
+      -7.72,
+      11.9
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": 32.08,
+     "ci95": [
+      8.81,
+      55.35
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": -0.05,
+     "ci95": [
+      -39.38,
+      39.28
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": -15.76,
+     "ci95": [
+      -42.6,
+      11.09
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": 6.08,
+     "ci95": [
+      -32.12,
+      44.28
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 13.06,
+     "ci95": [
+      -13.46,
+      39.58
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": -8.37,
+     "ci95": [
+      -29.84,
+      13.1
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": 4.85,
+     "ci95": [
+      -3.63,
+      13.32
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": 15.42,
+     "ci95": [
+      -2.38,
+      33.22
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": -10.28,
+     "ci95": [
+      -41.29,
+      20.72
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": 6.06,
+     "ci95": [
+      -21.2,
+      33.32
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": 10.03,
+     "ci95": [
+      -34.16,
+      54.22
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": -1.38,
+     "ci95": [
+      -8.56,
+      5.8
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:5-10": {
+     "diff_bb100": -7.5,
+     "ci95": [
+      -24.23,
+      9.22
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": 6.35,
+     "ci95": [
+      -4.76,
+      17.46
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": 26.12,
+     "ci95": [
+      -66.05,
+      118.29
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 5.67,
+     "ci95": [
+      -47.33,
+      58.67
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -24.25,
+     "ci95": [
+      -60.79,
+      12.29
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 2.5,
+     "ci95": [
+      -35.39,
+      40.39
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 9.8,
+     "ci95": [
+      -14.23,
+      33.83
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": -0.84,
+     "ci95": [
+      -78.5,
+      76.83
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": 35.37,
+     "ci95": [
+      7.35,
+      63.39
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": 1.28,
+     "ci95": [
+      -65.07,
+      67.63
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": -21.36,
+     "ci95": [
+      -61.93,
+      19.2
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": -14.0,
+     "ci95": [
+      -67.11,
+      39.11
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 19.83,
+     "ci95": [
+      -44.56,
+      84.22
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": 14.2,
+     "ci95": [
+      -14.49,
+      42.89
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 45.19,
+     "ci95": [
+      -6.5,
+      96.89
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": 1.92,
+     "ci95": [
+      -2.71,
+      6.54
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 11.42,
+     "ci95": [
+      -17.43,
+      40.27
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": -20.92,
+     "ci95": [
+      -63.11,
+      21.27
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": 26.69,
+     "ci95": [
+      -8.21,
+      61.59
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": -5.4,
+     "ci95": [
+      -23.08,
+      12.28
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": 0.65,
+     "ci95": [
+      -5.25,
+      6.54
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": -4.76,
+     "ci95": [
+      -27.65,
+      18.14
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": 11.76,
+     "ci95": [
+      -11.11,
+      34.64
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": 9.57,
+     "ci95": [
+      -14.59,
+      33.73
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": 4.85,
+     "ci95": [
+      -4.81,
+      14.51
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": -8.29,
+     "ci95": [
+      -24.03,
+      7.44
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": 1.05,
+     "ci95": [
+      -14.66,
+      16.75
+     ],
+     "powered": false,
+     "pass": null
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.034,
+      "bb_per_sng": 1.551
+     },
+     "comp": {
+      "equity_at_entry": 0.026,
+      "bb_per_sng": 1.2862
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0226,
+      "bb_per_sng": -0.16
+     },
+     "comp": {
+      "equity_at_entry": 0.0051,
+      "bb_per_sng": 0.2745
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.0138,
+      "bb_per_sng": -0.5677
+     },
+     "comp": {
+      "equity_at_entry": -0.0555,
+      "bb_per_sng": -0.2198
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0546,
+      "bb_per_sng": 2.0628
+     },
+     "comp": {
+      "equity_at_entry": 0.0194,
+      "bb_per_sng": 0.6483
+     }
+    }
+   }
+  },
+  "lunatic_tilt_spiral": {
+   "cand_payout_return": {
+    "mean": 1.14,
+    "ci95": [
+     0.8769,
+     1.4031
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.06,
+    "ci95": [
+     -0.1448,
+     0.2648
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 3.4608,
+    "ci95": [
+     -0.0766,
+     6.9981
+    ]
+   },
+   "non_inferior": false,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 8.48,
+     "ci95": [
+      -0.19,
+      17.15
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -33.36,
+     "ci95": [
+      -55.72,
+      -11.0
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": -19.98,
+     "ci95": [
+      -52.66,
+      12.7
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": 10.36,
+     "ci95": [
+      -18.94,
+      39.65
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": 39.34,
+     "ci95": [
+      -0.26,
+      78.94
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 10.68,
+     "ci95": [
+      -8.25,
+      29.62
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": 16.07,
+     "ci95": [
+      -5.43,
+      37.56
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": 7.07,
+     "ci95": [
+      -8.54,
+      22.67
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:0-5": {
+     "diff_bb100": -18.14,
+     "ci95": [
+      -33.98,
+      -2.3
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": -18.34,
+     "ci95": [
+      -43.1,
+      6.43
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": 40.35,
+     "ci95": [
+      -4.11,
+      84.81
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": 26.21,
+     "ci95": [
+      -5.6,
+      58.01
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": 4.88,
+     "ci95": [
+      -12.09,
+      21.84
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:5-10": {
+     "diff_bb100": 9.35,
+     "ci95": [
+      -16.48,
+      35.18
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -117.29,
+     "ci95": [
+      -199.86,
+      -34.73
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 13.76,
+     "ci95": [
+      -32.84,
+      60.35
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -18.75,
+     "ci95": [
+      -70.3,
+      32.79
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 27.1,
+     "ci95": [
+      -26.62,
+      80.83
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 12.94,
+     "ci95": [
+      -11.37,
+      37.25
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 48.76,
+     "ci95": [
+      12.74,
+      84.79
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -28.21,
+     "ci95": [
+      -48.88,
+      -7.54
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -8.46,
+     "ci95": [
+      -51.83,
+      34.91
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 22.85,
+     "ci95": [
+      -36.04,
+      81.74
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 25.45,
+     "ci95": [
+      -39.83,
+      90.72
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 29.47,
+     "ci95": [
+      -44.2,
+      103.15
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": 13.3,
+     "ci95": [
+      -22.14,
+      48.74
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 7.27,
+     "ci95": [
+      -62.67,
+      77.22
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": -0.75,
+     "ci95": [
+      -6.94,
+      5.44
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 6.36,
+     "ci95": [
+      -19.34,
+      32.05
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": 43.05,
+     "ci95": [
+      12.93,
+      73.17
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": 10.16,
+     "ci95": [
+      -27.95,
+      48.27
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": 1.98,
+     "ci95": [
+      -13.23,
+      17.18
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": 1.18,
+     "ci95": [
+      -8.36,
+      10.72
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": -2.97,
+     "ci95": [
+      -26.97,
+      21.02
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": 31.04,
+     "ci95": [
+      12.21,
+      49.87
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": 4.72,
+     "ci95": [
+      -21.17,
+      30.61
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": -3.3,
+     "ci95": [
+      -33.81,
+      27.2
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:SB": {
+     "diff_bb100": 4.73,
+     "ci95": [
+      -12.71,
+      22.17
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": -1.33,
+     "ci95": [
+      -11.88,
+      9.22
+     ],
+     "powered": false,
+     "pass": null
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.0201,
+      "bb_per_sng": 3.4882
+     },
+     "comp": {
+      "equity_at_entry": 0.0025,
+      "bb_per_sng": 3.0078
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": -0.0271,
+      "bb_per_sng": -0.0995
+     },
+     "comp": {
+      "equity_at_entry": -0.0185,
+      "bb_per_sng": 0.0626
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.0841,
+      "bb_per_sng": 4.5479
+     },
+     "comp": {
+      "equity_at_entry": -0.0126,
+      "bb_per_sng": 1.7658
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0628,
+      "bb_per_sng": 2.7397
+     },
+     "comp": {
+      "equity_at_entry": 0.1087,
+      "bb_per_sng": 2.9844
+     }
+    }
+   }
+  },
+  "lunatic_desperate": {
+   "cand_payout_return": {
+    "mean": 1.235,
+    "ci95": [
+     1.0378,
+     1.4322
+    ]
+   },
+   "payout_diff": {
+    "mean": -0.0,
+    "ci95": [
+     -0.1319,
+     0.1319
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": -0.0752,
+    "ci95": [
+     -3.4103,
+     3.2599
+    ]
+   },
+   "non_inferior": false,
+   "slices": {
+    "all:all": {
+     "diff_bb100": -0.17,
+     "ci95": [
+      -7.81,
+      7.46
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -15.41,
+     "ci95": [
+      -42.61,
+      11.79
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": 3.7,
+     "ci95": [
+      -27.0,
+      34.39
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": -0.47,
+     "ci95": [
+      -12.84,
+      11.91
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": -6.03,
+     "ci95": [
+      -40.12,
+      28.06
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 5.53,
+     "ci95": [
+      -10.98,
+      22.04
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": 4.01,
+     "ci95": [
+      -29.54,
+      37.56
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": -2.07,
+     "ci95": [
+      -4.22,
+      0.08
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": 0.39,
+     "ci95": [
+      -17.86,
+      18.63
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": -1.49,
+     "ci95": [
+      -32.38,
+      29.41
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": 1.8,
+     "ci95": [
+      -23.45,
+      27.05
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": -16.62,
+     "ci95": [
+      -44.86,
+      11.61
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": 7.08,
+     "ci95": [
+      -12.0,
+      26.15
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:5-10": {
+     "diff_bb100": 6.27,
+     "ci95": [
+      -22.0,
+      34.53
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.06,
+     "ci95": [
+      -0.05,
+      0.17
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": 57.84,
+     "ci95": [
+      -92.69,
+      208.36
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": -26.89,
+     "ci95": [
+      -79.31,
+      25.53
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -17.35,
+     "ci95": [
+      -58.11,
+      23.41
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 42.18,
+     "ci95": [
+      -8.47,
+      92.82
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 12.54,
+     "ci95": [
+      -7.36,
+      32.44
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 30.92,
+     "ci95": [
+      -20.54,
+      82.39
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -31.67,
+     "ci95": [
+      -74.43,
+      11.09
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -19.28,
+     "ci95": [
+      -54.54,
+      15.99
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 4.56,
+     "ci95": [
+      -28.39,
+      37.5
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": -24.74,
+     "ci95": [
+      -64.79,
+      15.32
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 25.42,
+     "ci95": [
+      -43.25,
+      94.09
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -0.09,
+     "ci95": [
+      -38.49,
+      38.31
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": -38.58,
+     "ci95": [
+      -71.74,
+      -5.43
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": 1.11,
+     "ci95": [
+      -2.94,
+      5.17
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": -0.75,
+     "ci95": [
+      -20.85,
+      19.35
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": 20.37,
+     "ci95": [
+      -11.4,
+      52.13
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": -11.02,
+     "ci95": [
+      -34.33,
+      12.29
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": -0.38,
+     "ci95": [
+      -17.32,
+      16.55
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": -1.0,
+     "ci95": [
+      -8.76,
+      6.77
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": -2.92,
+     "ci95": [
+      -22.59,
+      16.76
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": -0.62,
+     "ci95": [
+      -17.48,
+      16.24
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": -3.95,
+     "ci95": [
+      -27.92,
+      20.02
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": 4.92,
+     "ci95": [
+      -4.56,
+      14.4
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": 1.59,
+     "ci95": [
+      -15.45,
+      18.63
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": 8.38,
+     "ci95": [
+      -9.54,
+      26.3
+     ],
+     "powered": false,
+     "pass": null
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.0356,
+      "bb_per_sng": 5.2312
+     },
+     "comp": {
+      "equity_at_entry": 0.0411,
+      "bb_per_sng": 5.3769
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": -0.0233,
+      "bb_per_sng": -0.3876
+     },
+     "comp": {
+      "equity_at_entry": 0.0117,
+      "bb_per_sng": 0.2921
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.1388,
+      "bb_per_sng": 5.736
+     },
+     "comp": {
+      "equity_at_entry": 0.0695,
+      "bb_per_sng": 5.2994
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.084,
+      "bb_per_sng": 3.313
+     },
+     "comp": {
+      "equity_at_entry": 0.1126,
+      "bb_per_sng": 3.6062
+     }
+    }
+   }
+  },
+  "lunatic_overbettor": {
+   "cand_payout_return": {
+    "mean": 1.24,
+    "ci95": [
+     1.0464,
+     1.4336
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.0,
+    "ci95": [
+     -0.1991,
+     0.1991
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 0.6966,
+    "ci95": [
+     -3.2597,
+     4.6529
+    ]
+   },
+   "non_inferior": false,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 1.7,
+     "ci95": [
+      -7.95,
+      11.35
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -11.8,
+     "ci95": [
+      -34.71,
+      11.12
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": -4.03,
+     "ci95": [
+      -34.77,
+      26.71
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": -18.75,
+     "ci95": [
+      -52.82,
+      15.32
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": 30.58,
+     "ci95": [
+      -14.3,
+      75.46
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 1.35,
+     "ci95": [
+      -25.31,
+      28.02
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": -2.98,
+     "ci95": [
+      -36.1,
+      30.14
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": 2.64,
+     "ci95": [
+      -7.46,
+      12.75
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:0-5": {
+     "diff_bb100": -12.55,
+     "ci95": [
+      -35.47,
+      10.37
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": 5.49,
+     "ci95": [
+      -22.14,
+      33.12
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": 10.66,
+     "ci95": [
+      -24.25,
+      45.56
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": 11.2,
+     "ci95": [
+      -39.76,
+      62.16
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": -3.11,
+     "ci95": [
+      -25.77,
+      19.55
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:5-10": {
+     "diff_bb100": -11.43,
+     "ci95": [
+      -38.97,
+      16.11
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": 3.67,
+     "ci95": [
+      -10.88,
+      18.23
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -0.51,
+     "ci95": [
+      -44.86,
+      43.85
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 18.58,
+     "ci95": [
+      -54.29,
+      91.44
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -8.88,
+     "ci95": [
+      -64.18,
+      46.42
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 26.41,
+     "ci95": [
+      -22.53,
+      75.36
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": -1.54,
+     "ci95": [
+      -26.8,
+      23.71
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": -6.67,
+     "ci95": [
+      -85.11,
+      71.76
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -44.58,
+     "ci95": [
+      -82.46,
+      -6.7
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": 27.17,
+     "ci95": [
+      -20.51,
+      74.86
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": -45.14,
+     "ci95": [
+      -111.44,
+      21.17
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": -24.41,
+     "ci95": [
+      -75.33,
+      26.51
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 20.52,
+     "ci95": [
+      -37.83,
+      78.86
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": 7.05,
+     "ci95": [
+      -26.37,
+      40.48
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 21.26,
+     "ci95": [
+      -45.55,
+      88.07
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": 5.08,
+     "ci95": [
+      -0.34,
+      10.49
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": -7.07,
+     "ci95": [
+      -40.12,
+      25.98
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": 11.04,
+     "ci95": [
+      -33.73,
+      55.81
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": -9.49,
+     "ci95": [
+      -42.22,
+      23.24
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": 9.44,
+     "ci95": [
+      -5.76,
+      24.64
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": 2.61,
+     "ci95": [
+      -3.11,
+      8.34
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 6.49,
+     "ci95": [
+      -17.02,
+      30.0
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": 6.56,
+     "ci95": [
+      -15.87,
+      28.98
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": 0.22,
+     "ci95": [
+      -21.95,
+      22.39
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": -3.55,
+     "ci95": [
+      -8.94,
+      1.84
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": -12.81,
+     "ci95": [
+      -23.31,
+      -2.31
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": 6.27,
+     "ci95": [
+      -12.32,
+      24.85
+     ],
+     "powered": false,
+     "pass": null
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.1314,
+      "bb_per_sng": 7.0285
+     },
+     "comp": {
+      "equity_at_entry": 0.0947,
+      "bb_per_sng": 6.0467
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0261,
+      "bb_per_sng": 0.0368
+     },
+     "comp": {
+      "equity_at_entry": -0.0178,
+      "bb_per_sng": -0.4879
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.0262,
+      "bb_per_sng": 4.3281
+     },
+     "comp": {
+      "equity_at_entry": 0.1284,
+      "bb_per_sng": 3.8737
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0563,
+      "bb_per_sng": 2.4145
+     },
+     "comp": {
+      "equity_at_entry": 0.0347,
+      "bb_per_sng": 2.8638
+     }
+    }
+   }
+  },
+  "lunatic_mixer": {
+   "cand_payout_return": {
+    "mean": 1.19,
+    "ci95": [
+     0.982,
+     1.398
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.025,
+    "ci95": [
+     -0.1426,
+     0.1926
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 1.2618,
+    "ci95": [
+     -2.7596,
+     5.2833
+    ]
+   },
+   "non_inferior": false,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 2.82,
+     "ci95": [
+      -6.17,
+      11.81
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -11.85,
+     "ci95": [
+      -35.29,
+      11.58
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": 2.34,
+     "ci95": [
+      -32.0,
+      36.67
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": 5.46,
+     "ci95": [
+      -36.04,
+      46.95
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": 0.62,
+     "ci95": [
+      -37.74,
+      38.98
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 18.74,
+     "ci95": [
+      -7.46,
+      44.93
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": -3.75,
+     "ci95": [
+      -28.82,
+      21.31
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": -1.92,
+     "ci95": [
+      -6.11,
+      2.27
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": -9.12,
+     "ci95": [
+      -27.29,
+      9.04
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": 8.76,
+     "ci95": [
+      -20.13,
+      37.64
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": -1.67,
+     "ci95": [
+      -37.99,
+      34.66
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": -4.5,
+     "ci95": [
+      -31.18,
+      22.18
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": 28.86,
+     "ci95": [
+      -2.52,
+      60.25
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:5-10": {
+     "diff_bb100": 0.48,
+     "ci95": [
+      -21.58,
+      22.54
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": -3.4,
+     "ci95": [
+      -8.26,
+      1.46
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -26.93,
+     "ci95": [
+      -85.98,
+      32.12
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": -3.08,
+     "ci95": [
+      -46.88,
+      40.72
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -47.81,
+     "ci95": [
+      -107.51,
+      11.88
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": -1.78,
+     "ci95": [
+      -42.76,
+      39.2
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 12.22,
+     "ci95": [
+      -11.73,
+      36.16
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 15.14,
+     "ci95": [
+      -43.27,
+      73.55
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -12.48,
+     "ci95": [
+      -39.4,
+      14.44
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -16.17,
+     "ci95": [
+      -59.22,
+      26.89
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 49.46,
+     "ci95": [
+      0.99,
+      97.92
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": -54.67,
+     "ci95": [
+      -109.61,
+      0.26
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 103.16,
+     "ci95": [
+      -3.5,
+      209.81
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -14.74,
+     "ci95": [
+      -52.75,
+      23.27
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": -15.61,
+     "ci95": [
+      -68.02,
+      36.79
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": 3.44,
+     "ci95": [
+      -0.13,
+      7.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": -13.67,
+     "ci95": [
+      -32.82,
+      5.47
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": 36.87,
+     "ci95": [
+      -10.96,
+      84.7
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": 12.17,
+     "ci95": [
+      -16.22,
+      40.57
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": -3.72,
+     "ci95": [
+      -16.41,
+      8.97
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": 1.46,
+     "ci95": [
+      -2.6,
+      5.52
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 7.08,
+     "ci95": [
+      -19.77,
+      33.94
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": 9.54,
+     "ci95": [
+      -9.0,
+      28.09
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": -16.04,
+     "ci95": [
+      -42.06,
+      9.99
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": -2.94,
+     "ci95": [
+      -6.46,
+      0.58
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:SB": {
+     "diff_bb100": 1.63,
+     "ci95": [
+      -9.89,
+      13.15
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": 1.24,
+     "ci95": [
+      -4.93,
+      7.4
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.0224,
+      "bb_per_sng": 2.9059
+     },
+     "comp": {
+      "equity_at_entry": 0.0298,
+      "bb_per_sng": 3.0773
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0298,
+      "bb_per_sng": 0.1374
+     },
+     "comp": {
+      "equity_at_entry": 0.0151,
+      "bb_per_sng": 0.2654
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.0841,
+      "bb_per_sng": 2.4894
+     },
+     "comp": {
+      "equity_at_entry": 0.0169,
+      "bb_per_sng": -0.5308
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0537,
+      "bb_per_sng": 1.9668
+     },
+     "comp": {
+      "equity_at_entry": 0.1032,
+      "bb_per_sng": 3.1861
+     }
+    }
+   }
+  },
+  "lunatic_switcher3": {
+   "cand_payout_return": {
+    "mean": 1.215,
+    "ci95": [
+     1.0262,
+     1.4038
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.175,
+    "ci95": [
+     -0.0429,
+     0.3929
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 6.0626,
+    "ci95": [
+     2.7268,
+     9.3983
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 14.53,
+     "ci95": [
+      6.54,
+      22.52
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -10.84,
+     "ci95": [
+      -30.89,
+      9.22
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": 7.68,
+     "ci95": [
+      -23.08,
+      38.44
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": 22.9,
+     "ci95": [
+      -11.57,
+      57.38
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": 39.34,
+     "ci95": [
+      -4.43,
+      83.1
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 15.22,
+     "ci95": [
+      -2.1,
+      32.55
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": 6.05,
+     "ci95": [
+      -18.28,
+      30.38
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": 7.53,
+     "ci95": [
+      -5.45,
+      20.51
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:0-5": {
+     "diff_bb100": -1.55,
+     "ci95": [
+      -19.05,
+      15.95
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": 25.87,
+     "ci95": [
+      -0.3,
+      52.04
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": 42.64,
+     "ci95": [
+      -8.82,
+      94.1
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": 22.07,
+     "ci95": [
+      -11.02,
+      55.16
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": 17.77,
+     "ci95": [
+      2.31,
+      33.24
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:5-10": {
+     "diff_bb100": -3.62,
+     "ci95": [
+      -29.73,
+      22.49
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": -7.39,
+     "ci95": [
+      -28.96,
+      14.18
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": -2.73,
+     "ci95": [
+      -71.83,
+      66.37
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": 12.9,
+     "ci95": [
+      -30.95,
+      56.76
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 38.05,
+     "ci95": [
+      -6.13,
+      82.23
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": -0.94,
+     "ci95": [
+      -22.79,
+      20.91
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": -1.36,
+     "ci95": [
+      -52.8,
+      50.09
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -8.7,
+     "ci95": [
+      -34.89,
+      17.49
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": 29.86,
+     "ci95": [
+      -7.89,
+      67.6
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 19.8,
+     "ci95": [
+      -24.04,
+      63.64
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 36.82,
+     "ci95": [
+      -24.84,
+      98.48
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 44.14,
+     "ci95": [
+      -31.33,
+      119.6
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -7.92,
+     "ci95": [
+      -49.5,
+      33.67
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 38.86,
+     "ci95": [
+      -30.86,
+      108.58
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": 5.53,
+     "ci95": [
+      -0.13,
+      11.19
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 7.71,
+     "ci95": [
+      -12.04,
+      27.45
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": 69.28,
+     "ci95": [
+      35.64,
+      102.91
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": 15.53,
+     "ci95": [
+      -21.36,
+      52.43
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": 5.64,
+     "ci95": [
+      -7.61,
+      18.89
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": 3.63,
+     "ci95": [
+      -0.95,
+      8.21
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 30.8,
+     "ci95": [
+      6.89,
+      54.71
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": 20.09,
+     "ci95": [
+      3.75,
+      36.42
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": -0.91,
+     "ci95": [
+      -18.6,
+      16.78
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": 23.51,
+     "ci95": [
+      -2.11,
+      49.13
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:SB": {
+     "diff_bb100": 0.22,
+     "ci95": [
+      -12.52,
+      12.97
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": 1.43,
+     "ci95": [
+      -8.3,
+      11.17
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.0626,
+      "bb_per_sng": 6.7381
+     },
+     "comp": {
+      "equity_at_entry": 0.0489,
+      "bb_per_sng": 6.2062
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": -0.0185,
+      "bb_per_sng": 0.0371
+     },
+     "comp": {
+      "equity_at_entry": 0.011,
+      "bb_per_sng": 0.0893
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.0896,
+      "bb_per_sng": 2.9768
+     },
+     "comp": {
+      "equity_at_entry": -0.0859,
+      "bb_per_sng": -3.1747
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0814,
+      "bb_per_sng": 2.5266
+     },
+     "comp": {
+      "equity_at_entry": 0.0661,
+      "bb_per_sng": 1.2904
+     }
+    }
+   }
+  },
+  "lunatic_switcher3_gradual": {
+   "cand_payout_return": {
+    "mean": 1.21,
+    "ci95": [
+     0.9717,
+     1.4483
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.205,
+    "ci95": [
+     0.0103,
+     0.3997
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 4.6595,
+    "ci95": [
+     1.1926,
+     8.1264
+    ]
+   },
+   "non_inferior": true,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 11.11,
+     "ci95": [
+      2.84,
+      19.37
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": -10.21,
+     "ci95": [
+      -26.98,
+      6.56
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": -4.65,
+     "ci95": [
+      -33.91,
+      24.62
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": 12.93,
+     "ci95": [
+      -17.58,
+      43.44
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": 30.55,
+     "ci95": [
+      -14.89,
+      75.98
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 16.52,
+     "ci95": [
+      -0.86,
+      33.89
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": 11.15,
+     "ci95": [
+      -18.33,
+      40.64
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": 7.53,
+     "ci95": [
+      -5.45,
+      20.51
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:0-5": {
+     "diff_bb100": 6.41,
+     "ci95": [
+      -13.64,
+      26.46
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": 6.35,
+     "ci95": [
+      -20.09,
+      32.78
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": 42.09,
+     "ci95": [
+      -14.95,
+      99.13
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": 23.46,
+     "ci95": [
+      -15.97,
+      62.9
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": 17.85,
+     "ci95": [
+      2.41,
+      33.29
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:5-10": {
+     "diff_bb100": -11.2,
+     "ci95": [
+      -37.82,
+      15.43
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": 9.26,
+     "ci95": [
+      -19.69,
+      38.22
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 4.57,
+     "ci95": [
+      -59.44,
+      68.59
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -14.48,
+     "ci95": [
+      -69.28,
+      40.33
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 34.48,
+     "ci95": [
+      -6.67,
+      75.64
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": -3.18,
+     "ci95": [
+      -26.99,
+      20.64
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 28.8,
+     "ci95": [
+      -19.09,
+      76.7
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -15.49,
+     "ci95": [
+      -37.39,
+      6.42
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": -17.16,
+     "ci95": [
+      -60.53,
+      26.21
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 8.47,
+     "ci95": [
+      -54.3,
+      71.23
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": 70.25,
+     "ci95": [
+      -3.98,
+      144.47
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 17.13,
+     "ci95": [
+      -60.52,
+      94.79
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": 9.35,
+     "ci95": [
+      -30.12,
+      48.81
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 40.7,
+     "ci95": [
+      -28.28,
+      109.69
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": 5.83,
+     "ci95": [
+      -0.48,
+      12.15
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 25.48,
+     "ci95": [
+      2.14,
+      48.82
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": 7.83,
+     "ci95": [
+      -38.91,
+      54.57
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": 30.94,
+     "ci95": [
+      -1.52,
+      63.39
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": 3.2,
+     "ci95": [
+      -10.9,
+      17.31
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": 0.65,
+     "ci95": [
+      -3.49,
+      4.79
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 24.18,
+     "ci95": [
+      -1.52,
+      49.89
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": 16.22,
+     "ci95": [
+      0.19,
+      32.24
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": 2.23,
+     "ci95": [
+      -12.76,
+      17.22
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": 6.12,
+     "ci95": [
+      -15.67,
+      27.91
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:SB": {
+     "diff_bb100": 1.76,
+     "ci95": [
+      -10.88,
+      14.41
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": -3.05,
+     "ci95": [
+      -16.01,
+      9.92
+     ],
+     "powered": false,
+     "pass": null
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.0582,
+      "bb_per_sng": 6.5669
+     },
+     "comp": {
+      "equity_at_entry": 0.0577,
+      "bb_per_sng": 6.5127
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": -0.0107,
+      "bb_per_sng": -0.0701
+     },
+     "comp": {
+      "equity_at_entry": 0.0,
+      "bb_per_sng": 0.076
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.0608,
+      "bb_per_sng": 2.0697
+     },
+     "comp": {
+      "equity_at_entry": -0.0626,
+      "bb_per_sng": -1.7702
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.1017,
+      "bb_per_sng": 3.1772
+     },
+     "comp": {
+      "equity_at_entry": 0.0098,
+      "bb_per_sng": 0.4518
+     }
+    }
+   }
+  },
+  "lunatic_conservative": {
+   "cand_payout_return": {
+    "mean": 1.075,
+    "ci95": [
+     0.8231,
+     1.3269
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.11,
+    "ci95": [
+     -0.1148,
+     0.3348
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 4.3395,
+    "ci95": [
+     0.3773,
+     8.3017
+    ]
+   },
+   "non_inferior": false,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 10.18,
+     "ci95": [
+      0.88,
+      19.47
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band:0-5": {
+     "diff_bb100": 11.74,
+     "ci95": [
+      -12.85,
+      36.33
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": 28.87,
+     "ci95": [
+      -6.67,
+      64.41
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": 18.58,
+     "ci95": [
+      -11.56,
+      48.72
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": 24.68,
+     "ci95": [
+      -5.55,
+      54.91
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 8.12,
+     "ci95": [
+      -14.37,
+      30.61
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": -16.55,
+     "ci95": [
+      -45.89,
+      12.8
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": 0.43,
+     "ci95": [
+      -0.42,
+      1.29
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": 6.43,
+     "ci95": [
+      -14.42,
+      27.29
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": 15.7,
+     "ci95": [
+      -15.37,
+      46.76
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": 9.22,
+     "ci95": [
+      -23.79,
+      42.24
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": 27.81,
+     "ci95": [
+      -12.06,
+      67.69
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": 5.67,
+     "ci95": [
+      -8.54,
+      19.88
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:5-10": {
+     "diff_bb100": 12.23,
+     "ci95": [
+      -9.44,
+      33.9
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": 35.98,
+     "ci95": [
+      -98.81,
+      170.77
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": 80.21,
+     "ci95": [
+      10.97,
+      149.44
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": 0.0,
+     "ci95": [
+      -31.4,
+      31.41
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": 10.63,
+     "ci95": [
+      -19.81,
+      41.08
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": -0.36,
+     "ci95": [
+      -9.98,
+      9.25
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 82.0,
+     "ci95": [
+      7.87,
+      156.14
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": -5.15,
+     "ci95": [
+      -36.93,
+      26.62
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": 31.05,
+     "ci95": [
+      -7.5,
+      69.6
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 20.38,
+     "ci95": [
+      -23.95,
+      64.7
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": -13.18,
+     "ci95": [
+      -58.0,
+      31.65
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 32.7,
+     "ci95": [
+      -41.89,
+      107.29
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": -15.88,
+     "ci95": [
+      -56.76,
+      25.0
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 44.4,
+     "ci95": [
+      -0.31,
+      89.12
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": 2.64,
+     "ci95": [
+      -0.32,
+      5.59
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 23.09,
+     "ci95": [
+      -8.41,
+      54.6
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": 6.58,
+     "ci95": [
+      -30.83,
+      44.0
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": 12.28,
+     "ci95": [
+      -13.99,
+      38.56
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": 11.51,
+     "ci95": [
+      -18.74,
+      41.77
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": 5.96,
+     "ci95": [
+      0.35,
+      11.56
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": 25.21,
+     "ci95": [
+      1.33,
+      49.1
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": 15.49,
+     "ci95": [
+      -3.42,
+      34.41
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": 0.18,
+     "ci95": [
+      -13.77,
+      14.12
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": -14.36,
+     "ci95": [
+      -39.02,
+      10.3
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:SB": {
+     "diff_bb100": 3.96,
+     "ci95": [
+      -17.19,
+      25.1
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": 4.79,
+     "ci95": [
+      -13.93,
+      23.51
+     ],
+     "powered": false,
+     "pass": null
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.002,
+      "bb_per_sng": 2.881
+     },
+     "comp": {
+      "equity_at_entry": -0.028,
+      "bb_per_sng": 1.2924
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0105,
+      "bb_per_sng": 0.288
+     },
+     "comp": {
+      "equity_at_entry": -0.0115,
+      "bb_per_sng": 0.2596
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": -0.0097,
+      "bb_per_sng": -0.4711
+     },
+     "comp": {
+      "equity_at_entry": -0.0428,
+      "bb_per_sng": -0.8989
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0722,
+      "bb_per_sng": 2.2211
+     },
+     "comp": {
+      "equity_at_entry": 0.0473,
+      "bb_per_sng": 1.2013
+     }
+    }
+   }
+  },
+  "lunatic_targeter": {
+   "cand_payout_return": {
+    "mean": 1.13,
+    "ci95": [
+     0.944,
+     1.316
+    ]
+   },
+   "payout_diff": {
+    "mean": 0.06,
+    "ci95": [
+     -0.0914,
+     0.2114
+    ]
+   },
+   "chips_diff_bb": {
+    "mean": 1.9342,
+    "ci95": [
+     -2.7312,
+     6.5997
+    ]
+   },
+   "non_inferior": false,
+   "slices": {
+    "all:all": {
+     "diff_bb100": 4.53,
+     "ci95": [
+      -6.39,
+      15.45
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:0-5": {
+     "diff_bb100": 25.18,
+     "ci95": [
+      -1.96,
+      52.31
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:10-15": {
+     "diff_bb100": -10.0,
+     "ci95": [
+      -39.06,
+      19.07
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:15-25": {
+     "diff_bb100": -5.81,
+     "ci95": [
+      -37.05,
+      25.42
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:25-40": {
+     "diff_bb100": 1.34,
+     "ci95": [
+      -33.02,
+      35.69
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:40-60": {
+     "diff_bb100": 22.54,
+     "ci95": [
+      -3.76,
+      48.84
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:5-10": {
+     "diff_bb100": 3.64,
+     "ci95": [
+      -19.96,
+      27.24
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band:60+": {
+     "diff_bb100": 5.41,
+     "ci95": [
+      -3.23,
+      14.04
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "band_min:0-5": {
+     "diff_bb100": 28.52,
+     "ci95": [
+      6.38,
+      50.65
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:10-15": {
+     "diff_bb100": -13.28,
+     "ci95": [
+      -42.23,
+      15.68
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:15-25": {
+     "diff_bb100": 6.04,
+     "ci95": [
+      -24.21,
+      36.29
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:25-40": {
+     "diff_bb100": 5.84,
+     "ci95": [
+      -35.31,
+      46.99
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:40-60": {
+     "diff_bb100": 7.68,
+     "ci95": [
+      -10.01,
+      25.38
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:5-10": {
+     "diff_bb100": 0.48,
+     "ci95": [
+      -21.08,
+      22.03
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "band_min:60+": {
+     "diff_bb100": 7.21,
+     "ci95": [
+      -4.03,
+      18.46
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:0-5": {
+     "diff_bb100": 23.73,
+     "ci95": [
+      -81.88,
+      129.34
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:10-15": {
+     "diff_bb100": -8.85,
+     "ci95": [
+      -61.4,
+      43.69
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:15-25": {
+     "diff_bb100": -8.01,
+     "ci95": [
+      -51.69,
+      35.67
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:25-40": {
+     "diff_bb100": -12.69,
+     "ci95": [
+      -45.1,
+      19.72
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:40-60": {
+     "diff_bb100": 22.87,
+     "ci95": [
+      -12.5,
+      58.24
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:clock:5-10": {
+     "diff_bb100": 5.22,
+     "ci95": [
+      -66.77,
+      77.2
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:0-5": {
+     "diff_bb100": 29.0,
+     "ci95": [
+      2.71,
+      55.29
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:10-15": {
+     "diff_bb100": 4.61,
+     "ci95": [
+      -61.03,
+      70.24
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:15-25": {
+     "diff_bb100": 3.91,
+     "ci95": [
+      -48.01,
+      55.82
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:25-40": {
+     "diff_bb100": -20.11,
+     "ci95": [
+      -65.57,
+      25.36
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:40-60": {
+     "diff_bb100": 17.82,
+     "ci95": [
+      -50.32,
+      85.96
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:5-10": {
+     "diff_bb100": 19.89,
+     "ci95": [
+      -14.02,
+      53.79
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:pots:60+": {
+     "diff_bb100": 40.81,
+     "ci95": [
+      -4.44,
+      86.07
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "cause:start:60+": {
+     "diff_bb100": 1.92,
+     "ci95": [
+      -2.71,
+      6.54
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "left:2": {
+     "diff_bb100": 7.24,
+     "ci95": [
+      -27.44,
+      41.93
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:3": {
+     "diff_bb100": 13.75,
+     "ci95": [
+      -27.73,
+      55.23
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:4": {
+     "diff_bb100": 22.18,
+     "ci95": [
+      -19.93,
+      64.29
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:5": {
+     "diff_bb100": -8.29,
+     "ci95": [
+      -23.62,
+      7.05
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "left:6": {
+     "diff_bb100": 0.5,
+     "ci95": [
+      -7.57,
+      8.57
+     ],
+     "powered": true,
+     "pass": true
+    },
+    "pos:BB": {
+     "diff_bb100": -3.9,
+     "ci95": [
+      -28.15,
+      20.35
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:BTN": {
+     "diff_bb100": 16.53,
+     "ci95": [
+      -5.76,
+      38.82
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:CO": {
+     "diff_bb100": 11.69,
+     "ci95": [
+      -12.77,
+      36.15
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:HJ": {
+     "diff_bb100": 12.82,
+     "ci95": [
+      -2.97,
+      28.61
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:SB": {
+     "diff_bb100": -7.76,
+     "ci95": [
+      -26.2,
+      10.69
+     ],
+     "powered": false,
+     "pass": null
+    },
+    "pos:UTG": {
+     "diff_bb100": 2.59,
+     "ci95": [
+      -6.79,
+      11.96
+     ],
+     "powered": true,
+     "pass": true
+    }
+   },
+   "stages": {
+    "early": {
+     "cand": {
+      "equity_at_entry": 0.0502,
+      "bb_per_sng": 2.1238
+     },
+     "comp": {
+      "equity_at_entry": 0.0507,
+      "bb_per_sng": 2.2447
+     }
+    },
+    "middle": {
+     "cand": {
+      "equity_at_entry": 0.0247,
+      "bb_per_sng": 0.0855
+     },
+     "comp": {
+      "equity_at_entry": 0.0332,
+      "bb_per_sng": 0.5159
+     }
+    },
+    "late": {
+     "cand": {
+      "equity_at_entry": 0.0197,
+      "bb_per_sng": 2.8622
+     },
+     "comp": {
+      "equity_at_entry": -0.0512,
+      "bb_per_sng": 1.4669
+     }
+    },
+    "heads_up": {
+     "cand": {
+      "equity_at_entry": 0.0353,
+      "bb_per_sng": 1.2483
+     },
+     "comp": {
+      "equity_at_entry": 0.0373,
+      "bb_per_sng": 1.3449
+     }
+    }
+   }
+  }
+ },
+ "contract": "Level 1 contract, frozen 21 Dec 13:28; M1 definition 19:27",
+ "pooled": {
+  "payout": {
+   "mean": 0.085,
+   "ci95": [
+    -0.0041,
+    0.1741
+   ]
+  },
+  "chips": {
+   "mean": 2.637,
+   "ci95": [
+    0.8925,
+    4.3814
+   ]
+  }
+ },
+ "probes": {
+  "P1": false,
+  "P2": true,
+  "P3": false,
+  "P4": "not measurable"
+ },
+ "improvement_claim": false,
+ "checks": {
+  "pooled_payout_non_inferior": true,
+  "pooled_chips_non_inferior": true,
+  "every_field_non_inferior": false,
+  "powered_slices_non_inferior": true,
+  "probes_non_inferior": false
+ },
+ "slice_failures": [],
+ "pass": false
+}

@@ -1,0 +1,332 @@
+{
+ "seed": 58,
+ "blocks": 10,
+ "fieldset": "m7",
+ "fields": {
+  "humanlike": {
+   "holdings": {
+    "n": 1414,
+    "uniform": {
+     "mean": 6.9574,
+     "ci95": [
+      6.9557,
+      6.9591
+     ]
+    },
+    "widths": {
+     "mean": 8.8921,
+     "ci95": [
+      8.5331,
+      9.2511
+     ]
+    },
+    "weighted": {
+     "mean": 7.021,
+     "ci95": [
+      6.9553,
+      7.0867
+     ]
+    },
+    "weighted_minus_uniform": {
+     "mean": 0.0636,
+     "ci95": [
+      -0.0029,
+      0.1301
+     ]
+    },
+    "weighted_minus_widths": {
+     "mean": -1.871,
+     "ci95": [
+      -2.2165,
+      -1.5256
+     ]
+    },
+    "by_hands_seen": {
+     "0-10": {
+      "n": 239,
+      "weighted": 6.8948,
+      "uniform": 6.9567,
+      "widths": 8.8286
+     },
+     "10-30": {
+      "n": 538,
+      "weighted": 7.1336,
+      "uniform": 6.9559,
+      "widths": 8.7453
+     },
+     "30-60": {
+      "n": 497,
+      "weighted": 7.0258,
+      "uniform": 6.9593,
+      "widths": 8.9433
+     },
+     "60-up": {
+      "n": 140,
+      "weighted": 6.8904,
+      "uniform": 6.9563,
+      "widths": 8.9911
+     }
+    },
+    "credible_coverage": {
+     "0.5": 0.2645,
+     "0.8": 0.5417,
+     "0.95": 0.7921
+    },
+    "showdown_only": {
+     "n": 560,
+     "weighted": 7.1307,
+     "uniform": 6.9514
+    }
+   },
+   "actions": {
+    "n": 7600,
+    "prior": {
+     "mean": 0.8489,
+     "ci95": [
+      0.8279,
+      0.8698
+     ]
+    },
+    "stats": {
+     "mean": 0.8624,
+     "ci95": [
+      0.8426,
+      0.8822
+     ]
+    },
+    "weighted": {
+     "mean": 0.8747,
+     "ci95": [
+      0.8581,
+      0.8914
+     ]
+    },
+    "weighted_minus_stats": {
+     "mean": 0.0123,
+     "ci95": [
+      0.0056,
+      0.019
+     ]
+    },
+    "ece_weighted": 0.0638
+   }
+  },
+  "humanlike_mixed": {
+   "holdings": {
+    "n": 1951,
+    "uniform": {
+     "mean": 6.9553,
+     "ci95": [
+      6.9539,
+      6.9567
+     ]
+    },
+    "widths": {
+     "mean": 8.7036,
+     "ci95": [
+      8.4942,
+      8.913
+     ]
+    },
+    "weighted": {
+     "mean": 6.8356,
+     "ci95": [
+      6.7227,
+      6.9485
+     ]
+    },
+    "weighted_minus_uniform": {
+     "mean": -0.1197,
+     "ci95": [
+      -0.232,
+      -0.0073
+     ]
+    },
+    "weighted_minus_widths": {
+     "mean": -1.868,
+     "ci95": [
+      -2.0585,
+      -1.6774
+     ]
+    },
+    "by_hands_seen": {
+     "0-10": {
+      "n": 457,
+      "weighted": 6.736,
+      "uniform": 6.9514,
+      "widths": 8.8331
+     },
+     "10-30": {
+      "n": 765,
+      "weighted": 6.8131,
+      "uniform": 6.9529,
+      "widths": 8.4711
+     },
+     "30-60": {
+      "n": 537,
+      "weighted": 6.9571,
+      "uniform": 6.9593,
+      "widths": 9.0076
+     },
+     "60-up": {
+      "n": 192,
+      "weighted": 6.8888,
+      "uniform": 6.962,
+      "widths": 8.5911
+     }
+    },
+    "credible_coverage": {
+     "0.5": 0.2809,
+     "0.8": 0.5582,
+     "0.95": 0.8324
+    },
+    "showdown_only": {
+     "n": 1159,
+     "weighted": 6.7647,
+     "uniform": 6.9498
+    }
+   },
+   "actions": {
+    "n": 7488,
+    "prior": {
+     "mean": 0.9196,
+     "ci95": [
+      0.8938,
+      0.9455
+     ]
+    },
+    "stats": {
+     "mean": 0.8566,
+     "ci95": [
+      0.8214,
+      0.8918
+     ]
+    },
+    "weighted": {
+     "mean": 0.8611,
+     "ci95": [
+      0.827,
+      0.8953
+     ]
+    },
+    "weighted_minus_stats": {
+     "mean": 0.0045,
+     "ci95": [
+      -0.0031,
+      0.0121
+     ]
+    },
+    "ece_weighted": 0.0661
+   }
+  },
+  "all": {
+   "holdings": {
+    "n": 3365,
+    "uniform": {
+     "mean": 6.9561,
+     "ci95": [
+      6.9553,
+      6.9569
+     ]
+    },
+    "widths": {
+     "mean": 8.7845,
+     "ci95": [
+      8.6314,
+      8.9376
+     ]
+    },
+    "weighted": {
+     "mean": 6.9191,
+     "ci95": [
+      6.8443,
+      6.9939
+     ]
+    },
+    "weighted_minus_uniform": {
+     "mean": -0.0369,
+     "ci95": [
+      -0.1114,
+      0.0376
+     ]
+    },
+    "weighted_minus_widths": {
+     "mean": -1.8654,
+     "ci95": [
+      -1.9959,
+      -1.7348
+     ]
+    },
+    "by_hands_seen": {
+     "0-10": {
+      "n": 696,
+      "weighted": 6.7905,
+      "uniform": 6.9533,
+      "widths": 8.8315
+     },
+     "10-30": {
+      "n": 1303,
+      "weighted": 6.9454,
+      "uniform": 6.9541,
+      "widths": 8.5843
+     },
+     "30-60": {
+      "n": 1034,
+      "weighted": 6.9901,
+      "uniform": 6.9593,
+      "widths": 8.9767
+     },
+     "60-up": {
+      "n": 332,
+      "weighted": 6.8895,
+      "uniform": 6.9596,
+      "widths": 8.7598
+     }
+    },
+    "credible_coverage": {
+     "0.5": 0.274,
+     "0.8": 0.5513,
+     "0.95": 0.8155
+    },
+    "showdown_only": {
+     "n": 1719,
+     "weighted": 6.8839,
+     "uniform": 6.9503
+    }
+   },
+   "actions": {
+    "n": 15088,
+    "prior": {
+     "mean": 0.8834,
+     "ci95": [
+      0.8633,
+      0.9035
+     ]
+    },
+    "stats": {
+     "mean": 0.8589,
+     "ci95": [
+      0.8346,
+      0.8833
+     ]
+    },
+    "weighted": {
+     "mean": 0.8676,
+     "ci95": [
+      0.8438,
+      0.8915
+     ]
+    },
+    "weighted_minus_stats": {
+     "mean": 0.0087,
+     "ci95": [
+      0.0046,
+      0.0129
+     ]
+    },
+    "ece_weighted": 0.0631
+   }
+  }
+ },
+ "independent_of_decisions": "slot 0 plays the Level 1 reference; the models only observe"
+}

@@ -88,6 +88,44 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base == "receipt":  # "receipt:<spec>" -> the same agent with logging-only decision receipts (poker/receipts.py)
         from poker.receipts import ReceiptAgent
         return ReceiptAgent(make(args, seed, allow_heldout))
+    if base == "ev":  # M4 basic EV candidate on weighted ranges, "ev[:min_hands]"
+        from poker.agents.ev_agent import EVAgent
+        return EVAgent(seed, min_hands=int(args) if args else 20)
+    if base == "adv":  # M5 adversarial population member, "adv:<mistake|tilt|switcher|sizer|randomiser|adapter>"
+        from poker.agents.adversarial_pop import make_adv
+        return make_adv(args, seed)
+    if base == "evr":  # M4 regime-aware EV candidate (shove reads + sizing interpretation), "evr[:min_hands]"
+        from poker.agents.regime_agent import RegimeEVAgent
+        return RegimeEVAgent(seed, min_hands=int(args) if args else 20)
+    if base == "arch":  # behavioural archetype (Human Behaviour Layer), "arch:<profile>[,shift=<profile>@<hand>]"
+        from poker.agents.archetypes import make_arch
+        return make_arch(args, seed)
+    if base == "scn":  # M3/M4/M5 named behaviour scenario, "scn:<kind>[,gradual][,fixed]" (scenario_pop.py)
+        from poker.agents.scenario_pop import make_scn
+        return make_scn(args, seed)
+    if base == "human":  # M7 human-like opponent fitted on real hand histories, "human[:<model.json>]"
+        from poker.agents.humanlike import HumanLikeAgent
+        return HumanLikeAgent(seed, args or "results/humanlike_pluribus_pros.json")
+    if base == "e1b_hu_sc":  # candidate C3: stack-aware response to a pre-flop shove (ICM, push/fold range prior)
+        from poker.agents.l1_shovecall import ShoveCallAgent
+        return ShoveCallAgent(seed, scale=float(args) if args else 1.0)
+    if base == "e1b_hu_ar":  # candidate P1: opponent-conditioned post-flop shove ranges on top of L1.1
+        from poker.agents.l1_allinrange import AllinRangeAgent
+        return AllinRangeAgent(seed, min_size=float(args) if args else 0.0)
+    if base == "e1b_hu_vs":  # candidate V1 (priority 3, P0 lead 2): L1.1 value bets go all in
+        from poker.agents.l1_valueshove import ValueShoveAgent
+        return ValueShoveAgent(seed, max_spr=float(args) if args else float("inf"))
+    if base == "e1b_hu_f1":  # candidate F1 (milestone 5): short-stack first-in shove-or-fold on top of L1.1
+        from poker.agents.l1_firstin import DEFAULT_MAX_BB, DEFAULT_SCALE, FirstInShoveAgent
+        xs = args.split(":") if args else []
+        return FirstInShoveAgent(seed, max_bb=float(xs[0]) if xs else DEFAULT_MAX_BB,
+                                 scale=float(xs[1]) if len(xs) > 1 else DEFAULT_SCALE)
+    if base == "e1b_hu_mix":  # sizing policy 2: two sizes, fixed hand-independent mix
+        from poker.agents.l1_sizing import MixedSizingAgent
+        return MixedSizingAgent(seed)
+    if base == "e1b_hu_opp":  # sizing policy 3: reference sizes only vs read non-observant opponents
+        from poker.agents.l1_sizing import OpponentSizingAgent
+        return OpponentSizingAgent(seed)
     if base == "e1b_hu_bal":  # balanced-sizing candidate: the reference with one bet size for value and bluffs
         from poker.agents.l1_sizing import BalancedSizingAgent
         return BalancedSizingAgent(seed, size=float(args) if args else 0.75)

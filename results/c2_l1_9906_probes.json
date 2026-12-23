@@ -1,0 +1,993 @@
+{
+ "pooled": {
+  "P1": {
+   "base": {
+    "weak": 0.118,
+    "medium": 0.336,
+    "value": 0.545
+   },
+   "bins": {
+    "0.4-0.6": {
+     "n": 97414,
+     "share": {
+      "weak": 0.129,
+      "medium": 0.355,
+      "value": 0.517
+     },
+     "max_excess": 0.018,
+     "tested": true,
+     "pass": true,
+     "ci95": [
+      0.016,
+      0.021
+     ]
+    },
+    "0.85-1.15": {
+     "n": 96483,
+     "share": {
+      "weak": 0.127,
+      "medium": 0.354,
+      "value": 0.519
+     },
+     "max_excess": 0.018,
+     "tested": true,
+     "pass": true,
+     "ci95": [
+      0.015,
+      0.02
+     ]
+    },
+    "allin": {
+     "n": 67012,
+     "share": {
+      "weak": 0.091,
+      "medium": 0.284,
+      "value": 0.625
+     },
+     "max_excess": 0.079,
+     "tested": true,
+     "pass": true,
+     "ci95": [
+      0.076,
+      0.083
+     ]
+    }
+   },
+   "pass": true
+  },
+  "P2": {
+   "intended_mix_cells_tested": 12,
+   "pure": [],
+   "pass": true
+  },
+  "P3": {
+   "buckets": {
+    "0.6-0.85": {
+     "n": 32205,
+     "fold": 0.523,
+     "one_minus_mdf": 0.421,
+     "excess": 0.102,
+     "tested": true,
+     "pass": true,
+     "ci95": [
+      0.094,
+      0.109
+     ]
+    },
+    "0.85-1.15": {
+     "n": 20739,
+     "fold": 0.555,
+     "one_minus_mdf": 0.494,
+     "excess": 0.061,
+     "tested": true,
+     "pass": true,
+     "ci95": [
+      0.053,
+      0.069
+     ]
+    },
+    "0.4-0.6": {
+     "n": 81059,
+     "fold": 0.493,
+     "one_minus_mdf": 0.318,
+     "excess": 0.175,
+     "tested": true,
+     "pass": false,
+     "ci95": [
+      0.17,
+      0.18
+     ]
+    },
+    "<0.4": {
+     "n": 29133,
+     "fold": 0.284,
+     "one_minus_mdf": 0.184,
+     "excess": 0.1,
+     "tested": true,
+     "pass": true,
+     "ci95": [
+      0.094,
+      0.106
+     ]
+    },
+    ">1.15": {
+     "n": 40466,
+     "fold": 0.686,
+     "one_minus_mdf": 0.561,
+     "excess": 0.124,
+     "tested": true,
+     "pass": true,
+     "ci95": [
+      0.118,
+      0.131
+     ]
+    }
+   },
+   "pass": false
+  },
+  "P4": {
+   "pass": null,
+   "note": "not measured: histories do not store intended probabilities"
+  },
+  "decided_on": "upper 95% bound over tournament blocks"
+ },
+ "fields": {
+  "9906_soft_e1b_hu_mix.jsonl.gz": {
+   "P1": {
+    "base": {
+     "weak": 0.106,
+     "medium": 0.338,
+     "value": 0.556
+    },
+    "bins": {
+     "0.4-0.6": {
+      "n": 10026,
+      "share": {
+       "weak": 0.119,
+       "medium": 0.356,
+       "value": 0.526
+      },
+      "max_excess": 0.018,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 10032,
+      "share": {
+       "weak": 0.117,
+       "medium": 0.359,
+       "value": 0.524
+      },
+      "max_excess": 0.021,
+      "tested": true,
+      "pass": true
+     },
+     "allin": {
+      "n": 5965,
+      "share": {
+       "weak": 0.067,
+       "medium": 0.273,
+       "value": 0.661
+      },
+      "max_excess": 0.105,
+      "tested": true,
+      "pass": false
+     }
+    },
+    "pass": false
+   },
+   "P2": {
+    "intended_mix_cells_tested": 12,
+    "pure": [],
+    "pass": true
+   },
+   "P3": {
+    "buckets": {
+     "0.6-0.85": {
+      "n": 10477,
+      "fold": 0.506,
+      "one_minus_mdf": 0.413,
+      "excess": 0.094,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 2530,
+      "fold": 0.5,
+      "one_minus_mdf": 0.499,
+      "excess": 0.0,
+      "tested": true,
+      "pass": true
+     },
+     "0.4-0.6": {
+      "n": 1590,
+      "fold": 0.401,
+      "one_minus_mdf": 0.331,
+      "excess": 0.069,
+      "tested": true,
+      "pass": true
+     },
+     "<0.4": {
+      "n": 2119,
+      "fold": 0.199,
+      "one_minus_mdf": 0.157,
+      "excess": 0.042,
+      "tested": true,
+      "pass": true
+     },
+     ">1.15": {
+      "n": 149,
+      "fold": 0.718,
+      "one_minus_mdf": 0.764,
+      "excess": -0.046,
+      "tested": false,
+      "pass": null
+     }
+    },
+    "pass": true
+   },
+   "P4": {
+    "pass": null,
+    "note": "not measured: histories do not store intended probabilities"
+   }
+  },
+  "9906_competent_e1b_hu_mix.jsonl.gz": {
+   "P1": {
+    "base": {
+     "weak": 0.168,
+     "medium": 0.331,
+     "value": 0.502
+    },
+    "bins": {
+     "0.4-0.6": {
+      "n": 10570,
+      "share": {
+       "weak": 0.174,
+       "medium": 0.344,
+       "value": 0.482
+      },
+      "max_excess": 0.013,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 10401,
+      "share": {
+       "weak": 0.176,
+       "medium": 0.336,
+       "value": 0.488
+      },
+      "max_excess": 0.008,
+      "tested": true,
+      "pass": true
+     },
+     "allin": {
+      "n": 6549,
+      "share": {
+       "weak": 0.145,
+       "medium": 0.3,
+       "value": 0.555
+      },
+      "max_excess": 0.053,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P2": {
+    "intended_mix_cells_tested": 12,
+    "pure": [],
+    "pass": true
+   },
+   "P3": {
+    "buckets": {
+     "0.4-0.6": {
+      "n": 8988,
+      "fold": 0.601,
+      "one_minus_mdf": 0.333,
+      "excess": 0.268,
+      "tested": true,
+      "pass": false
+     },
+     "0.85-1.15": {
+      "n": 11907,
+      "fold": 0.567,
+      "one_minus_mdf": 0.491,
+      "excess": 0.077,
+      "tested": true,
+      "pass": true
+     },
+     "<0.4": {
+      "n": 3277,
+      "fold": 0.323,
+      "one_minus_mdf": 0.156,
+      "excess": 0.168,
+      "tested": true,
+      "pass": false
+     },
+     "0.6-0.85": {
+      "n": 824,
+      "fold": 0.477,
+      "one_minus_mdf": 0.417,
+      "excess": 0.06,
+      "tested": true,
+      "pass": true
+     },
+     ">1.15": {
+      "n": 3842,
+      "fold": 0.727,
+      "one_minus_mdf": 0.541,
+      "excess": 0.187,
+      "tested": true,
+      "pass": false
+     }
+    },
+    "pass": false
+   },
+   "P4": {
+    "pass": null,
+    "note": "not measured: histories do not store intended probabilities"
+   }
+  },
+  "9906_deceptive_e1b_hu_mix.jsonl.gz": {
+   "P1": {
+    "base": {
+     "weak": 0.142,
+     "medium": 0.341,
+     "value": 0.517
+    },
+    "bins": {
+     "0.4-0.6": {
+      "n": 7179,
+      "share": {
+       "weak": 0.149,
+       "medium": 0.356,
+       "value": 0.495
+      },
+      "max_excess": 0.015,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 7100,
+      "share": {
+       "weak": 0.143,
+       "medium": 0.363,
+       "value": 0.494
+      },
+      "max_excess": 0.022,
+      "tested": true,
+      "pass": true
+     },
+     "allin": {
+      "n": 5042,
+      "share": {
+       "weak": 0.13,
+       "medium": 0.289,
+       "value": 0.581
+      },
+      "max_excess": 0.064,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P2": {
+    "intended_mix_cells_tested": 12,
+    "pure": [],
+    "pass": true
+   },
+   "P3": {
+    "buckets": {
+     "0.6-0.85": {
+      "n": 14923,
+      "fold": 0.538,
+      "one_minus_mdf": 0.425,
+      "excess": 0.113,
+      "tested": true,
+      "pass": true
+     },
+     "<0.4": {
+      "n": 2691,
+      "fold": 0.241,
+      "one_minus_mdf": 0.156,
+      "excess": 0.085,
+      "tested": true,
+      "pass": true
+     },
+     "0.4-0.6": {
+      "n": 1099,
+      "fold": 0.413,
+      "one_minus_mdf": 0.331,
+      "excess": 0.083,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 968,
+      "fold": 0.405,
+      "one_minus_mdf": 0.499,
+      "excess": -0.094,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P4": {
+    "pass": null,
+    "note": "not measured: histories do not store intended probabilities"
+   }
+  },
+  "9906_weak_station_e1b_hu_mix.jsonl.gz": {
+   "P1": {
+    "base": {
+     "weak": 0.074,
+     "medium": 0.319,
+     "value": 0.608
+    },
+    "bins": {
+     "0.4-0.6": {
+      "n": 15057,
+      "share": {
+       "weak": 0.084,
+       "medium": 0.345,
+       "value": 0.57
+      },
+      "max_excess": 0.026,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 14968,
+      "share": {
+       "weak": 0.083,
+       "medium": 0.347,
+       "value": 0.57
+      },
+      "max_excess": 0.028,
+      "tested": true,
+      "pass": true
+     },
+     "allin": {
+      "n": 11753,
+      "share": {
+       "weak": 0.048,
+       "medium": 0.249,
+       "value": 0.703
+      },
+      "max_excess": 0.096,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P2": {
+    "intended_mix_cells_tested": 12,
+    "pure": [],
+    "pass": true
+   },
+   "P3": {
+    "buckets": {
+     "0.4-0.6": {
+      "n": 10019,
+      "fold": 0.436,
+      "one_minus_mdf": 0.333,
+      "excess": 0.103,
+      "tested": true,
+      "pass": true
+     },
+     "<0.4": {
+      "n": 1028,
+      "fold": 0.208,
+      "one_minus_mdf": 0.165,
+      "excess": 0.043,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P4": {
+    "pass": null,
+    "note": "not measured: histories do not store intended probabilities"
+   }
+  },
+  "9906_weak_passive_e1b_hu_mix.jsonl.gz": {
+   "P1": {
+    "base": {
+     "weak": 0.109,
+     "medium": 0.321,
+     "value": 0.57
+    },
+    "bins": {
+     "0.4-0.6": {
+      "n": 13405,
+      "share": {
+       "weak": 0.127,
+       "medium": 0.342,
+       "value": 0.532
+      },
+      "max_excess": 0.021,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 13377,
+      "share": {
+       "weak": 0.119,
+       "medium": 0.336,
+       "value": 0.545
+      },
+      "max_excess": 0.015,
+      "tested": true,
+      "pass": true
+     },
+     "allin": {
+      "n": 10337,
+      "share": {
+       "weak": 0.075,
+       "medium": 0.274,
+       "value": 0.651
+      },
+      "max_excess": 0.082,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P2": {
+    "intended_mix_cells_tested": 12,
+    "pure": [],
+    "pass": true
+   },
+   "P3": {
+    "buckets": {
+     "0.4-0.6": {
+      "n": 18831,
+      "fold": 0.464,
+      "one_minus_mdf": 0.333,
+      "excess": 0.131,
+      "tested": true,
+      "pass": true
+     },
+     "<0.4": {
+      "n": 2229,
+      "fold": 0.231,
+      "one_minus_mdf": 0.16,
+      "excess": 0.071,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P4": {
+    "pass": null,
+    "note": "not measured: histories do not store intended probabilities"
+   }
+  },
+  "9906_weak_lag_e1b_hu_mix.jsonl.gz": {
+   "P1": {
+    "base": {
+     "weak": 0.076,
+     "medium": 0.367,
+     "value": 0.557
+    },
+    "bins": {
+     "0.4-0.6": {
+      "n": 7352,
+      "share": {
+       "weak": 0.085,
+       "medium": 0.391,
+       "value": 0.524
+      },
+      "max_excess": 0.024,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 7292,
+      "share": {
+       "weak": 0.087,
+       "medium": 0.384,
+       "value": 0.529
+      },
+      "max_excess": 0.017,
+      "tested": true,
+      "pass": true
+     },
+     "allin": {
+      "n": 4453,
+      "share": {
+       "weak": 0.042,
+       "medium": 0.298,
+       "value": 0.66
+      },
+      "max_excess": 0.103,
+      "tested": true,
+      "pass": false
+     }
+    },
+    "pass": false
+   },
+   "P2": {
+    "intended_mix_cells_tested": 12,
+    "pure": [],
+    "pass": true
+   },
+   "P3": {
+    "buckets": {
+     ">1.15": {
+      "n": 25464,
+      "fold": 0.682,
+      "one_minus_mdf": 0.545,
+      "excess": 0.137,
+      "tested": true,
+      "pass": true
+     },
+     "<0.4": {
+      "n": 3246,
+      "fold": 0.264,
+      "one_minus_mdf": 0.158,
+      "excess": 0.106,
+      "tested": true,
+      "pass": true
+     },
+     "0.4-0.6": {
+      "n": 1239,
+      "fold": 0.416,
+      "one_minus_mdf": 0.33,
+      "excess": 0.086,
+      "tested": true,
+      "pass": true
+     },
+     "0.6-0.85": {
+      "n": 1302,
+      "fold": 0.472,
+      "one_minus_mdf": 0.416,
+      "excess": 0.056,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 1086,
+      "fold": 0.548,
+      "one_minus_mdf": 0.496,
+      "excess": 0.052,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P4": {
+    "pass": null,
+    "note": "not measured: histories do not store intended probabilities"
+   }
+  },
+  "9906_weak_fitfold_e1b_hu_mix.jsonl.gz": {
+   "P1": {
+    "base": {
+     "weak": 0.205,
+     "medium": 0.345,
+     "value": 0.45
+    },
+    "bins": {
+     "0.4-0.6": {
+      "n": 9493,
+      "share": {
+       "weak": 0.211,
+       "medium": 0.349,
+       "value": 0.441
+      },
+      "max_excess": 0.006,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 9320,
+      "share": {
+       "weak": 0.214,
+       "medium": 0.359,
+       "value": 0.427
+      },
+      "max_excess": 0.014,
+      "tested": true,
+      "pass": true
+     },
+     "allin": {
+      "n": 8042,
+      "share": {
+       "weak": 0.188,
+       "medium": 0.324,
+       "value": 0.488
+      },
+      "max_excess": 0.038,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P2": {
+    "intended_mix_cells_tested": 12,
+    "pure": [],
+    "pass": true
+   },
+   "P3": {
+    "buckets": {
+     "0.4-0.6": {
+      "n": 21155,
+      "fold": 0.515,
+      "one_minus_mdf": 0.289,
+      "excess": 0.226,
+      "tested": true,
+      "pass": false
+     },
+     "<0.4": {
+      "n": 5367,
+      "fold": 0.325,
+      "one_minus_mdf": 0.216,
+      "excess": 0.109,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": false
+   },
+   "P4": {
+    "pass": null,
+    "note": "not measured: histories do not store intended probabilities"
+   }
+  },
+  "9906_weak_beginner_e1b_hu_mix.jsonl.gz": {
+   "P1": {
+    "base": {
+     "weak": 0.087,
+     "medium": 0.352,
+     "value": 0.561
+    },
+    "bins": {
+     "0.4-0.6": {
+      "n": 11896,
+      "share": {
+       "weak": 0.096,
+       "medium": 0.373,
+       "value": 0.531
+      },
+      "max_excess": 0.021,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 11751,
+      "share": {
+       "weak": 0.098,
+       "medium": 0.37,
+       "value": 0.533
+      },
+      "max_excess": 0.017,
+      "tested": true,
+      "pass": true
+     },
+     "allin": {
+      "n": 6930,
+      "share": {
+       "weak": 0.055,
+       "medium": 0.287,
+       "value": 0.658
+      },
+      "max_excess": 0.097,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P2": {
+    "intended_mix_cells_tested": 12,
+    "pure": [],
+    "pass": true
+   },
+   "P3": {
+    "buckets": {
+     "<0.4": {
+      "n": 5731,
+      "fold": 0.32,
+      "one_minus_mdf": 0.215,
+      "excess": 0.105,
+      "tested": true,
+      "pass": true
+     },
+     "0.4-0.6": {
+      "n": 5118,
+      "fold": 0.485,
+      "one_minus_mdf": 0.33,
+      "excess": 0.155,
+      "tested": true,
+      "pass": false
+     },
+     "0.85-1.15": {
+      "n": 3345,
+      "fold": 0.599,
+      "one_minus_mdf": 0.499,
+      "excess": 0.1,
+      "tested": true,
+      "pass": true
+     },
+     ">1.15": {
+      "n": 5193,
+      "fold": 0.694,
+      "one_minus_mdf": 0.647,
+      "excess": 0.047,
+      "tested": true,
+      "pass": true
+     },
+     "0.6-0.85": {
+      "n": 3709,
+      "fold": 0.542,
+      "one_minus_mdf": 0.427,
+      "excess": 0.115,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": false
+   },
+   "P4": {
+    "pass": null,
+    "note": "not measured: histories do not store intended probabilities"
+   }
+  },
+  "9906_weak_mixed_e1b_hu_mix.jsonl.gz": {
+   "P1": {
+    "base": {
+     "weak": 0.124,
+     "medium": 0.337,
+     "value": 0.539
+    },
+    "bins": {
+     "0.4-0.6": {
+      "n": 12436,
+      "share": {
+       "weak": 0.138,
+       "medium": 0.353,
+       "value": 0.509
+      },
+      "max_excess": 0.016,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 12242,
+      "share": {
+       "weak": 0.134,
+       "medium": 0.349,
+       "value": 0.517
+      },
+      "max_excess": 0.012,
+      "tested": true,
+      "pass": true
+     },
+     "allin": {
+      "n": 7941,
+      "share": {
+       "weak": 0.087,
+       "medium": 0.293,
+       "value": 0.62
+      },
+      "max_excess": 0.081,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": true
+   },
+   "P2": {
+    "intended_mix_cells_tested": 12,
+    "pure": [],
+    "pass": true
+   },
+   "P3": {
+    "buckets": {
+     "<0.4": {
+      "n": 3445,
+      "fold": 0.281,
+      "one_minus_mdf": 0.191,
+      "excess": 0.09,
+      "tested": true,
+      "pass": true
+     },
+     "0.4-0.6": {
+      "n": 13020,
+      "fold": 0.499,
+      "one_minus_mdf": 0.316,
+      "excess": 0.183,
+      "tested": true,
+      "pass": false
+     },
+     ">1.15": {
+      "n": 5818,
+      "fold": 0.664,
+      "one_minus_mdf": 0.563,
+      "excess": 0.101,
+      "tested": true,
+      "pass": true
+     },
+     "0.85-1.15": {
+      "n": 903,
+      "fold": 0.547,
+      "one_minus_mdf": 0.498,
+      "excess": 0.049,
+      "tested": true,
+      "pass": true
+     },
+     "0.6-0.85": {
+      "n": 970,
+      "fold": 0.498,
+      "one_minus_mdf": 0.425,
+      "excess": 0.073,
+      "tested": true,
+      "pass": true
+     }
+    },
+    "pass": false
+   },
+   "P4": {
+    "pass": null,
+    "note": "not measured: histories do not store intended probabilities"
+   }
+  }
+ },
+ "mix_spec": "experiments/gate/mix_spec_e1b_hu.json",
+ "vs_reference": {
+  "ci95": {
+   "P1": {
+    "0.4-0.6": [
+     -0.395,
+     -0.383
+    ],
+    "0.85-1.15": [
+     -0.095,
+     -0.087
+    ],
+    "allin": [
+     -0.1,
+     -0.093
+    ]
+   },
+   "P3": {
+    "0.6-0.85": [
+     -0.012,
+     -0.005
+    ],
+    "0.85-1.15": [
+     -0.016,
+     -0.005
+    ],
+    "<0.4": [
+     -0.009,
+     0.001
+    ],
+    "0.4-0.6": [
+     -0.014,
+     -0.009
+    ],
+    ">1.15": [
+     -0.013,
+     -0.006
+    ]
+   },
+   "blocks": 600,
+   "reps": 1000
+  },
+  "P1_pass": true,
+  "P3_pass": true,
+  "rule": "upper 95% bound of candidate - reference <= 0.02 per bin / bucket"
+ }
+}
