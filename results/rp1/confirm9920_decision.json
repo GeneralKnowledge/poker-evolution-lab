@@ -1,0 +1,58 @@
+{
+ "estimators": {
+  "allin": {
+   "A1_agreement": {
+    "cell_z_sd": 0.945667580965476,
+    "cell_z_max_abs": 3.5933537127159165,
+    "aggregate_z_max_abs": 1.2912783743417127,
+    "gate_pooled_z": -0.0253645808982752,
+    "pass": true
+   },
+   "A2_gain": {
+    "cells_median_var_ratio": 1.7159934585550825,
+    "aggregates_median_var_ratio": 1.6670092525975906,
+    "gate_pooled_var_ratio": 1.236437295123704,
+    "pass": true
+   },
+   "pass": true
+  },
+  "board": {
+   "A1_agreement": {
+    "cell_z_sd": 0.9354660339818615,
+    "cell_z_max_abs": 2.873523725669371,
+    "aggregate_z_max_abs": 1.3869575448407727,
+    "gate_pooled_z": 0.9550630483782496,
+    "pass": true
+   },
+   "A2_gain": {
+    "cells_median_var_ratio": 2.5453716716857815,
+    "aggregates_median_var_ratio": 2.366292986237442,
+    "gate_pooled_var_ratio": 1.763966727116467,
+    "pass": true
+   },
+   "pass": true
+  },
+  "deal": {
+   "A1_agreement": {
+    "cell_z_sd": 0.9384084858910333,
+    "cell_z_max_abs": 2.845851702115179,
+    "aggregate_z_max_abs": 1.3079132105798648,
+    "gate_pooled_z": 0.866065547672227,
+    "pass": true
+   },
+   "A2_gain": {
+    "cells_median_var_ratio": 2.556356809000193,
+    "aggregates_median_var_ratio": 2.4124859215621544,
+    "gate_pooled_var_ratio": 1.8445427698667431,
+    "pass": true
+   },
+   "pass": true
+  }
+ },
+ "passing": [
+  "allin",
+  "board",
+  "deal"
+ ],
+ "chosen": "board"
+}
