@@ -162,3 +162,21 @@ def test_hiit_conditions(tiny):
         assert eq["B"]["mae"] < eq["A"]["mae"]
     size = res["behavioural_counterfactuals"].get("size", {})
     assert size.get("n", 0) == 0 or size["share_changed"] == 0
+
+
+def test_o3read_reader(tiny):
+    """O3-read: events label sizes and lines, the fitted reader gives a proper distribution, and scoring runs."""
+    import json as _json
+    from selfplay.investigate import o3read
+    d, _ = tiny
+    assert o3read.hand_class(("Ah", "Kd"), ["Ac", "7s", "2d"]) == "toppair"
+    assert o3read.hand_class(("9h", "8h"), ["7h", "6c", "2h"]) == "draw"
+    assert o3read.hand_class(("2c", "3d"), ["Ah", "As", "Kd", "Kh", "Qc"]) == "air"
+    m = _json.loads(_json.dumps(o3read.fit([d], workers=1, exclude=None)))
+    assert m["events"] > 0 and set(m["tables"]) == set(o3read.LEVELS)
+    rows = o3read.score(d, m, samples=50, workers=1)
+    for r in rows:
+        for v in r["r"].values():
+            assert 0.0 <= v["eq"] <= 1.0 and v["nll"] > 0
+    if rows:
+        assert o3read.analyse(rows)["all"]["n"] == len(rows)

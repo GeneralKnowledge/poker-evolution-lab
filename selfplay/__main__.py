@@ -87,7 +87,38 @@ def main(argv=None):
     hi.add_argument("--repeats", type=int, default=6)
     hi.add_argument("--workers", type=int, default=4)
     hi.add_argument("--reader", help="extra read-only reader arm, module:function (see hiit.HIITProbe._reader)")
+    o3 = sub.add_parser("o3read", help="O3 (read-only): do opponents' bet sizes and lines tell their hands?")
+    o3s = o3.add_subparsers(dest="o3cmd", required=True)
+    o3f = o3s.add_parser("fit")
+    o3f.add_argument("run_dirs", nargs="+")
+    o3f.add_argument("--out", required=True)
+    o3e = o3s.add_parser("score")
+    o3e.add_argument("run_dir")
+    o3e.add_argument("--model", required=True)
+    o3e.add_argument("--out", required=True)
+    o3e.add_argument("--samples", type=int, default=600)
+    for x in (o3f, o3e):
+        x.add_argument("--workers", type=int, default=4)
     a = ap.parse_args(argv)
+    if a.cmd == "o3read":
+        from experience.seeds import purpose_of_seed as classify
+        from .investigate import o3read
+        for d in ([a.run_dir] if a.o3cmd == "score" else a.run_dirs):
+            seed = json.load(open(os.path.join(d, "run.json")))["seed"]
+            if classify(seed) != "dev":
+                raise SystemExit(f"o3read uses dev seeds only (seed {seed} is {classify(seed)})")
+        if a.o3cmd == "fit":
+            m = o3read.fit(a.run_dirs, a.workers)
+            json.dump(m, open(a.out, "w"))
+            print(json.dumps({"events": m["events"], "cells": {k: len(v) for k, v in m["tables"].items()}}))
+        else:
+            rows = o3read.score(a.run_dir, json.load(open(a.model)), a.samples, a.workers,
+                                a.out.replace(".json", "_rows.jsonl.gz"))
+            res = o3read.analyse(rows)
+            res["run_dir"], res["model"] = a.run_dir, a.model
+            json.dump(res, open(a.out, "w"), indent=1)
+            print(json.dumps({k: res["all"][k] for k in ("n", "L1", "TSL")}))
+        return
     if a.cmd == "hiit":
         from .investigate import hiit
         rows, cf, same, n, unm = hiit.collect(a.run_dir, rate=a.rate, repeats=a.repeats, workers=a.workers,
