@@ -1,0 +1,64 @@
+{
+ "seed": 421,
+ "decks": 3000,
+ "hands_per_lineup": 18000,
+ "provenance": {
+  "e1b_hu_sc": {
+   "spec": "e1b_hu_sc",
+   "version": "L1.1",
+   "commit": "159b9bba8d27597231393933f9894362029e5488",
+   "dirty": true,
+   "code_sha256": "bb5658bcc162a597385eaaf3b31802fb1c101394ea4ec08e38bcaa79120629bb",
+   "source_sha256": "9ea7ace19575f5a009ff044795b7e44b05bc3737857d047f47ff49230ca46dcc"
+  },
+  "mathematical": {
+   "spec": "mathematical",
+   "version": null,
+   "commit": "159b9bba8d27597231393933f9894362029e5488",
+   "dirty": true,
+   "code_sha256": "bb5658bcc162a597385eaaf3b31802fb1c101394ea4ec08e38bcaa79120629bb"
+  }
+ },
+ "results": {
+  "e1b_hu_sc": {
+   "bb_per_100": -19.619,
+   "ci95": [
+    -32.28924746101645,
+    -6.94875253898355
+   ],
+   "allin_adj_bb_per_100": -19.029541666666667,
+   "allin_adj_ci95": [
+    -30.981003888877368,
+    -7.078079444455968
+   ],
+   "edge_vs_sharingan_seat": {
+    "diff_bb_per_100": -18.81777537037037,
+    "ci95": [
+     -34.93438374793322,
+     -2.701166992807522
+    ],
+    "adjusted": true
+   }
+  },
+  "mathematical": {
+   "bb_per_100": -30.9625,
+   "ci95": [
+    -47.69112965269265,
+    -14.233870347307345
+   ],
+   "allin_adj_bb_per_100": -28.29160925925926,
+   "allin_adj_ci95": [
+    -44.402470668384325,
+    -12.180747850134193
+   ],
+   "edge_vs_sharingan_seat": {
+    "diff_bb_per_100": -28.079842962962964,
+    "ci95": [
+     -47.60317773824114,
+     -8.556508187684784
+    ],
+    "adjusted": true
+   }
+  }
+ }
+}
