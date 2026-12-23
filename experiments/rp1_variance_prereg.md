@@ -1,4 +1,4 @@
-# RP1: variance reduction for Sit & Go payout estimates (pre-registration, DRAFT)
+# RP1: variance reduction for Sit & Go payout estimates (pre-registration)
 
 Status: FROZEN (this commit), before seed 9920 is played. Dev measurements (seeds 360, 361) are exploratory and are listed in
 `experiments/rp1_variance_dev.md`. This file is frozen, unchanged by the confirmation results, before seed 9920
