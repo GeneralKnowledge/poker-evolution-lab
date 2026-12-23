@@ -105,8 +105,16 @@ def play_pair(a_spec: str, b_spec: str, args) -> str:
     return path
 
 
-def pair_blocks(path: str):
-    """t -> (payout per seat of slots 0/2/4 minus 1, same for slots 1/3/5, chips per seat a, chips per seat b)."""
+def pair_blocks(path: str, estimator: str = "raw"):
+    """t -> (payout per seat of slots 0/2/4 minus 1, same for slots 1/3/5, chips per seat a, chips per seat b).
+    estimator != raw: payout from the RP1 variance-reduced estimator (research/aivat.py; cached corrections)."""
+    if estimator != "raw":
+        from research.rp1_variance import load
+        chips = pair_blocks(path)
+        est = load(path)
+        return {t: (sum(est[t][estimator][e] for e in (0, 2, 4)) / 3 - 1.0,
+                    sum(est[t][estimator][e] for e in (1, 3, 5)) / 3 - 1.0, chips[t][2], chips[t][3])
+                for t in est}
     out = {}
     for b in blocks_from_histories(path):
         n = len(b)
@@ -269,25 +277,34 @@ def main():
     ap.add_argument("--boot", type=int, default=2000)
     ap.add_argument("--confirm", action="store_true", help="pre-registered run on a confirm seed (clean checkout)")
     ap.add_argument("--only", nargs="*", help="subset of roster names (smoke tests)")
+    ap.add_argument("--estimator", default="raw", choices=["raw", "allin", "board", "deal"],
+                    help="primary payout statistic; non-raw computes RP1 corrections (cached) and also reports raw")
     a = ap.parse_args()
     roster = {k: v for k, v in ROSTER_V1.items() if not a.only or k in a.only}
     names = list(roster)
     if a.confirm and spec_provenance(CURRENT)["dirty"]:
         raise ProvenanceError("pre-registered runs need a clean checkout")
     os.makedirs(a.hist, exist_ok=True)
-    cells = {}
+    cells, paths = {}, {}
     pairs = list(itertools.combinations(range(len(names)), 2))
     for k, (i, j) in enumerate(pairs, 1):
-        path = play_pair(roster[names[i]], roster[names[j]], a)
-        cells[(i, j)] = pair_blocks(path)
+        paths[(i, j)] = play_pair(roster[names[i]], roster[names[j]], a)
+        cells[(i, j)] = pair_blocks(paths[(i, j)])
         da = np.mean([v[0] for v in cells[(i, j)].values()])
         print(f"[{k}/{len(pairs)}] {names[i]:>13s} v {names[j]:<13s} {da:+.3f}", flush=True)
     ts = sorted(set.intersection(*(set(c) for c in cells.values())))
     assert len(ts) == a.blocks, f"expected {a.blocks} blocks, have {len(ts)}"
     rep = {"instrument": "B frozen-agent cross-play ranking v1", "seed": a.seed, "preset": a.preset,
            "roster": roster, "champion": CHAMPION, "format": "3v3 alternating seats, 6 rotations per block",
-           "provenance": {k: spec_provenance(v) for k, v in roster.items()},
-           **analyse(names, cells, ts, a.boot, a.seed)}
+           "estimator": a.estimator, "provenance": {k: spec_provenance(v) for k, v in roster.items()}}
+    if a.estimator != "raw":
+        from research.aivat import PARAMS
+        from research.rp1_variance import corrections
+        corrections(sorted(paths.values()), a.workers)
+        rep["aivat_params"] = PARAMS
+        rep["raw"] = analyse(names, cells, ts, a.boot, a.seed)
+        cells = {ij: pair_blocks(p, a.estimator) for ij, p in paths.items()}
+    rep.update(analyse(names, cells, ts, a.boot, a.seed))
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
     json.dump(rep, open(a.out, "w"), indent=1)
     print(json.dumps({"aggregate": rep["aggregate"], "ranks": rep["ranks"], "vs_champion": rep["vs_champion"],
