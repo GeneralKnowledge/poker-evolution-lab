@@ -184,7 +184,7 @@ def _job(args):
 
 
 def cmd_collect(a):
-    check_seed(a.seed)
+    check_seed(a.seed, allow_confirm=a.confirm)
     pops = a.pops.split(",") if a.pops else list(POPULATIONS)
     jobs = [(p, a.seed, t, a.samples) for t in range(a.blocks) for p in pops]
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
@@ -340,6 +340,7 @@ def main():
     c.add_argument("--samples", type=int, default=600)
     c.add_argument("--workers", type=int, default=4)
     c.add_argument("--out", required=True)
+    c.add_argument("--confirm", action="store_true", help="pre-registered confirmation seed only")
     f = sub.add_parser("fit")
     f.add_argument("paths", nargs="+")
     f.add_argument("--min-n", type=int, default=60)
