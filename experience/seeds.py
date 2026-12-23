@@ -39,4 +39,5 @@ CONFIRM_SEEDS_USED = {**{s: "router fallback confirmation" for s in [*range(450,
                       479: "E2-A cold start (SNG)",
                       9900: "E2-B identification", 9901: "E2-B identification", 9904: "Level 1 step 2A gate",
                       9902: "E1-C (spent: stopped after rule amendment)", 9903: "E1-C confirmation (amendment 1)",
-                      9920: "RP1 variance-reduction confirmation (cross-play + gate pair)"}
+                      9920: "RP1 variance-reduction confirmation (cross-play + gate pair)",
+                      9921: "Instrument B frozen cross-play ranking, roster v1 (benchmark seed)"}
