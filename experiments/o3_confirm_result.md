@@ -15,8 +15,8 @@ L1.1 unchanged. 7 unfamiliar fields × 40 blocks × 6 rotations; 23,804 L1.1 fac
 | G5 all-in optimism (|bias TS| − |bias L1.1|) | −0.103 [−0.107, −0.099]; L1.1 +0.131 → TS +0.029 | yes |
 | Personality regressions | 12 of 23 opponent programs (below) | **no** |
 
-**The pooled pass is carried by the mirror field.** Five of the seven fields' opponents are L1.1 itself in `mirror`,
-which has the strongest size tell we know of. Without `mirror` (11,129 decisions, six fields), reading size makes
+**The pooled pass is carried by the mirror field.** Over half the scored decisions (12,675 of 23,804) are in `mirror`,
+where every opponent is L1.1 itself, which has the strongest size tell we know of. Without `mirror` (11,129 decisions, six fields), reading size makes
 ranges *worse*: TS − T +0.236 nats [+0.207, +0.265], and equity is slightly worse than L1.1's (+0.009 [+0.004, +0.014]).
 
 ## By field
