@@ -1,0 +1,6 @@
+dev BB n 332 cont 151 pred_cont_rate 0.469 actual_cont_rate 0.455 pred_eq_cont(when cont) 0.431 actual_eq 0.401 stated 0.751
+dev BTN n 199 cont 97 pred_cont_rate 0.465 actual_cont_rate 0.487 pred_eq_cont(when cont) 0.467 actual_eq 0.448 stated 0.759
+dev all n 531 cont 248 pred_cont_rate 0.468 actual_cont_rate 0.467 pred_eq_cont(when cont) 0.445 actual_eq 0.419 stated 0.754
+holdout BB n 384 cont 181 pred_cont_rate 0.469 actual_cont_rate 0.471 pred_eq_cont(when cont) 0.463 actual_eq 0.398 stated 0.753
+holdout BTN n 243 cont 115 pred_cont_rate 0.464 actual_cont_rate 0.473 pred_eq_cont(when cont) 0.5 actual_eq 0.57 stated 0.765
+holdout all n 627 cont 296 pred_cont_rate 0.467 actual_cont_rate 0.472 pred_eq_cont(when cont) 0.478 actual_eq 0.465 stated 0.758
