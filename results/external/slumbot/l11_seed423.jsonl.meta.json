@@ -1,0 +1,14 @@
+{
+ "agent": "e1b_hu_sc",
+ "seed": 423,
+ "provenance": {
+  "spec": "e1b_hu_sc",
+  "version": "L1.1",
+  "commit": "318323f8669c49b6ca84793d6f6f058cdfbc06b1",
+  "dirty": true,
+  "code_sha256": "bb5658bcc162a597385eaaf3b31802fb1c101394ea4ec08e38bcaa79120629bb",
+  "source_sha256": "9ea7ace19575f5a009ff044795b7e44b05bc3737857d047f47ff49230ca46dcc"
+ },
+ "host": "https://slumbot.com",
+ "format": "HU NLHE 200bb, 50/100, cash (tournament=None)"
+}
