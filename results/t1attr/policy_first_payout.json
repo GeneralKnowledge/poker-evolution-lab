@@ -1,0 +1,452 @@
+{
+ "hu_button payout_icm": {
+  "total": {
+   "per_tournament": 0.0,
+   "per_seat_B_units": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "by_group": {},
+  "switches": {}
+ },
+ "hu_button shove-or-as-is payout_icm": {
+  "total": {
+   "per_tournament": 0.0,
+   "per_seat_B_units": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "by_group": {},
+  "switches": {}
+ },
+ "facing_t1 payout_icm": {
+  "total": {
+   "per_tournament": 0.0,
+   "per_seat_B_units": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "by_group": {},
+  "switches": {}
+ },
+ "first_in payout_icm": {
+  "total": {
+   "per_tournament": 0.3479369930555556,
+   "per_seat_B_units": 0.1159789976851852,
+   "ci": [
+    0.23970410499131944,
+    0.4480160887586805
+   ]
+  },
+  "by_group": {
+   "first_in 3 10-20bb": {
+    "per_tournament": 0.013494034722222222,
+    "per_seat_B_units": 0.0044980115740740735,
+    "ci": [
+     -0.0015441361111111123,
+     0.029204127517361102
+    ]
+   },
+   "first_in 3 <10bb": {
+    "per_tournament": -0.006913491319444443,
+    "per_seat_B_units": -0.002304497106481481,
+    "ci": [
+     -0.023083966362847225,
+     0.008486925954861104
+    ]
+   },
+   "first_in 4-6 10-20bb": {
+    "per_tournament": 0.37431779513888885,
+    "per_seat_B_units": 0.12477259837962962,
+    "ci": [
+     0.27120435377604163,
+     0.4724802815104165
+    ]
+   },
+   "first_in 4-6 <10bb": {
+    "per_tournament": -0.03296134548611111,
+    "per_seat_B_units": -0.010987115162037037,
+    "ci": [
+     -0.059471765798611124,
+     -0.007940871093750005
+    ]
+   }
+  },
+  "switches": {
+   "first_in 3 10-20bb d1 half1": "allin",
+   "first_in 3 10-20bb d2 half0": "allin",
+   "first_in 3 10-20bb d2 half1": "fold",
+   "first_in 3 10-20bb d3 half0": "allin",
+   "first_in 3 10-20bb d3 half1": "allin",
+   "first_in 3 10-20bb d4 half0": "allin",
+   "first_in 3 10-20bb d4 half1": "fold",
+   "first_in 3 10-20bb d5 half0": "open_3.5",
+   "first_in 3 10-20bb d5 half1": "allin",
+   "first_in 3 10-20bb d6 half0": "fold",
+   "first_in 3 10-20bb d6 half1": "allin",
+   "first_in 3 10-20bb d7 half0": "allin",
+   "first_in 3 10-20bb d7 half1": "allin",
+   "first_in 3 10-20bb d8 half0": "allin",
+   "first_in 3 10-20bb d8 half1": "allin",
+   "first_in 3 10-20bb d9 half0": "call",
+   "first_in 3 10-20bb d9 half1": "call",
+   "first_in 3 <10bb d1 half1": "allin",
+   "first_in 3 <10bb d2 half0": "allin",
+   "first_in 3 <10bb d2 half1": "fold",
+   "first_in 3 <10bb d3 half0": "fold",
+   "first_in 3 <10bb d4 half0": "allin",
+   "first_in 3 <10bb d4 half1": "allin",
+   "first_in 3 <10bb d5 half0": "allin",
+   "first_in 3 <10bb d5 half1": "fold",
+   "first_in 3 <10bb d6 half1": "fold",
+   "first_in 3 <10bb d7 half0": "allin",
+   "first_in 3 <10bb d7 half1": "fold",
+   "first_in 3 <10bb d8 half0": "allin",
+   "first_in 3 <10bb d9 half0": "call",
+   "first_in 3 <10bb d9 half1": "allin",
+   "first_in 4-6 10-20bb d0 half1": "allin",
+   "first_in 4-6 10-20bb d1 half0": "allin",
+   "first_in 4-6 10-20bb d1 half1": "allin",
+   "first_in 4-6 10-20bb d2 half0": "allin",
+   "first_in 4-6 10-20bb d2 half1": "allin",
+   "first_in 4-6 10-20bb d3 half0": "allin",
+   "first_in 4-6 10-20bb d3 half1": "allin",
+   "first_in 4-6 10-20bb d4 half0": "open_3.5",
+   "first_in 4-6 10-20bb d4 half1": "allin",
+   "first_in 4-6 10-20bb d5 half0": "allin",
+   "first_in 4-6 10-20bb d5 half1": "allin",
+   "first_in 4-6 10-20bb d6 half0": "allin",
+   "first_in 4-6 10-20bb d6 half1": "allin",
+   "first_in 4-6 10-20bb d7 half0": "allin",
+   "first_in 4-6 10-20bb d7 half1": "allin",
+   "first_in 4-6 10-20bb d8 half0": "allin",
+   "first_in 4-6 10-20bb d8 half1": "allin",
+   "first_in 4-6 10-20bb d9 half0": "allin",
+   "first_in 4-6 10-20bb d9 half1": "allin",
+   "first_in 4-6 20-40bb d1 half0": "allin",
+   "first_in 4-6 <10bb d2 half0": "fold",
+   "first_in 4-6 <10bb d3 half0": "fold",
+   "first_in 4-6 <10bb d5 half1": "fold",
+   "first_in 4-6 <10bb d6 half1": "fold",
+   "first_in 4-6 <10bb d9 half1": "call"
+  }
+ },
+ "first_in shove-or-as-is payout_icm": {
+  "total": {
+   "per_tournament": 0.419510203125,
+   "per_seat_B_units": 0.139836734375,
+   "ci": [
+    0.31049350494791667,
+    0.519729874782986
+   ]
+  },
+  "by_group": {
+   "first_in 3 10-20bb": {
+    "per_tournament": 0.018733539930555557,
+    "per_seat_B_units": 0.006244513310185186,
+    "ci": [
+     0.003013771050347224,
+     0.035064278993055566
+    ]
+   },
+   "first_in 3 <10bb": {
+    "per_tournament": 0.00274504340277778,
+    "per_seat_B_units": 0.0009150144675925932,
+    "ci": [
+     -0.012339457378472217,
+     0.016253052213541664
+    ]
+   },
+   "first_in 4-6 10-20bb": {
+    "per_tournament": 0.3980316197916666,
+    "per_seat_B_units": 0.1326772065972222,
+    "ci": [
+     0.29176304587673607,
+     0.49696727482638875
+    ]
+   }
+  },
+  "switches": {
+   "first_in 3 10-20bb d1 half1": "allin",
+   "first_in 3 10-20bb d2 half0": "allin",
+   "first_in 3 10-20bb d3 half0": "allin",
+   "first_in 3 10-20bb d3 half1": "allin",
+   "first_in 3 10-20bb d4 half0": "allin",
+   "first_in 3 10-20bb d5 half0": "allin",
+   "first_in 3 10-20bb d5 half1": "allin",
+   "first_in 3 10-20bb d6 half0": "allin",
+   "first_in 3 10-20bb d6 half1": "allin",
+   "first_in 3 10-20bb d7 half0": "allin",
+   "first_in 3 10-20bb d7 half1": "allin",
+   "first_in 3 10-20bb d8 half0": "allin",
+   "first_in 3 10-20bb d8 half1": "allin",
+   "first_in 3 10-20bb d9 half0": "allin",
+   "first_in 3 10-20bb d9 half1": "allin",
+   "first_in 3 <10bb d1 half1": "allin",
+   "first_in 3 <10bb d2 half0": "allin",
+   "first_in 3 <10bb d4 half0": "allin",
+   "first_in 3 <10bb d4 half1": "allin",
+   "first_in 3 <10bb d5 half0": "allin",
+   "first_in 3 <10bb d5 half1": "allin",
+   "first_in 3 <10bb d7 half0": "allin",
+   "first_in 3 <10bb d7 half1": "allin",
+   "first_in 3 <10bb d8 half0": "allin",
+   "first_in 3 <10bb d9 half1": "allin",
+   "first_in 4-6 10-20bb d0 half1": "allin",
+   "first_in 4-6 10-20bb d1 half0": "allin",
+   "first_in 4-6 10-20bb d1 half1": "allin",
+   "first_in 4-6 10-20bb d2 half0": "allin",
+   "first_in 4-6 10-20bb d2 half1": "allin",
+   "first_in 4-6 10-20bb d3 half0": "allin",
+   "first_in 4-6 10-20bb d3 half1": "allin",
+   "first_in 4-6 10-20bb d4 half0": "allin",
+   "first_in 4-6 10-20bb d4 half1": "allin",
+   "first_in 4-6 10-20bb d5 half0": "allin",
+   "first_in 4-6 10-20bb d5 half1": "allin",
+   "first_in 4-6 10-20bb d6 half0": "allin",
+   "first_in 4-6 10-20bb d6 half1": "allin",
+   "first_in 4-6 10-20bb d7 half0": "allin",
+   "first_in 4-6 10-20bb d7 half1": "allin",
+   "first_in 4-6 10-20bb d8 half0": "allin",
+   "first_in 4-6 10-20bb d8 half1": "allin",
+   "first_in 4-6 10-20bb d9 half0": "allin",
+   "first_in 4-6 10-20bb d9 half1": "allin",
+   "first_in 4-6 20-40bb d1 half0": "allin"
+  }
+ },
+ "hu_button chips_bb": {
+  "total": {
+   "per_tournament": 0.0,
+   "per_seat_B_units": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "by_group": {},
+  "switches": {}
+ },
+ "hu_button shove-or-as-is chips_bb": {
+  "total": {
+   "per_tournament": 0.0,
+   "per_seat_B_units": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "by_group": {},
+  "switches": {}
+ },
+ "facing_t1 chips_bb": {
+  "total": {
+   "per_tournament": 0.0,
+   "per_seat_B_units": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "by_group": {},
+  "switches": {}
+ },
+ "first_in chips_bb": {
+  "total": {
+   "per_tournament": 12.876887152777776,
+   "per_seat_B_units": 4.292295717592592,
+   "ci": [
+    11.118131731770832,
+    14.50908708767361
+   ]
+  },
+  "by_group": {
+   "first_in 3 10-20bb": {
+    "per_tournament": 1.255716145833333,
+    "per_seat_B_units": 0.418572048611111,
+    "ci": [
+     0.8502893706597222,
+     1.6812710416666663
+    ]
+   },
+   "first_in 3 <10bb": {
+    "per_tournament": 0.26454687499999996,
+    "per_seat_B_units": 0.08818229166666665,
+    "ci": [
+     0.056452738715277784,
+     0.4820216970486111
+    ]
+   },
+   "first_in 4-6 10-20bb": {
+    "per_tournament": 11.13495642361111,
+    "per_seat_B_units": 3.7116521412037033,
+    "ci": [
+     9.472452530381945,
+     12.650446974826384
+    ]
+   },
+   "first_in 4-6 <10bb": {
+    "per_tournament": 0.22166770833333338,
+    "per_seat_B_units": 0.07388923611111113,
+    "ci": [
+     0.006238007812500036,
+     0.4540040494791663
+    ]
+   }
+  },
+  "switches": {
+   "first_in 3 10-20bb d0 half0": "allin",
+   "first_in 3 10-20bb d0 half1": "allin",
+   "first_in 3 10-20bb d1 half0": "allin",
+   "first_in 3 10-20bb d1 half1": "allin",
+   "first_in 3 10-20bb d2 half0": "allin",
+   "first_in 3 10-20bb d2 half1": "allin",
+   "first_in 3 10-20bb d3 half0": "allin",
+   "first_in 3 10-20bb d3 half1": "allin",
+   "first_in 3 10-20bb d4 half0": "allin",
+   "first_in 3 10-20bb d5 half0": "allin",
+   "first_in 3 10-20bb d5 half1": "allin",
+   "first_in 3 10-20bb d6 half0": "allin",
+   "first_in 3 10-20bb d6 half1": "allin",
+   "first_in 3 10-20bb d7 half0": "allin",
+   "first_in 3 10-20bb d7 half1": "allin",
+   "first_in 3 10-20bb d8 half0": "allin",
+   "first_in 3 10-20bb d8 half1": "allin",
+   "first_in 3 10-20bb d9 half0": "call",
+   "first_in 3 10-20bb d9 half1": "call",
+   "first_in 3 <10bb d0 half0": "allin",
+   "first_in 3 <10bb d0 half1": "allin",
+   "first_in 3 <10bb d1 half1": "allin",
+   "first_in 3 <10bb d2 half0": "allin",
+   "first_in 3 <10bb d2 half1": "allin",
+   "first_in 3 <10bb d3 half0": "fold",
+   "first_in 3 <10bb d4 half0": "allin",
+   "first_in 3 <10bb d4 half1": "allin",
+   "first_in 3 <10bb d5 half0": "allin",
+   "first_in 3 <10bb d5 half1": "allin",
+   "first_in 3 <10bb d7 half0": "allin",
+   "first_in 3 <10bb d7 half1": "allin",
+   "first_in 3 <10bb d8 half0": "call",
+   "first_in 3 <10bb d9 half0": "call",
+   "first_in 3 <10bb d9 half1": "allin",
+   "first_in 4-6 10-20bb d0 half0": "allin",
+   "first_in 4-6 10-20bb d0 half1": "allin",
+   "first_in 4-6 10-20bb d1 half0": "allin",
+   "first_in 4-6 10-20bb d1 half1": "allin",
+   "first_in 4-6 10-20bb d2 half0": "allin",
+   "first_in 4-6 10-20bb d2 half1": "allin",
+   "first_in 4-6 10-20bb d3 half0": "allin",
+   "first_in 4-6 10-20bb d3 half1": "allin",
+   "first_in 4-6 10-20bb d4 half0": "open_3.5",
+   "first_in 4-6 10-20bb d4 half1": "allin",
+   "first_in 4-6 10-20bb d5 half0": "allin",
+   "first_in 4-6 10-20bb d5 half1": "allin",
+   "first_in 4-6 10-20bb d6 half0": "allin",
+   "first_in 4-6 10-20bb d6 half1": "allin",
+   "first_in 4-6 10-20bb d7 half0": "allin",
+   "first_in 4-6 10-20bb d7 half1": "allin",
+   "first_in 4-6 10-20bb d8 half0": "allin",
+   "first_in 4-6 10-20bb d8 half1": "allin",
+   "first_in 4-6 10-20bb d9 half0": "call",
+   "first_in 4-6 10-20bb d9 half1": "call",
+   "first_in 4-6 20-40bb d1 half0": "allin",
+   "first_in 4-6 <10bb d9 half0": "call",
+   "first_in 4-6 <10bb d9 half1": "call"
+  }
+ },
+ "first_in shove-or-as-is chips_bb": {
+  "total": {
+   "per_tournament": 12.372539756944445,
+   "per_seat_B_units": 4.124179918981482,
+   "ci": [
+    10.58386935763889,
+    14.055430789930554
+   ]
+  },
+  "by_group": {
+   "first_in 3 10-20bb": {
+    "per_tournament": 1.0705402777777777,
+    "per_seat_B_units": 0.35684675925925924,
+    "ci": [
+     0.6798791493055555,
+     1.4758615060763882
+    ]
+   },
+   "first_in 3 <10bb": {
+    "per_tournament": 0.3226213541666667,
+    "per_seat_B_units": 0.1075404513888889,
+    "ci": [
+     0.10877962239583336,
+     0.5241932769097221
+    ]
+   },
+   "first_in 4-6 10-20bb": {
+    "per_tournament": 10.979378124999998,
+    "per_seat_B_units": 3.659792708333333,
+    "ci": [
+     9.247113077256945,
+     12.599352834201383
+    ]
+   }
+  },
+  "switches": {
+   "first_in 3 10-20bb d0 half0": "allin",
+   "first_in 3 10-20bb d0 half1": "allin",
+   "first_in 3 10-20bb d1 half0": "allin",
+   "first_in 3 10-20bb d1 half1": "allin",
+   "first_in 3 10-20bb d2 half0": "allin",
+   "first_in 3 10-20bb d2 half1": "allin",
+   "first_in 3 10-20bb d3 half0": "allin",
+   "first_in 3 10-20bb d3 half1": "allin",
+   "first_in 3 10-20bb d4 half0": "allin",
+   "first_in 3 10-20bb d5 half0": "allin",
+   "first_in 3 10-20bb d5 half1": "allin",
+   "first_in 3 10-20bb d6 half0": "allin",
+   "first_in 3 10-20bb d6 half1": "allin",
+   "first_in 3 10-20bb d7 half0": "allin",
+   "first_in 3 10-20bb d7 half1": "allin",
+   "first_in 3 10-20bb d8 half0": "allin",
+   "first_in 3 10-20bb d8 half1": "allin",
+   "first_in 3 10-20bb d9 half0": "allin",
+   "first_in 3 <10bb d0 half0": "allin",
+   "first_in 3 <10bb d0 half1": "allin",
+   "first_in 3 <10bb d1 half1": "allin",
+   "first_in 3 <10bb d2 half0": "allin",
+   "first_in 3 <10bb d2 half1": "allin",
+   "first_in 3 <10bb d4 half0": "allin",
+   "first_in 3 <10bb d4 half1": "allin",
+   "first_in 3 <10bb d5 half0": "allin",
+   "first_in 3 <10bb d5 half1": "allin",
+   "first_in 3 <10bb d7 half0": "allin",
+   "first_in 3 <10bb d7 half1": "allin",
+   "first_in 3 <10bb d8 half0": "allin",
+   "first_in 3 <10bb d9 half1": "allin",
+   "first_in 4-6 10-20bb d0 half0": "allin",
+   "first_in 4-6 10-20bb d0 half1": "allin",
+   "first_in 4-6 10-20bb d1 half0": "allin",
+   "first_in 4-6 10-20bb d1 half1": "allin",
+   "first_in 4-6 10-20bb d2 half0": "allin",
+   "first_in 4-6 10-20bb d2 half1": "allin",
+   "first_in 4-6 10-20bb d3 half0": "allin",
+   "first_in 4-6 10-20bb d3 half1": "allin",
+   "first_in 4-6 10-20bb d4 half0": "allin",
+   "first_in 4-6 10-20bb d4 half1": "allin",
+   "first_in 4-6 10-20bb d5 half0": "allin",
+   "first_in 4-6 10-20bb d5 half1": "allin",
+   "first_in 4-6 10-20bb d6 half0": "allin",
+   "first_in 4-6 10-20bb d6 half1": "allin",
+   "first_in 4-6 10-20bb d7 half0": "allin",
+   "first_in 4-6 10-20bb d7 half1": "allin",
+   "first_in 4-6 10-20bb d8 half0": "allin",
+   "first_in 4-6 10-20bb d8 half1": "allin",
+   "first_in 4-6 10-20bb d9 half0": "allin",
+   "first_in 4-6 10-20bb d9 half1": "allin",
+   "first_in 4-6 20-40bb d1 half0": "allin"
+  }
+ }
+}

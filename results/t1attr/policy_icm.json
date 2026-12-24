@@ -1,0 +1,748 @@
+{
+ "hu_button payout_icm": {
+  "total": {
+   "per_tournament": 0.004628234375000006,
+   "per_seat_B_units": 0.0015427447916666686,
+   "ci": [
+    -0.00957781684027777,
+    0.020975720616319436
+   ]
+  },
+  "by_group": {
+   "hu_button 2 10-20bb": {
+    "per_tournament": 0.004162354166666671,
+    "per_seat_B_units": 0.0013874513888888903,
+    "ci": [
+     -0.008835264496527774,
+     0.019137622135416654
+    ]
+   },
+   "hu_button 2 20-40bb": {
+    "per_tournament": -0.0026837100694444443,
+    "per_seat_B_units": -0.0008945700231481481,
+    "ci": [
+     -0.0058167322048611105,
+     0.0004441881944444405
+    ]
+   },
+   "hu_button 2 40bb+": {
+    "per_tournament": -0.0001905625,
+    "per_seat_B_units": -6.352083333333333e-05,
+    "ci": [
+     -0.0005716874999999999,
+     0.0
+    ]
+   },
+   "hu_button 2 <10bb": {
+    "per_tournament": 0.0033401527777777774,
+    "per_seat_B_units": 0.001113384259259259,
+    "ci": [
+     -0.001229873524305555,
+     0.007954914496527776
+    ]
+   }
+  },
+  "switches": {
+   "hu_button 2 10-20bb d0 half1": "call",
+   "hu_button 2 10-20bb d1 half0": "allin",
+   "hu_button 2 10-20bb d2 half0": "fold",
+   "hu_button 2 10-20bb d2 half1": "allin",
+   "hu_button 2 10-20bb d3 half0": "allin",
+   "hu_button 2 10-20bb d3 half1": "fold",
+   "hu_button 2 10-20bb d4 half0": "allin",
+   "hu_button 2 10-20bb d4 half1": "call",
+   "hu_button 2 10-20bb d5 half0": "allin",
+   "hu_button 2 10-20bb d5 half1": "call",
+   "hu_button 2 10-20bb d6 half0": "allin",
+   "hu_button 2 10-20bb d6 half1": "allin",
+   "hu_button 2 10-20bb d7 half0": "call",
+   "hu_button 2 10-20bb d7 half1": "allin",
+   "hu_button 2 10-20bb d8 half0": "allin",
+   "hu_button 2 10-20bb d8 half1": "open_3.5",
+   "hu_button 2 10-20bb d9 half1": "open_3.5",
+   "hu_button 2 20-40bb d0 half0": "r_min",
+   "hu_button 2 20-40bb d0 half1": "open_2.5",
+   "hu_button 2 20-40bb d1 half0": "open_3.5",
+   "hu_button 2 20-40bb d2 half0": "fold",
+   "hu_button 2 20-40bb d2 half1": "r_min",
+   "hu_button 2 20-40bb d4 half0": "open_3.5",
+   "hu_button 2 20-40bb d4 half1": "fold",
+   "hu_button 2 20-40bb d5 half0": "fold",
+   "hu_button 2 20-40bb d5 half1": "fold",
+   "hu_button 2 20-40bb d6 half0": "call",
+   "hu_button 2 20-40bb d7 half1": "call",
+   "hu_button 2 20-40bb d8 half0": "allin",
+   "hu_button 2 20-40bb d9 half0": "open_3.5",
+   "hu_button 2 20-40bb d9 half1": "r_min",
+   "hu_button 2 40bb+ d0 half0": "r_min",
+   "hu_button 2 40bb+ d1 half0": "open_3.5",
+   "hu_button 2 40bb+ d2 half0": "allin",
+   "hu_button 2 40bb+ d3 half0": "allin",
+   "hu_button 2 40bb+ d4 half0": "allin",
+   "hu_button 2 40bb+ d5 half0": "call",
+   "hu_button 2 40bb+ d6 half0": "open_3.5",
+   "hu_button 2 40bb+ d8 half0": "open_3.5",
+   "hu_button 2 40bb+ d9 half0": "allin",
+   "hu_button 2 <10bb d1 half1": "allin",
+   "hu_button 2 <10bb d2 half0": "fold",
+   "hu_button 2 <10bb d2 half1": "allin",
+   "hu_button 2 <10bb d3 half0": "fold",
+   "hu_button 2 <10bb d3 half1": "fold",
+   "hu_button 2 <10bb d4 half0": "fold",
+   "hu_button 2 <10bb d4 half1": "fold",
+   "hu_button 2 <10bb d5 half0": "open_3.5",
+   "hu_button 2 <10bb d5 half1": "allin",
+   "hu_button 2 <10bb d6 half0": "allin",
+   "hu_button 2 <10bb d6 half1": "allin",
+   "hu_button 2 <10bb d7 half0": "call",
+   "hu_button 2 <10bb d8 half0": "call",
+   "hu_button 2 <10bb d8 half1": "allin"
+  }
+ },
+ "hu_button shove-or-as-is payout_icm": {
+  "total": {
+   "per_tournament": 0.013050850694444446,
+   "per_seat_B_units": 0.0043502835648148155,
+   "ci": [
+    -0.0017074611111111077,
+    0.02922110889756943
+   ]
+  },
+  "by_group": {
+   "hu_button 2 10-20bb": {
+    "per_tournament": 0.013672164930555558,
+    "per_seat_B_units": 0.0045573883101851865,
+    "ci": [
+     -0.0005969286024305522,
+     0.029812465668402777
+    ]
+   },
+   "hu_button 2 20-40bb": {
+    "per_tournament": -0.0013924288194444446,
+    "per_seat_B_units": -0.00046414293981481485,
+    "ci": [
+     -0.003974246875,
+     0.0006596945746527771
+    ]
+   },
+   "hu_button 2 40bb+": {
+    "per_tournament": -0.0001905625,
+    "per_seat_B_units": -6.352083333333333e-05,
+    "ci": [
+     -0.0005716874999999999,
+     0.0
+    ]
+   },
+   "hu_button 2 <10bb": {
+    "per_tournament": 0.0009616770833333339,
+    "per_seat_B_units": 0.00032055902777777795,
+    "ci": [
+     -0.003072242013888888,
+     0.005311279383680553
+    ]
+   }
+  },
+  "switches": {
+   "hu_button 2 10-20bb d1 half0": "allin",
+   "hu_button 2 10-20bb d2 half1": "allin",
+   "hu_button 2 10-20bb d3 half0": "allin",
+   "hu_button 2 10-20bb d4 half0": "allin",
+   "hu_button 2 10-20bb d4 half1": "allin",
+   "hu_button 2 10-20bb d5 half0": "allin",
+   "hu_button 2 10-20bb d6 half0": "allin",
+   "hu_button 2 10-20bb d6 half1": "allin",
+   "hu_button 2 10-20bb d7 half0": "allin",
+   "hu_button 2 10-20bb d7 half1": "allin",
+   "hu_button 2 10-20bb d8 half0": "allin",
+   "hu_button 2 10-20bb d8 half1": "allin",
+   "hu_button 2 20-40bb d6 half0": "allin",
+   "hu_button 2 20-40bb d8 half0": "allin",
+   "hu_button 2 20-40bb d9 half0": "allin",
+   "hu_button 2 40bb+ d0 half0": "allin",
+   "hu_button 2 40bb+ d2 half0": "allin",
+   "hu_button 2 40bb+ d3 half0": "allin",
+   "hu_button 2 40bb+ d4 half0": "allin",
+   "hu_button 2 40bb+ d5 half0": "allin",
+   "hu_button 2 40bb+ d9 half0": "allin",
+   "hu_button 2 <10bb d1 half1": "allin",
+   "hu_button 2 <10bb d2 half1": "allin",
+   "hu_button 2 <10bb d4 half0": "allin",
+   "hu_button 2 <10bb d4 half1": "allin",
+   "hu_button 2 <10bb d5 half0": "allin",
+   "hu_button 2 <10bb d5 half1": "allin",
+   "hu_button 2 <10bb d6 half0": "allin",
+   "hu_button 2 <10bb d6 half1": "allin",
+   "hu_button 2 <10bb d8 half1": "allin"
+  }
+ },
+ "facing_t1 payout_icm": {
+  "total": {
+   "per_tournament": 0.04158024652777778,
+   "per_seat_B_units": 0.013860082175925928,
+   "ci": [
+    0.0034307727430555597,
+    0.08214219027777775
+   ]
+  },
+  "by_group": {
+   "facing_t1 2 10-20bb": {
+    "per_tournament": 0.02980359201388889,
+    "per_seat_B_units": 0.009934530671296297,
+    "ci": [
+     0.011985532855902776,
+     0.051440923177083334
+    ]
+   },
+   "facing_t1 2 20-40bb": {
+    "per_tournament": 4.324479166666663e-05,
+    "per_seat_B_units": 1.4414930555555544e-05,
+    "ci": [
+     -0.00371639548611111,
+     0.003571542838541665
+    ]
+   },
+   "facing_t1 2 <10bb": {
+    "per_tournament": 0.005362538194444444,
+    "per_seat_B_units": 0.0017875127314814813,
+    "ci": [
+     -0.00018231102430555602,
+     0.01120936657986111
+    ]
+   },
+   "facing_t1 3 10-20bb": {
+    "per_tournament": 0.02593894097222222,
+    "per_seat_B_units": 0.008646313657407407,
+    "ci": [
+     0.010445593576388891,
+     0.04140044596354166
+    ]
+   },
+   "facing_t1 3 20-40bb": {
+    "per_tournament": -0.005827965277777777,
+    "per_seat_B_units": -0.0019426550925925924,
+    "ci": [
+     -0.014260151909722223,
+     0.0016152117621527772
+    ]
+   },
+   "facing_t1 3 <10bb": {
+    "per_tournament": 0.002448229166666665,
+    "per_seat_B_units": 0.0008160763888888883,
+    "ci": [
+     -0.0033928949652777787,
+     0.008330896484374998
+    ]
+   },
+   "facing_t1 4-6 10-20bb": {
+    "per_tournament": 0.01353608680555556,
+    "per_seat_B_units": 0.004512028935185187,
+    "ci": [
+     -0.0022482499565972206,
+     0.02848150733506944
+    ]
+   },
+   "facing_t1 4-6 20-40bb": {
+    "per_tournament": -0.011249859374999999,
+    "per_seat_B_units": -0.003749953125,
+    "ci": [
+     -0.02467038693576389,
+     0.000787911328124998
+    ]
+   },
+   "facing_t1 4-6 40bb+": {
+    "per_tournament": -0.006875440972222221,
+    "per_seat_B_units": -0.002291813657407407,
+    "ci": [
+     -0.027722181423611113,
+     0.009893545486111101
+    ]
+   },
+   "facing_t1 4-6 <10bb": {
+    "per_tournament": -0.011599119791666666,
+    "per_seat_B_units": -0.003866373263888889,
+    "ci": [
+     -0.028568591406250003,
+     0.007283803906249991
+    ]
+   }
+  },
+  "switches": {
+   "facing_t1 2 10-20bb d2 half0": "fold",
+   "facing_t1 2 10-20bb d3 half1": "fold",
+   "facing_t1 2 10-20bb d4 half1": "call",
+   "facing_t1 2 10-20bb d5 half0": "call",
+   "facing_t1 2 10-20bb d5 half1": "call",
+   "facing_t1 2 10-20bb d6 half0": "call",
+   "facing_t1 2 10-20bb d6 half1": "call",
+   "facing_t1 2 10-20bb d7 half0": "call",
+   "facing_t1 2 10-20bb d7 half1": "call",
+   "facing_t1 2 10-20bb d8 half0": "call",
+   "facing_t1 2 10-20bb d8 half1": "call",
+   "facing_t1 2 10-20bb d9 half1": "call",
+   "facing_t1 2 20-40bb d3 half0": "fold",
+   "facing_t1 2 20-40bb d4 half0": "call",
+   "facing_t1 2 20-40bb d4 half1": "call",
+   "facing_t1 2 20-40bb d5 half0": "call",
+   "facing_t1 2 20-40bb d6 half0": "call",
+   "facing_t1 2 20-40bb d7 half0": "call",
+   "facing_t1 2 20-40bb d7 half1": "call",
+   "facing_t1 2 20-40bb d8 half0": "call",
+   "facing_t1 2 20-40bb d8 half1": "call",
+   "facing_t1 2 20-40bb d9 half0": "fold",
+   "facing_t1 2 40bb+ d7 half0": "fold",
+   "facing_t1 2 <10bb d2 half0": "call",
+   "facing_t1 2 <10bb d2 half1": "call",
+   "facing_t1 2 <10bb d3 half1": "call",
+   "facing_t1 2 <10bb d4 half0": "call",
+   "facing_t1 2 <10bb d4 half1": "call",
+   "facing_t1 2 <10bb d5 half0": "call",
+   "facing_t1 2 <10bb d5 half1": "call",
+   "facing_t1 2 <10bb d6 half0": "call",
+   "facing_t1 2 <10bb d6 half1": "call",
+   "facing_t1 2 <10bb d7 half0": "call",
+   "facing_t1 2 <10bb d8 half1": "call",
+   "facing_t1 2 <10bb d9 half0": "call",
+   "facing_t1 3 10-20bb d0 half1": "fold",
+   "facing_t1 3 10-20bb d1 half0": "fold",
+   "facing_t1 3 10-20bb d3 half0": "fold",
+   "facing_t1 3 10-20bb d3 half1": "fold",
+   "facing_t1 3 10-20bb d5 half0": "fold",
+   "facing_t1 3 10-20bb d6 half0": "fold",
+   "facing_t1 3 10-20bb d7 half0": "call",
+   "facing_t1 3 10-20bb d7 half1": "call",
+   "facing_t1 3 10-20bb d8 half1": "call",
+   "facing_t1 3 10-20bb d9 half0": "call",
+   "facing_t1 3 10-20bb d9 half1": "call",
+   "facing_t1 3 20-40bb d3 half1": "fold",
+   "facing_t1 3 20-40bb d4 half0": "fold",
+   "facing_t1 3 20-40bb d4 half1": "fold",
+   "facing_t1 3 20-40bb d5 half0": "fold",
+   "facing_t1 3 20-40bb d6 half1": "call",
+   "facing_t1 3 20-40bb d7 half0": "fold",
+   "facing_t1 3 20-40bb d7 half1": "call",
+   "facing_t1 3 20-40bb d8 half0": "fold",
+   "facing_t1 3 40bb+ d3 half0": "call",
+   "facing_t1 3 <10bb d0 half1": "fold",
+   "facing_t1 3 <10bb d1 half1": "fold",
+   "facing_t1 3 <10bb d2 half1": "fold",
+   "facing_t1 3 <10bb d4 half1": "call",
+   "facing_t1 3 <10bb d6 half1": "call",
+   "facing_t1 3 <10bb d7 half1": "call",
+   "facing_t1 3 <10bb d8 half0": "call",
+   "facing_t1 3 <10bb d8 half1": "call",
+   "facing_t1 3 <10bb d9 half0": "call",
+   "facing_t1 3 <10bb d9 half1": "call",
+   "facing_t1 4-6 10-20bb d1 half0": "fold",
+   "facing_t1 4-6 10-20bb d2 half1": "fold",
+   "facing_t1 4-6 10-20bb d3 half0": "fold",
+   "facing_t1 4-6 10-20bb d3 half1": "fold",
+   "facing_t1 4-6 10-20bb d4 half0": "fold",
+   "facing_t1 4-6 10-20bb d4 half1": "fold",
+   "facing_t1 4-6 10-20bb d5 half0": "fold",
+   "facing_t1 4-6 10-20bb d5 half1": "fold",
+   "facing_t1 4-6 10-20bb d6 half0": "fold",
+   "facing_t1 4-6 10-20bb d9 half1": "call",
+   "facing_t1 4-6 20-40bb d1 half0": "fold",
+   "facing_t1 4-6 20-40bb d3 half0": "fold",
+   "facing_t1 4-6 20-40bb d3 half1": "fold",
+   "facing_t1 4-6 20-40bb d4 half0": "fold",
+   "facing_t1 4-6 20-40bb d5 half1": "fold",
+   "facing_t1 4-6 40bb+ d2 half0": "fold",
+   "facing_t1 4-6 40bb+ d4 half0": "fold",
+   "facing_t1 4-6 40bb+ d4 half1": "fold",
+   "facing_t1 4-6 40bb+ d5 half1": "fold",
+   "facing_t1 4-6 40bb+ d6 half1": "fold",
+   "facing_t1 4-6 40bb+ d7 half0": "fold",
+   "facing_t1 4-6 <10bb d0 half0": "fold",
+   "facing_t1 4-6 <10bb d1 half0": "fold",
+   "facing_t1 4-6 <10bb d1 half1": "fold",
+   "facing_t1 4-6 <10bb d2 half0": "fold",
+   "facing_t1 4-6 <10bb d2 half1": "fold",
+   "facing_t1 4-6 <10bb d3 half1": "fold",
+   "facing_t1 4-6 <10bb d4 half1": "fold",
+   "facing_t1 4-6 <10bb d5 half0": "fold",
+   "facing_t1 4-6 <10bb d9 half0": "call",
+   "facing_t1 4-6 <10bb d9 half1": "call"
+  }
+ },
+ "hu_button chips_bb": {
+  "total": {
+   "per_tournament": 0.056795486111111175,
+   "per_seat_B_units": 0.018931828703703725,
+   "ci": [
+    -0.4322687022569444,
+    0.6268097482638888
+   ]
+  },
+  "by_group": {
+   "hu_button 2 10-20bb": {
+    "per_tournament": 0.1556456597222223,
+    "per_seat_B_units": 0.0518818865740741,
+    "ci": [
+     -0.3105693489583333,
+     0.7259926171874996
+    ]
+   },
+   "hu_button 2 20-40bb": {
+    "per_tournament": -0.10514861111111111,
+    "per_seat_B_units": -0.03504953703703704,
+    "ci": [
+     -0.25158883246527775,
+     0.04275026475694437
+    ]
+   },
+   "hu_button 2 40bb+": {
+    "per_tournament": -0.014291666666666666,
+    "per_seat_B_units": -0.004763888888888889,
+    "ci": [
+     -0.042874999999999996,
+     0.0
+    ]
+   },
+   "hu_button 2 <10bb": {
+    "per_tournament": 0.02059010416666666,
+    "per_seat_B_units": 0.006863368055555554,
+    "ci": [
+     -0.09715046006944444,
+     0.1393620920138889
+    ]
+   }
+  },
+  "switches": {
+   "hu_button 2 10-20bb d0 half1": "call",
+   "hu_button 2 10-20bb d1 half0": "allin",
+   "hu_button 2 10-20bb d2 half0": "fold",
+   "hu_button 2 10-20bb d2 half1": "allin",
+   "hu_button 2 10-20bb d3 half0": "allin",
+   "hu_button 2 10-20bb d3 half1": "fold",
+   "hu_button 2 10-20bb d4 half0": "allin",
+   "hu_button 2 10-20bb d4 half1": "call",
+   "hu_button 2 10-20bb d5 half0": "allin",
+   "hu_button 2 10-20bb d5 half1": "call",
+   "hu_button 2 10-20bb d6 half0": "allin",
+   "hu_button 2 10-20bb d6 half1": "allin",
+   "hu_button 2 10-20bb d7 half0": "call",
+   "hu_button 2 10-20bb d7 half1": "allin",
+   "hu_button 2 10-20bb d8 half0": "allin",
+   "hu_button 2 10-20bb d8 half1": "open_3.5",
+   "hu_button 2 20-40bb d0 half0": "r_min",
+   "hu_button 2 20-40bb d0 half1": "open_2.5",
+   "hu_button 2 20-40bb d1 half0": "open_3.5",
+   "hu_button 2 20-40bb d2 half0": "fold",
+   "hu_button 2 20-40bb d2 half1": "r_min",
+   "hu_button 2 20-40bb d4 half0": "open_3.5",
+   "hu_button 2 20-40bb d4 half1": "fold",
+   "hu_button 2 20-40bb d5 half0": "fold",
+   "hu_button 2 20-40bb d5 half1": "fold",
+   "hu_button 2 20-40bb d6 half0": "call",
+   "hu_button 2 20-40bb d7 half1": "call",
+   "hu_button 2 20-40bb d8 half0": "allin",
+   "hu_button 2 20-40bb d9 half0": "open_3.5",
+   "hu_button 2 20-40bb d9 half1": "r_min",
+   "hu_button 2 40bb+ d0 half0": "r_min",
+   "hu_button 2 40bb+ d1 half0": "open_3.5",
+   "hu_button 2 40bb+ d2 half0": "allin",
+   "hu_button 2 40bb+ d3 half0": "allin",
+   "hu_button 2 40bb+ d4 half0": "allin",
+   "hu_button 2 40bb+ d5 half0": "open_3.5",
+   "hu_button 2 40bb+ d6 half0": "open_3.5",
+   "hu_button 2 40bb+ d7 half0": "allin",
+   "hu_button 2 40bb+ d8 half0": "open_3.5",
+   "hu_button 2 40bb+ d9 half0": "allin",
+   "hu_button 2 <10bb d1 half0": "allin",
+   "hu_button 2 <10bb d1 half1": "allin",
+   "hu_button 2 <10bb d2 half0": "fold",
+   "hu_button 2 <10bb d2 half1": "open_3.5",
+   "hu_button 2 <10bb d3 half0": "fold",
+   "hu_button 2 <10bb d3 half1": "fold",
+   "hu_button 2 <10bb d4 half0": "fold",
+   "hu_button 2 <10bb d4 half1": "allin",
+   "hu_button 2 <10bb d5 half0": "open_3.5",
+   "hu_button 2 <10bb d5 half1": "allin",
+   "hu_button 2 <10bb d6 half0": "allin",
+   "hu_button 2 <10bb d6 half1": "allin",
+   "hu_button 2 <10bb d7 half0": "call",
+   "hu_button 2 <10bb d8 half0": "call",
+   "hu_button 2 <10bb d8 half1": "allin"
+  }
+ },
+ "hu_button shove-or-as-is chips_bb": {
+  "total": {
+   "per_tournament": 0.1375480902777778,
+   "per_seat_B_units": 0.04584936342592594,
+   "ci": [
+    -0.34489903211805545,
+    0.6803590451388889
+   ]
+  },
+  "by_group": {
+   "hu_button 2 10-20bb": {
+    "per_tournament": 0.2826126736111112,
+    "per_seat_B_units": 0.09420422453703707,
+    "ci": [
+     -0.22164358940972226,
+     0.8841008289930543
+    ]
+   },
+   "hu_button 2 20-40bb": {
+    "per_tournament": -0.15571545138888887,
+    "per_seat_B_units": -0.05190515046296296,
+    "ci": [
+     -0.3232859765625001,
+     -0.01956774739583334
+    ]
+   },
+   "hu_button 2 40bb+": {
+    "per_tournament": -0.014291666666666666,
+    "per_seat_B_units": -0.004763888888888889,
+    "ci": [
+     -0.042874999999999996,
+     0.0
+    ]
+   },
+   "hu_button 2 <10bb": {
+    "per_tournament": 0.024942534722222232,
+    "per_seat_B_units": 0.008314178240740744,
+    "ci": [
+     -0.07504322916666668,
+     0.13501423611111105
+    ]
+   }
+  },
+  "switches": {
+   "hu_button 2 10-20bb d0 half1": "allin",
+   "hu_button 2 10-20bb d1 half0": "allin",
+   "hu_button 2 10-20bb d2 half1": "allin",
+   "hu_button 2 10-20bb d3 half0": "allin",
+   "hu_button 2 10-20bb d4 half0": "allin",
+   "hu_button 2 10-20bb d4 half1": "allin",
+   "hu_button 2 10-20bb d5 half0": "allin",
+   "hu_button 2 10-20bb d6 half0": "allin",
+   "hu_button 2 10-20bb d6 half1": "allin",
+   "hu_button 2 10-20bb d7 half0": "allin",
+   "hu_button 2 10-20bb d7 half1": "allin",
+   "hu_button 2 10-20bb d8 half0": "allin",
+   "hu_button 2 20-40bb d1 half0": "allin",
+   "hu_button 2 20-40bb d8 half0": "allin",
+   "hu_button 2 20-40bb d9 half0": "allin",
+   "hu_button 2 40bb+ d0 half0": "allin",
+   "hu_button 2 40bb+ d2 half0": "allin",
+   "hu_button 2 40bb+ d3 half0": "allin",
+   "hu_button 2 40bb+ d4 half0": "allin",
+   "hu_button 2 40bb+ d6 half0": "allin",
+   "hu_button 2 40bb+ d7 half0": "allin",
+   "hu_button 2 40bb+ d9 half0": "allin",
+   "hu_button 2 <10bb d1 half0": "allin",
+   "hu_button 2 <10bb d1 half1": "allin",
+   "hu_button 2 <10bb d2 half1": "allin",
+   "hu_button 2 <10bb d4 half0": "allin",
+   "hu_button 2 <10bb d4 half1": "allin",
+   "hu_button 2 <10bb d5 half0": "allin",
+   "hu_button 2 <10bb d5 half1": "allin",
+   "hu_button 2 <10bb d6 half0": "allin",
+   "hu_button 2 <10bb d6 half1": "allin",
+   "hu_button 2 <10bb d8 half1": "allin"
+  }
+ },
+ "facing_t1 chips_bb": {
+  "total": {
+   "per_tournament": 3.478153298611111,
+   "per_seat_B_units": 1.1593844328703704,
+   "ci": [
+    0.1725776866319443,
+    6.153416623263888
+   ]
+  },
+  "by_group": {
+   "facing_t1 2 10-20bb": {
+    "per_tournament": 0.9707793402777779,
+    "per_seat_B_units": 0.32359311342592595,
+    "ci": [
+     0.3119060590277778,
+     1.7541829210069437
+    ]
+   },
+   "facing_t1 2 20-40bb": {
+    "per_tournament": 0.002637499999999978,
+    "per_seat_B_units": 0.0008791666666666593,
+    "ci": [
+     -0.1721519401041667,
+     0.15726051649305503
+    ]
+   },
+   "facing_t1 2 <10bb": {
+    "per_tournament": 0.14155833333333334,
+    "per_seat_B_units": 0.047186111111111116,
+    "ci": [
+     -0.005578302951388872,
+     0.29992613281249986
+    ]
+   },
+   "facing_t1 3 10-20bb": {
+    "per_tournament": 1.6590836805555553,
+    "per_seat_B_units": 0.5530278935185184,
+    "ci": [
+     1.0755084288194445,
+     2.2419239236111106
+    ]
+   },
+   "facing_t1 3 20-40bb": {
+    "per_tournament": -0.38385850694444446,
+    "per_seat_B_units": -0.12795283564814816,
+    "ci": [
+     -0.7290640581597222,
+     -0.08121893229166673
+    ]
+   },
+   "facing_t1 3 <10bb": {
+    "per_tournament": 0.47262899305555545,
+    "per_seat_B_units": 0.15754299768518515,
+    "ci": [
+     0.24873473524305556,
+     0.6936060763888888
+    ]
+   },
+   "facing_t1 4-6 10-20bb": {
+    "per_tournament": 1.4622340277777777,
+    "per_seat_B_units": 0.48741134259259256,
+    "ci": [
+     0.563218220486111,
+     2.284896545138888
+    ]
+   },
+   "facing_t1 4-6 20-40bb": {
+    "per_tournament": -0.8055024305555556,
+    "per_seat_B_units": -0.2685008101851852,
+    "ci": [
+     -1.906717274305556,
+     0.24158091579861035
+    ]
+   },
+   "facing_t1 4-6 40bb+": {
+    "per_tournament": -1.076713888888889,
+    "per_seat_B_units": -0.35890462962962966,
+    "ci": [
+     -3.1182023611111114,
+     0.43221284722222025
+    ]
+   },
+   "facing_t1 4-6 <10bb": {
+    "per_tournament": 1.0353062499999999,
+    "per_seat_B_units": 0.3451020833333333,
+    "ci": [
+     0.5751825651041667,
+     1.5600038802083331
+    ]
+   }
+  },
+  "switches": {
+   "facing_t1 2 10-20bb d3 half1": "fold",
+   "facing_t1 2 10-20bb d4 half1": "call",
+   "facing_t1 2 10-20bb d5 half0": "call",
+   "facing_t1 2 10-20bb d5 half1": "call",
+   "facing_t1 2 10-20bb d6 half0": "call",
+   "facing_t1 2 10-20bb d6 half1": "call",
+   "facing_t1 2 10-20bb d7 half0": "call",
+   "facing_t1 2 10-20bb d7 half1": "call",
+   "facing_t1 2 10-20bb d8 half0": "call",
+   "facing_t1 2 10-20bb d8 half1": "call",
+   "facing_t1 2 10-20bb d9 half1": "call",
+   "facing_t1 2 20-40bb d3 half0": "fold",
+   "facing_t1 2 20-40bb d4 half0": "call",
+   "facing_t1 2 20-40bb d4 half1": "call",
+   "facing_t1 2 20-40bb d5 half0": "call",
+   "facing_t1 2 20-40bb d6 half0": "call",
+   "facing_t1 2 20-40bb d7 half0": "call",
+   "facing_t1 2 20-40bb d7 half1": "call",
+   "facing_t1 2 20-40bb d8 half0": "call",
+   "facing_t1 2 20-40bb d8 half1": "call",
+   "facing_t1 2 20-40bb d9 half0": "fold",
+   "facing_t1 2 40bb+ d7 half0": "fold",
+   "facing_t1 2 <10bb d2 half0": "call",
+   "facing_t1 2 <10bb d2 half1": "call",
+   "facing_t1 2 <10bb d3 half1": "call",
+   "facing_t1 2 <10bb d4 half0": "call",
+   "facing_t1 2 <10bb d4 half1": "call",
+   "facing_t1 2 <10bb d5 half0": "call",
+   "facing_t1 2 <10bb d5 half1": "call",
+   "facing_t1 2 <10bb d6 half0": "call",
+   "facing_t1 2 <10bb d6 half1": "call",
+   "facing_t1 2 <10bb d7 half0": "call",
+   "facing_t1 2 <10bb d8 half1": "call",
+   "facing_t1 2 <10bb d9 half0": "call",
+   "facing_t1 3 10-20bb d0 half1": "fold",
+   "facing_t1 3 10-20bb d1 half0": "fold",
+   "facing_t1 3 10-20bb d3 half0": "call",
+   "facing_t1 3 10-20bb d3 half1": "call",
+   "facing_t1 3 10-20bb d4 half1": "call",
+   "facing_t1 3 10-20bb d5 half0": "call",
+   "facing_t1 3 10-20bb d5 half1": "call",
+   "facing_t1 3 10-20bb d6 half0": "call",
+   "facing_t1 3 10-20bb d7 half0": "call",
+   "facing_t1 3 10-20bb d7 half1": "call",
+   "facing_t1 3 10-20bb d8 half0": "call",
+   "facing_t1 3 10-20bb d8 half1": "call",
+   "facing_t1 3 10-20bb d9 half0": "call",
+   "facing_t1 3 10-20bb d9 half1": "call",
+   "facing_t1 3 20-40bb d1 half0": "call",
+   "facing_t1 3 20-40bb d3 half1": "fold",
+   "facing_t1 3 20-40bb d4 half0": "fold",
+   "facing_t1 3 20-40bb d4 half1": "call",
+   "facing_t1 3 20-40bb d5 half0": "fold",
+   "facing_t1 3 20-40bb d6 half1": "call",
+   "facing_t1 3 20-40bb d7 half0": "fold",
+   "facing_t1 3 20-40bb d7 half1": "call",
+   "facing_t1 3 20-40bb d8 half0": "call",
+   "facing_t1 3 20-40bb d9 half1": "call",
+   "facing_t1 3 40bb+ d3 half0": "call",
+   "facing_t1 3 <10bb d0 half1": "fold",
+   "facing_t1 3 <10bb d3 half0": "call",
+   "facing_t1 3 <10bb d3 half1": "call",
+   "facing_t1 3 <10bb d4 half0": "call",
+   "facing_t1 3 <10bb d4 half1": "call",
+   "facing_t1 3 <10bb d5 half0": "call",
+   "facing_t1 3 <10bb d6 half0": "call",
+   "facing_t1 3 <10bb d6 half1": "call",
+   "facing_t1 3 <10bb d7 half0": "call",
+   "facing_t1 3 <10bb d7 half1": "call",
+   "facing_t1 3 <10bb d8 half0": "call",
+   "facing_t1 3 <10bb d8 half1": "call",
+   "facing_t1 3 <10bb d9 half0": "call",
+   "facing_t1 3 <10bb d9 half1": "call",
+   "facing_t1 4-6 10-20bb d1 half0": "fold",
+   "facing_t1 4-6 10-20bb d2 half1": "fold",
+   "facing_t1 4-6 10-20bb d4 half0": "fold",
+   "facing_t1 4-6 10-20bb d5 half0": "fold",
+   "facing_t1 4-6 10-20bb d7 half1": "call",
+   "facing_t1 4-6 10-20bb d8 half0": "call",
+   "facing_t1 4-6 10-20bb d8 half1": "call",
+   "facing_t1 4-6 10-20bb d9 half0": "call",
+   "facing_t1 4-6 10-20bb d9 half1": "call",
+   "facing_t1 4-6 20-40bb d1 half0": "fold",
+   "facing_t1 4-6 20-40bb d3 half1": "fold",
+   "facing_t1 4-6 20-40bb d4 half0": "fold",
+   "facing_t1 4-6 20-40bb d5 half1": "fold",
+   "facing_t1 4-6 20-40bb d9 half0": "call",
+   "facing_t1 4-6 20-40bb d9 half1": "call",
+   "facing_t1 4-6 40bb+ d2 half0": "fold",
+   "facing_t1 4-6 40bb+ d4 half0": "fold",
+   "facing_t1 4-6 40bb+ d4 half1": "fold",
+   "facing_t1 4-6 40bb+ d5 half1": "fold",
+   "facing_t1 4-6 40bb+ d6 half1": "fold",
+   "facing_t1 4-6 40bb+ d7 half0": "fold",
+   "facing_t1 4-6 <10bb d0 half0": "fold",
+   "facing_t1 4-6 <10bb d1 half0": "fold",
+   "facing_t1 4-6 <10bb d1 half1": "fold",
+   "facing_t1 4-6 <10bb d2 half1": "fold",
+   "facing_t1 4-6 <10bb d5 half0": "call",
+   "facing_t1 4-6 <10bb d5 half1": "call",
+   "facing_t1 4-6 <10bb d6 half1": "call",
+   "facing_t1 4-6 <10bb d7 half0": "call",
+   "facing_t1 4-6 <10bb d7 half1": "call",
+   "facing_t1 4-6 <10bb d8 half0": "call",
+   "facing_t1 4-6 <10bb d8 half1": "call",
+   "facing_t1 4-6 <10bb d9 half0": "call",
+   "facing_t1 4-6 <10bb d9 half1": "call"
+  }
+ }
+}
