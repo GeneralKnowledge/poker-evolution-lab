@@ -1,0 +1,511 @@
+{
+ "part": "holdout",
+ "X1": {
+  "all": {
+   "A0_scalar": {
+    "n": 16468,
+    "logloss": 7.329,
+    "diff_vs_A0": [
+     0.0,
+     0.0
+    ],
+    "diff_vs_A3": [
+     0.0763,
+     0.0073
+    ],
+    "pit": 0.479,
+    "pit_top_quarter": 0.248
+   },
+   "A1_prior": {
+    "n": 16468,
+    "logloss": 7.303,
+    "diff_vs_A0": [
+     -0.0262,
+     0.006
+    ],
+    "diff_vs_A3": [
+     0.0501,
+     0.0052
+    ],
+    "pit": 0.487,
+    "pit_top_quarter": 0.258
+   },
+   "A2_made": {
+    "n": 16468,
+    "logloss": 7.304,
+    "diff_vs_A0": [
+     -0.0253,
+     0.0093
+    ],
+    "diff_vs_A3": [
+     0.051,
+     0.0051
+    ],
+    "pit": 0.457,
+    "pit_top_quarter": 0.227
+   },
+   "A3_generic": {
+    "n": 16468,
+    "logloss": 7.253,
+    "diff_vs_A0": [
+     -0.0763,
+     0.0073
+    ],
+    "diff_vs_A3": [
+     0.0,
+     0.0
+    ],
+    "pit": 0.46,
+    "pit_top_quarter": 0.225
+   },
+   "A4_no_tremble": {
+    "n": 16468,
+    "logloss": 7.259,
+    "diff_vs_A0": [
+     -0.0701,
+     0.0079
+    ],
+    "diff_vs_A3": [
+     0.0062,
+     0.0015
+    ],
+    "pit": 0.458,
+    "pit_top_quarter": 0.223
+   },
+   "A5_fitted": {
+    "n": 16468,
+    "logloss": 7.227,
+    "diff_vs_A0": [
+     -0.1024,
+     0.0072
+    ],
+    "diff_vs_A3": [
+     -0.0261,
+     0.0034
+    ],
+    "pit": 0.459,
+    "pit_top_quarter": 0.222
+   }
+  },
+  "called 0": {
+   "A0_scalar": {
+    "n": 12855,
+    "logloss": 7.402,
+    "diff_vs_A0": [
+     0.0,
+     0.0
+    ],
+    "diff_vs_A3": [
+     0.0349,
+     0.0069
+    ],
+    "pit": 0.444,
+    "pit_top_quarter": 0.216
+   },
+   "A1_prior": {
+    "n": 12855,
+    "logloss": 7.372,
+    "diff_vs_A0": [
+     -0.0297,
+     0.0062
+    ],
+    "diff_vs_A3": [
+     0.0052,
+     0.0038
+    ],
+    "pit": 0.449,
+    "pit_top_quarter": 0.22
+   },
+   "A2_made": {
+    "n": 12855,
+    "logloss": 7.378,
+    "diff_vs_A0": [
+     -0.0242,
+     0.0072
+    ],
+    "diff_vs_A3": [
+     0.0107,
+     0.0024
+    ],
+    "pit": 0.438,
+    "pit_top_quarter": 0.208
+   },
+   "A3_generic": {
+    "n": 12855,
+    "logloss": 7.367,
+    "diff_vs_A0": [
+     -0.0349,
+     0.0069
+    ],
+    "diff_vs_A3": [
+     0.0,
+     0.0
+    ],
+    "pit": 0.439,
+    "pit_top_quarter": 0.208
+   },
+   "A4_no_tremble": {
+    "n": 12855,
+    "logloss": 7.374,
+    "diff_vs_A0": [
+     -0.0282,
+     0.0075
+    ],
+    "diff_vs_A3": [
+     0.0066,
+     0.0016
+    ],
+    "pit": 0.437,
+    "pit_top_quarter": 0.207
+   },
+   "A5_fitted": {
+    "n": 12855,
+    "logloss": 7.359,
+    "diff_vs_A0": [
+     -0.0434,
+     0.0068
+    ],
+    "diff_vs_A3": [
+     -0.0085,
+     0.0026
+    ],
+    "pit": 0.444,
+    "pit_top_quarter": 0.213
+   }
+  },
+  "called 1": {
+   "A0_scalar": {
+    "n": 2977,
+    "logloss": 7.089,
+    "diff_vs_A0": [
+     0.0,
+     0.0
+    ],
+    "diff_vs_A3": [
+     0.189,
+     0.0223
+    ],
+    "pit": 0.588,
+    "pit_top_quarter": 0.338
+   },
+   "A1_prior": {
+    "n": 2977,
+    "logloss": 7.061,
+    "diff_vs_A0": [
+     -0.0276,
+     0.0178
+    ],
+    "diff_vs_A3": [
+     0.1614,
+     0.0172
+    ],
+    "pit": 0.605,
+    "pit_top_quarter": 0.361
+   },
+   "A2_made": {
+    "n": 2977,
+    "logloss": 7.065,
+    "diff_vs_A0": [
+     -0.0238,
+     0.0321
+    ],
+    "diff_vs_A3": [
+     0.1652,
+     0.0208
+    ],
+    "pit": 0.514,
+    "pit_top_quarter": 0.28
+   },
+   "A3_generic": {
+    "n": 2977,
+    "logloss": 6.9,
+    "diff_vs_A0": [
+     -0.189,
+     0.0223
+    ],
+    "diff_vs_A3": [
+     0.0,
+     0.0
+    ],
+    "pit": 0.527,
+    "pit_top_quarter": 0.273
+   },
+   "A4_no_tremble": {
+    "n": 2977,
+    "logloss": 6.906,
+    "diff_vs_A0": [
+     -0.1835,
+     0.0242
+    ],
+    "diff_vs_A3": [
+     0.0055,
+     0.0044
+    ],
+    "pit": 0.522,
+    "pit_top_quarter": 0.269
+   },
+   "A5_fitted": {
+    "n": 2977,
+    "logloss": 6.829,
+    "diff_vs_A0": [
+     -0.2603,
+     0.0223
+    ],
+    "diff_vs_A3": [
+     -0.0713,
+     0.012
+    ],
+    "pit": 0.503,
+    "pit_top_quarter": 0.242
+   }
+  },
+  "called 2+": {
+   "A0_scalar": {
+    "n": 636,
+    "logloss": 6.986,
+    "diff_vs_A0": [
+     0.0,
+     0.0
+    ],
+    "diff_vs_A3": [
+     0.3864,
+     0.0671
+    ],
+    "pit": 0.673,
+    "pit_top_quarter": 0.476
+   },
+   "A1_prior": {
+    "n": 636,
+    "logloss": 7.037,
+    "diff_vs_A0": [
+     0.0509,
+     0.0382
+    ],
+    "diff_vs_A3": [
+     0.4373,
+     0.0645
+    ],
+    "pit": 0.709,
+    "pit_top_quarter": 0.533
+   },
+   "A2_made": {
+    "n": 636,
+    "logloss": 6.93,
+    "diff_vs_A0": [
+     -0.0563,
+     0.1168
+    ],
+    "diff_vs_A3": [
+     0.3301,
+     0.0672
+    ],
+    "pit": 0.572,
+    "pit_top_quarter": 0.362
+   },
+   "A3_generic": {
+    "n": 636,
+    "logloss": 6.6,
+    "diff_vs_A0": [
+     -0.3864,
+     0.0671
+    ],
+    "diff_vs_A3": [
+     0.0,
+     0.0
+    ],
+    "pit": 0.573,
+    "pit_top_quarter": 0.351
+   },
+   "A4_no_tremble": {
+    "n": 636,
+    "logloss": 6.6,
+    "diff_vs_A0": [
+     -0.3858,
+     0.072
+    ],
+    "diff_vs_A3": [
+     0.0006,
+     0.0063
+    ],
+    "pit": 0.567,
+    "pit_top_quarter": 0.346
+   },
+   "A5_fitted": {
+    "n": 636,
+    "logloss": 6.429,
+    "diff_vs_A0": [
+     -0.557,
+     0.0547
+    ],
+    "diff_vs_A3": [
+     -0.1706,
+     0.0417
+    ],
+    "pit": 0.537,
+    "pit_top_quarter": 0.303
+   }
+  }
+ },
+ "action_calibration": {
+  "n": 7436,
+  "logloss_A5": 0.3996,
+  "logloss_cell_rate": 0.6784,
+  "reliability_A5": [
+   {
+    "bin": 0,
+    "n": 2061,
+    "pred": 0.087,
+    "actual": 0.077
+   },
+   {
+    "bin": 1,
+    "n": 1181,
+    "pred": 0.292,
+    "actual": 0.256
+   },
+   {
+    "bin": 2,
+    "n": 868,
+    "pred": 0.5,
+    "actual": 0.495
+   },
+   {
+    "bin": 3,
+    "n": 1063,
+    "pred": 0.703,
+    "actual": 0.712
+   },
+   {
+    "bin": 4,
+    "n": 2263,
+    "pred": 0.919,
+    "actual": 0.928
+   }
+  ],
+  "river_bet_after_check": {
+   "n": 540,
+   "logloss_model": 0.661,
+   "logloss_rate": 0.6895
+  }
+ },
+ "X2": {
+  "A3_generic": {
+   "BB": {
+    "bets": 384,
+    "continued": 181,
+    "i_immediate": {
+     "stated": 0.753,
+     "predicted": 0.463,
+     "actual": 0.398
+    },
+    "flipped_to_check": 171,
+    "ii_one_street_counterfactual_bb_per_100": [
+     3.43,
+     8.61
+    ],
+    "ii_model_expected_bb_per_100": 2.29,
+    "iii_realised_checkdown_bb_per_100": [
+     5.91,
+     8.27
+    ]
+   },
+   "BTN": {
+    "bets": 243,
+    "continued": 115,
+    "i_immediate": {
+     "stated": 0.765,
+     "predicted": 0.5,
+     "actual": 0.57
+    },
+    "flipped_to_check": 100,
+    "ii_one_street_counterfactual_bb_per_100": [
+     1.43,
+     7.21
+    ],
+    "ii_model_expected_bb_per_100": 3.2,
+    "iii_realised_checkdown_bb_per_100": [
+     1.43,
+     7.21
+    ]
+   },
+   "all": {
+    "bets": 627,
+    "continued": 296,
+    "i_immediate": {
+     "stated": 0.758,
+     "predicted": 0.478,
+     "actual": 0.465
+    },
+    "flipped_to_check": 271,
+    "ii_one_street_counterfactual_bb_per_100": [
+     4.86,
+     11.23
+    ],
+    "ii_model_expected_bb_per_100": 5.49,
+    "iii_realised_checkdown_bb_per_100": [
+     7.35,
+     10.97
+    ]
+   }
+  },
+  "A5_fitted": {
+   "BB": {
+    "bets": 384,
+    "continued": 181,
+    "i_immediate": {
+     "stated": 0.753,
+     "predicted": 0.415,
+     "actual": 0.398
+    },
+    "flipped_to_check": 259,
+    "ii_one_street_counterfactual_bb_per_100": [
+     5.54,
+     11.74
+    ],
+    "ii_model_expected_bb_per_100": 13.25,
+    "iii_realised_checkdown_bb_per_100": [
+     7.37,
+     11.33
+    ]
+   },
+   "BTN": {
+    "bets": 243,
+    "continued": 115,
+    "i_immediate": {
+     "stated": 0.765,
+     "predicted": 0.442,
+     "actual": 0.57
+    },
+    "flipped_to_check": 135,
+    "ii_one_street_counterfactual_bb_per_100": [
+     5.47,
+     8.54
+    ],
+    "ii_model_expected_bb_per_100": 11.37,
+    "iii_realised_checkdown_bb_per_100": [
+     5.47,
+     8.54
+    ]
+   },
+   "all": {
+    "bets": 627,
+    "continued": 296,
+    "i_immediate": {
+     "stated": 0.758,
+     "predicted": 0.426,
+     "actual": 0.465
+    },
+    "flipped_to_check": 394,
+    "ii_one_street_counterfactual_bb_per_100": [
+     11.01,
+     14.51
+    ],
+    "ii_model_expected_bb_per_100": 24.62,
+    "iii_realised_checkdown_bb_per_100": [
+     12.84,
+     14.18
+    ]
+   }
+  }
+ }
+}
