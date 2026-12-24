@@ -1,0 +1,409 @@
+{
+ "part": "holdout",
+ "hands": 11700,
+ "decisions": 28679,
+ "allin_adj_bb_per_100": [
+  -29.7222,
+  33.0177
+ ],
+ "A_money_map": {
+  "hands": {
+   "lost": 97,
+   "won": 62
+  },
+  "net_bb_per_100": -31.9,
+  "chips_in_lost": {
+   "river: own bet/raise (value bet)": {
+    "bb_per_100": 39.3,
+    "share": 0.468
+   },
+   "turn: own bet/raise (value bet)": {
+    "bb_per_100": 16.6,
+    "share": 0.198
+   },
+   "river: call (value raise)": {
+    "bb_per_100": 9.0,
+    "share": 0.107
+   },
+   "river: own bet/raise (value raise)": {
+    "bb_per_100": 5.6,
+    "share": 0.067
+   },
+   "flop: own bet/raise (value bet)": {
+    "bb_per_100": 5.4,
+    "share": 0.065
+   },
+   "river: call (pot odds call)": {
+    "bb_per_100": 2.3,
+    "share": 0.028
+   },
+   "turn: call (pot odds call)": {
+    "bb_per_100": 1.2,
+    "share": 0.014
+   },
+   "preflop: call (pot odds call)": {
+    "bb_per_100": 1.0,
+    "share": 0.012
+   },
+   "preflop: own bet/raise (value re-raise)": {
+    "bb_per_100": 0.9,
+    "share": 0.011
+   }
+  },
+  "chips_in_won": {
+   "river: own bet/raise (value bet)": {
+    "bb_per_100": 26.2,
+    "share": 0.501
+   },
+   "turn: own bet/raise (value bet)": {
+    "bb_per_100": 9.7,
+    "share": 0.186
+   },
+   "river: call (value raise)": {
+    "bb_per_100": 4.5,
+    "share": 0.086
+   },
+   "flop: own bet/raise (value bet)": {
+    "bb_per_100": 3.0,
+    "share": 0.057
+   },
+   "turn: call (pot odds call)": {
+    "bb_per_100": 2.7,
+    "share": 0.051
+   },
+   "river: own bet/raise (value raise)": {
+    "bb_per_100": 1.4,
+    "share": 0.027
+   },
+   "flop: own bet/raise (value raise)": {
+    "bb_per_100": 1.0,
+    "share": 0.018
+   },
+   "turn: own bet/raise (value raise)": {
+    "bb_per_100": 1.0,
+    "share": 0.018
+   },
+   "river: call (pot odds call)": {
+    "bb_per_100": 0.8,
+    "share": 0.015
+   },
+   "preflop: call (pot odds call)": {
+    "bb_per_100": 0.6,
+    "share": 0.011
+   },
+   "preflop: own bet/raise (open)": {
+    "bb_per_100": 0.6,
+    "share": 0.011
+   }
+  }
+ },
+ "B_value_bets": {
+  "flop BB": {
+   "n": 1865,
+   "per_100": 15.9,
+   "slumbot_fold/call/raise": [
+    0.541,
+    0.358,
+    0.101
+   ],
+   "mean_bet_size_pot": 1.0,
+   "stated_eq": [
+    0.6689,
+    0.0056
+   ],
+   "stated_eq_when_slumbot_continues": [
+    0.6635,
+    0.0083
+   ],
+   "actual_eq_when_slumbot_continues": [
+    0.5255,
+    0.0197
+   ]
+  },
+  "flop BTN": {
+   "n": 1404,
+   "per_100": 12.0,
+   "slumbot_fold/call/raise": [
+    0.612,
+    0.341,
+    0.047
+   ],
+   "mean_bet_size_pot": 1.0,
+   "stated_eq": [
+    0.7006,
+    0.0069
+   ],
+   "stated_eq_when_slumbot_continues": [
+    0.691,
+    0.011
+   ],
+   "actual_eq_when_slumbot_continues": [
+    0.55,
+    0.0243
+   ]
+  },
+  "river BB": {
+   "n": 390,
+   "per_100": 3.3,
+   "slumbot_fold/call/raise": [
+    0.528,
+    0.372,
+    0.1
+   ],
+   "mean_bet_size_pot": 0.99,
+   "stated_eq": [
+    0.7534,
+    0.0155
+   ],
+   "stated_eq_when_slumbot_continues": [
+    0.7553,
+    0.0225
+   ],
+   "actual_eq_when_slumbot_continues": [
+    0.3967,
+    0.068
+   ]
+  },
+  "river BTN": {
+   "n": 270,
+   "per_100": 2.3,
+   "slumbot_fold/call/raise": [
+    0.53,
+    0.363,
+    0.107
+   ],
+   "mean_bet_size_pot": 0.98,
+   "stated_eq": [
+    0.7685,
+    0.0173
+   ],
+   "stated_eq_when_slumbot_continues": [
+    0.7763,
+    0.0253
+   ],
+   "actual_eq_when_slumbot_continues": [
+    0.5669,
+    0.0837
+   ]
+  },
+  "turn BB": {
+   "n": 783,
+   "per_100": 6.7,
+   "slumbot_fold/call/raise": [
+    0.478,
+    0.45,
+    0.073
+   ],
+   "mean_bet_size_pot": 1.0,
+   "stated_eq": [
+    0.7041,
+    0.0098
+   ],
+   "stated_eq_when_slumbot_continues": [
+    0.7019,
+    0.0136
+   ],
+   "actual_eq_when_slumbot_continues": [
+    0.4712,
+    0.0357
+   ]
+  },
+  "turn BTN": {
+   "n": 562,
+   "per_100": 4.8,
+   "slumbot_fold/call/raise": [
+    0.587,
+    0.359,
+    0.053
+   ],
+   "mean_bet_size_pot": 1.0,
+   "stated_eq": [
+    0.7317,
+    0.0111
+   ],
+   "stated_eq_when_slumbot_continues": [
+    0.724,
+    0.0178
+   ],
+   "actual_eq_when_slumbot_continues": [
+    0.4628,
+    0.0482
+   ]
+  }
+ },
+ "C_river_calls": {
+  "all": {
+   "n": 39,
+   "stated_eq": [
+    0.7545,
+    0.0308
+   ],
+   "price_req": [
+    0.2787,
+    0.0203
+   ],
+   "actual_win": [
+    0.359,
+    0.1392
+   ],
+   "call_value_bb_per_100": 5.5
+  },
+  "pot>=50bb": {
+   "n": 28,
+   "stated_eq": [
+    0.7814,
+    0.0375
+   ],
+   "price_req": [
+    0.281,
+    0.027
+   ],
+   "actual_win": [
+    0.3214,
+    0.1611
+   ],
+   "call_value_bb_per_100": 5.2
+  },
+  "pot<50bb": {
+   "n": 11,
+   "stated_eq": [
+    0.686,
+    0.0238
+   ],
+   "price_req": [
+    0.2726,
+    0.0229
+   ],
+   "actual_win": [
+    0.4545,
+    0.2789
+   ],
+   "call_value_bb_per_100": 0.3
+  }
+ },
+ "D_range_pit": {
+  "flop: Slumbot called 0 of our post-flop bets before this street": {
+   "n": 9996,
+   "mean_pit": 0.4353,
+   "share_top_quarter": 0.219
+  },
+  "flop: checked to / first": {
+   "n": 7584,
+   "mean_pit": 0.4335,
+   "share_top_quarter": 0.202
+  },
+  "flop: facing bet": {
+   "n": 2412,
+   "mean_pit": 0.4412,
+   "share_top_quarter": 0.272
+  },
+  "flop: qualifying large-pot hands": {
+   "n": 168,
+   "mean_pit": 0.7404,
+   "share_top_quarter": 0.661
+  },
+  "river: Slumbot called 0 of our post-flop bets before this street": {
+   "n": 784,
+   "mean_pit": 0.4469,
+   "share_top_quarter": 0.166
+  },
+  "river: Slumbot called 1 of our post-flop bets before this street": {
+   "n": 906,
+   "mean_pit": 0.5566,
+   "share_top_quarter": 0.29
+  },
+  "river: Slumbot called 2+ of our post-flop bets before this street": {
+   "n": 636,
+   "mean_pit": 0.6631,
+   "share_top_quarter": 0.475
+  },
+  "river: checked to / first": {
+   "n": 1728,
+   "mean_pit": 0.5388,
+   "share_top_quarter": 0.257
+  },
+  "river: facing bet": {
+   "n": 598,
+   "mean_pit": 0.5775,
+   "share_top_quarter": 0.42
+  },
+  "river: qualifying large-pot hands": {
+   "n": 178,
+   "mean_pit": 0.7915,
+   "share_top_quarter": 0.708
+  },
+  "turn: Slumbot called 0 of our post-flop bets before this street": {
+   "n": 2075,
+   "mean_pit": 0.445,
+   "share_top_quarter": 0.21
+  },
+  "turn: Slumbot called 1 of our post-flop bets before this street": {
+   "n": 2071,
+   "mean_pit": 0.5915,
+   "share_top_quarter": 0.351
+  },
+  "turn: checked to / first": {
+   "n": 3254,
+   "mean_pit": 0.5215,
+   "share_top_quarter": 0.257
+  },
+  "turn: facing bet": {
+   "n": 892,
+   "mean_pit": 0.5058,
+   "share_top_quarter": 0.368
+  },
+  "turn: qualifying large-pot hands": {
+   "n": 166,
+   "mean_pit": 0.7682,
+   "share_top_quarter": 0.681
+  }
+ },
+ "E_mc_equity": {
+  "n": 512,
+  "stated_minus_4000_sample": [
+   0.0044,
+   0.0032
+  ],
+  "mean_abs": 0.0283
+ },
+ "F_position": {
+  "BB": {
+   "hands": 5850,
+   "allin_adj_bb_per_100": [
+    -51.2535,
+    45.5489
+   ],
+   "large_pot_river_showdowns": 88,
+   "large_pot_bb_per_100_of_all_hands": -27.9
+  },
+  "BTN": {
+   "hands": 5850,
+   "allin_adj_bb_per_100": [
+    -8.191,
+    47.8092
+   ],
+   "large_pot_river_showdowns": 71,
+   "large_pot_bb_per_100_of_all_hands": -4.1
+  },
+  "BB facing an open": {
+   "n": 5283,
+   "fold": 0.026,
+   "call": 0.842,
+   "3bet": 0.132
+  },
+  "BB large-pot hands by pre-flop entry": {
+   "call": {
+    "hands": 66,
+    "bb_per_100": -15.5
+   },
+   "3bet": {
+    "hands": 22,
+    "bb_per_100": -12.4
+   },
+   "fold": {
+    "hands": 0,
+    "bb_per_100": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "part": "holdout",
+ "hands": 11700,
+ "allin_adj_bb_per_100": [
+  -29.7222,
+  33.0177
+ ],
+ "H1": {
+  "own_share": 0.809,
+  "call_share": 0.161,
+  "pass": true,
+  "money_map": {
+   "hands": {
+    "lost": 97,
+    "won": 62
+   },
+   "net_bb_per_100": -31.9,
+   "chips_in_lost": {
+    "river: own bet/raise (value bet)": {
+     "bb_per_100": 39.3,
+     "share": 0.468
+    },
+    "turn: own bet/raise (value bet)": {
+     "bb_per_100": 16.6,
+     "share": 0.198
+    },
+    "river: call (value raise)": {
+     "bb_per_100": 9.0,
+     "share": 0.107
+    },
+    "river: own bet/raise (value raise)": {
+     "bb_per_100": 5.6,
+     "share": 0.067
+    },
+    "flop: own bet/raise (value bet)": {
+     "bb_per_100": 5.4,
+     "share": 0.065
+    },
+    "river: call (pot odds call)": {
+     "bb_per_100": 2.3,
+     "share": 0.028
+    },
+    "turn: call (pot odds call)": {
+     "bb_per_100": 1.2,
+     "share": 0.014
+    },
+    "preflop: call (pot odds call)": {
+     "bb_per_100": 1.0,
+     "share": 0.012
+    },
+    "preflop: own bet/raise (value re-raise)": {
+     "bb_per_100": 0.9,
+     "share": 0.011
+    }
+   },
+   "chips_in_won": {
+    "river: own bet/raise (value bet)": {
+     "bb_per_100": 26.2,
+     "share": 0.501
+    },
+    "turn: own bet/raise (value bet)": {
+     "bb_per_100": 9.7,
+     "share": 0.186
+    },
+    "river: call (value raise)": {
+     "bb_per_100": 4.5,
+     "share": 0.086
+    },
+    "flop: own bet/raise (value bet)": {
+     "bb_per_100": 3.0,
+     "share": 0.057
+    },
+    "turn: call (pot odds call)": {
+     "bb_per_100": 2.7,
+     "share": 0.051
+    },
+    "river: own bet/raise (value raise)": {
+     "bb_per_100": 1.4,
+     "share": 0.027
+    },
+    "flop: own bet/raise (value raise)": {
+     "bb_per_100": 1.0,
+     "share": 0.018
+    },
+    "turn: own bet/raise (value raise)": {
+     "bb_per_100": 1.0,
+     "share": 0.018
+    },
+    "river: call (pot odds call)": {
+     "bb_per_100": 0.8,
+     "share": 0.015
+    },
+    "preflop: call (pot odds call)": {
+     "bb_per_100": 0.6,
+     "share": 0.011
+    },
+    "preflop: own bet/raise (open)": {
+     "bb_per_100": 0.6,
+     "share": 0.011
+    }
+   }
+  }
+ },
+ "H2": {
+  "n": 311,
+  "stated": [
+   0.7639,
+   0.0169
+  ],
+  "actual": [
+   0.4662,
+   0.0535
+  ],
+  "gap": 0.298,
+  "pass": false
+ },
+ "H3": {
+  "pit_no_call": 0.447,
+  "pit_2plus_calls": 0.666,
+  "n": [
+   784,
+   636
+  ],
+  "pass": true
+ },
+ "H4": {
+  "n": 512,
+  "stated_minus_4000_sample": [
+   0.0041,
+   0.0033
+  ],
+  "mean_abs": 0.0278,
+  "pass": true
+ },
+ "H5": {
+  "river_call_value_bb_per_100": 5.5,
+  "n": 39,
+  "pass": true
+ },
+ "H6": {
+  "bb_fold_to_open": 0.026,
+  "bb_large_pot": -27.9,
+  "btn_large_pot": -4.1,
+  "pass": true,
+  "position": {
+   "BB": {
+    "hands": 5850,
+    "allin_adj_bb_per_100": [
+     -51.2535,
+     45.5489
+    ],
+    "large_pot_river_showdowns": 88,
+    "large_pot_bb_per_100_of_all_hands": -27.9
+   },
+   "BTN": {
+    "hands": 5850,
+    "allin_adj_bb_per_100": [
+     -8.191,
+     47.8092
+    ],
+    "large_pot_river_showdowns": 71,
+    "large_pot_bb_per_100_of_all_hands": -4.1
+   },
+   "BB facing an open": {
+    "n": 5283,
+    "fold": 0.026,
+    "call": 0.842,
+    "3bet": 0.132
+   },
+   "BB large-pot hands by pre-flop entry": {
+    "call": {
+     "hands": 66,
+     "bb_per_100": -15.5
+    },
+    "3bet": {
+     "hands": 22,
+     "bb_per_100": -12.4
+    },
+    "fold": {
+     "hands": 0,
+     "bb_per_100": 0.0
+    }
+   }
+  }
+ }
+}
