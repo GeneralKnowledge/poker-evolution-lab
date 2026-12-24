@@ -26,7 +26,7 @@ results/s1/s1_T1-icm.json, s1_T1-payout.json. Histories: project files poker-cro
 | Payout per seat, all-in expectation | +0.087 [+0.053, +0.120] | +0.064 [+0.026, +0.104] |
 | Chips per seat (all-in adjusted bb) | **+1.64 [+0.99, +2.27]** | **+0.83 [+0.40, +1.26]** |
 | L1.1 slots' raw payout per seat, control -> variant | -0.263 -> -0.112 | -0.077 -> -0.029 |
-| Rule fired | 2,218 times (6.2 per tournament, 5% of L1.1's hands) | 2,928 (8.1 per tournament, 6%) |
+| Rule fired | 2,218 times (6.2 per tournament, 5% of L1.1's hands) | 2,928 (8.1 per tournament, 5.5%) |
 | Tournaments where it fired | 324 of 360 | 344 of 360 |
 | Tournaments whose finishing order changed | 303 of 360 | 298 of 360 |
 
@@ -34,8 +34,8 @@ Outcome: **payout and chips improve against both T1s.** By your table that is th
 games the leak matters at tournament level, not just under end-of-hand ICM. With the board estimator the
 variant closes about a third of the T1-icm gap (B: +0.230) and most of the T1-payout gap (B: +0.093).
 
-Raw and corrected estimates differ more than usual against T1-icm (+0.151 vs +0.083, a gap of roughly 2.5
-standard errors). Both are unbiased; the variant creates many more all-ins, so raw payout carries more all-in
+Raw and corrected estimates differ more than usual against T1-icm (+0.151 vs +0.083, z = 2.4 for the paired difference,
+inside RP1's |z| < 3 agreement limit). Both are unbiased; the variant creates many more all-ins, so raw payout carries more all-in
 luck. The corrected figure is the primary one, as fixed for B.
 
 ## Why this is not F1, and what it does not show
