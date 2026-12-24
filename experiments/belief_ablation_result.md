@@ -54,3 +54,16 @@ range beats the price. Button (exact): A3 +1.4 +/- 7.2, A5 +5.5 +/- 8.5; big bli
 X1 passes on the primary criterion, with the source of the gain identified. X2 passes on decision quality and is not
 shown on chips; offline data cannot resolve it (each flip is a 50-200 bb pot). A live candidate would be the general
 A3 belief, river only, heads-up only, with frequencies counted online, because A5 does not transfer.
+
+## Addendum: model-assisted chip estimate rejected; candidate replay check
+
+- `x2_model_assisted.py` integrates Slumbot's mixed response out with the A5 response model instead of using the one
+  sample that happened. It gave +23.4 +/- 8.8 bb/100 held-out (dev +21.9 +/- 9.0). Rejected: at exactly those spots the
+  model predicts Slumbot continues 51% of the time but it continued 45%, so the model under-values the bet line by
+  8.6 +/- 5.3 bb per spot held-out (`x2_model_bias_check.py`). Well calibrated over all responses is not calibrated at
+  the spots a rule selects. The realised estimate (+4.9 +/- 11.2) stands.
+- Candidate `e1b_hu_rb` (`poker/agents/l1_riverbelief.py`, general belief, rates counted online, check-down EV rule)
+  replayed through all 20,000 logged seed-423 hands: 48,543 of 49,061 decisions identical to L1.1; the other 518 are
+  all belief checks (of 1,061 heads-up river value-bet spots, 49%). `results/external/slumbot/x3_replay_check_423.json`.
+- Power: a 20,000-hand live run of the candidate is +/-26 bb/100 alone and about +/-37 against L1.1's earlier run, far
+  wider than a 5-10 bb/100 effect.

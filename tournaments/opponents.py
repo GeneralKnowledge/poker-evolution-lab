@@ -109,6 +109,9 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base == "e1b_hu_sc":  # candidate C3: stack-aware response to a pre-flop shove (ICM, push/fold range prior)
         from poker.agents.l1_shovecall import ShoveCallAgent
         return ShoveCallAgent(seed, scale=float(args) if args else 1.0)
+    if base == "e1b_hu_rb":  # candidate X3: hand-level belief test on heads-up river value bets on top of L1.1
+        from poker.agents.l1_riverbelief import RiverBeliefAgent
+        return RiverBeliefAgent(seed)
     if base == "e1b_hu_ar":  # candidate P1: opponent-conditioned post-flop shove ranges on top of L1.1
         from poker.agents.l1_allinrange import AllinRangeAgent
         return AllinRangeAgent(seed, min_size=float(args) if args else 0.0)

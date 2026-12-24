@@ -1,0 +1,5230 @@
+{
+ "decisions": 49061,
+ "identical": 48543,
+ "belief_checks": 518,
+ "spots": 1061,
+ "online_rates_slumbot": {
+  "1:0": [
+   10,
+   0.9,
+   0.0
+  ],
+  "1:1": [
+   2434,
+   0.634,
+   0.139
+  ],
+  "1:2": [
+   5537,
+   0.437,
+   0.081
+  ],
+  "2:1": [
+   860,
+   0.679,
+   0.093
+  ],
+  "2:2": [
+   2315,
+   0.485,
+   0.063
+  ],
+  "3:0": [
+   10,
+   0.6,
+   0.0
+  ],
+  "3:1": [
+   402,
+   0.657,
+   0.132
+  ],
+  "3:2": [
+   1074,
+   0.466,
+   0.092
+  ]
+ },
+ "flips": [
+  {
+   "hand": 74,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.348,
+   "rb_eq_cont": 0.066,
+   "rb_cont": 0.478,
+   "rb_ev_bet": 499,
+   "rb_ev_check": 1251
+  },
+  {
+   "hand": 116,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.467,
+   "rb_eq_cont": 0.174,
+   "rb_cont": 0.52,
+   "rb_ev_bet": 278,
+   "rb_ev_check": 561
+  },
+  {
+   "hand": 122,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.266,
+   "rb_eq_cont": 0.043,
+   "rb_cont": 0.538,
+   "rb_ev_bet": -6,
+   "rb_ev_check": 212
+  },
+  {
+   "hand": 124,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.243,
+   "rb_eq_cont": 0.061,
+   "rb_cont": 0.519,
+   "rb_ev_bet": 207,
+   "rb_ev_check": 874
+  },
+  {
+   "hand": 310,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.218,
+   "rb_eq_cont": 0.028,
+   "rb_cont": 0.484,
+   "rb_ev_bet": 58,
+   "rb_ev_check": 174
+  },
+  {
+   "hand": 330,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.61,
+   "rb_eq_cont": 0.301,
+   "rb_cont": 0.455,
+   "rb_ev_bet": 401,
+   "rb_ev_check": 488
+  },
+  {
+   "hand": 416,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.623,
+   "rb_eq_cont": 0.274,
+   "rb_cont": 0.429,
+   "rb_ev_bet": 1785,
+   "rb_ev_check": 2244
+  },
+  {
+   "hand": 485,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.717,
+   "rb_eq_cont": 0.412,
+   "rb_cont": 0.432,
+   "rb_ev_bet": 1004,
+   "rb_ev_check": 1075
+  },
+  {
+   "hand": 709,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.612,
+   "rb_eq_cont": 0.386,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 2734,
+   "rb_ev_check": 2753
+  },
+  {
+   "hand": 748,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.239,
+   "rb_eq_cont": 0.061,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 537,
+   "rb_ev_check": 862
+  },
+  {
+   "hand": 768,
+   "me": 0,
+   "winnings": 6300,
+   "rb_eq_all": 0.302,
+   "rb_eq_cont": 0.105,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 2229,
+   "rb_ev_check": 3804
+  },
+  {
+   "hand": 774,
+   "me": 0,
+   "winnings": 700,
+   "rb_eq_all": 0.485,
+   "rb_eq_cont": 0.135,
+   "rb_cont": 0.46,
+   "rb_ev_bet": 372,
+   "rb_ev_check": 678
+  },
+  {
+   "hand": 860,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.508,
+   "rb_eq_cont": 0.272,
+   "rb_cont": 0.444,
+   "rb_ev_bet": 1705,
+   "rb_ev_check": 1831
+  },
+  {
+   "hand": 902,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.373,
+   "rb_eq_cont": 0.058,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 162,
+   "rb_ev_check": 448
+  },
+  {
+   "hand": 908,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.5,
+   "rb_eq_cont": 0.254,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 508,
+   "rb_ev_check": 599
+  },
+  {
+   "hand": 964,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.586,
+   "rb_eq_cont": 0.248,
+   "rb_cont": 0.459,
+   "rb_ev_bet": 169,
+   "rb_ev_check": 235
+  },
+  {
+   "hand": 1013,
+   "me": 1,
+   "winnings": 3000,
+   "rb_eq_all": 0.42,
+   "rb_eq_cont": 0.143,
+   "rb_cont": 0.453,
+   "rb_ev_bet": 1727,
+   "rb_ev_check": 2521
+  },
+  {
+   "hand": 1026,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.698,
+   "rb_eq_cont": 0.377,
+   "rb_cont": 0.446,
+   "rb_ev_bet": 245,
+   "rb_ev_check": 279
+  },
+  {
+   "hand": 1062,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.193,
+   "rb_eq_cont": 0.037,
+   "rb_cont": 0.456,
+   "rb_ev_bet": 502,
+   "rb_ev_check": 694
+  },
+  {
+   "hand": 1080,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.186,
+   "rb_eq_cont": 0.035,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 436,
+   "rb_ev_check": 670
+  },
+  {
+   "hand": 1088,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.209,
+   "rb_eq_cont": 0.07,
+   "rb_cont": 0.457,
+   "rb_ev_bet": 652,
+   "rb_ev_check": 752
+  },
+  {
+   "hand": 1089,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.261,
+   "rb_eq_cont": 0.091,
+   "rb_cont": 0.451,
+   "rb_ev_bet": 998,
+   "rb_ev_check": 1173
+  },
+  {
+   "hand": 1095,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.267,
+   "rb_eq_cont": 0.048,
+   "rb_cont": 0.444,
+   "rb_ev_bet": 789,
+   "rb_ev_check": 1203
+  },
+  {
+   "hand": 1098,
+   "me": 0,
+   "winnings": 3600,
+   "rb_eq_all": 0.384,
+   "rb_eq_cont": 0.121,
+   "rb_cont": 0.452,
+   "rb_ev_bet": 625,
+   "rb_ev_check": 921
+  },
+  {
+   "hand": 1200,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.398,
+   "rb_eq_cont": 0.123,
+   "rb_cont": 0.461,
+   "rb_ev_bet": 199,
+   "rb_ev_check": 318
+  },
+  {
+   "hand": 1239,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.575,
+   "rb_eq_cont": 0.214,
+   "rb_cont": 0.456,
+   "rb_ev_bet": 1145,
+   "rb_ev_check": 1726
+  },
+  {
+   "hand": 1271,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.611,
+   "rb_eq_cont": 0.311,
+   "rb_cont": 0.457,
+   "rb_ev_bet": 770,
+   "rb_ev_check": 916
+  },
+  {
+   "hand": 1310,
+   "me": 0,
+   "winnings": -20000,
+   "rb_eq_all": 0.406,
+   "rb_eq_cont": 0.203,
+   "rb_cont": 0.451,
+   "rb_ev_bet": 4398,
+   "rb_ev_check": 5110
+  },
+  {
+   "hand": 1420,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.378,
+   "rb_eq_cont": 0.133,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 926,
+   "rb_ev_check": 1359
+  },
+  {
+   "hand": 1452,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.521,
+   "rb_eq_cont": 0.218,
+   "rb_cont": 0.459,
+   "rb_ev_bet": 1377,
+   "rb_ev_check": 1875
+  },
+  {
+   "hand": 1476,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.478,
+   "rb_eq_cont": 0.179,
+   "rb_cont": 0.453,
+   "rb_ev_bet": 808,
+   "rb_ev_check": 1148
+  },
+  {
+   "hand": 1509,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.405,
+   "rb_eq_cont": 0.204,
+   "rb_cont": 0.443,
+   "rb_ev_bet": 1730,
+   "rb_ev_check": 1823
+  },
+  {
+   "hand": 1671,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.612,
+   "rb_eq_cont": 0.262,
+   "rb_cont": 0.452,
+   "rb_ev_bet": 226,
+   "rb_ev_check": 306
+  },
+  {
+   "hand": 1700,
+   "me": 0,
+   "winnings": 7200,
+   "rb_eq_all": 0.232,
+   "rb_eq_cont": 0.07,
+   "rb_cont": 0.458,
+   "rb_ev_bet": 3223,
+   "rb_ev_check": 3341
+  },
+  {
+   "hand": 1706,
+   "me": 0,
+   "winnings": 4200,
+   "rb_eq_all": 0.52,
+   "rb_eq_cont": 0.252,
+   "rb_cont": 0.454,
+   "rb_ev_bet": 3660,
+   "rb_ev_check": 4365
+  },
+  {
+   "hand": 1763,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.225,
+   "rb_eq_cont": 0.055,
+   "rb_cont": 0.45,
+   "rb_ev_bet": 785,
+   "rb_ev_check": 1013
+  },
+  {
+   "hand": 1804,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.309,
+   "rb_eq_cont": 0.145,
+   "rb_cont": 0.447,
+   "rb_ev_bet": 1082,
+   "rb_ev_check": 1114
+  },
+  {
+   "hand": 1831,
+   "me": 1,
+   "winnings": -1500,
+   "rb_eq_all": 0.607,
+   "rb_eq_cont": 0.289,
+   "rb_cont": 0.442,
+   "rb_ev_bet": 499,
+   "rb_ev_check": 607
+  },
+  {
+   "hand": 1834,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.154,
+   "rb_eq_cont": 0.033,
+   "rb_cont": 0.448,
+   "rb_ev_bet": 537,
+   "rb_ev_check": 553
+  },
+  {
+   "hand": 2144,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.387,
+   "rb_eq_cont": 0.13,
+   "rb_cont": 0.45,
+   "rb_ev_bet": 990,
+   "rb_ev_check": 1392
+  },
+  {
+   "hand": 2181,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.626,
+   "rb_eq_cont": 0.326,
+   "rb_cont": 0.442,
+   "rb_ev_bet": 547,
+   "rb_ev_check": 626
+  },
+  {
+   "hand": 2316,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.63,
+   "rb_eq_cont": 0.277,
+   "rb_cont": 0.444,
+   "rb_ev_bet": 192,
+   "rb_ev_check": 252
+  },
+  {
+   "hand": 2364,
+   "me": 0,
+   "winnings": -20000,
+   "rb_eq_all": 0.243,
+   "rb_eq_cont": 0.087,
+   "rb_cont": 0.589,
+   "rb_ev_bet": 5082,
+   "rb_ev_check": 5113
+  },
+  {
+   "hand": 2380,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.573,
+   "rb_eq_cont": 0.204,
+   "rb_cont": 0.445,
+   "rb_ev_bet": 153,
+   "rb_ev_check": 229
+  },
+  {
+   "hand": 2458,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.238,
+   "rb_eq_cont": 0.025,
+   "rb_cont": 0.435,
+   "rb_ev_bet": 193,
+   "rb_ev_check": 285
+  },
+  {
+   "hand": 2488,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.274,
+   "rb_eq_cont": 0.051,
+   "rb_cont": 0.432,
+   "rb_ev_bet": 727,
+   "rb_ev_check": 985
+  },
+  {
+   "hand": 2522,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.316,
+   "rb_eq_cont": 0.086,
+   "rb_cont": 0.437,
+   "rb_ev_bet": 287,
+   "rb_ev_check": 379
+  },
+  {
+   "hand": 2550,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.541,
+   "rb_eq_cont": 0.195,
+   "rb_cont": 0.433,
+   "rb_ev_bet": 465,
+   "rb_ev_check": 649
+  },
+  {
+   "hand": 2664,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.586,
+   "rb_eq_cont": 0.231,
+   "rb_cont": 0.447,
+   "rb_ev_bet": 500,
+   "rb_ev_check": 703
+  },
+  {
+   "hand": 2681,
+   "me": 1,
+   "winnings": -2250,
+   "rb_eq_all": 0.32,
+   "rb_eq_cont": 0.058,
+   "rb_cont": 0.455,
+   "rb_ev_bet": 254,
+   "rb_ev_check": 479
+  },
+  {
+   "hand": 2698,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.421,
+   "rb_eq_cont": 0.095,
+   "rb_cont": 0.459,
+   "rb_ev_bet": 762,
+   "rb_ev_check": 1515
+  },
+  {
+   "hand": 2699,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.645,
+   "rb_eq_cont": 0.336,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 1622,
+   "rb_ev_check": 1936
+  },
+  {
+   "hand": 2787,
+   "me": 1,
+   "winnings": 4500,
+   "rb_eq_all": 0.589,
+   "rb_eq_cont": 0.325,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 1548,
+   "rb_ev_check": 1766
+  },
+  {
+   "hand": 2795,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.302,
+   "rb_eq_cont": 0.123,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 1008,
+   "rb_ev_check": 1360
+  },
+  {
+   "hand": 2799,
+   "me": 1,
+   "winnings": -1500,
+   "rb_eq_all": 0.652,
+   "rb_eq_cont": 0.363,
+   "rb_cont": 0.479,
+   "rb_ev_bet": 564,
+   "rb_ev_check": 652
+  },
+  {
+   "hand": 2806,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.233,
+   "rb_eq_cont": 0.045,
+   "rb_cont": 0.483,
+   "rb_ev_bet": 357,
+   "rb_ev_check": 840
+  },
+  {
+   "hand": 2812,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.238,
+   "rb_eq_cont": 0.068,
+   "rb_cont": 0.479,
+   "rb_ev_bet": 500,
+   "rb_ev_check": 857
+  },
+  {
+   "hand": 2813,
+   "me": 1,
+   "winnings": -1500,
+   "rb_eq_all": 0.411,
+   "rb_eq_cont": 0.11,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 205,
+   "rb_ev_check": 411
+  },
+  {
+   "hand": 2886,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.213,
+   "rb_eq_cont": 0.081,
+   "rb_cont": 0.49,
+   "rb_ev_bet": 498,
+   "rb_ev_check": 766
+  },
+  {
+   "hand": 2915,
+   "me": 1,
+   "winnings": -4500,
+   "rb_eq_all": 0.667,
+   "rb_eq_cont": 0.432,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 1986,
+   "rb_ev_check": 2000
+  },
+  {
+   "hand": 2920,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.301,
+   "rb_eq_cont": 0.112,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 722,
+   "rb_ev_check": 1082
+  },
+  {
+   "hand": 2958,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.107,
+   "rb_eq_cont": 0.021,
+   "rb_cont": 0.484,
+   "rb_ev_bet": 223,
+   "rb_ev_check": 386
+  },
+  {
+   "hand": 2960,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.593,
+   "rb_eq_cont": 0.336,
+   "rb_cont": 0.487,
+   "rb_ev_bet": 1861,
+   "rb_ev_check": 2136
+  },
+  {
+   "hand": 3037,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.66,
+   "rb_eq_cont": 0.418,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 2883,
+   "rb_ev_check": 2972
+  },
+  {
+   "hand": 3079,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.399,
+   "rb_eq_cont": 0.155,
+   "rb_cont": 0.482,
+   "rb_ev_bet": 1174,
+   "rb_ev_check": 1796
+  },
+  {
+   "hand": 3125,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.571,
+   "rb_eq_cont": 0.335,
+   "rb_cont": 0.479,
+   "rb_ev_bet": 1569,
+   "rb_ev_check": 1712
+  },
+  {
+   "hand": 3163,
+   "me": 1,
+   "winnings": 9000,
+   "rb_eq_all": 0.502,
+   "rb_eq_cont": 0.32,
+   "rb_cont": 0.607,
+   "rb_ev_bet": 8160,
+   "rb_ev_check": 9042
+  },
+  {
+   "hand": 3290,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.385,
+   "rb_eq_cont": 0.064,
+   "rb_cont": 0.482,
+   "rb_ev_bet": 154,
+   "rb_ev_check": 462
+  },
+  {
+   "hand": 3361,
+   "me": 1,
+   "winnings": 500,
+   "rb_eq_all": 0.448,
+   "rb_eq_cont": 0.133,
+   "rb_cont": 0.486,
+   "rb_ev_bet": 222,
+   "rb_ev_check": 448
+  },
+  {
+   "hand": 3417,
+   "me": 1,
+   "winnings": 6750,
+   "rb_eq_all": 0.547,
+   "rb_eq_cont": 0.325,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 6965,
+   "rb_ev_check": 7380
+  },
+  {
+   "hand": 3454,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.23,
+   "rb_eq_cont": 0.03,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 351,
+   "rb_ev_check": 827
+  },
+  {
+   "hand": 3490,
+   "me": 0,
+   "winnings": -1200,
+   "rb_eq_all": 0.655,
+   "rb_eq_cont": 0.375,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 471,
+   "rb_ev_check": 524
+  },
+  {
+   "hand": 3500,
+   "me": 0,
+   "winnings": -600,
+   "rb_eq_all": 0.574,
+   "rb_eq_cont": 0.244,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 160,
+   "rb_ev_check": 230
+  },
+  {
+   "hand": 3506,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.343,
+   "rb_eq_cont": 0.154,
+   "rb_cont": 0.478,
+   "rb_ev_bet": 950,
+   "rb_ev_check": 1237
+  },
+  {
+   "hand": 3574,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.155,
+   "rb_eq_cont": 0.022,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 287,
+   "rb_ev_check": 559
+  },
+  {
+   "hand": 3586,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.528,
+   "rb_eq_cont": 0.245,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 477,
+   "rb_ev_check": 633
+  },
+  {
+   "hand": 3590,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.546,
+   "rb_eq_cont": 0.214,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 286,
+   "rb_ev_check": 437
+  },
+  {
+   "hand": 3624,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.096,
+   "rb_eq_cont": 0.012,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 270,
+   "rb_ev_check": 345
+  },
+  {
+   "hand": 3696,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.473,
+   "rb_eq_cont": 0.176,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 1089,
+   "rb_ev_check": 1703
+  },
+  {
+   "hand": 3717,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.404,
+   "rb_eq_cont": 0.167,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 1334,
+   "rb_ev_check": 1818
+  },
+  {
+   "hand": 3804,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.546,
+   "rb_eq_cont": 0.316,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 1821,
+   "rb_ev_check": 1966
+  },
+  {
+   "hand": 3898,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.545,
+   "rb_eq_cont": 0.25,
+   "rb_cont": 0.478,
+   "rb_ev_bet": 322,
+   "rb_ev_check": 436
+  },
+  {
+   "hand": 3948,
+   "me": 0,
+   "winnings": 10800,
+   "rb_eq_all": 0.149,
+   "rb_eq_cont": 0.05,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 927,
+   "rb_ev_check": 1074
+  },
+  {
+   "hand": 3973,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.206,
+   "rb_eq_cont": 0.046,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 551,
+   "rb_ev_check": 929
+  },
+  {
+   "hand": 3987,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.654,
+   "rb_eq_cont": 0.4,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 931,
+   "rb_ev_check": 981
+  },
+  {
+   "hand": 4038,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.107,
+   "rb_eq_cont": 0.017,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 289,
+   "rb_ev_check": 387
+  },
+  {
+   "hand": 4069,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.572,
+   "rb_eq_cont": 0.32,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 2281,
+   "rb_ev_check": 2575
+  },
+  {
+   "hand": 4072,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.233,
+   "rb_eq_cont": 0.061,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 511,
+   "rb_ev_check": 837
+  },
+  {
+   "hand": 4076,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.386,
+   "rb_eq_cont": 0.078,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 195,
+   "rb_ev_check": 463
+  },
+  {
+   "hand": 4149,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.697,
+   "rb_eq_cont": 0.43,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 2996,
+   "rb_ev_check": 3137
+  },
+  {
+   "hand": 4162,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.203,
+   "rb_eq_cont": 0.055,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 475,
+   "rb_ev_check": 732
+  },
+  {
+   "hand": 4190,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.394,
+   "rb_eq_cont": 0.072,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 192,
+   "rb_ev_check": 472
+  },
+  {
+   "hand": 4268,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.504,
+   "rb_eq_cont": 0.253,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 1495,
+   "rb_ev_check": 1816
+  },
+  {
+   "hand": 4298,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.13,
+   "rb_eq_cont": 0.01,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 244,
+   "rb_ev_check": 470
+  },
+  {
+   "hand": 4324,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.35,
+   "rb_eq_cont": 0.063,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 166,
+   "rb_ev_check": 420
+  },
+  {
+   "hand": 4329,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.512,
+   "rb_eq_cont": 0.244,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 1796,
+   "rb_ev_check": 2306
+  },
+  {
+   "hand": 4389,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.512,
+   "rb_eq_cont": 0.243,
+   "rb_cont": 0.478,
+   "rb_ev_bet": 588,
+   "rb_ev_check": 768
+  },
+  {
+   "hand": 4458,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.379,
+   "rb_eq_cont": 0.097,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 640,
+   "rb_ev_check": 1366
+  },
+  {
+   "hand": 4460,
+   "me": 0,
+   "winnings": -1200,
+   "rb_eq_all": 0.642,
+   "rb_eq_cont": 0.331,
+   "rb_cont": 0.479,
+   "rb_ev_bet": 414,
+   "rb_ev_check": 514
+  },
+  {
+   "hand": 4468,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.222,
+   "rb_eq_cont": 0.034,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 315,
+   "rb_ev_check": 799
+  },
+  {
+   "hand": 4472,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.222,
+   "rb_eq_cont": 0.051,
+   "rb_cont": 0.483,
+   "rb_ev_bet": 388,
+   "rb_ev_check": 797
+  },
+  {
+   "hand": 4480,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.285,
+   "rb_eq_cont": 0.154,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 937,
+   "rb_ev_check": 1027
+  },
+  {
+   "hand": 4484,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.397,
+   "rb_eq_cont": 0.226,
+   "rb_cont": 0.483,
+   "rb_ev_bet": 1300,
+   "rb_ev_check": 1430
+  },
+  {
+   "hand": 4496,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.4,
+   "rb_eq_cont": 0.124,
+   "rb_cont": 0.488,
+   "rb_ev_bet": 743,
+   "rb_ev_check": 1439
+  },
+  {
+   "hand": 4498,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.178,
+   "rb_eq_cont": 0.022,
+   "rb_cont": 0.49,
+   "rb_ev_bet": 192,
+   "rb_ev_check": 641
+  },
+  {
+   "hand": 4500,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.449,
+   "rb_eq_cont": 0.155,
+   "rb_cont": 0.486,
+   "rb_ev_bet": 306,
+   "rb_ev_check": 539
+  },
+  {
+   "hand": 4516,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.367,
+   "rb_eq_cont": 0.128,
+   "rb_cont": 0.486,
+   "rb_ev_bet": 772,
+   "rb_ev_check": 1320
+  },
+  {
+   "hand": 4521,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.48,
+   "rb_eq_cont": 0.237,
+   "rb_cont": 0.488,
+   "rb_ev_bet": 1672,
+   "rb_ev_check": 2161
+  },
+  {
+   "hand": 4531,
+   "me": 1,
+   "winnings": 0,
+   "rb_eq_all": 0.637,
+   "rb_eq_cont": 0.4,
+   "rb_cont": 0.486,
+   "rb_ev_bet": 2751,
+   "rb_ev_check": 2864
+  },
+  {
+   "hand": 4563,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.636,
+   "rb_eq_cont": 0.412,
+   "rb_cont": 0.49,
+   "rb_ev_bet": 2816,
+   "rb_ev_check": 2863
+  },
+  {
+   "hand": 4666,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.643,
+   "rb_eq_cont": 0.334,
+   "rb_cont": 0.496,
+   "rb_ev_bet": 202,
+   "rb_ev_check": 257
+  },
+  {
+   "hand": 4758,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.109,
+   "rb_eq_cont": 0.018,
+   "rb_cont": 0.49,
+   "rb_ev_bet": 167,
+   "rb_ev_check": 393
+  },
+  {
+   "hand": 4804,
+   "me": 0,
+   "winnings": 5400,
+   "rb_eq_all": 0.501,
+   "rb_eq_cont": 0.288,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 1635,
+   "rb_ev_check": 1805
+  },
+  {
+   "hand": 4873,
+   "me": 1,
+   "winnings": -2250,
+   "rb_eq_all": 0.291,
+   "rb_eq_cont": 0.05,
+   "rb_cont": 0.483,
+   "rb_ev_bet": 158,
+   "rb_ev_check": 436
+  },
+  {
+   "hand": 4874,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.135,
+   "rb_eq_cont": 0.024,
+   "rb_cont": 0.485,
+   "rb_ev_bet": 230,
+   "rb_ev_check": 485
+  },
+  {
+   "hand": 4890,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.662,
+   "rb_eq_cont": 0.364,
+   "rb_cont": 0.484,
+   "rb_ev_bet": 224,
+   "rb_ev_check": 265
+  },
+  {
+   "hand": 4915,
+   "me": 1,
+   "winnings": 6750,
+   "rb_eq_all": 0.543,
+   "rb_eq_cont": 0.289,
+   "rb_cont": 0.485,
+   "rb_ev_bet": 2026,
+   "rb_ev_check": 2445
+  },
+  {
+   "hand": 4927,
+   "me": 1,
+   "winnings": 6750,
+   "rb_eq_all": 0.462,
+   "rb_eq_cont": 0.215,
+   "rb_cont": 0.487,
+   "rb_ev_bet": 1529,
+   "rb_ev_check": 2078
+  },
+  {
+   "hand": 4937,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.313,
+   "rb_eq_cont": 0.039,
+   "rb_cont": 0.489,
+   "rb_ev_bet": 120,
+   "rb_ev_check": 469
+  },
+  {
+   "hand": 4938,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.487,
+   "rb_eq_cont": 0.193,
+   "rb_cont": 0.487,
+   "rb_ev_bet": 739,
+   "rb_ev_check": 1170
+  },
+  {
+   "hand": 5030,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.53,
+   "rb_eq_cont": 0.184,
+   "rb_cont": 0.482,
+   "rb_ev_bet": 241,
+   "rb_ev_check": 424
+  },
+  {
+   "hand": 5044,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.402,
+   "rb_eq_cont": 0.155,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 315,
+   "rb_ev_check": 483
+  },
+  {
+   "hand": 5098,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.299,
+   "rb_eq_cont": 0.131,
+   "rb_cont": 0.479,
+   "rb_ev_bet": 827,
+   "rb_ev_check": 1075
+  },
+  {
+   "hand": 5108,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.465,
+   "rb_eq_cont": 0.168,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 1008,
+   "rb_ev_check": 1675
+  },
+  {
+   "hand": 5110,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.302,
+   "rb_eq_cont": 0.08,
+   "rb_cont": 0.479,
+   "rb_ev_bet": 561,
+   "rb_ev_check": 1087
+  },
+  {
+   "hand": 5143,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.669,
+   "rb_eq_cont": 0.427,
+   "rb_cont": 0.478,
+   "rb_ev_bet": 2954,
+   "rb_ev_check": 3009
+  },
+  {
+   "hand": 5190,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.527,
+   "rb_eq_cont": 0.172,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 237,
+   "rb_ev_check": 421
+  },
+  {
+   "hand": 5214,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.465,
+   "rb_eq_cont": 0.252,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 1490,
+   "rb_ev_check": 1675
+  },
+  {
+   "hand": 5307,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.177,
+   "rb_eq_cont": 0.041,
+   "rb_cont": 0.477,
+   "rb_ev_bet": 472,
+   "rb_ev_check": 798
+  },
+  {
+   "hand": 5346,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.497,
+   "rb_eq_cont": 0.157,
+   "rb_cont": 0.478,
+   "rb_ev_bet": 215,
+   "rb_ev_check": 398
+  },
+  {
+   "hand": 5359,
+   "me": 1,
+   "winnings": -20000,
+   "rb_eq_all": 0.455,
+   "rb_eq_cont": 0.254,
+   "rb_cont": 0.642,
+   "rb_ev_bet": 5908,
+   "rb_ev_check": 8184
+  },
+  {
+   "hand": 5385,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.483,
+   "rb_eq_cont": 0.213,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 1601,
+   "rb_ev_check": 2171
+  },
+  {
+   "hand": 5390,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.32,
+   "rb_eq_cont": 0.068,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 351,
+   "rb_ev_check": 769
+  },
+  {
+   "hand": 5520,
+   "me": 0,
+   "winnings": -20000,
+   "rb_eq_all": 0.438,
+   "rb_eq_cont": 0.219,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 4337,
+   "rb_ev_check": 5524
+  },
+  {
+   "hand": 5570,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.317,
+   "rb_eq_cont": 0.095,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 683,
+   "rb_ev_check": 1140
+  },
+  {
+   "hand": 5592,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.479,
+   "rb_eq_cont": 0.167,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 353,
+   "rb_ev_check": 574
+  },
+  {
+   "hand": 5610,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.243,
+   "rb_eq_cont": 0.113,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 778,
+   "rb_ev_check": 875
+  },
+  {
+   "hand": 5698,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.374,
+   "rb_eq_cont": 0.124,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 181,
+   "rb_ev_check": 299
+  },
+  {
+   "hand": 5749,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.576,
+   "rb_eq_cont": 0.3,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 720,
+   "rb_ev_check": 864
+  },
+  {
+   "hand": 5771,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.343,
+   "rb_eq_cont": 0.133,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 1102,
+   "rb_ev_check": 1544
+  },
+  {
+   "hand": 5871,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.458,
+   "rb_eq_cont": 0.225,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 1695,
+   "rb_ev_check": 2059
+  },
+  {
+   "hand": 5879,
+   "me": 1,
+   "winnings": 250,
+   "rb_eq_all": 0.572,
+   "rb_eq_cont": 0.228,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 189,
+   "rb_ev_check": 286
+  },
+  {
+   "hand": 5880,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.392,
+   "rb_eq_cont": 0.083,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 141,
+   "rb_ev_check": 313
+  },
+  {
+   "hand": 5912,
+   "me": 0,
+   "winnings": 0,
+   "rb_eq_all": 0.698,
+   "rb_eq_cont": 0.44,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 544,
+   "rb_ev_check": 558
+  },
+  {
+   "hand": 5915,
+   "me": 1,
+   "winnings": 4500,
+   "rb_eq_all": 0.44,
+   "rb_eq_cont": 0.197,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 3026,
+   "rb_ev_check": 3959
+  },
+  {
+   "hand": 5965,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.431,
+   "rb_eq_cont": 0.158,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 1284,
+   "rb_ev_check": 1939
+  },
+  {
+   "hand": 6047,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.437,
+   "rb_eq_cont": 0.169,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1370,
+   "rb_ev_check": 1965
+  },
+  {
+   "hand": 6062,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.702,
+   "rb_eq_cont": 0.448,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 1665,
+   "rb_ev_check": 1684
+  },
+  {
+   "hand": 6140,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.501,
+   "rb_eq_cont": 0.219,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1355,
+   "rb_ev_check": 1804
+  },
+  {
+   "hand": 6160,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.685,
+   "rb_eq_cont": 0.427,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 2391,
+   "rb_ev_check": 2466
+  },
+  {
+   "hand": 6292,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.392,
+   "rb_eq_cont": 0.1,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 248,
+   "rb_ev_check": 470
+  },
+  {
+   "hand": 6338,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.544,
+   "rb_eq_cont": 0.298,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1748,
+   "rb_ev_check": 1957
+  },
+  {
+   "hand": 6381,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.339,
+   "rb_eq_cont": 0.063,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 228,
+   "rb_ev_check": 509
+  },
+  {
+   "hand": 6382,
+   "me": 0,
+   "winnings": -1200,
+   "rb_eq_all": 0.522,
+   "rb_eq_cont": 0.159,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 231,
+   "rb_ev_check": 417
+  },
+  {
+   "hand": 6389,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.696,
+   "rb_eq_cont": 0.418,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 325,
+   "rb_ev_check": 348
+  },
+  {
+   "hand": 6417,
+   "me": 1,
+   "winnings": 250,
+   "rb_eq_all": 0.685,
+   "rb_eq_cont": 0.391,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 306,
+   "rb_ev_check": 343
+  },
+  {
+   "hand": 6422,
+   "me": 0,
+   "winnings": -6300,
+   "rb_eq_all": 0.45,
+   "rb_eq_cont": 0.153,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 1169,
+   "rb_ev_check": 1892
+  },
+  {
+   "hand": 6473,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.545,
+   "rb_eq_cont": 0.319,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 2300,
+   "rb_ev_check": 2451
+  },
+  {
+   "hand": 6479,
+   "me": 1,
+   "winnings": -2250,
+   "rb_eq_all": 0.444,
+   "rb_eq_cont": 0.1,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 300,
+   "rb_ev_check": 666
+  },
+  {
+   "hand": 6483,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.658,
+   "rb_eq_cont": 0.355,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 1675,
+   "rb_ev_check": 1975
+  },
+  {
+   "hand": 6497,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.351,
+   "rb_eq_cont": 0.08,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 261,
+   "rb_ev_check": 527
+  },
+  {
+   "hand": 6571,
+   "me": 1,
+   "winnings": -1500,
+   "rb_eq_all": 0.651,
+   "rb_eq_cont": 0.327,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 523,
+   "rb_ev_check": 651
+  },
+  {
+   "hand": 6590,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.644,
+   "rb_eq_cont": 0.375,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 471,
+   "rb_ev_check": 515
+  },
+  {
+   "hand": 6694,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.567,
+   "rb_eq_cont": 0.333,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 1919,
+   "rb_ev_check": 2040
+  },
+  {
+   "hand": 6698,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.392,
+   "rb_eq_cont": 0.131,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 297,
+   "rb_ev_check": 471
+  },
+  {
+   "hand": 6729,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.669,
+   "rb_eq_cont": 0.371,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 584,
+   "rb_ev_check": 669
+  },
+  {
+   "hand": 6736,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.487,
+   "rb_eq_cont": 0.186,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 1156,
+   "rb_ev_check": 1753
+  },
+  {
+   "hand": 6744,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.367,
+   "rb_eq_cont": 0.117,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 270,
+   "rb_ev_check": 440
+  },
+  {
+   "hand": 6746,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.664,
+   "rb_eq_cont": 0.398,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 2231,
+   "rb_ev_check": 2392
+  },
+  {
+   "hand": 6750,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.672,
+   "rb_eq_cont": 0.364,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 229,
+   "rb_ev_check": 269
+  },
+  {
+   "hand": 6773,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.568,
+   "rb_eq_cont": 0.348,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 2471,
+   "rb_ev_check": 2558
+  },
+  {
+   "hand": 6844,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.441,
+   "rb_eq_cont": 0.244,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 1437,
+   "rb_ev_check": 1589
+  },
+  {
+   "hand": 6918,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.333,
+   "rb_eq_cont": 0.118,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 795,
+   "rb_ev_check": 1198
+  },
+  {
+   "hand": 6956,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.593,
+   "rb_eq_cont": 0.296,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 572,
+   "rb_ev_check": 712
+  },
+  {
+   "hand": 6959,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.462,
+   "rb_eq_cont": 0.234,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 1739,
+   "rb_ev_check": 2080
+  },
+  {
+   "hand": 6986,
+   "me": 0,
+   "winnings": 20000,
+   "rb_eq_all": 0.238,
+   "rb_eq_cont": 0.071,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 1542,
+   "rb_ev_check": 2994
+  },
+  {
+   "hand": 7010,
+   "me": 0,
+   "winnings": -6300,
+   "rb_eq_all": 0.348,
+   "rb_eq_cont": 0.071,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 649,
+   "rb_ev_check": 1460
+  },
+  {
+   "hand": 7041,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.28,
+   "rb_eq_cont": 0.095,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 859,
+   "rb_ev_check": 1258
+  },
+  {
+   "hand": 7077,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.257,
+   "rb_eq_cont": 0.034,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 163,
+   "rb_ev_check": 385
+  },
+  {
+   "hand": 7084,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.219,
+   "rb_eq_cont": 0.055,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 506,
+   "rb_ev_check": 789
+  },
+  {
+   "hand": 7092,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.668,
+   "rb_eq_cont": 0.364,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 2072,
+   "rb_ev_check": 2406
+  },
+  {
+   "hand": 7192,
+   "me": 0,
+   "winnings": -20000,
+   "rb_eq_all": 0.212,
+   "rb_eq_cont": 0.029,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 910,
+   "rb_ev_check": 2667
+  },
+  {
+   "hand": 7258,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.278,
+   "rb_eq_cont": 0.067,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 572,
+   "rb_ev_check": 1000
+  },
+  {
+   "hand": 7303,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.671,
+   "rb_eq_cont": 0.357,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 282,
+   "rb_ev_check": 336
+  },
+  {
+   "hand": 7337,
+   "me": 1,
+   "winnings": 4500,
+   "rb_eq_all": 0.501,
+   "rb_eq_cont": 0.222,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 3338,
+   "rb_ev_check": 4506
+  },
+  {
+   "hand": 7360,
+   "me": 0,
+   "winnings": -6300,
+   "rb_eq_all": 0.43,
+   "rb_eq_cont": 0.138,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 1068,
+   "rb_ev_check": 1804
+  },
+  {
+   "hand": 7394,
+   "me": 0,
+   "winnings": -1200,
+   "rb_eq_all": 0.529,
+   "rb_eq_cont": 0.196,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 267,
+   "rb_ev_check": 423
+  },
+  {
+   "hand": 7464,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.502,
+   "rb_eq_cont": 0.303,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 1748,
+   "rb_ev_check": 1809
+  },
+  {
+   "hand": 7496,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.407,
+   "rb_eq_cont": 0.089,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 661,
+   "rb_ev_check": 1466
+  },
+  {
+   "hand": 7546,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.56,
+   "rb_eq_cont": 0.216,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 145,
+   "rb_ev_check": 224
+  },
+  {
+   "hand": 7589,
+   "me": 1,
+   "winnings": -13500,
+   "rb_eq_all": 0.484,
+   "rb_eq_cont": 0.187,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 2869,
+   "rb_ev_check": 4352
+  },
+  {
+   "hand": 7604,
+   "me": 0,
+   "winnings": -6300,
+   "rb_eq_all": 0.361,
+   "rb_eq_cont": 0.113,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 889,
+   "rb_ev_check": 1517
+  },
+  {
+   "hand": 7638,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.452,
+   "rb_eq_cont": 0.119,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 261,
+   "rb_ev_check": 543
+  },
+  {
+   "hand": 7690,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.57,
+   "rb_eq_cont": 0.277,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 532,
+   "rb_ev_check": 684
+  },
+  {
+   "hand": 7694,
+   "me": 0,
+   "winnings": 0,
+   "rb_eq_all": 0.55,
+   "rb_eq_cont": 0.292,
+   "rb_cont": 0.477,
+   "rb_ev_bet": 371,
+   "rb_ev_check": 440
+  },
+  {
+   "hand": 7703,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.486,
+   "rb_eq_cont": 0.146,
+   "rb_cont": 0.477,
+   "rb_ev_bet": 1142,
+   "rb_ev_check": 2188
+  },
+  {
+   "hand": 7798,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.575,
+   "rb_eq_cont": 0.321,
+   "rb_cont": 0.478,
+   "rb_ev_bet": 1213,
+   "rb_ev_check": 1381
+  },
+  {
+   "hand": 7831,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.532,
+   "rb_eq_cont": 0.3,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 2143,
+   "rb_ev_check": 2393
+  },
+  {
+   "hand": 7861,
+   "me": 1,
+   "winnings": -20000,
+   "rb_eq_all": 0.255,
+   "rb_eq_cont": 0.094,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 2607,
+   "rb_ev_check": 3448
+  },
+  {
+   "hand": 7868,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.489,
+   "rb_eq_cont": 0.192,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 387,
+   "rb_ev_check": 587
+  },
+  {
+   "hand": 7880,
+   "me": 0,
+   "winnings": -20000,
+   "rb_eq_all": 0.288,
+   "rb_eq_cont": 0.091,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 1854,
+   "rb_ev_check": 3630
+  },
+  {
+   "hand": 7895,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.597,
+   "rb_eq_cont": 0.316,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 751,
+   "rb_ev_check": 896
+  },
+  {
+   "hand": 7899,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.363,
+   "rb_eq_cont": 0.13,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 1073,
+   "rb_ev_check": 1636
+  },
+  {
+   "hand": 7924,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.448,
+   "rb_eq_cont": 0.158,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 332,
+   "rb_ev_check": 537
+  },
+  {
+   "hand": 7950,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.343,
+   "rb_eq_cont": 0.094,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 222,
+   "rb_ev_check": 411
+  },
+  {
+   "hand": 7965,
+   "me": 1,
+   "winnings": -9000,
+   "rb_eq_all": 0.453,
+   "rb_eq_cont": 0.199,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 2013,
+   "rb_ev_check": 2718
+  },
+  {
+   "hand": 8020,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.532,
+   "rb_eq_cont": 0.264,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 1539,
+   "rb_ev_check": 1916
+  },
+  {
+   "hand": 8096,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.296,
+   "rb_eq_cont": 0.08,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 197,
+   "rb_ev_check": 355
+  },
+  {
+   "hand": 8146,
+   "me": 0,
+   "winnings": -20000,
+   "rb_eq_all": 0.205,
+   "rb_eq_cont": 0.062,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 1283,
+   "rb_ev_check": 2583
+  },
+  {
+   "hand": 8180,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.309,
+   "rb_eq_cont": 0.058,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 157,
+   "rb_ev_check": 371
+  },
+  {
+   "hand": 8210,
+   "me": 0,
+   "winnings": -1200,
+   "rb_eq_all": 0.486,
+   "rb_eq_cont": 0.192,
+   "rb_cont": 0.477,
+   "rb_ev_bet": 256,
+   "rb_ev_check": 389
+  },
+  {
+   "hand": 8214,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.532,
+   "rb_eq_cont": 0.2,
+   "rb_cont": 0.479,
+   "rb_ev_bet": 132,
+   "rb_ev_check": 213
+  },
+  {
+   "hand": 8229,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.615,
+   "rb_eq_cont": 0.293,
+   "rb_cont": 0.479,
+   "rb_ev_bet": 2085,
+   "rb_ev_check": 2767
+  },
+  {
+   "hand": 8244,
+   "me": 0,
+   "winnings": -6300,
+   "rb_eq_all": 0.467,
+   "rb_eq_cont": 0.171,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 1195,
+   "rb_ev_check": 1961
+  },
+  {
+   "hand": 8305,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.546,
+   "rb_eq_cont": 0.228,
+   "rb_cont": 0.487,
+   "rb_ev_bet": 540,
+   "rb_ev_check": 819
+  },
+  {
+   "hand": 8310,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.688,
+   "rb_eq_cont": 0.448,
+   "rb_cont": 0.488,
+   "rb_ev_bet": 2449,
+   "rb_ev_check": 2478
+  },
+  {
+   "hand": 8361,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.603,
+   "rb_eq_cont": 0.325,
+   "rb_cont": 0.487,
+   "rb_ev_bet": 2257,
+   "rb_ev_check": 2714
+  },
+  {
+   "hand": 8435,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.64,
+   "rb_eq_cont": 0.346,
+   "rb_cont": 0.487,
+   "rb_ev_bet": 266,
+   "rb_ev_check": 320
+  },
+  {
+   "hand": 8506,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.568,
+   "rb_eq_cont": 0.277,
+   "rb_cont": 0.488,
+   "rb_ev_bet": 516,
+   "rb_ev_check": 682
+  },
+  {
+   "hand": 8508,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.567,
+   "rb_eq_cont": 0.299,
+   "rb_cont": 0.487,
+   "rb_ev_bet": 1669,
+   "rb_ev_check": 2040
+  },
+  {
+   "hand": 8517,
+   "me": 1,
+   "winnings": -20000,
+   "rb_eq_all": 0.199,
+   "rb_eq_cont": 0.042,
+   "rb_cont": 0.486,
+   "rb_ev_bet": 1308,
+   "rb_ev_check": 2690
+  },
+  {
+   "hand": 8528,
+   "me": 0,
+   "winnings": 5400,
+   "rb_eq_all": 0.561,
+   "rb_eq_cont": 0.237,
+   "rb_cont": 0.487,
+   "rb_ev_bet": 1342,
+   "rb_ev_check": 2018
+  },
+  {
+   "hand": 8531,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.468,
+   "rb_eq_cont": 0.196,
+   "rb_cont": 0.488,
+   "rb_ev_bet": 931,
+   "rb_ev_check": 1403
+  },
+  {
+   "hand": 8532,
+   "me": 0,
+   "winnings": 3600,
+   "rb_eq_all": 0.083,
+   "rb_eq_cont": 0.021,
+   "rb_cont": 0.487,
+   "rb_ev_bet": 411,
+   "rb_ev_check": 598
+  },
+  {
+   "hand": 8545,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.412,
+   "rb_eq_cont": 0.197,
+   "rb_cont": 0.486,
+   "rb_ev_bet": 1416,
+   "rb_ev_check": 1852
+  },
+  {
+   "hand": 8577,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.363,
+   "rb_eq_cont": 0.115,
+   "rb_cont": 0.485,
+   "rb_ev_bet": 885,
+   "rb_ev_check": 1632
+  },
+  {
+   "hand": 8582,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.283,
+   "rb_eq_cont": 0.054,
+   "rb_cont": 0.486,
+   "rb_ev_bet": 256,
+   "rb_ev_check": 678
+  },
+  {
+   "hand": 8636,
+   "me": 0,
+   "winnings": 6300,
+   "rb_eq_all": 0.289,
+   "rb_eq_cont": 0.138,
+   "rb_cont": 0.482,
+   "rb_ev_bet": 2573,
+   "rb_ev_check": 3647
+  },
+  {
+   "hand": 8670,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.254,
+   "rb_eq_cont": 0.079,
+   "rb_cont": 0.482,
+   "rb_ev_bet": 537,
+   "rb_ev_check": 915
+  },
+  {
+   "hand": 8699,
+   "me": 1,
+   "winnings": 500,
+   "rb_eq_all": 0.699,
+   "rb_eq_cont": 0.432,
+   "rb_cont": 0.483,
+   "rb_ev_bet": 660,
+   "rb_ev_check": 699
+  },
+  {
+   "hand": 8712,
+   "me": 0,
+   "winnings": -600,
+   "rb_eq_all": 0.59,
+   "rb_eq_cont": 0.243,
+   "rb_cont": 0.482,
+   "rb_ev_bet": 155,
+   "rb_ev_check": 236
+  },
+  {
+   "hand": 8750,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.585,
+   "rb_eq_cont": 0.328,
+   "rb_cont": 0.484,
+   "rb_ev_bet": 1826,
+   "rb_ev_check": 2107
+  },
+  {
+   "hand": 8780,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.538,
+   "rb_eq_cont": 0.301,
+   "rb_cont": 0.482,
+   "rb_ev_bet": 1696,
+   "rb_ev_check": 1936
+  },
+  {
+   "hand": 8810,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.333,
+   "rb_eq_cont": 0.141,
+   "rb_cont": 0.484,
+   "rb_ev_bet": 856,
+   "rb_ev_check": 1200
+  },
+  {
+   "hand": 8894,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.39,
+   "rb_eq_cont": 0.089,
+   "rb_cont": 0.483,
+   "rb_ev_bet": 197,
+   "rb_ev_check": 468
+  },
+  {
+   "hand": 8929,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.353,
+   "rb_eq_cont": 0.081,
+   "rb_cont": 0.482,
+   "rb_ev_bet": 230,
+   "rb_ev_check": 530
+  },
+  {
+   "hand": 8961,
+   "me": 1,
+   "winnings": 6750,
+   "rb_eq_all": 0.581,
+   "rb_eq_cont": 0.354,
+   "rb_cont": 0.48,
+   "rb_ev_bet": 2475,
+   "rb_ev_check": 2613
+  },
+  {
+   "hand": 8962,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.389,
+   "rb_eq_cont": 0.164,
+   "rb_cont": 0.481,
+   "rb_ev_bet": 991,
+   "rb_ev_check": 1402
+  },
+  {
+   "hand": 9000,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.235,
+   "rb_eq_cont": 0.063,
+   "rb_cont": 0.478,
+   "rb_ev_bet": 482,
+   "rb_ev_check": 845
+  },
+  {
+   "hand": 9006,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.309,
+   "rb_eq_cont": 0.142,
+   "rb_cont": 0.479,
+   "rb_ev_bet": 888,
+   "rb_ev_check": 1113
+  },
+  {
+   "hand": 9064,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.28,
+   "rb_eq_cont": 0.047,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 414,
+   "rb_ev_check": 1006
+  },
+  {
+   "hand": 9076,
+   "me": 0,
+   "winnings": 2400,
+   "rb_eq_all": 0.617,
+   "rb_eq_cont": 0.3,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 765,
+   "rb_ev_check": 986
+  },
+  {
+   "hand": 9082,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.372,
+   "rb_eq_cont": 0.119,
+   "rb_cont": 0.476,
+   "rb_ev_bet": 262,
+   "rb_ev_check": 446
+  },
+  {
+   "hand": 9104,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.417,
+   "rb_eq_cont": 0.14,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 904,
+   "rb_ev_check": 1501
+  },
+  {
+   "hand": 9166,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.393,
+   "rb_eq_cont": 0.072,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 374,
+   "rb_ev_check": 944
+  },
+  {
+   "hand": 9180,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.206,
+   "rb_eq_cont": 0.063,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 518,
+   "rb_ev_check": 740
+  },
+  {
+   "hand": 9216,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.335,
+   "rb_eq_cont": 0.128,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 848,
+   "rb_ev_check": 1208
+  },
+  {
+   "hand": 9227,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.317,
+   "rb_eq_cont": 0.108,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 940,
+   "rb_ev_check": 1426
+  },
+  {
+   "hand": 9314,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.682,
+   "rb_eq_cont": 0.402,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 250,
+   "rb_ev_check": 273
+  },
+  {
+   "hand": 9332,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.674,
+   "rb_eq_cont": 0.383,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 2159,
+   "rb_ev_check": 2425
+  },
+  {
+   "hand": 9335,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.472,
+   "rb_eq_cont": 0.187,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 1464,
+   "rb_ev_check": 2123
+  },
+  {
+   "hand": 9341,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.222,
+   "rb_eq_cont": 0.031,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 466,
+   "rb_ev_check": 999
+  },
+  {
+   "hand": 9348,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.62,
+   "rb_eq_cont": 0.302,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 195,
+   "rb_ev_check": 248
+  },
+  {
+   "hand": 9418,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.326,
+   "rb_eq_cont": 0.079,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 593,
+   "rb_ev_check": 1172
+  },
+  {
+   "hand": 9426,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.159,
+   "rb_eq_cont": 0.029,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 331,
+   "rb_ev_check": 573
+  },
+  {
+   "hand": 9427,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.317,
+   "rb_eq_cont": 0.095,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 828,
+   "rb_ev_check": 1425
+  },
+  {
+   "hand": 9456,
+   "me": 0,
+   "winnings": 2100,
+   "rb_eq_all": 0.327,
+   "rb_eq_cont": 0.061,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 573,
+   "rb_ev_check": 1373
+  },
+  {
+   "hand": 9526,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.211,
+   "rb_eq_cont": 0.074,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 383,
+   "rb_ev_check": 508
+  },
+  {
+   "hand": 9589,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.586,
+   "rb_eq_cont": 0.332,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 2366,
+   "rb_ev_check": 2638
+  },
+  {
+   "hand": 9644,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.281,
+   "rb_eq_cont": 0.131,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 867,
+   "rb_ev_check": 1012
+  },
+  {
+   "hand": 9651,
+   "me": 1,
+   "winnings": 500,
+   "rb_eq_all": 0.599,
+   "rb_eq_cont": 0.282,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 457,
+   "rb_ev_check": 599
+  },
+  {
+   "hand": 9664,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.328,
+   "rb_eq_cont": 0.052,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 159,
+   "rb_ev_check": 394
+  },
+  {
+   "hand": 9768,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.436,
+   "rb_eq_cont": 0.158,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 341,
+   "rb_ev_check": 524
+  },
+  {
+   "hand": 9788,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.229,
+   "rb_eq_cont": 0.071,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 586,
+   "rb_ev_check": 826
+  },
+  {
+   "hand": 9880,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.25,
+   "rb_eq_cont": 0.09,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 686,
+   "rb_ev_check": 899
+  },
+  {
+   "hand": 9912,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.405,
+   "rb_eq_cont": 0.148,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 219,
+   "rb_ev_check": 324
+  },
+  {
+   "hand": 9956,
+   "me": 0,
+   "winnings": -16200,
+   "rb_eq_all": 0.359,
+   "rb_eq_cont": 0.133,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 2742,
+   "rb_ev_check": 3881
+  },
+  {
+   "hand": 10033,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.507,
+   "rb_eq_cont": 0.2,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 1554,
+   "rb_ev_check": 2280
+  },
+  {
+   "hand": 10191,
+   "me": 1,
+   "winnings": -750,
+   "rb_eq_all": 0.544,
+   "rb_eq_cont": 0.199,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 172,
+   "rb_ev_check": 272
+  },
+  {
+   "hand": 10230,
+   "me": 0,
+   "winnings": 20000,
+   "rb_eq_all": 0.239,
+   "rb_eq_cont": 0.08,
+   "rb_cont": 0.689,
+   "rb_ev_bet": 2177,
+   "rb_ev_check": 5027
+  },
+  {
+   "hand": 10281,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.421,
+   "rb_eq_cont": 0.131,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 1122,
+   "rb_ev_check": 1894
+  },
+  {
+   "hand": 10291,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.307,
+   "rb_eq_cont": 0.099,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 911,
+   "rb_ev_check": 1381
+  },
+  {
+   "hand": 10310,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.572,
+   "rb_eq_cont": 0.357,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 2035,
+   "rb_ev_check": 2060
+  },
+  {
+   "hand": 10320,
+   "me": 0,
+   "winnings": 0,
+   "rb_eq_all": 0.532,
+   "rb_eq_cont": 0.217,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 1332,
+   "rb_ev_check": 1914
+  },
+  {
+   "hand": 10342,
+   "me": 0,
+   "winnings": -600,
+   "rb_eq_all": 0.516,
+   "rb_eq_cont": 0.147,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 108,
+   "rb_ev_check": 206
+  },
+  {
+   "hand": 10446,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.597,
+   "rb_eq_cont": 0.363,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 2055,
+   "rb_ev_check": 2149
+  },
+  {
+   "hand": 10536,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.573,
+   "rb_eq_cont": 0.275,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 538,
+   "rb_ev_check": 688
+  },
+  {
+   "hand": 10626,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.545,
+   "rb_eq_cont": 0.32,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 1852,
+   "rb_ev_check": 1962
+  },
+  {
+   "hand": 10685,
+   "me": 1,
+   "winnings": -13500,
+   "rb_eq_all": 0.451,
+   "rb_eq_cont": 0.16,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 2645,
+   "rb_ev_check": 4057
+  },
+  {
+   "hand": 10695,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.319,
+   "rb_eq_cont": 0.103,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 960,
+   "rb_ev_check": 1437
+  },
+  {
+   "hand": 10703,
+   "me": 1,
+   "winnings": -2250,
+   "rb_eq_all": 0.657,
+   "rb_eq_cont": 0.352,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 843,
+   "rb_ev_check": 985
+  },
+  {
+   "hand": 10730,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.424,
+   "rb_eq_cont": 0.111,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 268,
+   "rb_ev_check": 508
+  },
+  {
+   "hand": 10732,
+   "me": 0,
+   "winnings": 10500,
+   "rb_eq_all": 0.307,
+   "rb_eq_cont": 0.168,
+   "rb_cont": 0.686,
+   "rb_ev_bet": 4666,
+   "rb_ev_check": 6441
+  },
+  {
+   "hand": 10803,
+   "me": 1,
+   "winnings": 250,
+   "rb_eq_all": 0.554,
+   "rb_eq_cont": 0.212,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 183,
+   "rb_ev_check": 277
+  },
+  {
+   "hand": 10872,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.417,
+   "rb_eq_cont": 0.184,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1175,
+   "rb_ev_check": 1503
+  },
+  {
+   "hand": 10918,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.151,
+   "rb_eq_cont": 0.011,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 303,
+   "rb_ev_check": 544
+  },
+  {
+   "hand": 10954,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.554,
+   "rb_eq_cont": 0.225,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 153,
+   "rb_ev_check": 222
+  },
+  {
+   "hand": 10982,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.449,
+   "rb_eq_cont": 0.201,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 1249,
+   "rb_ev_check": 1618
+  },
+  {
+   "hand": 10985,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.266,
+   "rb_eq_cont": 0.06,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 674,
+   "rb_ev_check": 1196
+  },
+  {
+   "hand": 10986,
+   "me": 0,
+   "winnings": 4200,
+   "rb_eq_all": 0.462,
+   "rb_eq_cont": 0.198,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 2896,
+   "rb_ev_check": 3884
+  },
+  {
+   "hand": 11095,
+   "me": 1,
+   "winnings": 500,
+   "rb_eq_all": 0.676,
+   "rb_eq_cont": 0.383,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 604,
+   "rb_ev_check": 676
+  },
+  {
+   "hand": 11144,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.498,
+   "rb_eq_cont": 0.282,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 1670,
+   "rb_ev_check": 1794
+  },
+  {
+   "hand": 11153,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.692,
+   "rb_eq_cont": 0.425,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 2986,
+   "rb_ev_check": 3113
+  },
+  {
+   "hand": 11154,
+   "me": 0,
+   "winnings": 5400,
+   "rb_eq_all": 0.671,
+   "rb_eq_cont": 0.41,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 2312,
+   "rb_ev_check": 2417
+  },
+  {
+   "hand": 11187,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.254,
+   "rb_eq_cont": 0.068,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 740,
+   "rb_ev_check": 1143
+  },
+  {
+   "hand": 11191,
+   "me": 1,
+   "winnings": 250,
+   "rb_eq_all": 0.576,
+   "rb_eq_cont": 0.244,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 205,
+   "rb_ev_check": 288
+  },
+  {
+   "hand": 11196,
+   "me": 0,
+   "winnings": -20000,
+   "rb_eq_all": 0.274,
+   "rb_eq_cont": 0.082,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 1919,
+   "rb_ev_check": 3456
+  },
+  {
+   "hand": 11253,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.517,
+   "rb_eq_cont": 0.183,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 325,
+   "rb_ev_check": 517
+  },
+  {
+   "hand": 11284,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.397,
+   "rb_eq_cont": 0.093,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 237,
+   "rb_ev_check": 476
+  },
+  {
+   "hand": 11338,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.174,
+   "rb_eq_cont": 0.04,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 430,
+   "rb_ev_check": 625
+  },
+  {
+   "hand": 11361,
+   "me": 1,
+   "winnings": 0,
+   "rb_eq_all": 0.478,
+   "rb_eq_cont": 0.237,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 1789,
+   "rb_ev_check": 2150
+  },
+  {
+   "hand": 11411,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.663,
+   "rb_eq_cont": 0.395,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 2781,
+   "rb_ev_check": 2983
+  },
+  {
+   "hand": 11424,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.664,
+   "rb_eq_cont": 0.357,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 226,
+   "rb_ev_check": 265
+  },
+  {
+   "hand": 11456,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.441,
+   "rb_eq_cont": 0.151,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 222,
+   "rb_ev_check": 352
+  },
+  {
+   "hand": 11463,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.491,
+   "rb_eq_cont": 0.272,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 2015,
+   "rb_ev_check": 2210
+  },
+  {
+   "hand": 11518,
+   "me": 0,
+   "winnings": -600,
+   "rb_eq_all": 0.62,
+   "rb_eq_cont": 0.297,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 193,
+   "rb_ev_check": 248
+  },
+  {
+   "hand": 11521,
+   "me": 1,
+   "winnings": 4500,
+   "rb_eq_all": 0.159,
+   "rb_eq_cont": 0.04,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 1088,
+   "rb_ev_check": 1434
+  },
+  {
+   "hand": 11526,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.283,
+   "rb_eq_cont": 0.089,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 692,
+   "rb_ev_check": 1018
+  },
+  {
+   "hand": 11572,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.63,
+   "rb_eq_cont": 0.384,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 2179,
+   "rb_ev_check": 2266
+  },
+  {
+   "hand": 11578,
+   "me": 0,
+   "winnings": 6300,
+   "rb_eq_all": 0.211,
+   "rb_eq_cont": 0.061,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1509,
+   "rb_ev_check": 2665
+  },
+  {
+   "hand": 11606,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.211,
+   "rb_eq_cont": 0.035,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 426,
+   "rb_ev_check": 759
+  },
+  {
+   "hand": 11772,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.473,
+   "rb_eq_cont": 0.229,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 467,
+   "rb_ev_check": 567
+  },
+  {
+   "hand": 11792,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.219,
+   "rb_eq_cont": 0.048,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 496,
+   "rb_ev_check": 790
+  },
+  {
+   "hand": 11818,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.239,
+   "rb_eq_cont": 0.061,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 564,
+   "rb_ev_check": 862
+  },
+  {
+   "hand": 11934,
+   "me": 0,
+   "winnings": 10800,
+   "rb_eq_all": 0.221,
+   "rb_eq_cont": 0.146,
+   "rb_cont": 0.687,
+   "rb_ev_bet": 4443,
+   "rb_ev_check": 4766
+  },
+  {
+   "hand": 12048,
+   "me": 0,
+   "winnings": -4200,
+   "rb_eq_all": 0.613,
+   "rb_eq_cont": 0.304,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 1386,
+   "rb_ev_check": 1716
+  },
+  {
+   "hand": 12082,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.472,
+   "rb_eq_cont": 0.146,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 221,
+   "rb_ev_check": 378
+  },
+  {
+   "hand": 12218,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.706,
+   "rb_eq_cont": 0.429,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 804,
+   "rb_ev_check": 847
+  },
+  {
+   "hand": 12304,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.668,
+   "rb_eq_cont": 0.35,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 448,
+   "rb_ev_check": 535
+  },
+  {
+   "hand": 12321,
+   "me": 1,
+   "winnings": 500,
+   "rb_eq_all": 0.593,
+   "rb_eq_cont": 0.287,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 472,
+   "rb_ev_check": 593
+  },
+  {
+   "hand": 12339,
+   "me": 1,
+   "winnings": -1500,
+   "rb_eq_all": 0.74,
+   "rb_eq_cont": 0.478,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 738,
+   "rb_ev_check": 740
+  },
+  {
+   "hand": 12373,
+   "me": 1,
+   "winnings": 250,
+   "rb_eq_all": 0.533,
+   "rb_eq_cont": 0.156,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 144,
+   "rb_ev_check": 266
+  },
+  {
+   "hand": 12442,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.571,
+   "rb_eq_cont": 0.261,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 523,
+   "rb_ev_check": 685
+  },
+  {
+   "hand": 12491,
+   "me": 1,
+   "winnings": 4500,
+   "rb_eq_all": 0.148,
+   "rb_eq_cont": 0.014,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 800,
+   "rb_ev_check": 1329
+  },
+  {
+   "hand": 12545,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.474,
+   "rb_eq_cont": 0.22,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 1685,
+   "rb_ev_check": 2132
+  },
+  {
+   "hand": 12572,
+   "me": 0,
+   "winnings": -600,
+   "rb_eq_all": 0.449,
+   "rb_eq_cont": 0.087,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 76,
+   "rb_ev_check": 180
+  },
+  {
+   "hand": 12574,
+   "me": 0,
+   "winnings": 800,
+   "rb_eq_all": 0.563,
+   "rb_eq_cont": 0.228,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 618,
+   "rb_ev_check": 901
+  },
+  {
+   "hand": 12580,
+   "me": 0,
+   "winnings": -600,
+   "rb_eq_all": 0.647,
+   "rb_eq_cont": 0.325,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 209,
+   "rb_ev_check": 259
+  },
+  {
+   "hand": 12587,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.71,
+   "rb_eq_cont": 0.456,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 1058,
+   "rb_ev_check": 1065
+  },
+  {
+   "hand": 12590,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.642,
+   "rb_eq_cont": 0.365,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 461,
+   "rb_ev_check": 513
+  },
+  {
+   "hand": 12591,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.607,
+   "rb_eq_cont": 0.273,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 449,
+   "rb_ev_check": 607
+  },
+  {
+   "hand": 12636,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.36,
+   "rb_eq_cont": 0.066,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 189,
+   "rb_ev_check": 432
+  },
+  {
+   "hand": 12663,
+   "me": 1,
+   "winnings": 4500,
+   "rb_eq_all": 0.598,
+   "rb_eq_cont": 0.34,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 4871,
+   "rb_ev_check": 5378
+  },
+  {
+   "hand": 12691,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.317,
+   "rb_eq_cont": 0.098,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 909,
+   "rb_ev_check": 1428
+  },
+  {
+   "hand": 12742,
+   "me": 0,
+   "winnings": -600,
+   "rb_eq_all": 0.502,
+   "rb_eq_cont": 0.148,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 109,
+   "rb_ev_check": 201
+  },
+  {
+   "hand": 12786,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.451,
+   "rb_eq_cont": 0.22,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 1349,
+   "rb_ev_check": 1624
+  },
+  {
+   "hand": 12808,
+   "me": 0,
+   "winnings": -10800,
+   "rb_eq_all": 0.361,
+   "rb_eq_cont": 0.137,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 924,
+   "rb_ev_check": 1301
+  },
+  {
+   "hand": 12809,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.38,
+   "rb_eq_cont": 0.1,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 304,
+   "rb_ev_check": 569
+  },
+  {
+   "hand": 12814,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.651,
+   "rb_eq_cont": 0.354,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 449,
+   "rb_ev_check": 521
+  },
+  {
+   "hand": 12859,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.606,
+   "rb_eq_cont": 0.313,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 755,
+   "rb_ev_check": 910
+  },
+  {
+   "hand": 12862,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.611,
+   "rb_eq_cont": 0.313,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 1816,
+   "rb_ev_check": 2201
+  },
+  {
+   "hand": 12890,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.313,
+   "rb_eq_cont": 0.078,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 632,
+   "rb_ev_check": 1126
+  },
+  {
+   "hand": 12959,
+   "me": 1,
+   "winnings": -4500,
+   "rb_eq_all": 0.59,
+   "rb_eq_cont": 0.303,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 1467,
+   "rb_ev_check": 1771
+  },
+  {
+   "hand": 13085,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.248,
+   "rb_eq_cont": 0.071,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 709,
+   "rb_ev_check": 1115
+  },
+  {
+   "hand": 13151,
+   "me": 1,
+   "winnings": 250,
+   "rb_eq_all": 0.588,
+   "rb_eq_cont": 0.253,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 207,
+   "rb_ev_check": 294
+  },
+  {
+   "hand": 13158,
+   "me": 0,
+   "winnings": -6300,
+   "rb_eq_all": 0.264,
+   "rb_eq_cont": 0.067,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 639,
+   "rb_ev_check": 1108
+  },
+  {
+   "hand": 13314,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.374,
+   "rb_eq_cont": 0.067,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 180,
+   "rb_ev_check": 449
+  },
+  {
+   "hand": 13330,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.495,
+   "rb_eq_cont": 0.174,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 361,
+   "rb_ev_check": 594
+  },
+  {
+   "hand": 13352,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.404,
+   "rb_eq_cont": 0.17,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 1064,
+   "rb_ev_check": 1453
+  },
+  {
+   "hand": 13394,
+   "me": 0,
+   "winnings": 1400,
+   "rb_eq_all": 0.449,
+   "rb_eq_cont": 0.117,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 618,
+   "rb_ev_check": 1257
+  },
+  {
+   "hand": 13407,
+   "me": 1,
+   "winnings": -1500,
+   "rb_eq_all": 0.679,
+   "rb_eq_cont": 0.414,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 642,
+   "rb_ev_check": 679
+  },
+  {
+   "hand": 13447,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.428,
+   "rb_eq_cont": 0.194,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 1489,
+   "rb_ev_check": 1924
+  },
+  {
+   "hand": 13516,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.539,
+   "rb_eq_cont": 0.242,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 317,
+   "rb_ev_check": 432
+  },
+  {
+   "hand": 13528,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.721,
+   "rb_eq_cont": 0.458,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 562,
+   "rb_ev_check": 577
+  },
+  {
+   "hand": 13552,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.553,
+   "rb_eq_cont": 0.252,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 1477,
+   "rb_ev_check": 1992
+  },
+  {
+   "hand": 13559,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.291,
+   "rb_eq_cont": 0.125,
+   "rb_cont": 0.475,
+   "rb_ev_bet": 1031,
+   "rb_ev_check": 1312
+  },
+  {
+   "hand": 13565,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.528,
+   "rb_eq_cont": 0.221,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 1100,
+   "rb_ev_check": 1585
+  },
+  {
+   "hand": 13587,
+   "me": 1,
+   "winnings": -20000,
+   "rb_eq_all": 0.075,
+   "rb_eq_cont": 0.004,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 911,
+   "rb_ev_check": 1006
+  },
+  {
+   "hand": 13604,
+   "me": 0,
+   "winnings": 800,
+   "rb_eq_all": 0.45,
+   "rb_eq_cont": 0.166,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 459,
+   "rb_ev_check": 719
+  },
+  {
+   "hand": 13665,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.503,
+   "rb_eq_cont": 0.228,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 1698,
+   "rb_ev_check": 2266
+  },
+  {
+   "hand": 13702,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.571,
+   "rb_eq_cont": 0.238,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 312,
+   "rb_ev_check": 456
+  },
+  {
+   "hand": 13796,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.581,
+   "rb_eq_cont": 0.238,
+   "rb_cont": 0.474,
+   "rb_ev_bet": 156,
+   "rb_ev_check": 233
+  },
+  {
+   "hand": 13834,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.5,
+   "rb_eq_cont": 0.275,
+   "rb_cont": 0.473,
+   "rb_ev_bet": 1597,
+   "rb_ev_check": 1800
+  },
+  {
+   "hand": 13862,
+   "me": 0,
+   "winnings": 2100,
+   "rb_eq_all": 0.518,
+   "rb_eq_cont": 0.258,
+   "rb_cont": 0.472,
+   "rb_ev_bet": 1771,
+   "rb_ev_check": 2174
+  },
+  {
+   "hand": 13892,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.556,
+   "rb_eq_cont": 0.277,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 1616,
+   "rb_ev_check": 2002
+  },
+  {
+   "hand": 13949,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.501,
+   "rb_eq_cont": 0.22,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 1664,
+   "rb_ev_check": 2253
+  },
+  {
+   "hand": 13985,
+   "me": 1,
+   "winnings": 500,
+   "rb_eq_all": 0.681,
+   "rb_eq_cont": 0.376,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 591,
+   "rb_ev_check": 681
+  },
+  {
+   "hand": 13993,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.514,
+   "rb_eq_cont": 0.186,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 488,
+   "rb_ev_check": 771
+  },
+  {
+   "hand": 14006,
+   "me": 0,
+   "winnings": 5400,
+   "rb_eq_all": 0.69,
+   "rb_eq_cont": 0.388,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 2196,
+   "rb_ev_check": 2484
+  },
+  {
+   "hand": 14014,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.309,
+   "rb_eq_cont": 0.066,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 565,
+   "rb_ev_check": 1112
+  },
+  {
+   "hand": 14022,
+   "me": 0,
+   "winnings": 6300,
+   "rb_eq_all": 0.188,
+   "rb_eq_cont": 0.039,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 1043,
+   "rb_ev_check": 2373
+  },
+  {
+   "hand": 14072,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.216,
+   "rb_eq_cont": 0.037,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 426,
+   "rb_ev_check": 779
+  },
+  {
+   "hand": 14145,
+   "me": 1,
+   "winnings": 4500,
+   "rb_eq_all": 0.372,
+   "rb_eq_cont": 0.094,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1807,
+   "rb_ev_check": 3346
+  },
+  {
+   "hand": 14183,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.477,
+   "rb_eq_cont": 0.147,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 416,
+   "rb_ev_check": 716
+  },
+  {
+   "hand": 14189,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.519,
+   "rb_eq_cont": 0.265,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 1990,
+   "rb_ev_check": 2334
+  },
+  {
+   "hand": 14238,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.417,
+   "rb_eq_cont": 0.105,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 789,
+   "rb_ev_check": 1502
+  },
+  {
+   "hand": 14368,
+   "me": 0,
+   "winnings": 800,
+   "rb_eq_all": 0.504,
+   "rb_eq_cont": 0.172,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 494,
+   "rb_ev_check": 806
+  },
+  {
+   "hand": 14370,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.37,
+   "rb_eq_cont": 0.146,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 982,
+   "rb_ev_check": 1330
+  },
+  {
+   "hand": 14400,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.338,
+   "rb_eq_cont": 0.067,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 196,
+   "rb_ev_check": 406
+  },
+  {
+   "hand": 14470,
+   "me": 0,
+   "winnings": 3600,
+   "rb_eq_all": 0.444,
+   "rb_eq_cont": 0.166,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 2176,
+   "rb_ev_check": 3196
+  },
+  {
+   "hand": 14544,
+   "me": 0,
+   "winnings": -20000,
+   "rb_eq_all": 0.193,
+   "rb_eq_cont": 0.023,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 851,
+   "rb_ev_check": 2438
+  },
+  {
+   "hand": 14548,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.571,
+   "rb_eq_cont": 0.203,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 142,
+   "rb_ev_check": 228
+  },
+  {
+   "hand": 14607,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.553,
+   "rb_eq_cont": 0.228,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 1754,
+   "rb_ev_check": 2486
+  },
+  {
+   "hand": 14639,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.542,
+   "rb_eq_cont": 0.218,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1124,
+   "rb_ev_check": 1626
+  },
+  {
+   "hand": 14667,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.525,
+   "rb_eq_cont": 0.196,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 516,
+   "rb_ev_check": 787
+  },
+  {
+   "hand": 14681,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.45,
+   "rb_eq_cont": 0.176,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 1428,
+   "rb_ev_check": 2026
+  },
+  {
+   "hand": 14815,
+   "me": 1,
+   "winnings": -20000,
+   "rb_eq_all": 0.512,
+   "rb_eq_cont": 0.221,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 3393,
+   "rb_ev_check": 4610
+  },
+  {
+   "hand": 14829,
+   "me": 1,
+   "winnings": 250,
+   "rb_eq_all": 0.503,
+   "rb_eq_cont": 0.135,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 129,
+   "rb_ev_check": 252
+  },
+  {
+   "hand": 14840,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.368,
+   "rb_eq_cont": 0.101,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 760,
+   "rb_ev_check": 1323
+  },
+  {
+   "hand": 14891,
+   "me": 1,
+   "winnings": -1500,
+   "rb_eq_all": 0.495,
+   "rb_eq_cont": 0.166,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 302,
+   "rb_ev_check": 495
+  },
+  {
+   "hand": 14936,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.503,
+   "rb_eq_cont": 0.185,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1182,
+   "rb_ev_check": 1811
+  },
+  {
+   "hand": 14958,
+   "me": 0,
+   "winnings": -1200,
+   "rb_eq_all": 0.658,
+   "rb_eq_cont": 0.372,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 236,
+   "rb_ev_check": 263
+  },
+  {
+   "hand": 14977,
+   "me": 1,
+   "winnings": 4500,
+   "rb_eq_all": 0.456,
+   "rb_eq_cont": 0.177,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 953,
+   "rb_ev_check": 1367
+  },
+  {
+   "hand": 14990,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.607,
+   "rb_eq_cont": 0.375,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 2132,
+   "rb_ev_check": 2186
+  },
+  {
+   "hand": 15025,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.584,
+   "rb_eq_cont": 0.364,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 2601,
+   "rb_ev_check": 2629
+  },
+  {
+   "hand": 15044,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.276,
+   "rb_eq_cont": 0.062,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 567,
+   "rb_ev_check": 995
+  },
+  {
+   "hand": 15059,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.61,
+   "rb_eq_cont": 0.245,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 207,
+   "rb_ev_check": 305
+  },
+  {
+   "hand": 15064,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.362,
+   "rb_eq_cont": 0.087,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 231,
+   "rb_ev_check": 435
+  },
+  {
+   "hand": 15086,
+   "me": 0,
+   "winnings": -20000,
+   "rb_eq_all": 0.266,
+   "rb_eq_cont": 0.035,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 1058,
+   "rb_ev_check": 3348
+  },
+  {
+   "hand": 15158,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.46,
+   "rb_eq_cont": 0.191,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1207,
+   "rb_ev_check": 1657
+  },
+  {
+   "hand": 15196,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.497,
+   "rb_eq_cont": 0.164,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 360,
+   "rb_ev_check": 597
+  },
+  {
+   "hand": 15203,
+   "me": 1,
+   "winnings": 0,
+   "rb_eq_all": 0.214,
+   "rb_eq_cont": 0.059,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 2166,
+   "rb_ev_check": 2889
+  },
+  {
+   "hand": 15215,
+   "me": 1,
+   "winnings": -2250,
+   "rb_eq_all": 0.468,
+   "rb_eq_cont": 0.145,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 409,
+   "rb_ev_check": 702
+  },
+  {
+   "hand": 15222,
+   "me": 0,
+   "winnings": 0,
+   "rb_eq_all": 0.411,
+   "rb_eq_cont": 0.121,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 285,
+   "rb_ev_check": 494
+  },
+  {
+   "hand": 15270,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.628,
+   "rb_eq_cont": 0.352,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 672,
+   "rb_ev_check": 753
+  },
+  {
+   "hand": 15288,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.391,
+   "rb_eq_cont": 0.106,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 259,
+   "rb_ev_check": 469
+  },
+  {
+   "hand": 15409,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.573,
+   "rb_eq_cont": 0.346,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 2490,
+   "rb_ev_check": 2578
+  },
+  {
+   "hand": 15480,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.292,
+   "rb_eq_cont": 0.082,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 657,
+   "rb_ev_check": 1050
+  },
+  {
+   "hand": 15485,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.27,
+   "rb_eq_cont": 0.052,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 208,
+   "rb_ev_check": 404
+  },
+  {
+   "hand": 15494,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.615,
+   "rb_eq_cont": 0.309,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 399,
+   "rb_ev_check": 492
+  },
+  {
+   "hand": 15548,
+   "me": 0,
+   "winnings": 5400,
+   "rb_eq_all": 0.608,
+   "rb_eq_cont": 0.367,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 2083,
+   "rb_ev_check": 2190
+  },
+  {
+   "hand": 15678,
+   "me": 0,
+   "winnings": -20000,
+   "rb_eq_all": 0.364,
+   "rb_eq_cont": 0.15,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 3067,
+   "rb_ev_check": 4586
+  },
+  {
+   "hand": 15842,
+   "me": 0,
+   "winnings": 7200,
+   "rb_eq_all": 0.233,
+   "rb_eq_cont": 0.081,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 3192,
+   "rb_ev_check": 3349
+  },
+  {
+   "hand": 15862,
+   "me": 0,
+   "winnings": -1200,
+   "rb_eq_all": 0.385,
+   "rb_eq_cont": 0.077,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 137,
+   "rb_ev_check": 308
+  },
+  {
+   "hand": 15946,
+   "me": 0,
+   "winnings": -10800,
+   "rb_eq_all": 0.318,
+   "rb_eq_cont": 0.142,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 1888,
+   "rb_ev_check": 2288
+  },
+  {
+   "hand": 15959,
+   "me": 1,
+   "winnings": 500,
+   "rb_eq_all": 0.657,
+   "rb_eq_cont": 0.363,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 571,
+   "rb_ev_check": 657
+  },
+  {
+   "hand": 16034,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.607,
+   "rb_eq_cont": 0.26,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 171,
+   "rb_ev_check": 243
+  },
+  {
+   "hand": 16038,
+   "me": 0,
+   "winnings": -3600,
+   "rb_eq_all": 0.601,
+   "rb_eq_cont": 0.294,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 1145,
+   "rb_ev_check": 1443
+  },
+  {
+   "hand": 16108,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.504,
+   "rb_eq_cont": 0.285,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 1669,
+   "rb_ev_check": 1815
+  },
+  {
+   "hand": 16215,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.284,
+   "rb_eq_cont": 0.1,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 933,
+   "rb_ev_check": 1280
+  },
+  {
+   "hand": 16313,
+   "me": 1,
+   "winnings": 500,
+   "rb_eq_all": 0.443,
+   "rb_eq_cont": 0.123,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 242,
+   "rb_ev_check": 443
+  },
+  {
+   "hand": 16338,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.235,
+   "rb_eq_cont": 0.079,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 659,
+   "rb_ev_check": 846
+  },
+  {
+   "hand": 16456,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.664,
+   "rb_eq_cont": 0.423,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 2378,
+   "rb_ev_check": 2392
+  },
+  {
+   "hand": 16513,
+   "me": 1,
+   "winnings": -750,
+   "rb_eq_all": 0.54,
+   "rb_eq_cont": 0.176,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 159,
+   "rb_ev_check": 270
+  },
+  {
+   "hand": 16524,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.198,
+   "rb_eq_cont": 0.05,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 508,
+   "rb_ev_check": 712
+  },
+  {
+   "hand": 16592,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.534,
+   "rb_eq_cont": 0.213,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 441,
+   "rb_ev_check": 640
+  },
+  {
+   "hand": 16688,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.334,
+   "rb_eq_cont": 0.121,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 865,
+   "rb_ev_check": 1204
+  },
+  {
+   "hand": 16746,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.442,
+   "rb_eq_cont": 0.105,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 260,
+   "rb_ev_check": 530
+  },
+  {
+   "hand": 16848,
+   "me": 0,
+   "winnings": -600,
+   "rb_eq_all": 0.544,
+   "rb_eq_cont": 0.179,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 127,
+   "rb_ev_check": 218
+  },
+  {
+   "hand": 16862,
+   "me": 0,
+   "winnings": -1200,
+   "rb_eq_all": 0.51,
+   "rb_eq_cont": 0.186,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 263,
+   "rb_ev_check": 408
+  },
+  {
+   "hand": 16949,
+   "me": 1,
+   "winnings": 6750,
+   "rb_eq_all": 0.565,
+   "rb_eq_cont": 0.313,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 2275,
+   "rb_ev_check": 2542
+  },
+  {
+   "hand": 16975,
+   "me": 1,
+   "winnings": -750,
+   "rb_eq_all": 0.664,
+   "rb_eq_cont": 0.345,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 274,
+   "rb_ev_check": 332
+  },
+  {
+   "hand": 16976,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.609,
+   "rb_eq_cont": 0.28,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 365,
+   "rb_ev_check": 487
+  },
+  {
+   "hand": 16995,
+   "me": 1,
+   "winnings": 250,
+   "rb_eq_all": 0.551,
+   "rb_eq_cont": 0.193,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 167,
+   "rb_ev_check": 276
+  },
+  {
+   "hand": 17001,
+   "me": 1,
+   "winnings": -4500,
+   "rb_eq_all": 0.452,
+   "rb_eq_cont": 0.171,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 913,
+   "rb_ev_check": 1356
+  },
+  {
+   "hand": 17022,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.598,
+   "rb_eq_cont": 0.376,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 2128,
+   "rb_ev_check": 2154
+  },
+  {
+   "hand": 17043,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.467,
+   "rb_eq_cont": 0.205,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 1575,
+   "rb_ev_check": 2100
+  },
+  {
+   "hand": 17076,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.529,
+   "rb_eq_cont": 0.312,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 1799,
+   "rb_ev_check": 1903
+  },
+  {
+   "hand": 17077,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.712,
+   "rb_eq_cont": 0.437,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 1014,
+   "rb_ev_check": 1068
+  },
+  {
+   "hand": 17103,
+   "me": 1,
+   "winnings": 1500,
+   "rb_eq_all": 0.601,
+   "rb_eq_cont": 0.278,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 454,
+   "rb_ev_check": 601
+  },
+  {
+   "hand": 17195,
+   "me": 1,
+   "winnings": 6750,
+   "rb_eq_all": 0.274,
+   "rb_eq_cont": 0.074,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 2350,
+   "rb_ev_check": 3702
+  },
+  {
+   "hand": 17254,
+   "me": 0,
+   "winnings": -2400,
+   "rb_eq_all": 0.623,
+   "rb_eq_cont": 0.386,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 967,
+   "rb_ev_check": 997
+  },
+  {
+   "hand": 17274,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.511,
+   "rb_eq_cont": 0.139,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 204,
+   "rb_ev_check": 409
+  },
+  {
+   "hand": 17328,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.538,
+   "rb_eq_cont": 0.284,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 1659,
+   "rb_ev_check": 1935
+  },
+  {
+   "hand": 17330,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.23,
+   "rb_eq_cont": 0.032,
+   "rb_cont": 0.471,
+   "rb_ev_bet": 124,
+   "rb_ev_check": 276
+  },
+  {
+   "hand": 17517,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.665,
+   "rb_eq_cont": 0.427,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 2983,
+   "rb_ev_check": 2991
+  },
+  {
+   "hand": 17534,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.382,
+   "rb_eq_cont": 0.111,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 261,
+   "rb_ev_check": 458
+  },
+  {
+   "hand": 17564,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.621,
+   "rb_eq_cont": 0.383,
+   "rb_cont": 0.47,
+   "rb_ev_bet": 2163,
+   "rb_ev_check": 2235
+  },
+  {
+   "hand": 17566,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.532,
+   "rb_eq_cont": 0.243,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 1453,
+   "rb_ev_check": 1914
+  },
+  {
+   "hand": 17634,
+   "me": 0,
+   "winnings": 2100,
+   "rb_eq_all": 0.425,
+   "rb_eq_cont": 0.117,
+   "rb_cont": 0.469,
+   "rb_ev_bet": 951,
+   "rb_ev_check": 1785
+  },
+  {
+   "hand": 17640,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.323,
+   "rb_eq_cont": 0.056,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 170,
+   "rb_ev_check": 388
+  },
+  {
+   "hand": 17661,
+   "me": 1,
+   "winnings": 6750,
+   "rb_eq_all": 0.5,
+   "rb_eq_cont": 0.218,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 1667,
+   "rb_ev_check": 2249
+  },
+  {
+   "hand": 17682,
+   "me": 0,
+   "winnings": 6300,
+   "rb_eq_all": 0.349,
+   "rb_eq_cont": 0.124,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 2603,
+   "rb_ev_check": 4399
+  },
+  {
+   "hand": 17723,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.623,
+   "rb_eq_cont": 0.397,
+   "rb_cont": 0.468,
+   "rb_ev_bet": 2796,
+   "rb_ev_check": 2802
+  },
+  {
+   "hand": 17728,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.435,
+   "rb_eq_cont": 0.206,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 1274,
+   "rb_ev_check": 1565
+  },
+  {
+   "hand": 17754,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.38,
+   "rb_eq_cont": 0.127,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 294,
+   "rb_ev_check": 456
+  },
+  {
+   "hand": 17816,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.325,
+   "rb_eq_cont": 0.043,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 155,
+   "rb_ev_check": 390
+  },
+  {
+   "hand": 17856,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.584,
+   "rb_eq_cont": 0.232,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 157,
+   "rb_ev_check": 234
+  },
+  {
+   "hand": 17873,
+   "me": 1,
+   "winnings": 250,
+   "rb_eq_all": 0.499,
+   "rb_eq_cont": 0.153,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 142,
+   "rb_ev_check": 250
+  },
+  {
+   "hand": 17905,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.408,
+   "rb_eq_cont": 0.14,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 1205,
+   "rb_ev_check": 1838
+  },
+  {
+   "hand": 17917,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.195,
+   "rb_eq_cont": 0.054,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 667,
+   "rb_ev_check": 880
+  },
+  {
+   "hand": 17918,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.138,
+   "rb_eq_cont": 0.016,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 342,
+   "rb_ev_check": 497
+  },
+  {
+   "hand": 17935,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.334,
+   "rb_eq_cont": 0.09,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 887,
+   "rb_ev_check": 1501
+  },
+  {
+   "hand": 17944,
+   "me": 0,
+   "winnings": 3600,
+   "rb_eq_all": 0.378,
+   "rb_eq_cont": 0.174,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 2267,
+   "rb_ev_check": 2720
+  },
+  {
+   "hand": 18048,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.631,
+   "rb_eq_cont": 0.312,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 202,
+   "rb_ev_check": 252
+  },
+  {
+   "hand": 18049,
+   "me": 1,
+   "winnings": -3000,
+   "rb_eq_all": 0.7,
+   "rb_eq_cont": 0.432,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 672,
+   "rb_ev_check": 700
+  },
+  {
+   "hand": 18064,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.286,
+   "rb_eq_cont": 0.148,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 988,
+   "rb_ev_check": 1030
+  },
+  {
+   "hand": 18080,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.445,
+   "rb_eq_cont": 0.14,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 956,
+   "rb_ev_check": 1603
+  },
+  {
+   "hand": 18128,
+   "me": 0,
+   "winnings": 400,
+   "rb_eq_all": 0.444,
+   "rb_eq_cont": 0.12,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 189,
+   "rb_ev_check": 355
+  },
+  {
+   "hand": 18129,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.195,
+   "rb_eq_cont": 0.041,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 571,
+   "rb_ev_check": 880
+  },
+  {
+   "hand": 18312,
+   "me": 0,
+   "winnings": 6300,
+   "rb_eq_all": 0.262,
+   "rb_eq_cont": 0.059,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 1460,
+   "rb_ev_check": 3303
+  },
+  {
+   "hand": 18341,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.521,
+   "rb_eq_cont": 0.313,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 2280,
+   "rb_ev_check": 2346
+  },
+  {
+   "hand": 18343,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.517,
+   "rb_eq_cont": 0.196,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 514,
+   "rb_ev_check": 776
+  },
+  {
+   "hand": 18454,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.476,
+   "rb_eq_cont": 0.139,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 106,
+   "rb_ev_check": 190
+  },
+  {
+   "hand": 18512,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.133,
+   "rb_eq_cont": 0.023,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 372,
+   "rb_ev_check": 481
+  },
+  {
+   "hand": 18514,
+   "me": 0,
+   "winnings": 6300,
+   "rb_eq_all": 0.25,
+   "rb_eq_cont": 0.079,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 1819,
+   "rb_ev_check": 3147
+  },
+  {
+   "hand": 18556,
+   "me": 0,
+   "winnings": -1200,
+   "rb_eq_all": 0.661,
+   "rb_eq_cont": 0.356,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 454,
+   "rb_ev_check": 529
+  },
+  {
+   "hand": 18573,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.421,
+   "rb_eq_cont": 0.109,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 990,
+   "rb_ev_check": 1896
+  },
+  {
+   "hand": 18576,
+   "me": 0,
+   "winnings": 7200,
+   "rb_eq_all": 0.488,
+   "rb_eq_cont": 0.206,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 5580,
+   "rb_ev_check": 7025
+  },
+  {
+   "hand": 18605,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.408,
+   "rb_eq_cont": 0.156,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 1284,
+   "rb_ev_check": 1837
+  },
+  {
+   "hand": 18614,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.338,
+   "rb_eq_cont": 0.093,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 238,
+   "rb_ev_check": 406
+  },
+  {
+   "hand": 18642,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.491,
+   "rb_eq_cont": 0.226,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 462,
+   "rb_ev_check": 590
+  },
+  {
+   "hand": 18670,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.325,
+   "rb_eq_cont": 0.086,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 686,
+   "rb_ev_check": 1169
+  },
+  {
+   "hand": 18685,
+   "me": 1,
+   "winnings": -1500,
+   "rb_eq_all": 0.524,
+   "rb_eq_cont": 0.16,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 292,
+   "rb_ev_check": 524
+  },
+  {
+   "hand": 18706,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.669,
+   "rb_eq_cont": 0.371,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 470,
+   "rb_ev_check": 535
+  },
+  {
+   "hand": 18716,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.463,
+   "rb_eq_cont": 0.14,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 317,
+   "rb_ev_check": 556
+  },
+  {
+   "hand": 18726,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.419,
+   "rb_eq_cont": 0.197,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 1238,
+   "rb_ev_check": 1508
+  },
+  {
+   "hand": 18755,
+   "me": 1,
+   "winnings": 2250,
+   "rb_eq_all": 0.619,
+   "rb_eq_cont": 0.37,
+   "rb_cont": 0.467,
+   "rb_ev_bet": 2631,
+   "rb_ev_check": 2787
+  },
+  {
+   "hand": 18772,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.442,
+   "rb_eq_cont": 0.214,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 1322,
+   "rb_ev_check": 1590
+  },
+  {
+   "hand": 18890,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.475,
+   "rb_eq_cont": 0.201,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1259,
+   "rb_ev_check": 1708
+  },
+  {
+   "hand": 18934,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.591,
+   "rb_eq_cont": 0.351,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 2018,
+   "rb_ev_check": 2128
+  },
+  {
+   "hand": 18977,
+   "me": 1,
+   "winnings": -20000,
+   "rb_eq_all": 0.366,
+   "rb_eq_cont": 0.171,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 4229,
+   "rb_ev_check": 4936
+  },
+  {
+   "hand": 18986,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.321,
+   "rb_eq_cont": 0.092,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 707,
+   "rb_ev_check": 1155
+  },
+  {
+   "hand": 19008,
+   "me": 0,
+   "winnings": 1200,
+   "rb_eq_all": 0.549,
+   "rb_eq_cont": 0.245,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 987,
+   "rb_ev_check": 1317
+  },
+  {
+   "hand": 19092,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.166,
+   "rb_eq_cont": 0.038,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 441,
+   "rb_ev_check": 596
+  },
+  {
+   "hand": 19113,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.327,
+   "rb_eq_cont": 0.115,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 1031,
+   "rb_ev_check": 1471
+  },
+  {
+   "hand": 19142,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.558,
+   "rb_eq_cont": 0.259,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 516,
+   "rb_ev_check": 669
+  },
+  {
+   "hand": 19149,
+   "me": 1,
+   "winnings": 750,
+   "rb_eq_all": 0.366,
+   "rb_eq_cont": 0.078,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 266,
+   "rb_ev_check": 549
+  },
+  {
+   "hand": 19154,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.395,
+   "rb_eq_cont": 0.103,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 255,
+   "rb_ev_check": 474
+  },
+  {
+   "hand": 19184,
+   "me": 0,
+   "winnings": -1800,
+   "rb_eq_all": 0.407,
+   "rb_eq_cont": 0.149,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 332,
+   "rb_ev_check": 489
+  },
+  {
+   "hand": 19226,
+   "me": 0,
+   "winnings": 3600,
+   "rb_eq_all": 0.211,
+   "rb_eq_cont": 0.034,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 836,
+   "rb_ev_check": 1523
+  },
+  {
+   "hand": 19344,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.366,
+   "rb_eq_cont": 0.138,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 313,
+   "rb_ev_check": 439
+  },
+  {
+   "hand": 19497,
+   "me": 1,
+   "winnings": -2250,
+   "rb_eq_all": 0.496,
+   "rb_eq_cont": 0.171,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 463,
+   "rb_ev_check": 745
+  },
+  {
+   "hand": 19500,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.202,
+   "rb_eq_cont": 0.041,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 452,
+   "rb_ev_check": 727
+  },
+  {
+   "hand": 19543,
+   "me": 1,
+   "winnings": 500,
+   "rb_eq_all": 0.579,
+   "rb_eq_cont": 0.246,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 412,
+   "rb_ev_check": 579
+  },
+  {
+   "hand": 19553,
+   "me": 1,
+   "winnings": 6750,
+   "rb_eq_all": 0.504,
+   "rb_eq_cont": 0.256,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 5806,
+   "rb_ev_check": 6804
+  },
+  {
+   "hand": 19576,
+   "me": 0,
+   "winnings": 1800,
+   "rb_eq_all": 0.405,
+   "rb_eq_cont": 0.132,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 914,
+   "rb_ev_check": 1460
+  },
+  {
+   "hand": 19592,
+   "me": 0,
+   "winnings": 6300,
+   "rb_eq_all": 0.25,
+   "rb_eq_cont": 0.058,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 1467,
+   "rb_ev_check": 3148
+  },
+  {
+   "hand": 19640,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.62,
+   "rb_eq_cont": 0.39,
+   "rb_cont": 0.463,
+   "rb_ev_bet": 2216,
+   "rb_ev_check": 2232
+  },
+  {
+   "hand": 19667,
+   "me": 1,
+   "winnings": -6750,
+   "rb_eq_all": 0.381,
+   "rb_eq_cont": 0.125,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 1107,
+   "rb_ev_check": 1713
+  },
+  {
+   "hand": 19668,
+   "me": 0,
+   "winnings": -3600,
+   "rb_eq_all": 0.499,
+   "rb_eq_cont": 0.202,
+   "rb_cont": 0.464,
+   "rb_ev_bet": 846,
+   "rb_ev_check": 1198
+  },
+  {
+   "hand": 19694,
+   "me": 0,
+   "winnings": -600,
+   "rb_eq_all": 0.577,
+   "rb_eq_cont": 0.222,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 152,
+   "rb_ev_check": 231
+  },
+  {
+   "hand": 19810,
+   "me": 0,
+   "winnings": 600,
+   "rb_eq_all": 0.463,
+   "rb_eq_cont": 0.209,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 432,
+   "rb_ev_check": 556
+  },
+  {
+   "hand": 19832,
+   "me": 0,
+   "winnings": -1200,
+   "rb_eq_all": 0.582,
+   "rb_eq_cont": 0.253,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 338,
+   "rb_ev_check": 465
+  },
+  {
+   "hand": 19856,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.576,
+   "rb_eq_cont": 0.333,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 1921,
+   "rb_ev_check": 2072
+  },
+  {
+   "hand": 19920,
+   "me": 0,
+   "winnings": 200,
+   "rb_eq_all": 0.491,
+   "rb_eq_cont": 0.156,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 114,
+   "rb_ev_check": 196
+  },
+  {
+   "hand": 19928,
+   "me": 0,
+   "winnings": 3600,
+   "rb_eq_all": 0.326,
+   "rb_eq_cont": 0.156,
+   "rb_cont": 0.466,
+   "rb_ev_bet": 2065,
+   "rb_ev_check": 2347
+  },
+  {
+   "hand": 19940,
+   "me": 0,
+   "winnings": -5400,
+   "rb_eq_all": 0.438,
+   "rb_eq_cont": 0.189,
+   "rb_cont": 0.465,
+   "rb_ev_bet": 1199,
+   "rb_ev_check": 1575
+  }
+ ]
+}
