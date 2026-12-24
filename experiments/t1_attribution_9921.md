@@ -34,7 +34,7 @@ not which decision caused it.
 
 Heads-up is reached L1.1 vs T1 in 54% (T1-icm) and 64% (T1-payout) of tournaments.
 
-- T1-icm's edge is collected mostly before heads-up (80% of the payout, 89% of the chips), above all in
+- T1-icm's edge is collected mostly before heads-up (86% of the payout, 89% of the chips; heads-up against L1.1 adds 20% and same-team heads-up takes back 7%), above all in
   pots T1-icm wins by shoving with 3-6 players left while everyone folds.
 - T1-payout's payout edge is mostly heads-up (75%), with no chip edge there. Before heads-up it wins as many
   shove pots, but gives them back to L1.1's raises and loses called all-ins. So the two questions are different
