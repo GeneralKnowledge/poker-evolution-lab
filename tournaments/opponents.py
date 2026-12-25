@@ -106,6 +106,10 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base == "human":  # M7 human-like opponent fitted on real hand histories, "human[:<model.json>]"
         from poker.agents.humanlike import HumanLikeAgent
         return HumanLikeAgent(seed, args or "results/humanlike_pluribus_pros.json")
+    if base == "w2":  # W2 targeted attacker, "w2:<barrel>[:k=v,...]" (poker/agents/w2_attackers.py)
+        from poker.agents.w2_attackers import ATTACKERS
+        kind, _, kv = args.partition(":")
+        return ATTACKERS[kind](seed, **_kv(kv)) if kv else ATTACKERS[kind](seed)
     if base == "w3info":  # W3 information oracle: L1.1's rules with equity vs true opponent cards (diagnostic only)
         from poker.agents.w3_oracle import InfoOracleAgent
         return InfoOracleAgent(seed, node=args)
