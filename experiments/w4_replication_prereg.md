@@ -35,3 +35,25 @@ Each reported as holds / does not hold on 9970; the dev values are in experiment
 Defined after the replication starts and before its own run; its prereg section will be added to this file with
 its commit hash, without looking at any 9970 result of the population arm. It may use the replication's L1.1 and
 card-oracle arms as references (same seed, deals, rotations).
+
+## Population-known oracle on 9970: FROZEN (added before any population-arm data; the replication run is in progress and none of its results have been read)
+
+- Agent `w4pop:<field>` = `PopulationOracleAgent` in `poker/agents/w4_fair.py` (this commit): the fair oracle with
+  each opponent's likelihood replaced by the per-hand mixture over the field's programs (weights = share of seats
+  in the field list), each program a FRESH instance (code and configuration, none of the individual's learned
+  statistics), no carry-over between hands. All fair-oracle parameters unchanged (reps 4, post_reps 2, eps 0.05,
+  joint 400). Arm `pop_post_facing`, seed 9970, 50 blocks x 10 fields, `--confirm`, logs as for the fair arm.
+- Populations: soft, competent, deceptive, weak_mixed = 5 programs each; weak station / passive / LAG / fit-fold /
+  beginner and t1 = one program (there the arm differs from the fair oracle only by the individual's learned state).
+
+Reported (no pass mark; the user's reading table decides the interpretation):
+P1 pop - L1.1 pooled and per field (payout AIVAT primary, raw, chips).
+P2 share of the fair oracle's gain recovered, (pop - L1.1)/(fair - L1.1), pooled with a bootstrap interval over
+   blocks, and separately for the multi-program fields (soft, competent, deceptive, weak_mixed) and the
+   single-program fields.
+P3 pop - fair paired, pooled and per field.
+P4 same-state diagnostics of the pop arm's decisions (equity error, bias, bits on the true hand), kept separate for
+   bias fields (station, passive, fit-fold), uncertainty fields (competent, t1) and hard-to-read fields (soft,
+   competent, LAG). Never only one aggregate.
+Reading (user, 23:04Z): pop close to fair -> population inference suffices; pop well below fair in the
+multi-program fields -> identification matters (bank-selected oracle next).

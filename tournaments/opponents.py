@@ -110,6 +110,9 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         from poker.agents.w2_attackers import ATTACKERS
         kind, _, kv = args.partition(":")
         return ATTACKERS[kind](seed, **_kv(kv)) if kv else ATTACKERS[kind](seed)
+    if base == "w4pop":  # W4 population-known oracle, "w4pop:<field>" (field from research/w1_play.W1_FIELDS)
+        from poker.agents.w4_fair import PopulationOracleAgent
+        return PopulationOracleAgent(seed, population=args)
     if base == "w4fair":  # W4 fair information oracle: posterior from exact opponent programs, no hidden cards
         from poker.agents.w4_fair import FairOracleAgent
         node, _, kv = args.partition(":")

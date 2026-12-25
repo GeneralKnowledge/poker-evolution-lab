@@ -24,7 +24,9 @@ ARMS = {"L1.1": "e1b_hu_sc", "T1-icm": T1,
         # W3 information oracle (poker/agents/w3_oracle.py): L1.1 rules, equity vs true cards at one node
         **{f"info_{k}": f"w3info:{k}" for k in ("post_facing", "post_free", "post_all")},
         # W4 fair information oracle (poker/agents/w4_fair.py): posterior from exact opponent programs, no cards
-        "fair_post_facing": "w4fair:post_facing"}
+        "fair_post_facing": "w4fair:post_facing",
+        # W4 ladder rung 1 (population-known oracle); {field} is filled with the field being played
+        "pop_post_facing": "w4pop:{field}"}
 W1_FIELDS = {**FIELDS, "t1": [T1] * 5}
 
 
@@ -48,7 +50,7 @@ def main():
             p = path(a.hist, a.seed, field, arm)
             if os.path.exists(p):
                 continue
-            run_sng([ARMS[arm]] + W1_FIELDS[field], a.seed, a.blocks, cfg="standard", workers=a.workers,
+            run_sng([ARMS[arm].format(field=field)] + W1_FIELDS[field], a.seed, a.blocks, cfg="standard", workers=a.workers,
                     histories=p + ".part", allow_confirm=a.confirm)
             os.replace(p + ".part", p)
             print(field, arm, "done", flush=True)

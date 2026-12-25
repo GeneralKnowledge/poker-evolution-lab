@@ -344,3 +344,63 @@ class FairOracleAgent(ShoveCallAgent):
                "secs": round(self.seconds, 3), "hand_no": (obs.tournament or {}).get("hand_no")}
         with open(self.log_path, "a") as f:
             f.write(json.dumps(row) + "\n")
+
+
+class PopulationOracleAgent(FairOracleAgent):
+    """W4 ladder, rung 1: the population-known oracle.
+
+    Knows the opponent's POPULATION (the program list of the field it was drawn from, research/w1_play.W1_FIELDS,
+    with each program weighted by how often it appears there), not which program this player runs and not
+    this player's own history. Per opponent:
+
+        likelihood(h) = sum_k w_k * L_k(h),   L_k = the fair oracle's replay likelihood under a FRESH instance of
+                                               program k (its code and configuration, no learned statistics)
+
+    The mixture is per hand (the whole action sequence of this hand under one program). Nothing carries over
+    between hands: no identification from earlier hands (that is rung 2, the bank-selected oracle). Everything
+    else (replays, tremble, pre-flop classes, joint with blockers, logging) is the fair oracle's, unchanged.
+    For single-program fields this differs from the fair oracle only by the individual's learned state.
+    """
+    name = "w4pop"
+
+    def __init__(self, seed: int = 0, population: str = "competent", node: str = "post_facing", **kw):
+        super().__init__(seed, node=node, **kw)
+        from research.w1_play import W1_FIELDS
+        from tournaments.opponents import make
+        specs = W1_FIELDS[population]
+        self.population = population
+        counts = {}
+        for sp in specs:
+            counts[sp] = counts.get(sp, 0) + 1
+        prng = random.Random(seed * 104729 + 7)
+        self.members = [(make(sp, prng.randrange(2**31)), c / len(specs)) for sp, c in counts.items()]
+
+    def _snapshot(self, seat, agent):
+        """No copy of the real player: the population members stand in for it."""
+        self.snap[seat] = None
+
+    def _likelihoods(self, seat, dead):
+        steps = self.rec.get(seat, [])
+        key = (seat, len(steps), tuple(sorted(dead)))
+        if key in self._cache:
+            return self._cache[key]
+        mix = {}
+        for proto, w in self.members:
+            inst = copy.deepcopy(proto, _shared_memo(proto))
+            inst.new_hand(seat, self._n_players)
+            self.snap[seat] = inst
+            self._cache.pop(key, None)
+            lk = FairOracleAgent._likelihoods(self, seat, dead)
+            self._cache.pop(key, None)
+            for h, v in lk.items():
+                mix[h] = mix.get(h, 0.0) + w * v
+        self.snap[seat] = None
+        self._cache[key] = mix
+        return mix
+
+    def new_hand(self, seat, n):
+        self._n_players = n
+        super().new_hand(seat, n)
+
+    def _step_matches(self, seat, h, reps, rng):
+        return []  # the reproduction diagnostic needs the real program; not available to this oracle
