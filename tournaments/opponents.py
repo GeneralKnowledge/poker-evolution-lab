@@ -110,6 +110,11 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         from poker.agents.w2_attackers import ATTACKERS
         kind, _, kv = args.partition(":")
         return ATTACKERS[kind](seed, **_kv(kv)) if kv else ATTACKERS[kind](seed)
+    if base == "w4fair":  # W4 fair information oracle: posterior from exact opponent programs, no hidden cards
+        from poker.agents.w4_fair import FairOracleAgent
+        node, _, kv = args.partition(":")
+        return FairOracleAgent(seed, node=node or "post_facing", **{k: (int(v) if k in ("reps", "joint") else v) for k, v in _kv(kv).items()}) if kv \
+            else FairOracleAgent(seed, node=node or "post_facing")
     if base == "w3info":  # W3 information oracle: L1.1's rules with equity vs true opponent cards (diagnostic only)
         from poker.agents.w3_oracle import InfoOracleAgent
         return InfoOracleAgent(seed, node=args)
