@@ -1,0 +1,10 @@
+competent      {'n': 2978, 'mae_l11': 0.208, 'mae_fair': 0.125, 'bias_l11': 0.005, 'bias_fair': 0.004, 'info_bits': 0.51, 'repro': 0.799, 'fold_share': 0.616}
+deceptive      {'n': 2003, 'mae_l11': 0.18, 'mae_fair': 0.134, 'bias_l11': 0.033, 'bias_fair': -0.0, 'info_bits': 2.08, 'repro': 0.86, 'fold_share': 0.613}
+soft           {'n': 1571, 'mae_l11': 0.206, 'mae_fair': 0.14, 'bias_l11': 0.028, 'bias_fair': 0.019, 'info_bits': 0.49, 'repro': 0.76, 'fold_share': 0.556}
+t1             {'n': 1733, 'mae_l11': 0.221, 'mae_fair': 0.113, 'bias_l11': 0.012, 'bias_fair': 0.016, 'info_bits': 2.15, 'repro': 0.941, 'fold_share': 0.667}
+weak_beginner  {'n': 2527, 'mae_l11': 0.188, 'mae_fair': 0.14, 'bias_l11': 0.062, 'bias_fair': 0.016, 'info_bits': 1.66, 'repro': 0.864, 'fold_share': 0.643}
+weak_fitfold   {'n': 2782, 'mae_l11': 0.183, 'mae_fair': 0.128, 'bias_l11': 0.11, 'bias_fair': 0.008, 'info_bits': 2.61, 'repro': 0.887, 'fold_share': 0.742}
+weak_lag       {'n': 3135, 'mae_l11': 0.21, 'mae_fair': 0.186, 'bias_l11': -0.028, 'bias_fair': 0.007, 'info_bits': 0.92, 'repro': 0.841, 'fold_share': 0.605}
+weak_mixed     {'n': 2469, 'mae_l11': 0.19, 'mae_fair': 0.142, 'bias_l11': 0.065, 'bias_fair': 0.004, 'info_bits': 1.74, 'repro': 0.866, 'fold_share': 0.702}
+weak_passive   {'n': 2248, 'mae_l11': 0.189, 'mae_fair': 0.112, 'bias_l11': 0.132, 'bias_fair': 0.021, 'info_bits': 2.06, 'repro': 0.875, 'fold_share': 0.766}
+weak_station   {'n': 1515, 'mae_l11': 0.201, 'mae_fair': 0.116, 'bias_l11': 0.155, 'bias_fair': 0.035, 'info_bits': 1.54, 'repro': 0.893, 'fold_share': 0.755}
