@@ -105,3 +105,35 @@ the bot's whole response to aggression after the flop, in every field, and it is
 
 Caveats: one dev seed, 50 blocks. Line cells are accounting and not causal. T1-icm is one reference agent
 (greedy, trained on its own trajectories), not an optimum.
+
+## W3 first test: policy swap on the same deals (dev 381, same seed as W1, so selection is not yet independent)
+
+`w3swap:<node>` (`poker/agents/w3_swap.py`) = L1.1 everywhere except one node, where T1-icm's greedy policy
+decides. Both sub-agents see every hand. Whole tournaments, the same 10 fields, deals and rotations as above.
+Difference vs L1.1, buy-ins per SNG, board+deal AIVAT (raw beside), `research/w3_swap_report.py`,
+`results/w1/swap_381.json`.
+
+| Arm (T1-icm decides at) | Pooled payout (AIVAT) | Raw | Chips bb/SNG | Fields with point estimate < 0 |
+|---|---|---|---|---|
+| post-flop, facing a bet | **+0.147 [+0.100, +0.193]** | +0.177 [+0.119, +0.235] | +0.4 (n.s.) | none (10/10 >= +0.02) |
+| every post-flop decision | +0.088 [+0.040, +0.136] | +0.112 | +1.9 (n.s.) | station -0.19, passive -0.11, beginner -0.03 |
+| every pre-flop decision | -0.092 [-0.124, -0.060] | -0.072 | +2.2 (n.s.) | 7 of 10 (fit-fold -0.44) |
+| (T1-icm everywhere) | -0.050 [-0.094, -0.006] | -0.039 | +1.2 (n.s.) | 6 of 10 |
+
+Per field, facing-a-bet swap: competent +0.27, deceptive +0.30, weak LAG +0.15, beginner +0.11, soft +0.08,
+T1 table +0.08, mixed +0.08, fit-fold +0.06, passive +0.03, station +0.02.
+
+- The accounting gap from W1 (+0.132) is causal and recoverable by an existing policy: one node, played by a
+  different policy, gains +0.15 buy-ins per SNG over whole tournaments, with no field worse. That is about 8x
+  P1's confirmed gain and 22% of L1.1's total edge.
+- The gain is specific to the response to aggression. Giving T1-icm L1.1's betting decisions as well loses part of it
+  (T1-icm under-bets against stations and passive players). Giving it pre-flop loses value. So the gain is a
+  better response at one node, not a better agent overall.
+- Chips barely move while payout rises: the swap mostly avoids losing big pots (fewer bust-outs), which is
+  worth more in payout than in chips. This is the opposite of the value-shove and X3 leads, which gained
+  chips and lost payout.
+
+Not yet known, needed before any conclusion: (1) replication on a fresh seed (381 chose the hypothesis);
+(2) whether T1-icm's response is just folding more, and what an over-fold / barrel attacker takes back from it
+(W2); (3) whether the loss is in beliefs or in the response rule (information oracle: L1.1's rule with true
+opponent cards).
