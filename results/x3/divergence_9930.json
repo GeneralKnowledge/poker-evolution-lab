@@ -1,0 +1,56 @@
+{
+ "soft": {
+  "tournaments": 3600,
+  "never_diverged": 2400,
+  "river_check_for_bet": 1200,
+  "first_div_hand_sum": 17721
+ },
+ "competent": {
+  "tournaments": 3600,
+  "never_diverged": 2985,
+  "river_check_for_bet": 615,
+  "first_div_hand_sum": 9686
+ },
+ "deceptive": {
+  "tournaments": 3600,
+  "river_check_for_bet": 713,
+  "first_div_hand_sum": 10464,
+  "never_diverged": 2887
+ },
+ "weak_station": {
+  "tournaments": 3600,
+  "never_diverged": 1800,
+  "river_check_for_bet": 1800,
+  "first_div_hand_sum": 38629
+ },
+ "weak_passive": {
+  "tournaments": 3600,
+  "never_diverged": 2053,
+  "river_check_for_bet": 1547,
+  "first_div_hand_sum": 32844
+ },
+ "weak_lag": {
+  "tournaments": 3600,
+  "never_diverged": 2884,
+  "river_check_for_bet": 716,
+  "first_div_hand_sum": 13707
+ },
+ "weak_fitfold": {
+  "tournaments": 3600,
+  "never_diverged": 2922,
+  "river_check_for_bet": 678,
+  "first_div_hand_sum": 17910
+ },
+ "weak_beginner": {
+  "tournaments": 3600,
+  "never_diverged": 2097,
+  "river_check_for_bet": 1503,
+  "first_div_hand_sum": 30936
+ },
+ "weak_mixed": {
+  "tournaments": 3600,
+  "river_check_for_bet": 1414,
+  "first_div_hand_sum": 26957,
+  "never_diverged": 2186
+ }
+}

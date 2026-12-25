@@ -1,0 +1,19 @@
+{
+ "part": "holdout",
+ "hands": 11700,
+ "BB": {
+  "checks": 198,
+  "gain_bb_per_100": 13.75,
+  "ci95": 7.2
+ },
+ "BTN": {
+  "checks": 100,
+  "gain_bb_per_100": 9.59,
+  "ci95": 5.04
+ },
+ "all": {
+  "checks": 298,
+  "gain_bb_per_100": 23.35,
+  "ci95": 8.78
+ }
+}

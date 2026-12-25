@@ -1,0 +1,260 @@
+{
+ "part": "holdout",
+ "params": "results/external/slumbot/belief_params.json",
+ "k": 8.0,
+ "eps": 0.05,
+ "cond": "facing",
+ "X1": {
+  "all": {
+   "n": 16468,
+   "pit_l11": 0.479,
+   "pit_belief": 0.46,
+   "top_quarter_l11": 0.248,
+   "top_quarter_belief": 0.225,
+   "logloss_l11": 7.329,
+   "logloss_belief": 7.253,
+   "logloss_diff_ci95": [
+    -0.076,
+    0.007
+   ]
+  },
+  "called 0": {
+   "n": 12855,
+   "pit_l11": 0.444,
+   "pit_belief": 0.439,
+   "top_quarter_l11": 0.216,
+   "top_quarter_belief": 0.208,
+   "logloss_l11": 7.402,
+   "logloss_belief": 7.367,
+   "logloss_diff_ci95": [
+    -0.035,
+    0.007
+   ]
+  },
+  "called 1": {
+   "n": 2977,
+   "pit_l11": 0.588,
+   "pit_belief": 0.527,
+   "top_quarter_l11": 0.338,
+   "top_quarter_belief": 0.273,
+   "logloss_l11": 7.089,
+   "logloss_belief": 6.9,
+   "logloss_diff_ci95": [
+    -0.189,
+    0.022
+   ]
+  },
+  "called 2+": {
+   "n": 636,
+   "pit_l11": 0.673,
+   "pit_belief": 0.573,
+   "top_quarter_l11": 0.476,
+   "top_quarter_belief": 0.351,
+   "logloss_l11": 6.986,
+   "logloss_belief": 6.6,
+   "logloss_diff_ci95": [
+    -0.386,
+    0.067
+   ]
+  },
+  "flop": {
+   "n": 9996,
+   "pit_l11": 0.441,
+   "pit_belief": 0.435,
+   "top_quarter_l11": 0.22,
+   "top_quarter_belief": 0.211,
+   "logloss_l11": 7.412,
+   "logloss_belief": 7.388,
+   "logloss_diff_ci95": [
+    -0.024,
+    0.007
+   ]
+  },
+  "flop: called 0": {
+   "n": 9996,
+   "pit_l11": 0.441,
+   "pit_belief": 0.435,
+   "top_quarter_l11": 0.22,
+   "top_quarter_belief": 0.211,
+   "logloss_l11": 7.412,
+   "logloss_belief": 7.388,
+   "logloss_diff_ci95": [
+    -0.024,
+    0.007
+   ]
+  },
+  "river": {
+   "n": 2326,
+   "pit_l11": 0.556,
+   "pit_belief": 0.512,
+   "top_quarter_l11": 0.298,
+   "top_quarter_belief": 0.254,
+   "logloss_l11": 7.121,
+   "logloss_belief": 6.913,
+   "logloss_diff_ci95": [
+    -0.208,
+    0.029
+   ]
+  },
+  "river: called 0": {
+   "n": 784,
+   "pit_l11": 0.454,
+   "pit_belief": 0.456,
+   "top_quarter_l11": 0.165,
+   "top_quarter_belief": 0.158,
+   "logloss_l11": 7.252,
+   "logloss_belief": 7.19,
+   "logloss_diff_ci95": [
+    -0.063,
+    0.037
+   ]
+  },
+  "river: called 1": {
+   "n": 906,
+   "pit_l11": 0.563,
+   "pit_belief": 0.518,
+   "top_quarter_l11": 0.288,
+   "top_quarter_belief": 0.268,
+   "logloss_l11": 7.103,
+   "logloss_belief": 6.893,
+   "logloss_diff_ci95": [
+    -0.21,
+    0.045
+   ]
+  },
+  "river: called 2+": {
+   "n": 636,
+   "pit_l11": 0.673,
+   "pit_belief": 0.573,
+   "top_quarter_l11": 0.476,
+   "top_quarter_belief": 0.351,
+   "logloss_l11": 6.986,
+   "logloss_belief": 6.6,
+   "logloss_diff_ci95": [
+    -0.386,
+    0.067
+   ]
+  },
+  "turn": {
+   "n": 4146,
+   "pit_l11": 0.525,
+   "pit_belief": 0.491,
+   "top_quarter_l11": 0.287,
+   "top_quarter_belief": 0.243,
+   "logloss_l11": 7.247,
+   "logloss_belief": 7.119,
+   "logloss_diff_ci95": [
+    -0.128,
+    0.018
+   ]
+  },
+  "turn: called 0": {
+   "n": 2075,
+   "pit_l11": 0.452,
+   "pit_belief": 0.452,
+   "top_quarter_l11": 0.215,
+   "top_quarter_belief": 0.212,
+   "logloss_l11": 7.41,
+   "logloss_belief": 7.335,
+   "logloss_diff_ci95": [
+    -0.075,
+    0.025
+   ]
+  },
+  "turn: called 1": {
+   "n": 2071,
+   "pit_l11": 0.599,
+   "pit_belief": 0.53,
+   "top_quarter_l11": 0.359,
+   "top_quarter_belief": 0.275,
+   "logloss_l11": 7.083,
+   "logloss_belief": 6.903,
+   "logloss_diff_ci95": [
+    -0.18,
+    0.025
+   ]
+  }
+ },
+ "X2": {
+  "river_value_bets": 627,
+  "hands": 11700,
+  "BB": {
+   "n": 384,
+   "mean_stated_eq": 0.751,
+   "mean_belief_eq_all": 0.641,
+   "mean_belief_eq_vs_continuing": 0.454,
+   "flip_ev": {
+    "bets_checked_instead": 198,
+    "share": 0.516,
+    "of_which_large_pots": 55,
+    "realised_gain_bb_per_100": [
+     2.54,
+     9.61
+    ],
+    "kept_bets_realised_bb_per_100": -2.92
+   },
+   "flip_half": {
+    "bets_checked_instead": 220,
+    "share": 0.573,
+    "of_which_large_pots": 64,
+    "realised_gain_bb_per_100": [
+     5.93,
+     10.68
+    ],
+    "kept_bets_realised_bb_per_100": 0.47
+   }
+  },
+  "BTN": {
+   "n": 243,
+   "mean_stated_eq": 0.757,
+   "mean_belief_eq_all": 0.684,
+   "mean_belief_eq_vs_continuing": 0.494,
+   "flip_ev": {
+    "bets_checked_instead": 100,
+    "share": 0.412,
+    "of_which_large_pots": 24,
+    "realised_gain_bb_per_100": [
+     1.43,
+     7.21
+    ],
+    "kept_bets_realised_bb_per_100": 6.6
+   },
+   "flip_half": {
+    "bets_checked_instead": 127,
+    "share": 0.523,
+    "of_which_large_pots": 40,
+    "realised_gain_bb_per_100": [
+     4.72,
+     8.67
+    ],
+    "kept_bets_realised_bb_per_100": 9.89
+   }
+  },
+  "all": {
+   "n": 627,
+   "mean_stated_eq": 0.753,
+   "mean_belief_eq_all": 0.658,
+   "mean_belief_eq_vs_continuing": 0.469,
+   "flip_ev": {
+    "bets_checked_instead": 298,
+    "share": 0.475,
+    "of_which_large_pots": 79,
+    "realised_gain_bb_per_100": [
+     3.97,
+     12.01
+    ],
+    "kept_bets_realised_bb_per_100": 3.68
+   },
+   "flip_half": {
+    "bets_checked_instead": 347,
+    "share": 0.553,
+    "of_which_large_pots": 104,
+    "realised_gain_bb_per_100": [
+     10.65,
+     13.76
+    ],
+    "kept_bets_realised_bb_per_100": 10.36
+   }
+  }
+ }
+}

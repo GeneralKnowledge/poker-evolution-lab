@@ -1,0 +1,19 @@
+{
+ "part": "dev",
+ "hands": 10000,
+ "BB": {
+  "checks": 182,
+  "gain_bb_per_100": 14.23,
+  "ci95": 6.84
+ },
+ "BTN": {
+  "checks": 88,
+  "gain_bb_per_100": 7.69,
+  "ci95": 5.83
+ },
+ "all": {
+  "checks": 270,
+  "gain_bb_per_100": 21.92,
+  "ci95": 8.98
+ }
+}
