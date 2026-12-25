@@ -14,10 +14,10 @@ import os
 import sys
 
 
-def main(d):
+def main(d, prefix="fairlog"):
     out = {}
-    for p in sorted(glob.glob(os.path.join(d, "fairlog_*.jsonl"))):
-        f = os.path.basename(p)[8:-6]
+    for p in sorted(glob.glob(os.path.join(d, f"{prefix}_*.jsonl"))):
+        f = os.path.basename(p)[len(prefix) + 1:-6]
         rows = [json.loads(x) for x in open(p)]
         if not rows:
             continue
@@ -42,5 +42,6 @@ def main(d):
 
 if __name__ == "__main__":
     os.makedirs("results/w4", exist_ok=True)
-    res = main(sys.argv[1])
-    json.dump(res, open("results/w4/fair_logs.json", "w"), indent=1)
+    prefix = sys.argv[2] if len(sys.argv) > 2 else "fairlog"
+    res = main(sys.argv[1], prefix)
+    json.dump(res, open(sys.argv[3] if len(sys.argv) > 3 else "results/w4/fair_logs.json", "w"), indent=1)
