@@ -44,3 +44,18 @@ up value. The rate-matched likelihood uses each opponent's continue rate, but it
 stronger than folders, and an SNG field's calls are much noisier than Slumbot's. Whatever helps against a balanced
 heads-up bot does not transfer to this setting as built. Any follow-up is a new candidate with its own dev work and
 a fresh seed; nothing here is tuned.
+
+## Decision (user, 2026-12-25 10:30Z): X3 rejected, no promotion
+
+The payout pass does not offset the failed chip, per-field and slice gates. Recorded as a clean negative:
+a generic, potential-aware hand-level belief improves opponent-hand inference against Slumbot, but using it to suppress
+L1.1 river value bets harms chip results across the tested Level 1 fields. The belief stays as an observer and
+diagnostic (M1/M3 kept as an observer research result); `e1b_hu_rb` is rejected as a strategy; L1.1 unchanged.
+
+Two modelling shortcuts in the candidate's decision rule, beside the likelihood question (user review):
+1. EV(check) is check-down equity x pot. It gives no value to checking out of position and then facing a bet, which
+   the offline X2 split modelled (part ii) but the candidate did not.
+2. EV(bet) treats every continuing hand as a call; raises are not valued separately.
+So a failure here cannot be pinned on the likelihood alone. The wide-caller explanation (a station's calls say less
+about strength than a balanced bot's, and matching the overall continue rate does not pick the right continuing hands)
+is a hypothesis. Next: validate the belief as a read-only observer on Level 1 fields before any new strategy.
