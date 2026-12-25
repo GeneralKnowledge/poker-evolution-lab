@@ -40,4 +40,5 @@ CONFIRM_SEEDS_USED = {**{s: "router fallback confirmation" for s in [*range(450,
                       9900: "E2-B identification", 9901: "E2-B identification", 9904: "Level 1 step 2A gate",
                       9902: "E1-C (spent: stopped after rule amendment)", 9903: "E1-C confirmation (amendment 1)",
                       9920: "RP1 variance-reduction confirmation (cross-play + gate pair)",
-                      9921: "Instrument B frozen cross-play ranking, roster v1 (benchmark seed)"}
+                      9921: "Instrument B frozen cross-play ranking, roster v1 (benchmark seed)",
+                      9970: "W4 fair information oracle replication (experiments/w4_replication_prereg.md)"}

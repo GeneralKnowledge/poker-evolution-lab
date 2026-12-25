@@ -1,0 +1,37 @@
+# W4 replication + population-known oracle: preregistration (FROZEN before any seed-9970 data)
+
+User decision 25 December 23:04Z: replicate W4 on a fresh seed with the method, opponent programs, leak test and
+evaluation frozen; no tuning against the new seed. Then run the population-known oracle on the same seed and
+decision-state protocol. Diagnostic only: L1.1 frozen, nothing promoted, L1.1's response rules unchanged.
+
+## Frozen
+
+- Code: this commit. Oracle `poker/agents/w4_fair.py` exactly as in f29da9c (the dev 382 run): reps 4 (pre-flop,
+  per starting-hand class), post_reps 2, eps 0.05, joint 400, node post_facing. Card-revealing oracle
+  `poker/agents/w3_oracle.py`, swap `poker/agents/w3_swap.py`, as on 382.
+- Opponent programs: the nine Level 1 fields (research/level1_fields.py) + five T1-icm (`t1`), as on 381/382.
+- Leak test: `tests/test_w4_fair_leaks.py` must pass on this commit before the run (done: pass).
+- Seed **9970** (confirmation range, claimed by this thread, registered in experience/seeds.py), 50 blocks x 6
+  rotations per field and arm, standard SNG. Arms: L1.1, `fair_post_facing`, `info_post_facing`,
+  `swap_post_facing`. Runner `research/w1_play.py --confirm`.
+- Estimators: payout per SNG minus L1.1, paired by block, Level 1 pooling (0.5 original + 0.5 league), board+deal
+  AIVAT per hand (`research/w1_attr.py score`) primary, raw beside, chips (all-in adjusted bb) beside.
+  `research/w3_swap_report.py`. Same-state diagnostics from the fair arm's log, `research/w4_fair_logs.py`.
+
+## Questions and pre-set reading (not a promotion gate)
+
+R1 Replicates: fair - L1.1 pooled payout lower 95% bound > 0, AND point estimate >= +0.12 (half the dev value).
+R2 Field consistency: point estimate > 0 in at least 8 of 10 fields (reported per field, never only pooled).
+R3 Ceiling gap: card oracle - fair, paired, pooled lower bound > 0 (information still hidden).
+R4 Fraction: (fair - L1.1) / (card - L1.1) reported with a bootstrap interval over blocks.
+R5 Failure types (same states, fair arm's decisions), kept separate:
+    bias fields (weak station, passive, fit-fold): L1.1 equity bias > +0.08 and fair |bias| < 0.04
+    uncertainty fields (competent, t1): L1.1 |bias| < 0.04 and fair MAE < L1.1 MAE by >= 0.05
+    hard-to-read (soft, competent, weak LAG): bits on the true hand < 1.0
+Each reported as holds / does not hold on 9970; the dev values are in experiments/w4_fair_oracle_382.md.
+
+## Population-known oracle (second run on 9970, frozen separately before it runs)
+
+Defined after the replication starts and before its own run; its prereg section will be added to this file with
+its commit hash, without looking at any 9970 result of the population arm. It may use the replication's L1.1 and
+card-oracle arms as references (same seed, deals, rotations).

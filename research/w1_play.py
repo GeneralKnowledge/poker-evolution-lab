@@ -40,6 +40,7 @@ def main():
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--fields", default=",".join(W1_FIELDS))
     ap.add_argument("--arms", default=",".join(ARMS))
+    ap.add_argument("--confirm", action="store_true", help="preregistered run on a confirmation seed (9900-9999)")
     a = ap.parse_args()
     os.makedirs(a.hist, exist_ok=True)
     for field in a.fields.split(","):
@@ -48,7 +49,7 @@ def main():
             if os.path.exists(p):
                 continue
             run_sng([ARMS[arm]] + W1_FIELDS[field], a.seed, a.blocks, cfg="standard", workers=a.workers,
-                    histories=p + ".part")
+                    histories=p + ".part", allow_confirm=a.confirm)
             os.replace(p + ".part", p)
             print(field, arm, "done", flush=True)
 
