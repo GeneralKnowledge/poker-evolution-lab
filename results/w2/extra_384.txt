@@ -1,0 +1,9 @@
+seed 384, 200 blocks x fields ['competent', 'deceptive', 'weak_mixed']; w3swap:post_facing vs e1b_hu_sc
+  x1         payout cost on L1.1 [0.0628, 0.0216, 0.104]  on target [0.0922, 0.0518, 0.1325]  extra [0.0293, -0.0214, 0.0801]
+  x1         chips  cost on L1.1 [5.7018, 4.0736, 7.33]  on target [6.8422, 5.3428, 8.3416]  extra [1.1404, -0.3379, 2.6186]
+  x2         payout cost on L1.1 [0.0262, -0.0107, 0.063]  on target [0.0677, 0.0277, 0.1077]  extra [0.0415, -0.0059, 0.0889]
+  x2         chips  cost on L1.1 [1.8036, 0.4337, 3.1735]  on target [3.2076, 1.7974, 4.6178]  extra [1.404, -0.0641, 2.8721]
+  x3         payout cost on L1.1 [-0.0482, -0.0851, -0.0112]  on target [-0.0157, -0.0553, 0.0239]  extra [0.0325, -0.0155, 0.0805]
+  x3         chips  cost on L1.1 [-2.9609, -4.4097, -1.5121]  on target [-2.2856, -3.6921, -0.8791]  extra [0.6753, -0.7924, 2.1429]
+  w2:barrel  payout cost on L1.1 [0.0143, -0.0246, 0.0533]  on target [0.0793, 0.0387, 0.1199]  extra [0.065, 0.0139, 0.1161]
+  w2:barrel  chips  cost on L1.1 [0.2799, -1.2243, 1.7841]  on target [4.6831, 3.144, 6.2222]  extra [4.4032, 2.6964, 6.1101]

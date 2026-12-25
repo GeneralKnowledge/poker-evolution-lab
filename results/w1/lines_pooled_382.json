@@ -1,0 +1,92 @@
+{
+ "faced_post_bet|L1.1": [
+  -0.1935,
+  -0.2215,
+  -0.1655
+ ],
+ "faced_post_bet|T1-icm": [
+  -0.0753,
+  -0.0977,
+  -0.0529
+ ],
+ "faced_post_bet|diff": [
+  0.1182,
+  0.0847,
+  0.1517
+ ],
+ "saw_flop|L1.1": [
+  0.2107,
+  0.1749,
+  0.2466
+ ],
+ "saw_flop|T1-icm": [
+  0.2628,
+  0.225,
+  0.3005
+ ],
+ "saw_flop|diff": [
+  0.0521,
+  0.0049,
+  0.0992
+ ],
+ "called_2plus_post_bets|L1.1": [
+  -0.0974,
+  -0.1158,
+  -0.0791
+ ],
+ "called_2plus_post_bets|T1-icm": [
+  -0.0212,
+  -0.0314,
+  -0.0111
+ ],
+ "called_2plus_post_bets|diff": [
+  0.0762,
+  0.0592,
+  0.0932
+ ],
+ "bet_then_called_raise|L1.1": [
+  -0.0819,
+  -0.0974,
+  -0.0663
+ ],
+ "bet_then_called_raise|T1-icm": [
+  -0.0298,
+  -0.0391,
+  -0.0204
+ ],
+ "bet_then_called_raise|diff": [
+  0.0521,
+  0.0356,
+  0.0686
+ ],
+ "caller_led_flop|L1.1": [
+  0.0139,
+  -0.0046,
+  0.0324
+ ],
+ "caller_led_flop|T1-icm": [
+  0.0324,
+  0.0188,
+  0.046
+ ],
+ "caller_led_flop|diff": [
+  0.0185,
+  0.0035,
+  0.0334
+ ],
+ "bet_then_folded_to_raise|L1.1": [
+  -0.0129,
+  -0.0149,
+  -0.0109
+ ],
+ "bet_then_folded_to_raise|T1-icm": [
+  -0.0525,
+  -0.0573,
+  -0.0476
+ ],
+ "bet_then_folded_to_raise|diff": [
+  -0.0396,
+  -0.0448,
+  -0.0344
+ ]
+}

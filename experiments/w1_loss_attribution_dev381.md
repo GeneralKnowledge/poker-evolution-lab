@@ -137,3 +137,59 @@ Not yet known, needed before any conclusion: (1) replication on a fresh seed (38
 (2) whether T1-icm's response is just folding more, and what an over-fold / barrel attacker takes back from it
 (W2); (3) whether the loss is in beliefs or in the response rule (information oracle: L1.1's rule with true
 opponent cards).
+
+## Bundle on fresh seeds (user go 11:57Z): replication 382, information oracle 382, attackers 383/384
+
+### Replication (dev 382, 50 blocks x 10 fields, same design; `results/w1/swap_382.json`, `results/w1/lines_382.txt`)
+
+| | 381 | 382 |
+|---|---|---|
+| W1: facing a post-flop bet, T1-icm minus L1.1 (pooled, accounting) | +0.132 [+0.101, +0.163] | **+0.118 [+0.085, +0.152]** |
+| ...calling 2+ post-flop bets | +0.092 | +0.076 [+0.059, +0.093] |
+| ...betting then calling a raise | +0.058 | +0.052 [+0.036, +0.069] |
+| W3 swap: T1-icm decides when facing a post-flop bet (pooled payout, AIVAT) | +0.147 [+0.100, +0.193] | **+0.094 [+0.054, +0.133]** (raw +0.096) |
+| ...chips bb/SNG | +0.4 | -2.0 [-4.2, +0.1] |
+| T1-icm everywhere | -0.050 | -0.084 [-0.144, -0.023] |
+
+The accounting gap and the swap gain both replicate. The swap gain is smaller on the fresh seed (as expected
+after selection on 381). On 382 the swap is positive in 8 of 10 fields: fit-fold -0.10 [-0.23, +0.02], soft -0.01.
+
+### Information oracle (dev 382): L1.1's own rules, equity against the opponents' true cards when facing a post-flop bet
+
+Pooled **+0.512 [+0.468, +0.557]** buy-ins per SNG, chips +28 bb, every field between +0.25 (T1 table) and +0.71
+(competent). With true equity L1.1 folds 71% of the time facing a bet (calls 18%, raises 12%), against 56 / 39 / 5
+with its own beliefs. The swap is 64 / 30 / 7.
+
+This is clairvoyant: it knows the bettor's exact hand, so it is a ceiling and not an achievable agent. But the
+comparison is still useful. With the same response rules, perfect information at this one node is worth about 5x
+what a different response policy (T1-icm) recovers. The rules are not what is broken. The beliefs feeding them are.
+
+### Attackers (W2): one attacker seat beside L1.1 or the swap, control `balanced`, 3 fields, 200 blocks, seed 384
+
+Cost to the target in buy-ins per SNG (paired by block, `research/w2_extra_cost.py`, `results/w2/extra_384.txt`;
+the 40-block run on 383 was too noisy to read and is kept only as a smoke test):
+
+| Attacker | Cost to L1.1 | Cost to swap | Extra cost of the swap |
+|---|---|---|---|
+| x1 size reader | +0.063 [+0.022, +0.104] | +0.092 | +0.029 [-0.021, +0.080] |
+| x2 over-fold (bets any hand heads-up) | +0.026 [-0.011, +0.063] | +0.068 | +0.042 [-0.006, +0.089] |
+| x3 trap | -0.048 (L1.1 gains) | -0.016 | +0.033 [-0.016, +0.081] |
+| **barrel** (new: bets every street, raises leads) | +0.014 [-0.025, +0.053] | +0.079 | **+0.065 [+0.014, +0.116]**, chips +4.4 [+2.7, +6.1] |
+
+L1.1 itself is hard to attack at this node: only the size reader (its known sizing tell) takes a significant
+amount. The swap's better response comes mostly from folding more, and a single barreling opponent takes back
++0.065. That is two-thirds of the swap's 382 gain, from one seat. This is the P1 lesson again: a narrower
+continuing range pays off against the normal fields and is paid for against an attacker who bets into it.
+
+### What W1-W3 say for W4 (dev evidence, not a confirmation)
+
+1. The largest recurring loss is one node, the response to post-flop aggression. It replicates on a fresh
+   seed and shows up in nearly every field.
+2. It is mainly a belief problem. With L1.1's own rules, perfect information at that node is worth +0.51.
+   A better response policy with L1.1's information is worth +0.09-0.15, and an attacker can take most of
+   that back.
+3. So the next architecture work belongs in inference (who bets what), not in thresholds and not in a new
+   decision architecture. The next measurement should be a fair information oracle: equity against the
+   bettor's posterior range under its TRUE policy (it knows the opponent's program, not its cards). That
+   gives the ceiling for perfect opponent modelling. The gap between it and the +0.51 clairvoyant ceiling is
+   the part no inference can recover.
