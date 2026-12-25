@@ -106,6 +106,9 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base == "human":  # M7 human-like opponent fitted on real hand histories, "human[:<model.json>]"
         from poker.agents.humanlike import HumanLikeAgent
         return HumanLikeAgent(seed, args or "results/humanlike_pluribus_pros.json")
+    if base == "w3info":  # W3 information oracle: L1.1's rules with equity vs true opponent cards (diagnostic only)
+        from poker.agents.w3_oracle import InfoOracleAgent
+        return InfoOracleAgent(seed, node=args)
     if base == "w3swap":  # W3 policy-swap oracle: L1.1 with SNG-T1-icm at one node (diagnostic only)
         from poker.agents.w3_swap import SwapAgent
         return SwapAgent(seed, node=args)

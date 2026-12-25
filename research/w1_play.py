@@ -20,7 +20,9 @@ from sng.runner import run_sng  # noqa: E402
 T1 = "sngnet:training/checkpoints/sng_t1_icm.npz"
 ARMS = {"L1.1": "e1b_hu_sc", "T1-icm": T1,
         # W3 policy-swap oracles (poker/agents/w3_swap.py): L1.1 with T1-icm at one node
-        **{f"swap_{k}": f"w3swap:{k}" for k in ("post_facing", "post_free", "post_all", "pre_all")}}
+        **{f"swap_{k}": f"w3swap:{k}" for k in ("post_facing", "post_free", "post_all", "pre_all")},
+        # W3 information oracle (poker/agents/w3_oracle.py): L1.1 rules, equity vs true cards at one node
+        **{f"info_{k}": f"w3info:{k}" for k in ("post_facing", "post_free", "post_all")}}
 W1_FIELDS = {**FIELDS, "t1": [T1] * 5}
 
 
