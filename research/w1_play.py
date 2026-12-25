@@ -1,0 +1,53 @@
+"""W1 (weakness programme): play the whole-tournament attribution runs.
+
+Slot 0 = the arm under study (L1.1 or T1-icm), the other five seats one of the nine frozen Level 1 fields, plus a
+tenth field of five T1-icm copies (the strongest agent in instrument B). Same seed, deals and rotations for both
+arms, so the arms are paired per tournament block. Histories keep every card, so attribution is done offline
+(research/w1_attr.py). Diagnostic only: nothing is promoted and L1.1 is not changed.
+
+    PYTHONPATH=. python research/w1_play.py --seed 381 --blocks 50 --hist /home/user/w1/d381
+"""
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+
+sys.path.insert(0, ".")
+from research.level1_fields import FIELDS  # noqa: E402
+from sng.runner import run_sng  # noqa: E402
+
+T1 = "sngnet:training/checkpoints/sng_t1_icm.npz"
+ARMS = {"L1.1": "e1b_hu_sc", "T1-icm": T1,
+        # W3 policy-swap oracles (poker/agents/w3_swap.py): L1.1 with T1-icm at one node
+        **{f"swap_{k}": f"w3swap:{k}" for k in ("post_facing", "post_free", "post_all", "pre_all")}}
+W1_FIELDS = {**FIELDS, "t1": [T1] * 5}
+
+
+def path(d, seed, field, arm):
+    return os.path.join(d, f"{seed}_{field}_{arm}.jsonl.gz")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--seed", type=int, required=True)
+    ap.add_argument("--blocks", type=int, default=50)
+    ap.add_argument("--hist", required=True)
+    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--fields", default=",".join(W1_FIELDS))
+    ap.add_argument("--arms", default=",".join(ARMS))
+    a = ap.parse_args()
+    os.makedirs(a.hist, exist_ok=True)
+    for field in a.fields.split(","):
+        for arm in a.arms.split(","):
+            p = path(a.hist, a.seed, field, arm)
+            if os.path.exists(p):
+                continue
+            run_sng([ARMS[arm]] + W1_FIELDS[field], a.seed, a.blocks, cfg="standard", workers=a.workers,
+                    histories=p + ".part")
+            os.replace(p + ".part", p)
+            print(field, arm, "done", flush=True)
+
+
+if __name__ == "__main__":
+    main()
