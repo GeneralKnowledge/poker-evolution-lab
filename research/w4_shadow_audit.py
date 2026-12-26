@@ -1,0 +1,338 @@
+"""W4 decision-value audit: a shadow harness that compares inference models on IDENTICAL decision states.
+
+Frozen L1.1 plays the tournaments. At every decision where L1.1 faces a post-flop bet, each inference model
+(fair2 = exact programs from pre-hand state, pop2 = the field's program mixture, bank = 21-program bank identified
+from earlier hands, plus L1.1's own ranges) computes its equity on that same state, and a copy of L1.1 taken just
+before the decision chooses its action with that equity (L1.1's rules unchanged, same random state for every model).
+Every distinct action chosen, plus fold and call, is then valued by counterfactual rollouts of the rest of the hand:
+all agents deep-copied before the hand (so start-of-hand draws match the real hand), actual hole cards kept, the
+unseen board redrawn per rollout, common random numbers across actions, L1.1 itself playing its later decisions.
+Value = chips and the change in the hero's end-of-hand ICM equity (buy-ins; the payout proxy).
+
+Nothing here changes any agent's play: the shadows only read public records, and true cards are used for SCORING
+(rollouts, eq_true) only.
+
+    python research/w4_shadow_audit.py run --seed 387 --fields weak_beginner,weak_lag --tournaments 2 --R 8 --out X.jsonl.gz
+    python research/w4_shadow_audit.py report X.jsonl.gz [--out Y.json]
+"""
+from __future__ import annotations
+
+import argparse
+import copy
+import gzip
+import json
+import math
+import multiprocessing as mp
+import os
+import random
+import sys
+import time
+from collections import defaultdict
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+import sng.engine as engine  # noqa: E402
+from poker.agents import mathematical  # noqa: E402
+from poker.agents import w4_fair  # noqa: E402
+from poker.agents.w4_bank import BankOracleAgent, FairOracleV2, PopulationOracleV2  # noqa: E402
+from poker.environment.actions import CALL, FOLD, RAISE, Action  # noqa: E402
+from poker.strategy.equity import preflop_percentile_table, showdown_equity  # noqa: E402
+from research.p0_loss_map import _deck, hand_end_equity  # noqa: E402
+from research.w1_play import W1_FIELDS  # noqa: E402
+from sng.config import PRESETS  # noqa: E402
+from sng.engine import derive  # noqa: E402
+from sng.runner import check_seed, seating_for  # noqa: E402
+from tournaments.opponents import make  # noqa: E402
+
+HERO = "e1b_hu_sc"
+_ORIG = engine.play_hand
+KIND = {"f": FOLD, "c": CALL, "r": RAISE}
+MODELS = ("fair2", "pop2", "bank")
+
+
+class Hero:
+    """L1.1 plus three shadow belief models. Plays exactly as L1.1."""
+
+    def __init__(self, inner, field, seed):
+        d = self.__dict__
+        d.update(inner=inner, fair=FairOracleV2(seed), pop=PopulationOracleV2(seed + 1, population=field),
+                 bank=BankOracleAgent(seed + 2), dec=[], secs=defaultdict(float))
+
+    def __getattr__(self, k):
+        return getattr(self.inner, k)
+
+    def __setattr__(self, k, v):
+        setattr(self.inner, k, v)
+
+    def new_hand(self, seat, n):
+        self.inner.new_hand(seat, n)
+        f = self.fair
+        f.new_hand(seat, n)  # installs the public-action recorders on the opponents, takes pre-hand copies
+        for o in (self.pop, self.bank):
+            o._seat, o._n_players, o.snap, o._cache, o._my_hole, o.rec = seat, n, {}, {}, None, f.rec
+        self.__dict__["dec"] = []
+
+    def end_hand(self, res):
+        self.inner.end_hand(res)
+        t0 = time.time()
+        self.bank.rec = self.fair.rec
+        self.bank.end_hand(res)  # identity update from this hand's public actions and shown cards
+        self.secs["bank_ident"] += time.time() - t0
+
+    def act(self, obs):
+        if self.bank._my_hole is None:
+            self.bank._my_hole = list(obs.hole)
+        if not (obs.street > 0 and obs.to_call > 0):
+            return self.inner.act(obs)
+        base = copy.deepcopy(self.inner)
+        a = self.inner.act(obs)
+        why = dict(self.inner.explain() or {})
+        eqs = {}
+        for name, o in (("fair2", self.fair), ("pop2", self.pop), ("bank", self.bank)):
+            t0 = time.time()
+            o._cache = {}
+            eqs[name] = o._posterior_equity(obs)[0]
+            self.secs[name] += time.time() - t0
+        acts = {"L1.1": a}
+        orig = mathematical.equity_vs_ranges
+        for name, eq in eqs.items():
+            c = copy.deepcopy(base)
+            mathematical.equity_vs_ranges = lambda *x, _e=eq, **k: _e
+            try:
+                acts[name] = c.act(obs)
+            finally:
+                mathematical.equity_vs_ranges = orig
+        holes = w4_fair._frame_local("holes")
+        live = [holes[s] if (s == obs.seat or obs.active[s]) else None for s in range(obs.n_players)]
+        eq_true = showdown_equity(live, list(obs.board), 400, random.Random(len(obs.history)))[obs.seat]
+        ident = {}
+        for s in range(obs.n_players):
+            if s != obs.seat and obs.active[s]:
+                p = self.bank._post(obs.players[s])
+                k = max(range(len(p)), key=p.__getitem__)
+                ident[obs.players[s]] = (self.bank.bank[k][0], round(p[k], 3))
+        self.dec.append({"obs": obs, "k": len(obs.history), "acts": acts, "eqs": eqs, "eq_l11": why.get("eq"),
+                         "req": why.get("req", why.get("required")), "eq_true": eq_true, "ident": ident})
+        return a
+
+
+class Rep:
+    """Rollout seat: forces the recorded actions before decision k and `force` at k; own policy afterwards.
+    Fresh random draws AFTER the hand start, so the opponent keeps the start-of-hand draws of the real hand."""
+
+    def __init__(self, inner, actions, k, force, hero, key):
+        self.inner, self.actions, self.k, self.force, self.hero, self.key = inner, actions, k, force, hero, key
+
+    def __getattr__(self, name):
+        return getattr(self.inner, name)
+
+    def new_hand(self, seat, n):
+        self.inner.new_hand(seat, n)
+        w4_fair._reseed(self.inner, random.Random(derive("w4-shadow-rollout/1", *self.key, seat)))
+
+    def end_hand(self, res):
+        self.inner.end_hand(res)
+
+    def act(self, obs):
+        i = len(obs.history)
+        if i > self.k:
+            return self.inner.act(obs)
+        try:
+            self.inner.act(obs)  # keep its per-hand state in step; the answer is overridden
+        except Exception:  # noqa: BLE001
+            pass
+        if i == self.k:
+            return self.force
+        _, seat, kind, amt = self.actions[i]
+        return Action(KIND[kind], amt) if kind == "r" else Action(KIND[kind])
+
+
+def _name(obs, a):
+    k, amt = w4_fair._legal(obs, a)
+    return "fold" if k == "f" else ("call" if k == "c" else f"raise_{amt}")
+
+
+class Ctx:
+    key = rows = field = None
+    R = 8
+
+
+def _hooked(agents, deck, **kw):
+    hero = next((i for i, a in enumerate(agents) if isinstance(a, Hero)), None)
+    if hero is None:
+        return _ORIG(agents, deck, **kw)
+    H = agents[hero]
+    snaps = [copy.deepcopy(a.inner) if isinstance(a, Hero) else H.fair._clean_copy(a) for a in agents]
+    rec = _ORIG(agents, deck, **kw)
+    if not H.dec:
+        return rec
+    ctx = kw.get("context") or {}
+    h = ctx.get("hand_no", -1)
+    actions = [[e.street, e.seat, e.kind, e.amount] for e in rec.history]
+    start = kw["stacks"]
+    prizes, buy_in = ctx["prizes"], ctx.get("buy_in", 1.0)
+    e0 = hand_end_equity(start, start, prizes)[hero]
+    n = len(agents)
+    for d, dec in enumerate(H.dec):
+        obs, k = dec["obs"], dec["k"]
+        alts = {"fold": Action(FOLD), "call": Action(CALL)} if obs.can_fold else {"call": Action(CALL)}
+        for a in dec["acts"].values():
+            alts.setdefault(_name(obs, a), a)
+        t0 = time.time()
+        vals = {nm: [] for nm in alts}
+        for j in range(Ctx.R):
+            rdeck = _deck(rec.hole, obs.street, rec.board, rec.burns,
+                          random.Random(derive("w4-shadow-runout/1", *Ctx.key, h, d, j)))
+            for nm, force in alts.items():
+                seats = [Rep(c, actions, k, force, hero, (*Ctx.key, h, d, j))
+                         for c in copy.deepcopy(snaps)]
+                r2 = _ORIG(seats, list(rdeck), **{**kw, "allin_samples": 0, "rng": random.Random(0)})
+                after = [start[i] + r2.payoffs[i] for i in range(n)]
+                vals[nm].append((r2.payoffs[hero] / kw["bb"], (hand_end_equity(start, after, prizes)[hero] - e0) / buy_in))
+        live = [i for i in range(n) if obs.active[i] and i != hero]
+        eff = min(obs.my_stack + obs.my_bet, max(obs.stacks[i] + obs.bets[i] for i in live)) / obs.bb if live else 0
+        Ctx.rows.append({
+            "seed": Ctx.key[0], "field": Ctx.field, "t": Ctx.key[1], "rot": Ctx.key[2], "h": h, "d": d,
+            "street": obs.street, "n_opp": len(live), "left": n, "pot_bb": round(obs.pot / obs.bb, 2),
+            "to_call_bb": round(obs.to_call / obs.bb, 2), "price": round(obs.to_call / (obs.pot + obs.to_call), 3),
+            "eff_bb": round(eff, 1), "stage": engine.stage_of(n, ctx["total_chips"] / n / obs.bb,
+                                                              sum(1 for p in prizes if p > 0)),
+            "acts": {m: _name(obs, a) for m, a in dec["acts"].items()},
+            "eqs": {m: round(v, 4) for m, v in dec["eqs"].items()}, "eq_l11": dec["eq_l11"], "req": dec["req"],
+            "eq_true": round(dec["eq_true"], 4), "ident": dec["ident"],
+            "vals": {nm: [[round(c, 3), round(e, 5)] for c, e in v] for nm, v in vals.items()},
+            "rollout_secs": round(time.time() - t0, 2),
+            "real_bb": round(rec.payoffs[hero] / kw["bb"], 3),
+        })
+    return rec
+
+
+def _job(args):
+    field, seed, t, R = args
+    preflop_percentile_table()
+    engine.play_hand = _hooked
+    cfg = PRESETS["standard"]
+    lineup = [HERO] + W1_FIELDS[field]
+    rows, secs = [], defaultdict(float)
+    t0 = time.time()
+    for r in range(cfg.entrants):
+        agents = [make(spec, derive("sng-agent/1", seed, t, r, e) % (2**31)) for e, spec in enumerate(lineup)]
+        agents[0] = Hero(agents[0], field, derive("w4-shadow/1", seed, t, r) % (2**31))
+        Ctx.key, Ctx.R, Ctx.rows, Ctx.field = (seed, t, r), R, [], field
+        engine.play_tournament(agents, seating_for(r, cfg.entrants), cfg, seed, t, r)
+        rows += Ctx.rows
+        for k, v in agents[0].secs.items():
+            secs[k] += v
+    secs["rollouts"] = sum(x["rollout_secs"] for x in rows)
+    return field, t, rows, time.time() - t0, dict(secs)
+
+
+def cmd_run(a):
+    check_seed(a.seed)
+    jobs = [(f, a.seed, t, a.R) for t in range(a.tournaments) for f in a.fields.split(",")]
+    t0 = time.time()
+    with gzip.open(a.out, "wt") as fh, mp.get_context("fork").Pool(a.workers) as pool:
+        for done, (f, t, rows, secs, parts) in enumerate(pool.imap_unordered(_job, jobs), 1):
+            for row in rows:
+                fh.write(json.dumps(row, separators=(",", ":")) + "\n")
+            fh.flush()
+            print(f"[{done}/{len(jobs)}] {f} block {t}: {len(rows)} decisions {secs:.0f}s "
+                  f"{ {k: round(v) for k, v in parts.items()} } elapsed {time.time() - t0:.0f}s", flush=True)
+
+
+def _q(row, m, idx):
+    v = row["vals"][row["acts"][m]]
+    return sum(x[idx] for x in v) / len(v)
+
+
+def _xfit_best(row, idx):
+    """Cross-fitted value of the best evaluated action (choose on half the rollouts, score on the other)."""
+    vals = row["vals"]
+    R = len(next(iter(vals.values())))
+    out = []
+    for a_, b_ in ((range(0, R, 2), range(1, R, 2)), (range(1, R, 2), range(0, R, 2))):
+        best = max(vals, key=lambda n: sum(vals[n][j][idx] for j in a_))
+        out.append(sum(vals[best][j][idx] for j in b_) / len(b_))
+    return sum(out) / 2
+
+
+def _ci(xs):
+    n = len(xs)
+    if n < 2:
+        return [round(xs[0], 5) if xs else None, None, None]
+    m = sum(xs) / n
+    h = 1.96 * math.sqrt(sum((x - m) ** 2 for x in xs) / (n - 1) / n)
+    return [round(m, 5), round(m - h, 5), round(m + h, 5)]
+
+
+def cmd_report(a):
+    rows = [json.loads(x) for x in gzip.open(a.path, "rt")]
+    models = ["L1.1", *MODELS]
+
+    def summarise(rs):
+        out = {"n": len(rs)}
+        for m in models:
+            out[m] = {
+                "regret_icm": _ci([_xfit_best(r, 1) - _q(r, m, 1) for r in rs]),
+                "regret_bb": _ci([_xfit_best(r, 0) - _q(r, m, 0) for r in rs]),
+                "eq_err": round(sum(abs((r["eqs"].get(m) if m != "L1.1" else (r["eq_l11"] or 0)) - r["eq_true"])
+                                    for r in rs) / max(1, len(rs)), 4),
+                "fold": round(sum(r["acts"][m] == "fold" for r in rs) / max(1, len(rs)), 3),
+            }
+            if m != "L1.1":
+                out[m]["gain_vs_l11_icm"] = _ci([_q(r, m, 1) - _q(r, "L1.1", 1) for r in rs])
+                out[m]["changed"] = round(sum(r["acts"][m] != r["acts"]["L1.1"] for r in rs) / max(1, len(rs)), 3)
+        out["pop2_minus_fair2_icm"] = _ci([_q(r, "pop2", 1) - _q(r, "fair2", 1) for r in rs])
+        out["bank_minus_pop2_icm"] = _ci([_q(r, "bank", 1) - _q(r, "pop2", 1) for r in rs])
+        return out
+
+    groups = {
+        "all": lambda r: True,
+        "field": lambda r: r["field"],
+        "early_hands_1_20": lambda r: r["h"] < 20,
+        "street": lambda r: ["", "flop", "turn", "river"][r["street"]],
+        "pot": lambda r: "pot<10bb" if r["pot_bb"] < 10 else ("pot 10-30bb" if r["pot_bb"] < 30 else "pot>=30bb"),
+        "eff": lambda r: "eff<15bb" if r["eff_bb"] < 15 else ("eff 15-40bb" if r["eff_bb"] < 40 else "eff>=40bb"),
+        "price": lambda r: "price<0.25" if r["price"] < 0.25 else ("price 0.25-0.4" if r["price"] < 0.4 else "price>=0.4"),
+        "stage": lambda r: r["stage"],
+        "any_changed": lambda r: any(r["acts"][m] != r["acts"]["L1.1"] for m in MODELS),
+    }
+    folds = [r for r in rows if r["acts"]["L1.1"] == "fold" and "real_bb" in r]
+    bad = [r for r in folds if any(abs(c - r["real_bb"]) > 1e-6 for c, _ in r["vals"]["fold"])]
+    rep = {"validity": {"l11_fold_rows": len(folds), "fold_rollouts_not_matching_real_hand": len(bad)}}
+    print("validity:", rep["validity"])
+    for g, f in groups.items():
+        buckets = defaultdict(list)
+        for r in rows:
+            buckets[str(f(r))].append(r)
+        rep[g] = {k: summarise(v) for k, v in sorted(buckets.items())}
+    if a.out:
+        json.dump(rep, open(a.out, "w"), indent=1)
+    for g in rep:
+        if g == "validity":
+            continue
+        for k, s in rep[g].items():
+            print(f"{g:16s} {k:14s} n={s['n']:4d} " + " ".join(
+                f"{m}:{s[m]['regret_icm'][0]:+.4f}" for m in models) + "  (regret, buy-ins/decision)"
+                  f"  pop2-fair2 {s['pop2_minus_fair2_icm'][0]}  bank-pop2 {s['bank_minus_pop2_icm'][0]}")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run")
+    r.add_argument("--seed", type=int, required=True)
+    r.add_argument("--fields", required=True)
+    r.add_argument("--tournaments", type=int, default=1, help="blocks of 6 rotations per field")
+    r.add_argument("--R", type=int, default=8)
+    r.add_argument("--workers", type=int, default=4)
+    r.add_argument("--out", required=True)
+    p = sub.add_parser("report")
+    p.add_argument("path")
+    p.add_argument("--out")
+    a = ap.parse_args()
+    cmd_run(a) if a.cmd == "run" else cmd_report(a)
+
+
+if __name__ == "__main__":
+    main()

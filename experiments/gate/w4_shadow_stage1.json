@@ -1,0 +1,13 @@
+{
+  "name": "w4-shadow-audit-stage1",
+  "question": "On identical L1.1 decision states facing a post-flop bet, how much decision value (end-of-hand ICM buy-ins, chips apart) do fair2, pop2 and bank beliefs recover over L1.1's own ranges, and where is the loss?",
+  "stage": 1,
+  "cheap_diagnostic": "Smoke on dev 387 weak_station, 1 block (27 decisions, 2.5 min): every model's belief and action logged on the same state; regrets L1.1 0.051 > bank 0.034 > pop2 0.028 > fair2 0.022 buy-ins/decision; bank beliefs + identity are 70% of the time, rollouts 1%.",
+  "expected_runtime_min": 14,
+  "metric": "cross-fitted regret per decision, payout proxy (end-of-hand ICM, buy-ins) and chips separately; same-state differences pop2-fair2 and bank-pop2",
+  "min_effect_worth_detecting": 0.005,
+  "scaling_condition": "Stage 2 (~30 min, 6 blocks) only if the validity check passes and a model difference or a breakdown cell exceeds 0.005 buy-ins/decision with sign stable across fields; otherwise report from stage 1.",
+  "stop_rules": [{"kind": "validity", "rule": "fold rollouts must reproduce the real hand's chip result exactly; any exception in shadows -> stop"},
+                 {"kind": "sequential", "rule": "no scaling if all model differences |d| < 0.005 at stage 1"}],
+  "reuses": "L1.1 plays (no oracle trajectories); one tournament gives all models' beliefs and actions on the same states; rollouts only at post-flop facing-bet decisions"
+}

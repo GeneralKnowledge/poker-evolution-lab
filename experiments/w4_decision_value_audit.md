@@ -1,0 +1,48 @@
+# W4 decision-value audit, stage 1 (dev 387)
+
+Plan: `experiments/gate/w4_shadow_stage1.json` (passed the gate). Harness: `research/w4_shadow_audit.py`.
+Rows: `/mnt/project-files/poker-w4/shadow_387.jsonl.gz`; report `results/w4/shadow_387.json`.
+
+**Design.** Frozen L1.1 plays 9 Level 1 fields × 2 blocks (108 SNGs). At each of the 848 decisions where it faces a
+post-flop bet, fair2, pop2 and the bank compute their equity on that same state. A copy of L1.1 taken just before
+the decision (same random state) picks its action with each equity; L1.1's rules are unchanged. Fold, call and
+every distinct chosen action are valued by 8 counterfactual rollouts of the rest of the hand. Common random numbers
+are used; the actual holes are kept, the unseen board is redrawn, and opponents keep their real start-of-hand
+draws. Value = change in hero's end-of-hand ICM (buy-ins, payout proxy) and chips separately. Regret = cross-fitted
+best evaluated action − model's action. **Validity:** all 426 fold rollouts reproduce the real hand exactly.
+Runtime 25 min (competent 16 min of it); beliefs were ~95% of CPU and rollouts ~1%.
+
+## Result (buy-ins per decision, 95% CI; chips in bb)
+
+| Model | Regret (ICM) | Regret (chips) | Gain vs L1.1 (ICM) | Action changed | Equity MAE |
+|---|---|---|---|---|---|
+| L1.1 own ranges | 0.047 [0.037, 0.058] | 2.65 | | | 0.221 |
+| fair2 (exact programs) | 0.025 | 1.63 | +0.022 [+0.014, +0.031] | 27% | 0.144 |
+| pop2 (field mixture) | 0.028 | 1.92 | +0.019 [+0.011, +0.027] | 24% | 0.152 |
+| bank (21 programs + identity) | 0.032 | 2.10 | +0.016 [+0.008, +0.024] | 26% | 0.166 |
+
+- **All three beliefs gain in payout and in chips**, folding more (50% → 57-62%). That is ~8 decisions per SNG,
+  so about +0.13 to +0.17 buy-ins/SNG on the proxy. The ordering matches the tournament ladder (+0.29/+0.23/+0.11),
+  but the bank is far closer here: its tournament deficit was partly trajectory, not decisions.
+- **The model differences are all in hands 1-20.** After hand 20 fair2, pop2 and bank have the same regret
+  (0.020 / 0.020 / 0.019; bank−pop2 +0.001 [−0.005, +0.007]). In hands 1-20 the bank recovers only +0.0065
+  [−0.007, +0.020] vs fair2 +0.021, and pop2 sits between them (+0.015). The bank's problem is a cold start, not
+  bad identification once it has data. The flat 21-program prior throws away what the population mixture knows.
+- **Value is only lost where the action changes** (295 decisions, 35%). In those, L1.1's regret is 0.089, fair2
+  0.025, pop2 0.034 and bank 0.043. Equity error that does not flip the action is worth nothing.
+- **By field:** L1.1's loss is largest vs passive (0.084), mixed (0.063) and station (0.060); all three models
+  close most of it there. They do NOT help against weak_lag (L1.1 0.030, models 0.033) or deceptive (fair2 0.045 =
+  L1.1). Bank is worst vs beginner and fitfold (cold start against randomised and tight programs).
+- **Where:** river and large pots (≥30 bb) carry the highest regret per decision (0.077 and 0.091 for L1.1).
+  Remaining regret for all models is also highest there (~0.06): the residual is mostly not inference.
+  Short effective stacks (<15 bb) are where the models remove the most (0.045 → ~0.01).
+- Not yet broken down: the betting opponent's true program (rows hold only the bank's MAP guess); stage 1 has
+  only 11 decisions at price ≥ 0.4.
+
+## Gate decision
+
+Scaling condition (a model difference > 0.005 with a sign stable across fields) is **not met** for the pooled
+pop2−fair2 and bank−pop2 differences (signs vary by field; CIs include 0). It is met for every model vs L1.1. No
+stage 2 for this audit. The early-hand concentration points directly at the next step the user set: a
+hierarchical population-then-player oracle, scored in this same harness as a fourth model on the same states.
+Its target is the hands 1-20 gap (bank −0.0083 vs pop2) without losing the bank's later parity.

@@ -1,0 +1,1 @@
+{"when": "2026-12-26T11:52Z", "name": "w4-shadow-audit-stage1", "stage": 1, "expected_min": 14, "actual_min": 25.0, "outcome": "all beliefs beat L1.1 (+0.016..+0.022 buy-ins/decision, chips too); model differences only in hands 1-20", "decided": "no stage 2; next = hierarchical oracle in same harness", "info_per_hour": 2.4}
