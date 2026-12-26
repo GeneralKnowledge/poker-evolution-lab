@@ -23,7 +23,8 @@ ARMS = {"L1.1": "e1b_hu_sc", "guard_post_facing": "w4guard:{field}", "T1-icm": T
         # W3 policy-swap oracles (poker/agents/w3_swap.py): L1.1 with T1-icm at one node
         **{f"swap_{k}": f"w3swap:{k}" for k in ("post_facing", "post_free", "post_all", "pre_all")},
         # T1 attribution (poker/agents/t1_swap.py): T1-icm with L1.1 at one node
-        **{f"t1swap_{k}": f"t1swap:{k}" for k in ("pre_all", "hu", "weakshove")},
+        **{f"t1swap_{k}": f"t1swap:{k}" for k in ("pre_all", "hu", "weakshove", "pre_firstin", "pre_limp", "pre_raise",
+                                                         "pre_allin", "pre_short", "pre_deep")},
         # W3 information oracle (poker/agents/w3_oracle.py): L1.1 rules, equity vs true cards at one node
         **{f"info_{k}": f"w3info:{k}" for k in ("post_facing", "post_free", "post_all")},
         # W4 fair information oracle (poker/agents/w4_fair.py): posterior from exact opponent programs, no cards

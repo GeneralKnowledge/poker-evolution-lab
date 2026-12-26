@@ -1,0 +1,15 @@
+{
+  "name": "t1_attr_stage3",
+  "question": "Which of T1-icm's pre-flop decisions (first in, vs limps, vs raises, vs all-ins; short <=15 bb vs deep) lose to the Level 1 fields?",
+  "stage": 3,
+  "cheap_diagnostic": "Stage 2 (dev 440, experiments/t1_attr_stage2_440.md): L1.1 pre-flop swap +0.125 pooled vs T1-icm = whole gap; heads-up and weak shoves small.",
+  "expected_runtime_min": 40,
+  "metric": "raw paired payout buy-ins/SNG, swap arm minus T1-icm, pooled over 9 Level 1 fields and per field (AIVAT skipped: scoring ~2 h for 8 arms; stated in write-up)",
+  "min_effect_worth_detecting": 0.08,
+  "scaling_condition": "a sub-node carries >= half of the pre_all gain pooled (or >= 0.15 in fit-fold/station/passive) -> it is the target of the first T2 candidate",
+  "stop_rules": [{"kind": "validity", "rule": "all runs finish; each swap arm diverges from T1-icm; pre_all on 441 has the same sign as on 440"},
+                 {"kind": "sequential", "rule": "fixed 50 blocks, no early stop"}],
+  "reuses": "W1 harness; stage-2 histories as the pilot",
+  "pilot_file": "experiments/gate/t1_attr_pilot440.json",
+  "sample_size": "expgate size: 105 blocks for 0.08 at 80% power (raw SD 0.26); 50 blocks gives half-width ~0.07 pooled: direction and large sub-nodes only, exploratory"
+}

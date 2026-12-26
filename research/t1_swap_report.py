@@ -27,11 +27,12 @@ def main():
     ap.add_argument("--hist", required=True)
     ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--json")
+    ap.add_argument("--arms", default=",".join(ARMS))
     a = ap.parse_args()
     fields = list(FIELDS) + ["t1"]
     base = {f: per_block(a.hist, a.seed, f, "T1-icm") for f in fields}
     out = {}
-    for arm in ARMS:
+    for arm in a.arms.split(","):
         out[arm] = {}
         pooled = {"raw": {}, "chips": {}}
         for f in fields:
