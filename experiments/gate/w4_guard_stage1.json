@@ -1,0 +1,13 @@
+{
+  "name": "w4-broad-guard-stage1",
+  "question": "Does a readability guard (fall back to L1.1's ranges while the broad table's action predictions don't beat context-only on this population) remove the human-like loss without giving up the broad table's gains elsewhere?",
+  "stage": 1,
+  "cheap_diagnostic": "Smoke on u_human (dev 392, 2 blocks): guard falls back from the 4th tournament on; ~3 s per tournament.",
+  "expected_runtime_min": 12,
+  "metric": "cross-fitted regret per decision on the same states (ICM buy-ins; chips apart): guard vs ad_broad and vs L1.1 per field; share of decisions in fallback per field",
+  "min_effect_worth_detecting": 0.005,
+  "scaling_condition": "Stage-2 SNG screen plan if guard beats L1.1 by > 0.010 on unfamiliar and > 0.005 on familiar fields, with no field worse than L1.1 by > 0.005.",
+  "stop_rules": [{"kind": "validity", "rule": "guard uses public actions only; 0 cache mismatches; fold rollouts reproduce"},
+                 {"kind": "sequential", "rule": "if the guard falls back in fields where the broad table gains (>= 0.010), report without scaling"}],
+  "reuses": "same seeds and tournaments as 1d/1e; all earlier models and fold/call rollouts merged from cache"
+}

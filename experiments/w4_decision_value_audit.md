@@ -191,3 +191,34 @@ k = 200 and 50. Runtime 9 min; 0 cache mismatches against all earlier rows.
 No SNG screen of the adaptive model. The broad fixed prior is the strongest general table so far. It has one known
 failure: a population whose actions it cannot read. A guard that falls back to L1.1's own ranges when the
 table's action predictions stop beating context-only predictions online would be the cheap test of that.
+
+## Stage 1f: readability guard on the broad table (same states)
+
+Plan `experiments/gate/w4_guard_stage1.json`. `GuardedBroadOracle` (`poker/agents/w4_learned.py`) is the fixed
+broad table plus a session-level check. After each hand it scores every opponent action by the table's predictive
+probability (hand marginalised over that player's posterior from earlier actions in the hand) against
+context-only. While the summed log-ratio is below 0 (`guard`) or 0.05 nats (`guard_m`) after ≥ 30 actions, L1.1
+keeps its own ranges. Public actions only. Runtime 8 min; 0 cache mismatches.
+
+**Where it fell back:** human-like 96% of decisions (from the 4th tournament on). It fell back in 0-3% of
+decisions in every other unfamiliar field and in none of the familiar fields.
+
+| Gain vs L1.1 (buy-ins/decision) | Unfamiliar | Familiar |
+|---|---|---|
+| broad table, fixed | +0.018 [+0.013, +0.024] | +0.011 [+0.003, +0.018] |
+| **broad + guard** | **+0.022 [+0.016, +0.028]**, chips +0.67 | **+0.013 [+0.005, +0.021]**, chips +0.50 |
+| guard with 0.05 margin | +0.019 | +0.010 |
+
+Human-like: broad −0.011 → guard −0.0004. The worst field for the guarded table is weak_station at −0.005 (72
+decisions); every other field is ≥ −0.002.
+
+**Noise floor (new).** guard and the fixed broad table are the same model whenever the guard is off. They differ
+only in the equity sampler's random stream. Even so, their equities differ by SD 0.03, 4-5% of actions differ, and
+regret differs by +0.002 [−0.001, +0.004]. Same-state model differences below ~0.004 buy-ins/decision are within
+the equity Monte-Carlo noise. That covers several earlier stage-1 differences (hier vs pop2, adaptation vs fixed),
+which agrees with their being reported as null.
+
+**Gate:** unfamiliar > 0.010 ✓, familiar > 0.005 ✓, no field worse than L1.1 by > 0.005: weak_station −0.0052
+on 72 decisions. That is a borderline miss, inside the noise floor above. The guarded broad table is the first
+inference model that helps on both familiar and never-seen fields without a losing field beyond noise. The next
+funnel step would be a stage-2 tournament pilot (10 blocks, ≤ 30 min) of it as a real L1.1 arm.

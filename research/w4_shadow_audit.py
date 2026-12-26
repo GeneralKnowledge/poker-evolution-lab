@@ -35,7 +35,7 @@ import sng.engine as engine  # noqa: E402
 from poker.agents import mathematical  # noqa: E402
 from poker.agents import w4_fair  # noqa: E402
 from poker.agents.w4_bank import BankOracleAgent, FairOracleV2, HierarchicalOracle, PopulationOracleV2  # noqa: E402
-from poker.agents.w4_learned import AdaptiveLearnedOracle, LearnedPopOracle  # noqa: E402
+from poker.agents.w4_learned import AdaptiveLearnedOracle, GuardedBroadOracle, LearnedPopOracle  # noqa: E402
 from poker.environment.actions import CALL, FOLD, RAISE, Action  # noqa: E402
 from poker.strategy.equity import preflop_percentile_table, showdown_equity  # noqa: E402
 from research.p0_loss_map import _deck, hand_end_equity  # noqa: E402
@@ -48,7 +48,7 @@ from tournaments.opponents import make  # noqa: E402
 HERO = "e1b_hu_sc"
 _ORIG = engine.play_hand
 KIND = {"f": FOLD, "c": CALL, "r": RAISE}
-MODELS = ("fair2", "pop2", "bank", "hier", "hier_t", "learn", "learn_pool", "learn_u", "ad_broad", "ad200", "ad50")
+MODELS = ("fair2", "pop2", "bank", "hier", "hier_t", "learn", "learn_pool", "learn_u", "ad_broad", "ad200", "ad50", "guard", "guard_m")
 TABLE_U = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "poker", "agents", "data", "w4_learned_u0.json")
 
 
@@ -66,7 +66,9 @@ class Hero:
                  "learn_u": lambda: LearnedPopOracle(seed + 7, population=field, table=TABLE_U),
                  "ad_broad": lambda: AdaptiveLearnedOracle(seed + 8, session=field, adapt=False),
                  "ad200": lambda: AdaptiveLearnedOracle(seed + 9, session=field, k=200.0),
-                 "ad50": lambda: AdaptiveLearnedOracle(seed + 10, session=field, k=50.0)}
+                 "ad50": lambda: AdaptiveLearnedOracle(seed + 10, session=field, k=50.0),
+                 "guard": lambda: GuardedBroadOracle(seed + 11, session=field),
+                 "guard_m": lambda: GuardedBroadOracle(seed + 12, session=field, margin=0.05, min_actions=30)}
         fair = FairOracleV2(seed)  # always built: it records the public actions every shadow model reads
         d.update(inner=inner, fair=fair, dec=[], secs=defaultdict(float),
                  shadows={m: fair if m == "fair2" else build[m]() for m in models})
@@ -119,7 +121,12 @@ class Hero:
             self.secs[name] += time.time() - t0
         acts = {"L1.1": a}
         orig = mathematical.equity_vs_ranges
+        fb = {}
         for name, eq in eqs.items():
+            if getattr(self.shadows[name], "fallback", False):  # readability guard: L1.1 keeps its own ranges
+                acts[name] = a
+                fb[name] = 1
+                continue
             c = copy.deepcopy(base)
             mathematical.equity_vs_ranges = lambda *x, _e=eq, **k: _e
             try:
@@ -138,7 +145,7 @@ class Hero:
                 k = max(range(len(p)), key=p.__getitem__)
                 ident[obs.players[s]] = (idm.bank[k][0], round(p[k], 3))
         self.dec.append({"obs": obs, "k": len(obs.history), "acts": acts, "eqs": eqs, "eq_l11": why.get("eq"),
-                         "req": why.get("req", why.get("required")), "eq_true": eq_true, "ident": ident})
+                         "req": why.get("req", why.get("required")), "eq_true": eq_true, "ident": ident, "fb": fb})
         return a
 
 
@@ -225,7 +232,7 @@ def _hooked(agents, deck, **kw):
                                                               sum(1 for p in prizes if p > 0)),
             "acts": {m: _name(obs, a) for m, a in dec["acts"].items()},
             "eqs": {m: round(v, 4) for m, v in dec["eqs"].items()}, "eq_l11": dec["eq_l11"], "req": dec["req"],
-            "eq_true": round(dec["eq_true"], 4), "ident": dec["ident"],
+            "eq_true": round(dec["eq_true"], 4), "ident": dec["ident"], "fb": dec.get("fb", {}),
             "vals": {nm: [[round(c, 3), round(e, 5)] for c, e in v] for nm, v in vals.items()},
             "rollout_secs": round(time.time() - t0, 2),
             "real_bb": round(rec.payoffs[hero] / kw["bb"], 3),
@@ -357,7 +364,7 @@ def cmd_report(a):
         for x, y in (("pop2", "fair2"), ("bank", "pop2"), ("hier", "pop2"), ("hier_t", "pop2"), ("hier", "bank"),
                      ("learn", "pop2"), ("learn_pool", "pop2"), ("learn_pool", "learn"), ("learn_pool", "learn_u"),
                      ("learn_u", "pop2"), ("ad_broad", "L1.1"), ("ad200", "ad_broad"), ("ad50", "ad_broad"),
-                     ("ad200", "learn_u"), ("ad200", "learn_pool")):
+                     ("ad200", "learn_u"), ("ad200", "learn_pool"), ("guard", "ad_broad"), ("guard", "L1.1")):
             if x in present and y in present:
                 out[f"{x}_minus_{y}_icm"] = _ci([_q(r, x, 1) - _q(r, y, 1) for r in rs])
         return out

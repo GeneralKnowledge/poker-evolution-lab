@@ -242,3 +242,52 @@ class AdaptiveLearnedOracle(LearnedPopOracle):
         self.table._memo.clear()
         self.table._cc = {}
         self.hands_seen += 1
+
+
+class GuardedBroadOracle(AdaptiveLearnedOracle):
+    """The fixed broad table with a readability guard. After each hand it scores every opponent action by the
+    table's predictive probability (hand marginalised over the posterior from that player's earlier actions in the
+    hand) against the context-only probability. The log-ratio is summed over the session's population. While
+    that sum is below `margin` after at least `min_actions` actions, `fallback` is True and L1.1 keeps its own
+    ranges. Public information only; shown cards are not needed."""
+    name = "w4guard"
+
+    def __init__(self, seed: int = 0, session: str = "default", margin: float = 0.0, min_actions: int = 30, **kw):
+        super().__init__(seed, session=session, adapt=False, **kw)
+        self.score = _SESSION.setdefault((session, "guard", margin, min_actions), {"lr": 0.0, "n": 0})
+        self.margin, self.min_actions = margin, min_actions
+
+    @property
+    def fallback(self):
+        s = self.score
+        return s["n"] >= self.min_actions and s["lr"] < self.margin
+
+    def _ctx_only(self, ctx, act):
+        cc = self.table.counts(ctx)
+        tot = {}
+        for b in cc.values():
+            for a, n in b.items():
+                tot[a] = tot.get(a, 0) + n
+        T = sum(tot.values())
+        return (tot.get(act, 0) + 0.5) / (T + 0.5 * len(ACTS)) if T else 1.0 / len(ACTS)
+
+    def observe(self, result, rec, my_hole):
+        dead = set(result.board) | set(my_hole or [])
+        for i, steps in rec.items():
+            if not steps:
+                continue
+            combos = [h for h in COMBOS if h[0] not in dead and h[1] not in dead]
+            logw = {h: 0.0 for h in combos}
+            for pub, want in steps:
+                ctx, act, b = context(pub), action_class(pub, want), list(pub.board)
+                live = [h for h in combos if h[0] not in b and h[1] not in b]
+                m = max(logw[h] for h in live)
+                w = {h: math.exp(logw[h] - m) for h in live}
+                t = sum(w.values())
+                pa = {h: self.table.prob("pooled", ctx, hand_bucket(h, b), act) for h in live}
+                pred = sum(w[h] * pa[h] for h in live) / t
+                self.score["lr"] += math.log(pred) - math.log(self._ctx_only(ctx, act))
+                self.score["n"] += 1
+                for h in live:
+                    logw[h] += math.log(pa[h])
+                combos = live
