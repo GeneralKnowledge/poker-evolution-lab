@@ -57,3 +57,25 @@ P4 same-state diagnostics of the pop arm's decisions (equity error, bias, bits o
    competent, LAG). Never only one aggregate.
 Reading (user, 23:04Z): pop close to fair -> population inference suffices; pop well below fair in the
 multi-program fields -> identification matters (bank-selected oracle next).
+
+## Bank-selected oracle on 9970: FROZEN before any bank-arm data on 9970 (the population run is in progress and none of its results have been read)
+
+- Agent `w4bank` = `BankOracleAgent` in `poker/agents/w4_bank.py` (this commit; `w4_fair.py` unchanged). Bank = the
+  21 distinct programs of the ten W1 fields, fresh instances, uniform prior; the oracle is not told the field.
+  After each hand, per player (public table name), log pi_k += log mean L_k(this hand's actions | h) over the shown
+  hand, else 12 hands drawn from the unblocked combos. At a decision: mixture over programs with pi_k >= 0.02,
+  at most 4, renormalised; everything else as the population oracle (reps 4, post_reps 2, eps 0.05, joint 400).
+  Leak audit `tests/test_w4_bank_leaks.py` (never reads the table's hole cards with diagnostics off; records carry
+  no cards; posterior keyed by public names) passes. Dev smoke only on seed 385 (1 block, competent and
+  weak_station; used to time it, nothing tuned).
+- Arm `bank_post_facing`, seed 9970, 50 blocks x 10 fields, `--confirm`, logs `banklog_<field>.jsonl`.
+- Caveat stated in advance: the bank contains every true program (closed set). An open-set bank is a later rung.
+
+Reported (no pass mark; the user's reading table decides):
+B1 bank - L1.1 pooled and per field (AIVAT primary, raw, chips).
+B2 share of the fair oracle's gain, pooled with bootstrap interval, multi-program and single-program fields.
+B3 bank - pop paired, pooled, multi-program, single-program and per field ("bank adds substantially" = B3 lower
+   bound > 0 in the multi-program fields).
+B4 identification: posterior weight on the player's true program at the oracle's decisions, by field and by hand
+   number band (1-20, 21-50, 51+); same-state equity error, bias and bits kept separate for bias fields
+   (station, passive, fit-fold), uncertainty fields (competent, t1) and hard-to-read fields (soft, competent, LAG).
