@@ -137,6 +137,9 @@ def make(name: str, seed: int, allow_heldout: bool = False):
     if base == "w3swap":  # W3 policy-swap oracle: L1.1 with SNG-T1-icm at one node (diagnostic only)
         from poker.agents.w3_swap import SwapAgent
         return SwapAgent(seed, node=args)
+    if base == "t1swap":  # T1 attribution: SNG-T1-icm with L1.1 at one node (diagnostic only)
+        from poker.agents.t1_swap import T1SwapAgent
+        return T1SwapAgent(seed, node=args)
     if base == "e1b_hu_sc":  # candidate C3: stack-aware response to a pre-flop shove (ICM, push/fold range prior)
         from poker.agents.l1_shovecall import ShoveCallAgent
         return ShoveCallAgent(seed, scale=float(args) if args else 1.0)

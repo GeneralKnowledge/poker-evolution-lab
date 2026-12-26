@@ -1,0 +1,13 @@
+{
+  "name": "t1_attr_stage2",
+  "question": "Which part of T1-icm (pre-flop, heads-up, weak-hand first-in shoves) loses to L1.1 in the Level 1 fields?",
+  "stage": 2,
+  "cheap_diagnostic": "Stage 1 (experiments/t1_shove_attr_stage1.md): analytic ICM on stored B 9921 histories; first-in weak shoves are rare 3-6 handed and ~0 vs L1.1 calling. W1 381 histories (T1 vs Level 1) were not kept, so no stored data answers the field question.",
+  "expected_runtime_min": 30,
+  "metric": "raw paired payout buy-ins/SNG per field and pooled (Level 1 nine fields + t1 table), swap arm minus plain T1-icm; L1.1 arm as reference",
+  "min_effect_worth_detecting": 0.05,
+  "scaling_condition": "a swap moves pooled Level 1 payout by >= 0.05 (or one field by >= 0.15) -> stage 3 grid on that node",
+  "stop_rules": [{"kind": "validity", "rule": "every arm finishes with no exceptions; each swap arm differs from plain T1-icm in some tournaments (swap fired)"},
+                 {"kind": "sequential", "rule": "fixed 30 blocks, no early stop"}],
+  "reuses": "W1 harness (research/w1_play.py), same deals and rotations across arms; per_block reporting from research/w3_swap_report.py"
+}
