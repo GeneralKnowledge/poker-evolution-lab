@@ -27,7 +27,7 @@ worse than L1.1's +0.07; bits on the true hand negative). The frozen fair oracle
 so it knew the hand's random mode: private random state the fair rules exclude. Both are fixed as `w4fair2` and
 `w4pop2` (poker/agents/w4_bank.py) and are being rerun on beginner, mixed and deceptive. Until then: the fair
 oracle's beginner +0.38 is partly privileged, and the population oracle's beginner and mixed numbers are a bug.
-Excluding the beginner field, pop recovers ~0.93 of fair.
+Excluding the beginner field, pop recovers ~0.94 of fair (point estimates; the mixed field still holds one beginner).
 
 ## P4: same-state diagnostics, kept by failure type
 
