@@ -1,0 +1,13 @@
+{
+  "name": "w4-hierarchical-oracle-stage1",
+  "question": "Does a population-then-player prior (bank identity starting from the field's program frequencies) remove the bank's hands 1-20 deficit while keeping its later parity, on the same 848 decisions as the stage-1 audit?",
+  "stage": 1,
+  "cheap_diagnostic": "Stage-1 audit (dev 387) showed bank-pop2 -0.0083 in hands 1-20 and +0.001 after; smoke of hier/hier_t on weak_station block 0 reproduces all cached rollouts (0 mismatches), 2 min.",
+  "expected_runtime_min": 15,
+  "metric": "cross-fitted regret per decision (end-of-hand ICM buy-ins; chips apart); hier-pop2 and hier-bank on identical states, split hands 1-20 vs later",
+  "min_effect_worth_detecting": 0.005,
+  "scaling_condition": "Move to a stage-2/3 tournament comparison only if hier beats bank in hands 1-20 by >0.005 and is not worse than pop2 after hand 20, in >=6 of 9 fields.",
+  "stop_rules": [{"kind": "validity", "rule": "cache mismatches 0 and fold rollouts reproduce the real hand; any shadow exception -> stop"},
+                 {"kind": "sequential", "rule": "if hier is not better than bank in hands 1-20 at stage 1, drop the prior design rather than scale"}],
+  "reuses": "same seed and tournaments as the stage-1 audit; fair2/pop2/bank beliefs and all fold/call rollouts reused from s387 (only hier models computed)"
+}

@@ -34,7 +34,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import sng.engine as engine  # noqa: E402
 from poker.agents import mathematical  # noqa: E402
 from poker.agents import w4_fair  # noqa: E402
-from poker.agents.w4_bank import BankOracleAgent, FairOracleV2, PopulationOracleV2  # noqa: E402
+from poker.agents.w4_bank import BankOracleAgent, FairOracleV2, HierarchicalOracle, PopulationOracleV2  # noqa: E402
 from poker.environment.actions import CALL, FOLD, RAISE, Action  # noqa: E402
 from poker.strategy.equity import preflop_percentile_table, showdown_equity  # noqa: E402
 from research.p0_loss_map import _deck, hand_end_equity  # noqa: E402
@@ -47,16 +47,21 @@ from tournaments.opponents import make  # noqa: E402
 HERO = "e1b_hu_sc"
 _ORIG = engine.play_hand
 KIND = {"f": FOLD, "c": CALL, "r": RAISE}
-MODELS = ("fair2", "pop2", "bank")
+MODELS = ("fair2", "pop2", "bank", "hier", "hier_t")
 
 
 class Hero:
     """L1.1 plus three shadow belief models. Plays exactly as L1.1."""
 
-    def __init__(self, inner, field, seed):
+    def __init__(self, inner, field, seed, models=("fair2", "pop2", "bank")):
         d = self.__dict__
-        d.update(inner=inner, fair=FairOracleV2(seed), pop=PopulationOracleV2(seed + 1, population=field),
-                 bank=BankOracleAgent(seed + 2), dec=[], secs=defaultdict(float))
+        build = {"pop2": lambda: PopulationOracleV2(seed + 1, population=field),
+                 "bank": lambda: BankOracleAgent(seed + 2),
+                 "hier": lambda: HierarchicalOracle(seed + 3, population=field),
+                 "hier_t": lambda: HierarchicalOracle(seed + 4, population=field, temper=0.5)}
+        fair = FairOracleV2(seed)  # always built: it records the public actions every shadow model reads
+        d.update(inner=inner, fair=fair, dec=[], secs=defaultdict(float),
+                 shadows={m: fair if m == "fair2" else build[m]() for m in models})
 
     def __getattr__(self, k):
         return getattr(self.inner, k)
@@ -68,27 +73,32 @@ class Hero:
         self.inner.new_hand(seat, n)
         f = self.fair
         f.new_hand(seat, n)  # installs the public-action recorders on the opponents, takes pre-hand copies
-        for o in (self.pop, self.bank):
-            o._seat, o._n_players, o.snap, o._cache, o._my_hole, o.rec = seat, n, {}, {}, None, f.rec
+        for m, o in self.shadows.items():
+            if o is not f:
+                o._seat, o._n_players, o.snap, o._cache, o._my_hole, o.rec = seat, n, {}, {}, None, f.rec
         self.__dict__["dec"] = []
 
     def end_hand(self, res):
         self.inner.end_hand(res)
         t0 = time.time()
-        self.bank.rec = self.fair.rec
-        self.bank.end_hand(res)  # identity update from this hand's public actions and shown cards
-        self.secs["bank_ident"] += time.time() - t0
+        for m, o in self.shadows.items():
+            if isinstance(o, BankOracleAgent) and not isinstance(o, PopulationOracleV2):
+                t0 = time.time()
+                o.rec = self.fair.rec
+                o.end_hand(res)  # identity update from this hand's public actions and shown cards
+                self.secs[m + "_ident"] += time.time() - t0
 
     def act(self, obs):
-        if self.bank._my_hole is None:
-            self.bank._my_hole = list(obs.hole)
+        for o in self.shadows.values():
+            if o is not self.fair and o._my_hole is None:
+                o._my_hole = list(obs.hole)
         if not (obs.street > 0 and obs.to_call > 0):
             return self.inner.act(obs)
         base = copy.deepcopy(self.inner)
         a = self.inner.act(obs)
         why = dict(self.inner.explain() or {})
         eqs = {}
-        for name, o in (("fair2", self.fair), ("pop2", self.pop), ("bank", self.bank)):
+        for name, o in self.shadows.items():
             t0 = time.time()
             o._cache = {}
             eqs[name] = o._posterior_equity(obs)[0]
@@ -106,11 +116,13 @@ class Hero:
         live = [holes[s] if (s == obs.seat or obs.active[s]) else None for s in range(obs.n_players)]
         eq_true = showdown_equity(live, list(obs.board), 400, random.Random(len(obs.history)))[obs.seat]
         ident = {}
+        idm = next((o for o in self.shadows.values() if isinstance(o, BankOracleAgent)
+                    and not isinstance(o, PopulationOracleV2)), None)
         for s in range(obs.n_players):
-            if s != obs.seat and obs.active[s]:
-                p = self.bank._post(obs.players[s])
+            if idm is not None and s != obs.seat and obs.active[s]:
+                p = idm._post(obs.players[s])
                 k = max(range(len(p)), key=p.__getitem__)
-                ident[obs.players[s]] = (self.bank.bank[k][0], round(p[k], 3))
+                ident[obs.players[s]] = (idm.bank[k][0], round(p[k], 3))
         self.dec.append({"obs": obs, "k": len(obs.history), "acts": acts, "eqs": eqs, "eq_l11": why.get("eq"),
                          "req": why.get("req", why.get("required")), "eq_true": eq_true, "ident": ident})
         return a
@@ -215,9 +227,10 @@ def _job(args):
     lineup = [HERO] + W1_FIELDS[field]
     rows, secs = [], defaultdict(float)
     t0 = time.time()
+    models = _job.models
     for r in range(cfg.entrants):
         agents = [make(spec, derive("sng-agent/1", seed, t, r, e) % (2**31)) for e, spec in enumerate(lineup)]
-        agents[0] = Hero(agents[0], field, derive("w4-shadow/1", seed, t, r) % (2**31))
+        agents[0] = Hero(agents[0], field, derive("w4-shadow/1", seed, t, r) % (2**31), models)
         Ctx.key, Ctx.R, Ctx.rows, Ctx.field = (seed, t, r), R, [], field
         engine.play_tournament(agents, seating_for(r, cfg.entrants), cfg, seed, t, r)
         rows += Ctx.rows
@@ -229,6 +242,7 @@ def _job(args):
 
 def cmd_run(a):
     check_seed(a.seed)
+    _job.models = tuple(a.models.split(","))
     jobs = [(f, a.seed, t, a.R) for t in range(a.tournaments) for f in a.fields.split(",")]
     t0 = time.time()
     with gzip.open(a.out, "wt") as fh, mp.get_context("fork").Pool(a.workers) as pool:
@@ -265,9 +279,36 @@ def _ci(xs):
     return [round(m, 5), round(m - h, 5), round(m + h, 5)]
 
 
+def _merge(paths):
+    """Join runs of the same seed by decision; the second run's rollouts must reproduce the first's (same common
+    random numbers), so values computed once are reused, never recomputed."""
+    by, mismatch = {}, 0
+    for p in paths:
+        for x in gzip.open(p, "rt"):
+            r = json.loads(x)
+            k = (r["field"], r["t"], r["rot"], r["h"], r["d"])
+            if k not in by:
+                by[k] = r
+                continue
+            o = by[k]
+            if o["acts"]["L1.1"] != r["acts"]["L1.1"]:
+                mismatch += 1
+            for nm, v in r["vals"].items():
+                if nm in o["vals"] and o["vals"][nm] != v:
+                    mismatch += 1
+                o["vals"].setdefault(nm, v)
+            o["acts"].update(r["acts"])
+            o["eqs"].update(r["eqs"])
+    rows = list(by.values())
+    common = set.intersection(*[set(r["acts"]) for r in rows]) if rows else set()
+    return [r for r in rows], mismatch, [m for m in MODELS if m in common]
+
+
 def cmd_report(a):
-    rows = [json.loads(x) for x in gzip.open(a.path, "rt")]
-    models = ["L1.1", *MODELS]
+    rows, mismatch, present = _merge(a.path)
+    print("merged rows", len(rows), "cache mismatches", mismatch)
+    rows = [r for r in rows if all(m in r["acts"] for m in present)]
+    models = ["L1.1", *present]
 
     def summarise(rs):
         out = {"n": len(rs)}
@@ -282,8 +323,9 @@ def cmd_report(a):
             if m != "L1.1":
                 out[m]["gain_vs_l11_icm"] = _ci([_q(r, m, 1) - _q(r, "L1.1", 1) for r in rs])
                 out[m]["changed"] = round(sum(r["acts"][m] != r["acts"]["L1.1"] for r in rs) / max(1, len(rs)), 3)
-        out["pop2_minus_fair2_icm"] = _ci([_q(r, "pop2", 1) - _q(r, "fair2", 1) for r in rs])
-        out["bank_minus_pop2_icm"] = _ci([_q(r, "bank", 1) - _q(r, "pop2", 1) for r in rs])
+        for x, y in (("pop2", "fair2"), ("bank", "pop2"), ("hier", "pop2"), ("hier_t", "pop2"), ("hier", "bank")):
+            if x in present and y in present:
+                out[f"{x}_minus_{y}_icm"] = _ci([_q(r, x, 1) - _q(r, y, 1) for r in rs])
         return out
 
     groups = {
@@ -295,11 +337,12 @@ def cmd_report(a):
         "eff": lambda r: "eff<15bb" if r["eff_bb"] < 15 else ("eff 15-40bb" if r["eff_bb"] < 40 else "eff>=40bb"),
         "price": lambda r: "price<0.25" if r["price"] < 0.25 else ("price 0.25-0.4" if r["price"] < 0.4 else "price>=0.4"),
         "stage": lambda r: r["stage"],
-        "any_changed": lambda r: any(r["acts"][m] != r["acts"]["L1.1"] for m in MODELS),
+        "any_changed": lambda r: any(r["acts"][m] != r["acts"]["L1.1"] for m in present),
     }
     folds = [r for r in rows if r["acts"]["L1.1"] == "fold" and "real_bb" in r]
     bad = [r for r in folds if any(abs(c - r["real_bb"]) > 1e-6 for c, _ in r["vals"]["fold"])]
-    rep = {"validity": {"l11_fold_rows": len(folds), "fold_rollouts_not_matching_real_hand": len(bad)}}
+    rep = {"validity": {"l11_fold_rows": len(folds), "fold_rollouts_not_matching_real_hand": len(bad),
+                        "cache_mismatches": mismatch}}
     print("validity:", rep["validity"])
     for g, f in groups.items():
         buckets = defaultdict(list)
@@ -313,8 +356,8 @@ def cmd_report(a):
             continue
         for k, s in rep[g].items():
             print(f"{g:16s} {k:14s} n={s['n']:4d} " + " ".join(
-                f"{m}:{s[m]['regret_icm'][0]:+.4f}" for m in models) + "  (regret, buy-ins/decision)"
-                  f"  pop2-fair2 {s['pop2_minus_fair2_icm'][0]}  bank-pop2 {s['bank_minus_pop2_icm'][0]}")
+                f"{m}:{s[m]['regret_icm'][0]:+.4f}" for m in models) + "  " + " ".join(
+                f"{d[:-4]} {v[0]:+.4f}" for d, v in s.items() if d.endswith("_icm") and v[0] is not None))
 
 
 def main():
@@ -326,9 +369,10 @@ def main():
     r.add_argument("--tournaments", type=int, default=1, help="blocks of 6 rotations per field")
     r.add_argument("--R", type=int, default=8)
     r.add_argument("--workers", type=int, default=4)
+    r.add_argument("--models", default="fair2,pop2,bank")
     r.add_argument("--out", required=True)
     p = sub.add_parser("report")
-    p.add_argument("path")
+    p.add_argument("path", nargs="+")
     p.add_argument("--out")
     a = ap.parse_args()
     cmd_run(a) if a.cmd == "run" else cmd_report(a)

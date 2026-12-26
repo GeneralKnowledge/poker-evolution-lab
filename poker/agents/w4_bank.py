@@ -271,3 +271,31 @@ class FairOracleV2(FairOracleAgent):
             return super()._step_matches(seat, h, reps, rng)
         finally:
             self.snap[seat] = snap
+
+
+class HierarchicalOracle(BankOracleAgent):
+    """Population first, then the player: the bank's identity posterior starts from the field's program frequencies
+    (mass 1 - `eps` on the field's programs, `eps` spread over the other bank programs as an open-set guard) instead
+    of a flat prior over all 21, so hand 1 behaves like the population oracle and evidence shrinks each player's
+    weights towards their own program. `temper` (0-1] scales each hand's log-likelihood, damping the noise of the
+    sampled-hand identity update. Knows the field's program list, like w4pop2; no hidden information."""
+    name = "w4hier"
+
+    def __init__(self, seed: int = 0, population: str = "competent", node: str = "post_facing", eps: float = 0.05,
+                 temper: float = 1.0, top: int = 6, floor: float = 0.01, **kw):
+        super().__init__(seed, node=node, top=top, floor=floor, **kw)
+        from research.w1_play import W1_FIELDS
+        specs = W1_FIELDS[population]
+        inside = {sp: specs.count(sp) / len(specs) for sp in set(specs)}
+        out = [sp for sp, _ in self.bank if sp not in inside]
+        self.logprior = [math.log((1 - eps) * inside[sp]) if sp in inside else math.log(eps / max(1, len(out)))
+                         for sp, _ in self.bank]
+        self.temper = temper
+
+    def _post(self, name):
+        ll = self.logpost.get(name) or [0.0] * len(self.bank)
+        lp = [a + self.temper * b for a, b in zip(self.logprior, ll)]
+        m = max(lp)
+        w = [math.exp(x - m) for x in lp]
+        t = sum(w)
+        return [x / t for x in w]

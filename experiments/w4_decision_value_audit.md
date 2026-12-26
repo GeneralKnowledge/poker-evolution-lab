@@ -46,3 +46,35 @@ pop2−fair2 and bank−pop2 differences (signs vary by field; CIs include 0). I
 stage 2 for this audit. The early-hand concentration points directly at the next step the user set: a
 hierarchical population-then-player oracle, scored in this same harness as a fourth model on the same states.
 Its target is the hands 1-20 gap (bank −0.0083 vs pop2) without losing the bank's later parity.
+
+## Stage 1b: hierarchical population-then-player oracle (same 848 decisions)
+
+Plan `experiments/gate/w4_hier_stage1.json`. `HierarchicalOracle` (`poker/agents/w4_bank.py`) = the bank with its
+identity prior set to the field's program frequencies (95%; 5% spread over the other bank programs as an open-set
+guard), top 6 programs kept. `hier_t` also halves each hand's log-likelihood to damp the noisy 12-hand identity
+update. Only these two were computed; all fair2/pop2/bank beliefs and fold/call rollouts were reused from the
+stage-1 rows (0 cache mismatches; 426/426 fold rollouts reproduce). Runtime 23 min (target 15: the identity
+updates, ~45% of it, were underestimated).
+
+| Regret, buy-ins/decision | All | Hands 1-20 | After hand 20 |
+|---|---|---|---|
+| L1.1 | 0.047 | 0.054 | 0.043 |
+| fair2 | 0.025 | 0.032 | 0.020 |
+| pop2 | 0.028 | 0.039 | 0.020 |
+| bank (flat prior) | 0.032 | 0.047 | 0.019 |
+| hier | 0.030 | 0.041 | 0.022 |
+| hier_t (damped) | 0.029 | 0.042 | 0.019 |
+
+- The population prior removes most of the bank's cold start (hands 1-20: hier − bank +0.0065 [−0.004, +0.017],
+  hier_t +0.0055), but it does not get ahead of the population mixture at any point: hier − pop2 −0.0014
+  [−0.007, +0.004] overall, hier_t −0.0004 [−0.006, +0.005]; chips the same.
+- After hand 20 the player-specific update adds nothing measurable over the population mixture (hier_t − pop2
+  +0.0014 [−0.005, +0.007]). Even exact programs are only 0.003/decision (~0.025 buy-ins/SNG) better than pop2.
+- Scaling condition (better than bank early and not worse than pop2 later in >= 6 of 9 fields): **not met**
+  (hier 3/9, hier_t 4/9). Per the plan, the prior design is not scaled to tournaments.
+
+**Reading.** On these fields, knowing the population's programs carries nearly all of the recoverable decision
+value at this node; naming individual players does not add to it. The remaining regret common to every model
+(~0.020/decision after hand 20, highest on the river and in pots >= 30 bb) is not an inference problem. The next
+inference step with room is how the population model is obtained (learned population likelihoods) rather than
+better individual identification.
