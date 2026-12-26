@@ -57,11 +57,11 @@ Caveat: the fair oracle's copies reproduce the true competent players' recorded 
 | deceptive | +0.287 | +0.287 (identical) | +0.312 | +0.247 | +0.040 [-0.079, +0.159] |
 
 - The leak was real: seeing the beginner's drawn mode was worth +0.13 [+0.04, +0.22] in that field (fair - fair2).
-  Corrected fair pooled over 10 fields: ~+0.272 (was +0.288).
+  Corrected fair, Level 1 pooling (t1 reported apart): ~+0.275 (was +0.288).
 - pop2's same-state equity on beginners improves (bias +0.13 -> +0.07, error 0.229 -> 0.182, bits -0.82 -> +1.32),
   close to fair2's error (0.175), yet payout stays at -0.04 vs fair2's +0.25. UNEXPLAINED so far. Suspect: the two
   average the beginner's 18 random mode x bet-size combinations differently (pop2: 6 draws shared by all hands;
   fair2: separate draws per hand class), and bet size is part of the matched action. To check with a direct
   same-decision comparison before reading the beginner field as "identity matters".
-- Pooled with the fixes (pop2 for beginner/mixed/deceptive): pop ~+0.236 vs fair2 ~+0.272 = ~0.87 of fair. Excluding
-  beginner: ~0.95.
+- Pooled with the fixes (point estimates, Level 1 pooling): pop ~+0.227 vs fair ~+0.275 = ~0.82 of fair. Excluding
+  the beginner field: ~0.90.
