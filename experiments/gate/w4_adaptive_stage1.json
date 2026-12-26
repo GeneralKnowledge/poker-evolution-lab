@@ -1,0 +1,13 @@
+{
+  "name": "w4-broad-adaptive-table-stage1",
+  "question": "Does a broad-prior learned table (19 varied training fields, none unfamiliar) that adapts to the met population from public actions and showdown cards recover the population-fitted table's gain on unfamiliar fields, without losing it on familiar ones?",
+  "stage": 1,
+  "cheap_diagnostic": "Offline (dev 391): broad prior already reads unfamiliar hands better than v0 in 5/6 fields, still worse than no hand vs human-like post-flop. Smoke: adaptive learning costs ~2 s per tournament.",
+  "expected_runtime_min": 15,
+  "metric": "cross-fitted regret per decision (ICM buy-ins; chips apart) on identical states: ad200/ad50 vs ad_broad (non-adaptive), vs learn_u (fitted on the field), vs L1.1; learning curve by tournament index in the session",
+  "min_effect_worth_detecting": 0.005,
+  "scaling_condition": "Stage-2 SNG screen only if ad200 or ad50 beats L1.1 by > 0.010/decision on unfamiliar fields with no field worse than L1.1 by > 0.005, keeps >= 0.005 on familiar fields, and adaptation (vs ad_broad) is >= 0 in late tournaments.",
+  "stop_rules": [{"kind": "validity", "rule": "adaptation reads only public actions and shown cards; 0 cache mismatches against earlier rows; fold rollouts reproduce"},
+                 {"kind": "sequential", "rule": "no scaling if adaptation does not beat the fixed broad prior in the second half of the sessions"}],
+  "reuses": "same seeds/tournaments as stage 1c-1d (387, 392): earlier models and fold/call rollouts merged from cache"
+}

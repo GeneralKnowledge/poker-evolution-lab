@@ -35,7 +35,7 @@ import sng.engine as engine  # noqa: E402
 from poker.agents import mathematical  # noqa: E402
 from poker.agents import w4_fair  # noqa: E402
 from poker.agents.w4_bank import BankOracleAgent, FairOracleV2, HierarchicalOracle, PopulationOracleV2  # noqa: E402
-from poker.agents.w4_learned import LearnedPopOracle  # noqa: E402
+from poker.agents.w4_learned import AdaptiveLearnedOracle, LearnedPopOracle  # noqa: E402
 from poker.environment.actions import CALL, FOLD, RAISE, Action  # noqa: E402
 from poker.strategy.equity import preflop_percentile_table, showdown_equity  # noqa: E402
 from research.p0_loss_map import _deck, hand_end_equity  # noqa: E402
@@ -48,7 +48,7 @@ from tournaments.opponents import make  # noqa: E402
 HERO = "e1b_hu_sc"
 _ORIG = engine.play_hand
 KIND = {"f": FOLD, "c": CALL, "r": RAISE}
-MODELS = ("fair2", "pop2", "bank", "hier", "hier_t", "learn", "learn_pool", "learn_u")
+MODELS = ("fair2", "pop2", "bank", "hier", "hier_t", "learn", "learn_pool", "learn_u", "ad_broad", "ad200", "ad50")
 TABLE_U = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "poker", "agents", "data", "w4_learned_u0.json")
 
 
@@ -63,7 +63,10 @@ class Hero:
                  "hier_t": lambda: HierarchicalOracle(seed + 4, population=field, temper=0.5),
                  "learn": lambda: LearnedPopOracle(seed + 5, population=field),
                  "learn_pool": lambda: LearnedPopOracle(seed + 6, population="pooled"),
-                 "learn_u": lambda: LearnedPopOracle(seed + 7, population=field, table=TABLE_U)}
+                 "learn_u": lambda: LearnedPopOracle(seed + 7, population=field, table=TABLE_U),
+                 "ad_broad": lambda: AdaptiveLearnedOracle(seed + 8, session=field, adapt=False),
+                 "ad200": lambda: AdaptiveLearnedOracle(seed + 9, session=field, k=200.0),
+                 "ad50": lambda: AdaptiveLearnedOracle(seed + 10, session=field, k=50.0)}
         fair = FairOracleV2(seed)  # always built: it records the public actions every shadow model reads
         d.update(inner=inner, fair=fair, dec=[], secs=defaultdict(float),
                  shadows={m: fair if m == "fair2" else build[m]() for m in models})
@@ -85,6 +88,11 @@ class Hero:
 
     def end_hand(self, res):
         self.inner.end_hand(res)
+        for m, o in self.shadows.items():
+            if hasattr(o, "observe"):
+                t0 = time.time()
+                o.observe(res, self.fair.rec, self.__dict__.get("my_hole"))
+                self.secs[m + "_learn"] += time.time() - t0
         t0 = time.time()
         for m, o in self.shadows.items():
             if isinstance(o, BankOracleAgent) and not isinstance(o, PopulationOracleV2):
@@ -94,6 +102,7 @@ class Hero:
                 self.secs[m + "_ident"] += time.time() - t0
 
     def act(self, obs):
+        self.__dict__["my_hole"] = list(obs.hole)
         for o in self.shadows.values():
             if o is not self.fair and o._my_hole is None:
                 o._my_hole = list(obs.hole)
@@ -224,6 +233,14 @@ def _hooked(agents, deck, **kw):
     return rec
 
 
+def _session(args):
+    field, seed, ts, R = args
+    out = []
+    for t in ts:
+        out.append(_job((field, seed, t, R)))
+    return out
+
+
 def _job(args):
     field, seed, t, R = args
     preflop_percentile_table()
@@ -248,10 +265,19 @@ def _job(args):
 def cmd_run(a):
     check_seed(a.seed)
     _job.models = tuple(a.models.split(","))
-    jobs = [(f, a.seed, t, a.R) for t in range(a.tournaments) for f in a.fields.split(",")]
+    if a.session:  # learning models persist across a field's blocks: one job per field, blocks in order
+        jobs = [(f, a.seed, list(range(a.tournaments)), a.R) for f in a.fields.split(",")]
+        fn = _session
+    else:
+        jobs = [(f, a.seed, t, a.R) for t in range(a.tournaments) for f in a.fields.split(",")]
+        fn = _job
     t0 = time.time()
+
+    def results(pool):
+        for res in pool.imap_unordered(fn, jobs):
+            yield from (res if a.session else [res])
     with gzip.open(a.out, "wt") as fh, mp.get_context("fork").Pool(a.workers) as pool:
-        for done, (f, t, rows, secs, parts) in enumerate(pool.imap_unordered(_job, jobs), 1):
+        for done, (f, t, rows, secs, parts) in enumerate(results(pool), 1):
             for row in rows:
                 fh.write(json.dumps(row, separators=(",", ":")) + "\n")
             fh.flush()
@@ -330,7 +356,8 @@ def cmd_report(a):
                 out[m]["changed"] = round(sum(r["acts"][m] != r["acts"]["L1.1"] for r in rs) / max(1, len(rs)), 3)
         for x, y in (("pop2", "fair2"), ("bank", "pop2"), ("hier", "pop2"), ("hier_t", "pop2"), ("hier", "bank"),
                      ("learn", "pop2"), ("learn_pool", "pop2"), ("learn_pool", "learn"), ("learn_pool", "learn_u"),
-                     ("learn_u", "pop2")):
+                     ("learn_u", "pop2"), ("ad_broad", "L1.1"), ("ad200", "ad_broad"), ("ad50", "ad_broad"),
+                     ("ad200", "learn_u"), ("ad200", "learn_pool")):
             if x in present and y in present:
                 out[f"{x}_minus_{y}_icm"] = _ci([_q(r, x, 1) - _q(r, y, 1) for r in rs])
         return out
@@ -377,6 +404,7 @@ def main():
     r.add_argument("--R", type=int, default=8)
     r.add_argument("--workers", type=int, default=4)
     r.add_argument("--models", default="fair2,pop2,bank")
+    r.add_argument("--session", action="store_true", help="one job per field with its blocks in order (adaptive models learn across them)")
     r.add_argument("--out", required=True)
     p = sub.add_parser("report")
     p.add_argument("path", nargs="+")

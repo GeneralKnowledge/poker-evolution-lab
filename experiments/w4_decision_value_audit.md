@@ -156,3 +156,38 @@ than L1.1 by > 0.005; keeps < half of learn_u). No SNG validation of the pooled 
 The next question is how to get a population-right table without being told the population. One way is to update
 from what is observable in play (actions plus shown cards at showdown), starting from a broad prior trained on
 many diverse fields, never one narrow population.
+
+## Stage 1e: broad prior + adaptation from visible play (dev 393 training; scored on 392 and 387)
+
+Plan `experiments/gate/w4_adaptive_stage1.json`. The broad table `poker/agents/data/w4_learned_b0.json` is fitted on
+728K decisions (dev 393) from 19 fields: the 9 Level 1 fields, two scenario/profile fields and 8 fields of random
+genomes (`research/w4_fields.py` BROAD; asserted disjoint from UNFAMILIAR). `AdaptiveLearnedOracle`
+(`poker/agents/w4_learned.py`) adds counts observed at the table to the broad prior, rescaled to k pseudo-decisions
+per context. Learning persists across one field's 48 (unfamiliar) or 12 (familiar) tournaments. Each finished
+hand adds exact counts for shown cards; otherwise it adds expected counts from the posterior given that hand's
+actions (public information only). `ad_broad` is the same prior with no adaptation; `ad200` and `ad50` use
+k = 200 and 50. Runtime 9 min; 0 cache mismatches against all earlier rows.
+
+| Gain vs L1.1 (buy-ins/decision) | Unfamiliar (2,509) | Familiar (848) |
+|---|---|---|
+| v0 pooled (Level 1 fields only) | +0.007 [+0.001, +0.013] | +0.017 |
+| **broad prior, fixed** | **+0.018 [+0.013, +0.024]**, chips +0.51 | +0.011 [+0.003, +0.018] |
+| broad + adaptation k=200 | +0.019 [+0.013, +0.025] | +0.011 |
+| broad + adaptation k=50 | +0.018 | +0.008 |
+| table fitted on the field itself | +0.028 | +0.021 |
+
+- **Breadth is what generalises.** The broad prior gets 2/3 of the fitted table's gain on unfamiliar fields (v0:
+  1/4), and it is no longer pessimistic (equity bias −0.013 vs v0 −0.055; folds 63% vs 71%). It is ≥ L1.1 in
+  5 of 6 unfamiliar fields. On familiar fields it gives up some ground (+0.011 vs +0.017) and turns optimistic
+  (bias +0.06): broad training includes bluffier programs than the Level 1 weak fields.
+- **Adaptation from visible play adds nothing measurable.** ad200 − fixed +0.0005 [−0.003, +0.004]; in the
+  second half of the sessions −0.0004. The gap to the fitted table shrinks over the session (−0.011 → −0.007),
+  but the fixed prior shrinks it just as much. Showdowns are few, and the expected counts from the model's own
+  posterior mostly confirm the prior, so this EM-style update cannot pull the table towards the field.
+- **Human-like pros stay unreadable:** every learned table is worse than L1.1 there (broad −0.011, adaptive
+  −0.015, v0 −0.016); only the table fitted on them breaks even (+0.001).
+
+**Gate:** not met (human-like field worse than L1.1 by > 0.005; adaptation does not beat the fixed prior late).
+No SNG screen of the adaptive model. The broad fixed prior is the strongest general table so far. It has one known
+failure: a population whose actions it cannot read. A guard that falls back to L1.1's own ranges when the
+table's action predictions stop beating context-only predictions online would be the cheap test of that.

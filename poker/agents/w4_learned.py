@@ -150,3 +150,95 @@ class LearnedPopOracle(FairOracleV2):
             out[h] = math.exp(lp) if lp > -1e8 else 0.0
         self._cache[key] = out
         return out
+
+
+TABLE_BROAD = os.path.join(os.path.dirname(__file__), "data", "w4_learned_b0.json")
+_SESSION = {}  # (session key) -> observed expected counts; persists across tournaments in one process
+
+
+class AdaptiveTable(Table):
+    """Prior counts (the broad table's pooled counts, rescaled to `k` pseudo-decisions per context) plus counts
+    observed at this table's population. Observed counts are expected counts: exact where cards were shown,
+    otherwise spread over hand buckets by the posterior given that hand's actions (one EM step per hand)."""
+
+    def __init__(self, prior, obs, k=200.0, **kw):
+        super().__init__({}, **kw)
+        self.prior, self.obs, self.k, self._cc = prior, obs, k, {}
+
+    def counts(self, ctx):
+        pc = self.prior.get(ctx, {})
+        tot = sum(n for b in pc.values() for n in b.values())
+        s = self.k / tot if tot else 0.0
+        out = {}
+        for b, acts in pc.items():
+            for a, n in acts.items():
+                out.setdefault(b, {})[a] = n * s
+        for b, acts in self.obs.get(ctx, {}).items():
+            for a, n in acts.items():
+                out.setdefault(b, {})[a] = out.get(b, {}).get(a, 0.0) + n
+        return out
+
+    def _prob(self, pop, ctx, bucket, act):
+        if not self._memo:
+            self._cc = {}
+        cc = self._cc.get(ctx)
+        if cc is None:
+            cc = self._cc[ctx] = self.counts(ctx)
+        self.c = {pop: {ctx: cc}}
+        return super()._prob(pop, ctx, bucket, act)
+
+
+class AdaptiveLearnedOracle(LearnedPopOracle):
+    """Broad-prior learned likelihoods that adapt to the opponents actually met, from public information only:
+    every opponent's actions, plus hole cards only when shown at showdown. Learning persists across tournaments of
+    one session (`session` key), as a player's knowledge of a stakes' player pool would. adapt=False keeps the
+    broad prior fixed (the non-adaptive control)."""
+    name = "w4adapt"
+
+    def __init__(self, seed: int = 0, session: str = "default", k: float = 200.0, adapt: bool = True,
+                 node: str = "post_facing", table: str = TABLE_BROAD, **kw):
+        super().__init__(seed, population="pooled", node=node, table=table, **kw)
+        prior = self.table.c["pooled"]
+        self.obs = _SESSION.setdefault((session, k, adapt), {})
+        self.table = AdaptiveTable(prior, self.obs, k=k)
+        self.adapt, self.hands_seen = adapt, 0
+
+    def observe(self, result, rec, my_hole):
+        """Update from one finished hand (public actions + shown cards)."""
+        if not self.adapt:
+            return
+        board = list(result.board)
+        shown_cards = {c for s in result.shown if s for c in s}
+        for i, steps in rec.items():
+            if not steps:
+                continue
+            feats = [(context(pub), action_class(pub, want), list(pub.board)) for pub, want in steps]
+            if result.shown[i]:
+                h = tuple(result.shown[i])
+                post = {h: 1.0}
+            else:
+                dead = set(board) | set(my_hole or []) | shown_cards
+                lk = {}
+                for h in COMBOS:
+                    if h[0] in dead or h[1] in dead:
+                        continue
+                    lp = 0.0
+                    for ctx, act, b in feats:
+                        lp += math.log(self.table.prob("pooled", ctx, hand_bucket(h, b), act))
+                    lk[h] = lp
+                m = max(lk.values())
+                w = {h: math.exp(v - m) for h, v in lk.items()}
+                t = sum(w.values())
+                post = {h: v / t for h, v in w.items()}
+            for ctx, act, b in feats:
+                acc = {}
+                for h, p in post.items():
+                    bk = hand_bucket(h, b)
+                    acc[bk] = acc.get(bk, 0.0) + p
+                cell = self.obs.setdefault(ctx, {})
+                for bk, p in acc.items():
+                    cell.setdefault(bk, {})
+                    cell[bk][act] = cell[bk].get(act, 0.0) + p
+        self.table._memo.clear()
+        self.table._cc = {}
+        self.hands_seen += 1

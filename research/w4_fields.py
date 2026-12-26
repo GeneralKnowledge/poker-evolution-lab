@@ -16,3 +16,25 @@ UNFAMILIAR = {
 ALL_FIELDS = {**W1_FIELDS, **UNFAMILIAR}
 _familiar = {s for f in W1_FIELDS.values() for s in f}
 assert not any(s in _familiar for f in UNFAMILIAR.values() for s in f)
+
+
+def _genome_fields(n=8, per=5, seed=4242):
+    import random
+    from poker.agents.genome import BOUNDS
+    rng = random.Random(seed)
+    out = {}
+    for i in range(n):
+        out[f"b_genome{i}"] = ["genome:" + ",".join(f"{k}={rng.uniform(lo, hi):.3f}" for k, (lo, hi) in BOUNDS.items())
+                               for _ in range(per)]
+    return out
+
+
+# BROAD: training fields for a wide prior (Level 1 fields + scenario/profile players + random genomes);
+# never any program of UNFAMILIAR (asserted).
+BROAD = {**{f: s for f, s in W1_FIELDS.items() if f != "t1"},
+         "b_scn": ["scn:tilt_spiral", "scn:desperate", "scn:mixer", "scn:switcher3", "scn:conservative"],
+         "b_mix": ["scn:targeter", "profile:aggbal", "profile:station", "style:bluffer", "random"],
+         **_genome_fields()}
+ALL_FIELDS.update(BROAD)
+_unf = {s for f in UNFAMILIAR.values() for s in f}
+assert not any(s in _unf for f in BROAD.values() for s in f)
