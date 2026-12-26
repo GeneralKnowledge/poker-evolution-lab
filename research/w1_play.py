@@ -26,7 +26,8 @@ ARMS = {"L1.1": "e1b_hu_sc", "T1-icm": T1,
         # W4 fair information oracle (poker/agents/w4_fair.py): posterior from exact opponent programs, no cards
         "fair_post_facing": "w4fair:post_facing",
         # W4 ladder rung 1 (population-known oracle); {field} is filled with the field being played
-        "pop_post_facing": "w4pop:{field}", "bank_post_facing": "w4bank"}
+        "pop_post_facing": "w4pop:{field}", "bank_post_facing": "w4bank",
+        "fair2_post_facing": "w4fair2", "pop2_post_facing": "w4pop2:{field}"}
 W1_FIELDS = {**FIELDS, "t1": [T1] * 5}
 
 

@@ -110,6 +110,12 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         from poker.agents.w2_attackers import ATTACKERS
         kind, _, kv = args.partition(":")
         return ATTACKERS[kind](seed, **_kv(kv)) if kv else ATTACKERS[kind](seed)
+    if base == "w4fair2":  # W4 fair oracle from the opponent's pre-hand state (poker/agents/w4_bank.py)
+        from poker.agents.w4_bank import FairOracleV2
+        return FairOracleV2(seed)
+    if base == "w4pop2":  # population oracle averaging start-of-hand draws, "w4pop2:<field>"
+        from poker.agents.w4_bank import PopulationOracleV2
+        return PopulationOracleV2(seed, population=args)
     if base == "w4bank":  # W4 bank-selected oracle, "w4bank[:k=v,...]" (poker/agents/w4_bank.py)
         from poker.agents.w4_bank import BankOracleAgent
         return BankOracleAgent(seed, **{k: (float(v) if k == "floor" else int(v)) for k, v in _kv(args).items()}) if args \

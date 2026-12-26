@@ -31,10 +31,10 @@ def _contains(obj, cards, depth=0, seen=None):
     return False
 
 
-def test_no_hidden_cards_reach_inference():
+def test_no_hidden_cards_reach_inference(spec="w4fair:post_facing"):
     checked = 0
-    for field in ("competent", "deceptive", "weak_mixed"):
-        a = make("w4fair:post_facing", 1)
+    for field in ("competent", "deceptive", "weak_mixed", "weak_beginner"):
+        a = make(spec, 1)
         orig = a._posterior_equity
 
         def audited(obs, a=a, orig=orig):
@@ -56,6 +56,12 @@ def test_no_hidden_cards_reach_inference():
     assert checked > 0
 
 
+def test_fair2_no_hidden_cards():
+    test_no_hidden_cards_reach_inference("w4fair2")
+
+
 if __name__ == "__main__":
     test_no_hidden_cards_reach_inference()
+    test_fair2_no_hidden_cards()
+    print("ok")
     print("ok")

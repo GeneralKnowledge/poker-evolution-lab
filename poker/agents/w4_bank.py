@@ -34,14 +34,15 @@ class BankOracleAgent(PopulationOracleAgent):
     name = "w4bank"
 
     def __init__(self, seed: int = 0, node: str = "post_facing", samples: int = 12, top: int = 4,
-                 floor: float = 0.02, **kw):
+                 floor: float = 0.02, draws: int = 6, **kw):
         FairOracleAgent.__init__(self, seed, node=node, **kw)
         from research.w1_play import W1_FIELDS
         from tournaments.opponents import make
         specs = sorted({sp for f in W1_FIELDS.values() for sp in f})
         prng = random.Random(seed * 104729 + 11)
         self.bank = [(sp, make(sp, prng.randrange(2**31))) for sp in specs]
-        self.samples, self.top, self.floor = samples, top, floor
+        self.samples, self.top, self.floor, self.draws = samples, top, floor, draws
+        self._rand_cache = {}
         self.logpost = {}       # public player name -> log weight per bank program
         self.ident_seconds = 0.0
         self._my_hole = None
@@ -67,9 +68,44 @@ class BankOracleAgent(PopulationOracleAgent):
         t = sum(p[k] for k in keep)
         return [(self.bank[k][1], p[k] / t) for k in keep]
 
+    def _randomised(self, proto):
+        """True if the program draws random choices when a hand starts (weak:beginner draws its mode and bet size,
+        baitswitch the length of its next phase). Those draws are not observable, so they are averaged over."""
+        k = id(proto)
+        if k not in self._rand_cache:
+            c = copy.deepcopy(proto, _shared_memo(proto))
+            rng = getattr(c, "rng", None)
+            before = rng.getstate() if rng is not None else None
+            c.new_hand(0, 6)
+            self._rand_cache[k] = rng is not None and rng.getstate() != before
+        return self._rand_cache[k]
+
+    def _instance(self, proto, seat, n):
+        inst = copy.deepcopy(proto, _shared_memo(proto))
+        _reseed(inst, self.orng)  # fresh randomness BEFORE the hand starts, so start-of-hand draws vary
+        inst.new_hand(seat, n)
+        return inst
+
     def _likelihoods(self, seat, dead):
-        self.members = self._members_for(self._players[seat])
-        return PopulationOracleAgent._likelihoods(self, seat, dead)
+        """Posterior mixture over the bank; a program with start-of-hand random draws enters as `draws`
+        independent draws (equal shares of its weight), i.e. its likelihood is averaged over those draws."""
+        steps = self.rec.get(seat, [])
+        key = (seat, len(steps), tuple(sorted(dead)))
+        if key in self._cache:
+            return self._cache[key]
+        mix = {}
+        for proto, w in self._members_for(self._players[seat]):
+            nd = self.draws if self._randomised(proto) else 1
+            for _ in range(nd):
+                self.snap[seat] = self._instance(proto, seat, self._n_players)
+                self._cache.pop(key, None)
+                lk = FairOracleAgent._likelihoods(self, seat, dead)
+                self._cache.pop(key, None)
+                for h, v in lk.items():
+                    mix[h] = mix.get(h, 0.0) + w / nd * v
+        self.snap[seat] = None
+        self._cache[key] = mix
+        return mix
 
     def _posterior_equity(self, obs):
         self._players = obs.players
@@ -100,9 +136,7 @@ class BankOracleAgent(PopulationOracleAgent):
             for k, (_, proto) in enumerate(self.bank):
                 tot = 0.0
                 for h in cands:
-                    inst = copy.deepcopy(proto, _shared_memo(proto))
-                    inst.new_hand(i, result.n_players)
-                    _reseed(inst, self.orng)
+                    inst = self._instance(proto, i, result.n_players)
                     lik, _ = self._run([inst], steps, h)
                     tot += lik
                 lp[k] += math.log(tot / len(cands))
@@ -126,3 +160,99 @@ class BankOracleAgent(PopulationOracleAgent):
         row["ident_secs"] = round(self.ident_seconds, 2)
         with open(real, "a") as f:
             f.write(json.dumps(row) + "\n")
+
+
+class PopulationOracleV2(BankOracleAgent):
+    """Population-known oracle with start-of-hand random draws averaged over (the frozen w4pop instantiates each
+    program once per hand from the same RNG state, so weak:beginner was modelled as one fixed mode and size).
+    Same field mixture as w4pop; no identification across hands."""
+    name = "w4pop2"
+
+    def __init__(self, seed: int = 0, population: str = "competent", node: str = "post_facing", **kw):
+        super().__init__(seed, node=node, **kw)
+        from research.w1_play import W1_FIELDS
+        from tournaments.opponents import make
+        specs = W1_FIELDS[population]
+        counts = {}
+        for sp in specs:
+            counts[sp] = counts.get(sp, 0) + 1
+        prng = random.Random(seed * 104729 + 7)
+        self.pop_members = [(make(sp, prng.randrange(2**31)), c / len(specs)) for sp, c in counts.items()]
+
+    def _members_for(self, name):
+        return self.pop_members
+
+    def end_hand(self, result):
+        FairOracleAgent.end_hand(self, result)
+
+    def _log(self, obs, eq_fair, posts, a):
+        FairOracleAgent._log(self, obs, eq_fair, posts, a)
+
+
+class FairOracleV2(FairOracleAgent):
+    """Fair oracle whose copies start from the opponent's state BEFORE this hand began (taken when its previous
+    hand ended), with the hand's start re-run under fresh randomness. The frozen w4fair copied the opponent after
+    its new_hand, so it knew that hand's start-of-hand random draws (weak:beginner's mode and bet size,
+    baitswitch's phase length): private random state the fair oracle must not have. Fallback for an opponent
+    whose pre-hand state is unavailable (first hand, seated before the oracle): the frozen snapshot."""
+    name = "w4fair2"
+
+    def new_hand(self, seat, n):
+        self._n_players, self._pre, self._seat_me = n, {}, seat
+        super().new_hand(seat, n)
+
+    def _clean_copy(self, agent):
+        memo = _shared_memo(agent)
+        box = getattr(agent, "_w4_installed", None)
+        if box is not None:
+            memo[id(box)] = box
+        prev = agent.__dict__.get("_w4_pre")
+        if prev is not None:
+            memo[id(prev)] = None
+        c = copy.deepcopy(agent, memo)
+        for k in ("act", "new_hand", "end_hand", "_w4_installed", "_w4_pre"):
+            c.__dict__.pop(k, None)
+        return c
+
+    def _install(self, seat, agent):
+        fresh = getattr(agent, "_w4_installed", None) is None
+        if fresh and seat > self._seat_me:  # its new_hand has not run yet this hand
+            agent._w4_pre = self._clean_copy(agent)
+        super()._install(seat, agent)
+        if "end_hand" not in agent.__dict__:
+            orig_end = agent.end_hand
+            oracle = self
+
+            def end_hand(res):
+                orig_end(res)
+                agent._w4_pre = oracle._clean_copy(agent)
+            agent.end_hand = end_hand
+
+    def _snapshot(self, seat, agent):
+        pre = agent.__dict__.get("_w4_pre")
+        if pre is None:
+            return super()._snapshot(seat, agent)
+        self.snap[seat] = pre
+        self._pre[id(pre)] = (seat, self._n_players)
+
+    def _fresh(self, snap, n):
+        out = super()._fresh(snap, n)  # deep copies with fresh randomness
+        meta = self._pre.get(id(snap))
+        if meta is not None:
+            for c in out:
+                c.new_hand(*meta)
+        return out
+
+    def _step_matches(self, seat, h, reps, rng):
+        snap = self.snap[seat]
+        meta = self._pre.get(id(snap))
+        if meta is None:
+            return super()._step_matches(seat, h, reps, rng)
+        c = copy.deepcopy(snap, _shared_memo(snap))
+        _reseed(c, rng)
+        c.new_hand(*meta)
+        self.snap[seat] = c
+        try:
+            return super()._step_matches(seat, h, reps, rng)
+        finally:
+            self.snap[seat] = snap

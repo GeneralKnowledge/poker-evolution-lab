@@ -79,3 +79,21 @@ B3 bank - pop paired, pooled, multi-program, single-program and per field ("bank
 B4 identification: posterior weight on the player's true program at the oracle's decisions, by field and by hand
    number band (1-20, 21-50, 51+); same-state equity error, bias and bits kept separate for bias fields
    (station, passive, fit-fold), uncertainty fields (competent, t1) and hard-to-read fields (soft, competent, LAG).
+
+## Amendment 2026-12-26 04:30 UTC (after reading the population result; bank run stopped after 5 minutes, before any bank result)
+
+The population result showed weak_beginner at -0.05 against the fair oracle's +0.38, in a single-program field
+where the two oracles should differ only by learned state. Cause, a bug in both oracles, not a modelling choice:
+weak:beginner draws its mode and bet size from its RNG when each hand starts (baitswitch draws its phase length
+the same way). (a) The frozen fair oracle copied the opponent AFTER that draw, so it knew this hand's random mode:
+private random state, which the fair-oracle rules exclude. (b) The frozen population oracle instantiated each
+program from the same RNG state every hand, so it modelled the beginner as one fixed mode and size.
+Fixes (poker/agents/w4_bank.py; w4_fair.py untouched, so the frozen arms stay reproducible):
+- `w4fair2` (FairOracleV2): copies taken from the opponent's state when its previous hand ended, hand start re-run
+  under fresh randomness. Identical play to w4fair on a field with no start-of-hand draws (checked, dev 385
+  weak_station: same results), differs on beginner.
+- `w4pop2:<field>` (PopulationOracleV2): programs with start-of-hand draws enter as 6 independent draws.
+- `w4bank` gets the same treatment (6 draws at decisions; fresh randomness before every identity replay).
+Leak audits pass for w4fair2 and w4bank. Added arms on 9970, 50 blocks: fair2 and pop2 on weak_beginner,
+weak_mixed and deceptive (the fields with such programs); then bank on all 10 fields. Reported beside the frozen
+arms, never instead of them: fields without these programs are unchanged by construction.
