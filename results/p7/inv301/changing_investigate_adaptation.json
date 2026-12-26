@@ -1,0 +1,227 @@
+{
+ "kind": "adaptation",
+ "run_dir": "/home/user/p7runs/inv301/changing",
+ "spec": "e1b_hu_sc",
+ "all": {
+  "switches": 852,
+  "prefix_identical": 81,
+  "changing": {
+   "opp_raise_before": 0.1877,
+   "opp_raise_after": 0.2361,
+   "pre_fold_before": 0.7583,
+   "pre_fold_after": 0.5978,
+   "post_fold_before": 0.4856,
+   "post_fold_after": 0.6203,
+   "pre_n_before": 1833,
+   "pre_n_after": 1176,
+   "post_n_before": 729,
+   "post_n_after": 661
+  },
+  "fixed_twin": {
+   "opp_raise_before": 0.186,
+   "opp_raise_after": 0.1882,
+   "pre_fold_before": 0.7528,
+   "pre_fold_after": 0.6319,
+   "post_fold_before": 0.4944,
+   "post_fold_after": 0.6036,
+   "pre_n_before": 1804,
+   "pre_n_after": 997,
+   "post_n_before": 710,
+   "post_n_after": 550
+  },
+  "DiD_fold_pre": -0.0397,
+  "DiD_fold_pre_ci": [
+   -0.0802,
+   -0.0005
+  ],
+  "DiD_fold_post": 0.0254,
+  "DiD_fold_post_ci": [
+   -0.0343,
+   0.0816
+  ],
+  "opp_raise_after_changing_minus_fixed": 0.0603,
+  "chips_from_o_after_changing_minus_fixed_bb": -0.2994,
+  "chips_ci": [
+   -1.0288,
+   0.4394
+  ]
+ },
+ "by_opponent": {
+  "adv:tilt": {
+   "switches": 88,
+   "prefix_identical": 16,
+   "changing": {
+    "opp_raise_before": 0.2035,
+    "opp_raise_after": 0.2763,
+    "pre_fold_before": 0.4891,
+    "pre_fold_after": 0.4943,
+    "post_fold_before": 0.4149,
+    "post_fold_after": 0.7143,
+    "pre_n_before": 92,
+    "pre_n_after": 87,
+    "post_n_before": 94,
+    "post_n_after": 49
+   },
+   "fixed_twin": {
+    "opp_raise_before": 0.208,
+    "opp_raise_after": 0.1876,
+    "pre_fold_before": 0.4945,
+    "pre_fold_after": 0.3968,
+    "post_fold_before": 0.41,
+    "post_fold_after": 0.6957,
+    "pre_n_before": 91,
+    "pre_n_after": 63,
+    "post_n_before": 100,
+    "post_n_after": 46
+   },
+   "DiD_fold_pre": 0.1028,
+   "DiD_fold_pre_ci": [
+    -0.0551,
+    0.2542
+   ],
+   "DiD_fold_post": 0.0137,
+   "DiD_fold_post_ci": [
+    -0.1552,
+    0.1712
+   ],
+   "opp_raise_after_changing_minus_fixed": 0.1004,
+   "chips_from_o_after_changing_minus_fixed_bb": 1.5353,
+   "chips_ci": [
+    -0.2557,
+    3.606
+   ]
+  },
+  "arch:fit_or_fold_nit,shift=tilter@25": {
+   "switches": 303,
+   "prefix_identical": 20,
+   "changing": {
+    "opp_raise_before": 0.1801,
+    "opp_raise_after": 0.1841,
+    "pre_fold_before": 0.7516,
+    "pre_fold_after": 0.7206,
+    "post_fold_before": 0.4672,
+    "post_fold_after": 0.5719,
+    "pre_n_before": 769,
+    "pre_n_after": 519,
+    "post_n_before": 259,
+    "post_n_after": 313
+   },
+   "fixed_twin": {
+    "opp_raise_before": 0.1835,
+    "opp_raise_after": 0.1915,
+    "pre_fold_before": 0.7373,
+    "pre_fold_after": 0.6731,
+    "post_fold_before": 0.4921,
+    "post_fold_after": 0.5952,
+    "pre_n_before": 826,
+    "pre_n_after": 569,
+    "post_n_before": 254,
+    "post_n_after": 289
+   },
+   "DiD_fold_pre": 0.0332,
+   "DiD_fold_pre_ci": [
+    -0.0245,
+    0.0905
+   ],
+   "DiD_fold_post": 0.0017,
+   "DiD_fold_post_ci": [
+    -0.0881,
+    0.0995
+   ],
+   "opp_raise_after_changing_minus_fixed": -0.0115,
+   "chips_from_o_after_changing_minus_fixed_bb": -0.6934,
+   "chips_ci": [
+    -1.8882,
+    0.5881
+   ]
+  },
+  "scn:switcher3": {
+   "switches": 273,
+   "prefix_identical": 19,
+   "changing": {
+    "opp_raise_before": 0.1712,
+    "opp_raise_after": 0.3013,
+    "pre_fold_before": 0.4554,
+    "pre_fold_after": 0.2891,
+    "post_fold_before": 0.645,
+    "post_fold_after": 0.6449,
+    "pre_n_before": 224,
+    "pre_n_after": 339,
+    "post_n_before": 169,
+    "post_n_after": 245
+   },
+   "fixed_twin": {
+    "opp_raise_before": 0.1686,
+    "opp_raise_after": 0.1839,
+    "pre_fold_before": 0.4787,
+    "pre_fold_after": 0.325,
+    "post_fold_before": 0.6343,
+    "post_fold_after": 0.6356,
+    "pre_n_before": 211,
+    "pre_n_after": 160,
+    "post_n_before": 175,
+    "post_n_after": 118
+   },
+   "DiD_fold_pre": -0.0126,
+   "DiD_fold_pre_ci": [
+    -0.1037,
+    0.0757
+   ],
+   "DiD_fold_post": -0.0014,
+   "DiD_fold_post_ci": [
+    -0.1319,
+    0.1315
+   ],
+   "opp_raise_after_changing_minus_fixed": 0.1367,
+   "chips_from_o_after_changing_minus_fixed_bb": -0.4566,
+   "chips_ci": [
+    -1.8005,
+    0.9584
+   ]
+  },
+  "scn:tilt_spiral": {
+   "switches": 188,
+   "prefix_identical": 26,
+   "changing": {
+    "opp_raise_before": 0.2148,
+    "opp_raise_after": 0.239,
+    "pre_fold_before": 0.889,
+    "pre_fold_after": 0.8139,
+    "post_fold_before": 0.4106,
+    "post_fold_after": 0.7037,
+    "pre_n_before": 748,
+    "pre_n_after": 231,
+    "post_n_before": 207,
+    "post_n_after": 54
+   },
+   "fixed_twin": {
+    "opp_raise_before": 0.207,
+    "opp_raise_after": 0.1887,
+    "pre_fold_before": 0.892,
+    "pre_fold_after": 0.8293,
+    "post_fold_before": 0.4088,
+    "post_fold_after": 0.5464,
+    "pre_n_before": 676,
+    "pre_n_after": 205,
+    "post_n_before": 181,
+    "post_n_after": 97
+   },
+   "DiD_fold_pre": -0.0124,
+   "DiD_fold_pre_ci": [
+    -0.0664,
+    0.0391
+   ],
+   "DiD_fold_post": 0.1555,
+   "DiD_fold_post_ci": [
+    -0.0213,
+    0.3128
+   ],
+   "opp_raise_after_changing_minus_fixed": 0.0683,
+   "chips_from_o_after_changing_minus_fixed_bb": -0.2948,
+   "chips_ci": [
+    -1.4422,
+    0.933
+   ]
+  }
+ }
+}

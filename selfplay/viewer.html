@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-play tournament viewer</title>
+<style>
+  :root { --bg:#f6f5f1; --panel:#ffffff; --ink:#1d1d1b; --muted:#6b6a64; --line:#e2e0d8; --felt:#1f5f46;
+          --felt2:#174a36; --accent:#b4471f; --lead:#c2410c; --leadbg:#fff1e8; --ok:#2f6f4f; --sel:#fde9b6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161615; --panel:#20201e; --ink:#ecebe6; --muted:#a3a29b; --line:#34332f; --felt:#1d4c3a;
+            --felt2:#153a2c; --accent:#f08a5d; --lead:#fb923c; --leadbg:#3a2416; --ok:#7cc4a0; --sel:#4a3d16; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; padding:10px 16px; border-bottom:1px solid var(--line); background:var(--panel); }
+  header h1 { font-size:16px; margin:0; font-weight:650; }
+  header .sub { color:var(--muted); font-size:13px; }
+  select, button { font:inherit; color:inherit; background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:4px 8px; }
+  button { cursor:pointer; } button:hover { border-color:var(--muted); }
+  main { display:grid; grid-template-columns: 230px minmax(420px, 1fr) 380px; gap:12px; padding:12px; height:calc(100vh - 58px); }
+  @media (max-width: 1100px) { main { grid-template-columns: 1fr; height:auto; } }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:auto; }
+  .panel h2 { font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:0; padding:10px 12px 6px; position:sticky; top:0; background:var(--panel); }
+  #hands .row { display:flex; justify-content:space-between; gap:6px; padding:5px 12px; cursor:pointer; border-top:1px solid var(--line); font-size:13px; }
+  #hands .row:hover { background:var(--bg); } #hands .row.sel { background:var(--sel); }
+  .badge { display:inline-block; min-width:18px; padding:0 5px; border-radius:9px; background:var(--leadbg); color:var(--lead); font-size:11px; font-weight:650; text-align:center; }
+  .muted { color:var(--muted); }
+  #centre { display:flex; flex-direction:column; gap:12px; overflow:auto; background:transparent; border:none; }
+  #table { position:relative; height:330px; border-radius:170px; background:radial-gradient(ellipse at center, var(--felt) 0%, var(--felt2) 100%); margin:8px 40px; border:8px solid #5b3a24; }
+  .seat { position:absolute; width:150px; transform:translate(-50%,-50%); background:var(--panel); border:2px solid var(--line); border-radius:10px; padding:6px 8px; font-size:12px; }
+  .seat.act { border-color:var(--accent); box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent); }
+  .seat.out { opacity:.35; } .seat.fold { opacity:.55; }
+  .seat .nm { font-weight:650; display:flex; justify-content:space-between; }
+  .seat .spec { color:var(--muted); font-size:11px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .seat .bet { position:absolute; left:50%; transform:translateX(-50%); bottom:-22px; color:#fff; font-weight:650; font-size:12px; text-shadow:0 1px 2px #000; white-space:nowrap; }
+  .btn { display:inline-block; width:16px; height:16px; border-radius:8px; background:#fff; color:#000; font-size:10px; text-align:center; line-height:16px; font-weight:700; border:1px solid #999; }
+  .cards { margin-top:3px; }
+  .card { display:inline-block; min-width:26px; padding:1px 3px; margin-right:2px; border-radius:4px; background:#fff; color:#111; border:1px solid #bbb; font-weight:650; text-align:center; font-size:13px; }
+  .card.h, .card.d { color:#c0262d; } .card.back { background:repeating-linear-gradient(45deg,#3b5b8a,#3b5b8a 3px,#2c4670 3px,#2c4670 6px); color:transparent; }
+  #board { position:absolute; left:50%; top:46%; transform:translate(-50%,-50%); text-align:center; color:#fff; }
+  #board .card { font-size:16px; min-width:32px; padding:3px 4px; }
+  #pot { margin-top:6px; font-weight:650; text-shadow:0 1px 2px #000; }
+  #controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; padding:0 4px; }
+  #actions { padding:4px 0 8px; }
+  #actions .a { display:flex; gap:8px; padding:4px 12px; cursor:pointer; border-top:1px solid var(--line); font-size:13px; align-items:center; }
+  #actions .a:hover { background:var(--bg); } #actions .a.sel { background:var(--sel); }
+  #actions .street { color:var(--muted); font-size:11px; text-transform:uppercase; padding:8px 12px 2px; letter-spacing:.05em; }
+  #inspect section { padding:4px 12px 10px; border-top:1px solid var(--line); }
+  #inspect h3 { font-size:13px; margin:8px 0 4px; }
+  #inspect table { border-collapse:collapse; width:100%; font-size:12.5px; }
+  #inspect td { padding:2px 4px; vertical-align:top; border-bottom:1px solid var(--line); }
+  #inspect td:first-child { color:var(--muted); width:42%; }
+  .lead { background:var(--leadbg); border-left:3px solid var(--lead); padding:6px 8px; margin:6px 0; border-radius:4px; font-size:12.5px; }
+  .lead b { color:var(--lead); }
+  .result { padding:8px 12px; font-size:13px; }
+  .pill { font-size:11px; padding:1px 6px; border-radius:8px; border:1px solid var(--line); color:var(--muted); }
+  .empty { padding:20px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Self-play tournament viewer</h1>
+  <span class="sub" id="meta"></span>
+  <label>Tournament <select id="tsel"></select></label>
+  <label>View as <select id="persp"></select></label>
+  <label><input type="checkbox" id="onlyLeads"> hands with leads only</label>
+</header>
+<main>
+  <div class="panel" id="handsPanel"><h2>Hands</h2><div id="hands"></div></div>
+  <div class="panel" id="centre">
+    <div id="table"><div id="board"><div id="boardCards"></div><div id="pot"></div></div></div>
+    <div id="controls">
+      <button id="prev" title="Previous action (left arrow)">&larr; Prev</button>
+      <button id="next" title="Next action (right arrow)">Next &rarr;</button>
+      <button id="prevHand" title="Previous hand (up arrow)">&uarr; Hand</button>
+      <button id="nextHand" title="Next hand (down arrow)">&darr; Hand</button>
+      <span class="muted" id="where"></span>
+    </div>
+    <div class="panel" id="actions"></div>
+  </div>
+  <div class="panel" id="inspect"><h2>Decision</h2><div id="insp"></div></div>
+</main>
+<script>
+const DATA = /*__DATA__*/null;
+const STREETS = ["Pre-flop", "Flop", "Turn", "River"], BOARD_N = [0, 3, 4, 5];
+const KIND = {f: "folds", c: "calls", r: "raises to"};
+let T = null, H = 0, K = 0, persp = "all", onlyLeads = false;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function posName(i, n) {
+  if (n === 2) return i === 1 ? "BTN" : "BB";
+  if (n === 6) return ["SB","BB","UTG","HJ","CO","BTN"][i];
+  const m = {0:"SB", 1:"BB"}; m[n-1] = "BTN"; if (n >= 4) m[n-2] = "CO"; if (n === 5) m[2] = "HJ"; return m[i];
+}
+function card(c, hidden) {
+  if (hidden) return '<span class="card back">??</span>';
+  const s = {s:"\u2660", h:"\u2665", d:"\u2666", c:"\u2663"}[c[1]] || c[1];
+  return `<span class="card ${c[1]}">${c[0].replace("T","10")}${s}</span>`;
+}
+function label(e) { return `${T.names[e]} <span class="muted">${esc(T.lineup[e])}</span>`; }
+function fmt(v) {
+  if (v === null || v === undefined) return "";
+  if (typeof v === "number") return Number.isInteger(v) ? String(v) : (Math.abs(v) < 1 ? v.toFixed(3) : v.toFixed(2));
+  if (Array.isArray(v)) return v.map(fmt).join(", ");
+  if (typeof v === "object") return Object.entries(v).map(([k, x]) => `${k}: ${fmt(x)}`).join("; ");
+  return esc(v);
+}
+
+// state of hand hd BEFORE action k (k = actions.length: after the last action)
+function stateAt(hd, k) {
+  const m = hd.seats.length;
+  const inv = hd.stacks.map((_, i) => hd.antes[i] + hd.blinds[i]);
+  const behind = hd.stacks.map((s, i) => s - inv[i]);
+  let bets = hd.blinds.slice(), street = 0; const folded = new Set();
+  for (let j = 0; j < k && j < hd.actions.length; j++) {
+    const [st, seat, kind, amt] = hd.actions[j];
+    if (st !== street) { street = st; bets = new Array(m).fill(0); }
+    let put = 0;
+    if (kind === "r") put = Math.min(behind[seat], amt - bets[seat]);
+    else if (kind === "c") put = Math.min(behind[seat], Math.max(0, Math.max(...bets) - bets[seat]));
+    else folded.add(seat);
+    inv[seat] += put; bets[seat] += put; behind[seat] -= put;
+  }
+  const next = k < hd.actions.length ? hd.actions[k][0] : (hd.board.length ? [0,0,0,1,2,3][hd.board.length] : 0);
+  if (k < hd.actions.length && hd.actions[k][0] !== street) bets = new Array(m).fill(0);
+  const end = k >= hd.actions.length;
+  let pot = inv.reduce((a, b) => a + b, 0);
+  if (end) {  // an unmatched part of the last bet goes back to its owner
+    const s = inv.slice().sort((a, b) => b - a); pot = inv.reduce((a, x) => a + Math.min(x, s[1]), 0);
+    for (let i = 0; i < m; i++) behind[i] = hd.stacks[i] + hd.payoffs[i];
+  }
+  return {inv, behind, bets: end ? new Array(m).fill(0) : bets, folded, street: end ? 3 : next, end, pot};
+}
+
+function decisionsByKey() {
+  const m = {}; for (const d of T.decisions) m[d.h + "_" + d.k] = d; return m;
+}
+function leadsByKey() {
+  const m = {}; for (const l of T.leads) { const key = l.ref.h + "_" + l.ref.k; (m[key] = m[key] || []).push(l); } return m;
+}
+function handLeadCount(h) { return T.leads.filter(l => l.ref.h === h).length; }
+let DEC = {}, LEADS = {};
+
+function truthAt(e, h) {
+  const tr = T.truth[e] || {}, out = {};
+  const last = (arr) => { let v = null; for (const x of (arr || [])) if (Array.isArray(x) && x[0] <= h) v = x; return v; };
+  const sw = last(tr.switch_log); if (sw) out["mode (since hand " + sw[0] + ")"] = sw.slice(1).join(" / ");
+  const reg = (tr.truth || []).find(x => Array.isArray(x) && x[0] === h); if (reg) out["regime this hand"] = reg[1];
+  const st = last(tr.state_log); if (st) out["state (since hand " + st[0] + ")"] = st.slice(1).join(" / ");
+  const fired = (tr.fired || []).filter(x => Array.isArray(x) && x[0] === h).map(x => x.slice(1).join("@"));
+  if (fired.length) out["traits fired this hand"] = fired.join(", ");
+  if (tr.traits && tr.traits.strength) out["trait strengths"] = Object.entries(tr.traits.strength).filter(([, v]) => v > 0).map(([k, v]) => `${k} ${v}`).join(", ");
+  return out;
+}
+
+function renderHands() {
+  const el = $("hands"); el.innerHTML = "";
+  for (const hd of T.hands) {
+    const n = handLeadCount(hd.h);
+    if (onlyLeads && !n) continue;
+    const div = document.createElement("div");
+    div.className = "row" + (hd.h === H ? " sel" : "");
+    const maxPot = Math.round(hd.payoffs.filter(x => x > 0).reduce((a, b) => a + b, 0) / hd.bb);
+    div.innerHTML = `<span>#${hd.h} <span class="muted">${hd.seats.length}-handed · ${hd.stage.replace("_"," ")}</span></span>` +
+                    `<span>${n ? `<span class="badge">${n}</span> ` : ""}<span class="muted" title="chips won in the hand">${maxPot} bb</span></span>`;
+    div.onclick = () => { H = hd.h; K = 0; render(); };
+    el.appendChild(div);
+    if (hd.h === H) requestAnimationFrame(() => div.scrollIntoView({block: "nearest"}));
+  }
+}
+
+function seatXY(phys, n) {
+  const a = Math.PI / 2 + (2 * Math.PI * phys) / n;
+  return [50 + 44 * Math.cos(a), 50 + 40 * Math.sin(a)];
+}
+
+function render() {
+  const hd = T.hands.find(x => x.h === H) || T.hands[0]; H = hd.h;
+  const m = hd.seats.length, n = T.config.entrants, st = stateAt(hd, K);
+  const actor = st.end ? -1 : hd.actions[K][1];
+  const actorEnt = actor >= 0 ? hd.entrants[actor] : null;
+  // seats (physical positions are stable across the tournament)
+  document.querySelectorAll(".seat").forEach(x => x.remove());
+  const idxOfPhys = {}; hd.seats.forEach((p, i) => idxOfPhys[p] = i);
+  for (let p = 0; p < n; p++) {
+    const e = T.seating[p], i = idxOfPhys[p], [x, y] = seatXY(p, n);
+    const div = document.createElement("div"); div.className = "seat"; div.style.left = x + "%"; div.style.top = y + "%";
+    if (i === undefined) { div.classList.add("out"); div.innerHTML = `<div class="nm">${T.names[e]}<span class="muted">out</span></div><div class="spec">${esc(T.lineup[e])}</div>`; $("table").appendChild(div); continue; }
+    if (i === actor) div.classList.add("act");
+    if (st.folded.has(i)) div.classList.add("fold");
+    const showAll = persp === "all" || String(e) === persp || (st.end && hd.showdown[i]);
+    const bbs = (st.behind[i] / hd.bb).toFixed(1);
+    const isBtn = i === m - 1;
+    div.innerHTML = `<div class="nm"><span>${T.names[e]} ${isBtn ? '<span class="btn">D</span>' : ""}</span><span>${posName(i, m)}</span></div>` +
+      `<div class="spec" title="${esc(T.lineup[e])}">${esc(T.lineup[e])}</div>` +
+      `<div>${st.behind[i]} <span class="muted">(${bbs} bb)</span>${st.end ? ` <b style="color:${hd.payoffs[i] >= 0 ? "var(--ok)" : "var(--accent)"}">${hd.payoffs[i] >= 0 ? "+" : ""}${(hd.payoffs[i] / hd.bb).toFixed(1)} bb</b>` : ""}</div>` +
+      `<div class="cards">${hd.hole[i].map(c => card(c, !showAll)).join("")}</div>` +
+      (st.bets[i] ? `<div class="bet">${st.bets[i]}</div>` : "");
+    $("table").appendChild(div);
+  }
+  const nb = st.end ? hd.board.length : BOARD_N[st.street];
+  $("boardCards").innerHTML = hd.board.slice(0, nb).map(c => card(c)).join("") || '<span class="muted" style="color:#cfe">no board yet</span>';
+  $("pot").textContent = `Pot ${st.pot}  ·  blinds ${hd.sb}/${hd.bb}${hd.ante ? " ante " + hd.ante : ""}`;
+  $("where").textContent = st.end ? `Hand #${H}: result` : `Hand #${H}: action ${K + 1} of ${hd.actions.length}`;
+  // action list
+  const A = $("actions"); A.innerHTML = '<h2 style="position:static">Actions</h2>'; let lastSt = -1;
+  hd.actions.forEach(([s, seat, kind, amt], k) => {
+    if (s !== lastSt) { const h = document.createElement("div"); h.className = "street"; h.textContent = STREETS[s]; A.appendChild(h); lastSt = s; }
+    const e = hd.entrants[seat], ls = LEADS[H + "_" + k] || [];
+    const div = document.createElement("div"); div.className = "a" + (k === K ? " sel" : "");
+    div.innerHTML = `<span style="width:58px" class="muted">${posName(seat, m)}</span><span>${label(e)}</span>` +
+      `<span style="margin-left:auto">${KIND[kind]}${kind === "r" ? " " + amt : kind === "c" && DEC[H + "_" + k] && DEC[H + "_" + k].to_call === 0 ? " (check)" : ""}</span>` +
+      (ls.length ? ` <span class="badge" title="${esc(ls.map(l => l.detector).join(", "))}">!</span>` : "");
+    div.onclick = () => { K = k; render(); };
+    A.appendChild(div);
+  });
+  const res = document.createElement("div"); res.className = "a" + (st.end ? " sel" : "");
+  res.innerHTML = `<span>Result${hd.busted.length ? " · busted: " + hd.busted.map(e => T.names[e]).join(", ") : ""}</span>`;
+  res.onclick = () => { K = hd.actions.length; render(); }; A.appendChild(res);
+  renderInspector(hd, st, actor, actorEnt);
+  renderHands();
+}
+
+function renderInspector(hd, st, actor, e) {
+  const I = $("insp"), m = hd.seats.length;
+  if (st.end) {
+    const rows = hd.entrants.map((e, i) => `<tr><td>${label(e)}</td><td>${hd.payoffs[i] >= 0 ? "+" : ""}${(hd.payoffs[i] / hd.bb).toFixed(1)} bb ${hd.showdown[i] ? "(showdown " + hd.hole[i].join(" ") + ")" : ""}</td></tr>`).join("");
+    const icm = hd.entrants.map((e, i) => `<tr><td>${T.names[e]}</td><td>${fmt(hd.icm_before[hd.seats[i]])}</td></tr>`).join("");
+    I.innerHTML = `<section><h3>Hand #${hd.h} result</h3><table>${rows}</table></section>` +
+      `<section><h3>Tournament equity before the hand (ICM, share of prize pool)</h3><table>${icm}</table></section>` +
+      `<section><h3>Final standings</h3><table>${T.lineup.map((s, e) => `<tr><td>${label(e)}</td><td>place ${T.finish[e]} · won ${T.payout[e]}</td></tr>`).join("")}</table></section>`;
+    return;
+  }
+  const d = DEC[hd.h + "_" + K];
+  if (!d) { I.innerHTML = '<div class="empty">No recorded decision for this action.</div>'; return; }
+  const kind = d.action[0];
+  if (persp !== "all" && String(e) !== persp) {
+    I.innerHTML = `<section><h3>${label(e)} · ${KIND[kind]}${kind === "r" ? " " + d.action[1] : ""}</h3>` +
+      `<p class="muted">You are viewing the hand as ${T.names[+persp]}. This decision belongs to ${T.names[e]}; switch ` +
+      `"View as" to Everyone or to ${T.names[e]} to see what it knew and believed.</p></section>`;
+    return;
+  }
+  const opps = []; for (let i = 0; i < m; i++) if (i !== actor && !st.folded.has(i)) opps.push(i);
+  const knew = {
+    "own cards": hd.hole[actor].join(" "), "position": `${d.pos} (${m}-handed)`, "stage": d.stage,
+    "stack behind": `${d.stack_bb} bb (started hand ${d.start_bb} bb)`, "largest effective stack": `${d.eff_bb} bb (${d.band})`,
+    "pot / to call": `${d.pot} / ${d.to_call}`, "price (pot odds)": d.pot_odds, "players in hand": d.n_in_hand,
+    "facing all-in": d.facing_allin ? "yes" : "no", "legal": fmt(d.legal)
+  };
+  const why = Object.assign({}, d.why || {}); const believed = {};
+  if (why.why) { believed["reason"] = why.why; delete why.why; }
+  if (Array.isArray(why.widths)) {
+    why.widths.forEach((w, j) => { const i = opps[j]; if (i !== undefined) believed[`range of ${T.names[hd.entrants[i]]}`] = `top ${(w * 100).toFixed(1)}%` + (why.keeps ? ` · keeps ${fmt(why.keeps[j])}` : ""); });
+    delete why.widths; delete why.keeps;
+  }
+  for (const [k, v] of Object.entries(why)) believed[k] = v;
+  const tab = (o) => `<table>${Object.entries(o).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${fmt(v)}</td></tr>`).join("")}</table>`;
+  const ls = LEADS[hd.h + "_" + K] || [];
+  const truthRows = {};
+  for (const i of opps) {
+    const oe = hd.entrants[i];
+    truthRows[`${T.names[oe]} holds`] = hd.hole[i].join(" ");
+    for (const [k, v] of Object.entries(truthAt(oe, hd.h))) truthRows[`${T.names[oe]} ${k}`] = v;
+  }
+  const self = truthAt(e, hd.h);
+  I.innerHTML = `<section><h3>${label(e)} · ${KIND[kind]}${kind === "r" ? " " + d.action[1] : (kind === "c" && d.to_call === 0 ? " (check)" : "")}</h3></section>` +
+    (ls.length ? `<section>${ls.map(l => `<div class="lead"><b>${esc(l.detector)}</b> <span class="pill">${esc(l.diagnosis)}</span><br>${esc(l.what)}<br><span class="muted">${esc(l.note)}</span></div>`).join("")}</section>` : "") +
+    `<section><h3>Knew (its own view)</h3>${tab(knew)}</section>` +
+    `<section><h3>Believed (its own explanation)</h3>${Object.keys(believed).length ? tab(believed) : '<span class="muted">this agent records no explanation</span>'}</section>` +
+    (Object.keys(self).length ? `<section><h3>Its own behavioural state (ground truth)</h3>${tab(self)}</section>` : "") +
+    `<section><h3>Ground truth it could not see</h3>${tab(truthRows)}</section>`;
+}
+
+function step(dk) {
+  const hd = T.hands.find(x => x.h === H); K = Math.max(0, Math.min(hd.actions.length, K + dk)); render();
+}
+function hand(dh) {
+  const list = T.hands.filter(hd => !onlyLeads || handLeadCount(hd.h)); const j = list.findIndex(x => x.h === H);
+  const nj = Math.max(0, Math.min(list.length - 1, (j < 0 ? 0 : j) + dh)); H = list[nj].h; K = 0; render();
+}
+function choose(i) {
+  T = DATA.tournaments[i]; DEC = decisionsByKey(); LEADS = leadsByKey(); H = T.hands[0].h; K = 0;
+  const firstLead = T.leads.find(l => l.ref && l.ref.h !== undefined);
+  if (firstLead) { H = firstLead.ref.h; K = firstLead.ref.k; }
+  $("persp").innerHTML = '<option value="all">Everyone (all cards)</option>' + T.lineup.map((s, e) => `<option value="${e}">${T.names[e]} only (${esc(s)})</option>`).join("");
+  persp = "all"; render();
+}
+function init() {
+  if (!DATA || !DATA.tournaments.length) { document.body.innerHTML = '<div class="empty">No tournaments in this file.</div>'; return; }
+  const p = DATA.population;
+  $("meta").textContent = `population ${p.name} (${p.purpose}) · seed ${DATA.seed} · ${DATA.preset}`;
+  $("tsel").innerHTML = DATA.tournaments.map((t, i) => `<option value="${i}">t=${t.t} rotation ${t.rotation} · ${t.hands.length} hands · ${t.leads.length} leads</option>`).join("");
+  $("tsel").onchange = (ev) => choose(+ev.target.value);
+  $("persp").onchange = (ev) => { persp = ev.target.value; render(); };
+  $("onlyLeads").onchange = (ev) => { onlyLeads = ev.target.checked; renderHands(); };
+  $("prev").onclick = () => step(-1); $("next").onclick = () => step(1);
+  $("prevHand").onclick = () => hand(-1); $("nextHand").onclick = () => hand(1);
+  document.addEventListener("keydown", (ev) => {
+    if (ev.target.tagName === "SELECT") return;
+    if (ev.key === "ArrowLeft") step(-1); else if (ev.key === "ArrowRight") step(1);
+    else if (ev.key === "ArrowUp") { ev.preventDefault(); hand(-1); } else if (ev.key === "ArrowDown") { ev.preventDefault(); hand(1); }
+  });
+  choose(0);
+}
+init();
+</script>
+</body>
+</html>

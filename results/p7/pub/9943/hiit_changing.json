@@ -1,0 +1,457 @@
+{
+ "tournaments": 240,
+ "replays_identical": 240,
+ "unmapped_equity_calls": 0,
+ "probed_decisions": 4695,
+ "modal_action_agreement_with_A": {
+  "B": {
+   "all|-1": {
+    "n": 4695,
+    "agree": 0.8089
+   },
+   "facing bet|0": {
+    "n": 2873,
+    "agree": 0.9005
+   },
+   "facing bet|1": {
+    "n": 336,
+    "agree": 0.619
+   },
+   "facing bet|2": {
+    "n": 155,
+    "agree": 0.5677
+   },
+   "facing bet|3": {
+    "n": 75,
+    "agree": 0.52
+   },
+   "no bet to call|1": {
+    "n": 719,
+    "agree": 0.7149
+   },
+   "no bet to call|2": {
+    "n": 341,
+    "agree": 0.6833
+   },
+   "no bet to call|3": {
+    "n": 196,
+    "agree": 0.6582
+   }
+  },
+  "B0": {
+   "all|-1": {
+    "n": 4695,
+    "agree": 0.8085
+   },
+   "facing bet|0": {
+    "n": 2873,
+    "agree": 0.9005
+   },
+   "facing bet|1": {
+    "n": 336,
+    "agree": 0.5952
+   },
+   "facing bet|2": {
+    "n": 155,
+    "agree": 0.5613
+   },
+   "facing bet|3": {
+    "n": 75,
+    "agree": 0.52
+   },
+   "no bet to call|1": {
+    "n": 719,
+    "agree": 0.7177
+   },
+   "no bet to call|2": {
+    "n": 341,
+    "agree": 0.6979
+   },
+   "no bet to call|3": {
+    "n": 196,
+    "agree": 0.6582
+   }
+  },
+  "C_hand": {
+   "all|-1": {
+    "n": 4695,
+    "agree": 0.9463
+   },
+   "facing bet|0": {
+    "n": 2873,
+    "agree": 0.9586
+   },
+   "facing bet|1": {
+    "n": 336,
+    "agree": 0.9583
+   },
+   "facing bet|2": {
+    "n": 155,
+    "agree": 0.9097
+   },
+   "facing bet|3": {
+    "n": 75,
+    "agree": 0.8533
+   },
+   "no bet to call|1": {
+    "n": 719,
+    "agree": 0.9318
+   },
+   "no bet to call|2": {
+    "n": 341,
+    "agree": 0.912
+   },
+   "no bet to call|3": {
+    "n": 196,
+    "agree": 0.9235
+   }
+  },
+  "C_all": {
+   "all|-1": {
+    "n": 4695,
+    "agree": 0.7896
+   },
+   "facing bet|0": {
+    "n": 2873,
+    "agree": 0.8681
+   },
+   "facing bet|1": {
+    "n": 336,
+    "agree": 0.4375
+   },
+   "facing bet|2": {
+    "n": 155,
+    "agree": 0.5548
+   },
+   "facing bet|3": {
+    "n": 75,
+    "agree": 0.5733
+   },
+   "no bet to call|1": {
+    "n": 719,
+    "agree": 0.7204
+   },
+   "no bet to call|2": {
+    "n": 341,
+    "agree": 0.783
+   },
+   "no bet to call|3": {
+    "n": 196,
+    "agree": 0.7755
+   }
+  }
+ },
+ "facing_bet_action_frequencies": {
+  "A": {
+   "c": 0.1661,
+   "f": 0.5646,
+   "r": 0.2693
+  },
+  "B": {
+   "c": 0.1375,
+   "f": 0.569,
+   "r": 0.2934
+  },
+  "B0": {
+   "c": 0.1517,
+   "f": 0.5548,
+   "r": 0.2934
+  },
+  "C_hand": {
+   "c": 0.1906,
+   "f": 0.5367,
+   "r": 0.2728
+  },
+  "C_all": {
+   "c": 0.2894,
+   "f": 0.4062,
+   "r": 0.3044
+  }
+ },
+ "call_fold_value": {
+  "n": 2252,
+  "A": {
+   "mean_value_bb": 0.1135,
+   "mean_regret_bb": 0.5121
+  },
+  "B": {
+   "mean_value_bb": 0.5508,
+   "mean_regret_bb": 0.0748
+  },
+  "B0": {
+   "mean_value_bb": 0.5453,
+   "mean_regret_bb": 0.0803
+  },
+  "C_hand": {
+   "mean_value_bb": 0.0197,
+   "mean_regret_bb": 0.6059
+  },
+  "C_all": {
+   "mean_value_bb": -0.2945,
+   "mean_regret_bb": 0.9201
+  },
+  "behaviour_value_A_minus_C_all": {
+   "mean_bb": 0.408,
+   "ci": [
+    0.2903,
+    0.5326
+   ]
+  },
+  "this_hand_value_A_minus_C_hand": {
+   "mean_bb": 0.0939,
+   "ci": [
+    -0.0093,
+    0.1875
+   ]
+  },
+  "oracle_gap_B_minus_A": {
+   "mean_bb": 0.4372,
+   "ci": [
+    0.3097,
+    0.5783
+   ]
+  },
+  "statistics_value_given_cards_B_minus_B0": {
+   "mean_bb": 0.0055,
+   "ci": [
+    -0.0024,
+    0.0139
+   ]
+  },
+  "history_value_C_hand_minus_C_all": {
+   "mean_bb": 0.3142,
+   "ci": [
+    0.2519,
+    0.3885
+   ]
+  }
+ },
+ "call_fold_strata": {
+  "street": {
+   "0": {
+    "n": 1810,
+    "oracle_gap_bb": 0.0328,
+    "behaviour_value_bb": 0.0793,
+    "regret_A_bb": 0.1134,
+    "A_calls_B_folds": 0.0276,
+    "A_folds_B_calls": 0.0829
+   },
+   "1": {
+    "n": 259,
+    "oracle_gap_bb": 0.7459,
+    "behaviour_value_bb": 1.362,
+    "regret_A_bb": 0.792,
+    "A_calls_B_folds": 0.1969,
+    "A_folds_B_calls": 0.0502
+   },
+   "2": {
+    "n": 129,
+    "oracle_gap_bb": 2.8963,
+    "behaviour_value_bb": 1.6488,
+    "regret_A_bb": 2.979,
+    "A_calls_B_folds": 0.3488,
+    "A_folds_B_calls": 0.0233
+   },
+   "3": {
+    "n": 54,
+    "oracle_gap_bb": 6.6377,
+    "behaviour_value_bb": 3.8869,
+    "regret_A_bb": 6.6377,
+    "A_calls_B_folds": 0.2778,
+    "A_folds_B_calls": 0.037
+   }
+  },
+  "price": {
+   "0.20-0.30": {
+    "n": 509,
+    "oracle_gap_bb": 0.7507,
+    "behaviour_value_bb": 0.0052,
+    "regret_A_bb": 0.8867,
+    "A_calls_B_folds": 0.1022,
+    "A_folds_B_calls": 0.165
+   },
+   "0.30-0.40": {
+    "n": 989,
+    "oracle_gap_bb": 0.5852,
+    "behaviour_value_bb": 0.7654,
+    "regret_A_bb": 0.5985,
+    "A_calls_B_folds": 0.0809,
+    "A_folds_B_calls": 0.0799
+   },
+   "<0.20": {
+    "n": 77,
+    "oracle_gap_bb": 0.9722,
+    "behaviour_value_bb": 0.0861,
+    "regret_A_bb": 1.047,
+    "A_calls_B_folds": 0.3506,
+    "A_folds_B_calls": 0.013
+   },
+   ">=0.40": {
+    "n": 677,
+    "oracle_gap_bb": -0.0754,
+    "behaviour_value_bb": 0.2254,
+    "regret_A_bb": 0.0433,
+    "A_calls_B_folds": 0.003,
+    "A_folds_B_calls": 0.0059
+   }
+  },
+  "opponents": {
+   "1": {
+    "n": 875,
+    "oracle_gap_bb": 1.1464,
+    "behaviour_value_bb": 0.8614,
+    "regret_A_bb": 1.2389,
+    "A_calls_B_folds": 0.1669,
+    "A_folds_B_calls": 0.1154
+   },
+   "2": {
+    "n": 497,
+    "oracle_gap_bb": 0.1035,
+    "behaviour_value_bb": 0.1153,
+    "regret_A_bb": 0.1267,
+    "A_calls_B_folds": 0.0282,
+    "A_folds_B_calls": 0.1227
+   },
+   "3+": {
+    "n": 880,
+    "oracle_gap_bb": -0.0794,
+    "behaviour_value_bb": 0.1225,
+    "regret_A_bb": 0.0071,
+    "A_calls_B_folds": 0.0011,
+    "A_folds_B_calls": 0.0068
+   }
+  },
+  "facing_allin": {
+   "False": {
+    "n": 1988,
+    "oracle_gap_bb": 0.2091,
+    "behaviour_value_bb": 0.3206,
+    "regret_A_bb": 0.2464,
+    "A_calls_B_folds": 0.0493,
+    "A_folds_B_calls": 0.078
+   },
+   "True": {
+    "n": 264,
+    "oracle_gap_bb": 2.1552,
+    "behaviour_value_bb": 1.0662,
+    "regret_A_bb": 2.5123,
+    "A_calls_B_folds": 0.2386,
+    "A_folds_B_calls": 0.0492
+   }
+  }
+ },
+ "equity_vs_truth_facing_bet": {
+  "A": {
+   "n": 1733,
+   "bias": 0.0134,
+   "mae": 0.1316
+  },
+  "B": {
+   "n": 1733,
+   "bias": 0.0031,
+   "mae": 0.0133
+  },
+  "B0": {
+   "n": 1733,
+   "bias": 0.0031,
+   "mae": 0.0133
+  },
+  "C_hand": {
+   "n": 1733,
+   "bias": 0.0311,
+   "mae": 0.1359
+  },
+  "C_all": {
+   "n": 1733,
+   "bias": 0.1319,
+   "mae": 0.1764
+  }
+ },
+ "range_calibration": {
+  "A": {
+   "nll": 8.449,
+   "cov80": 0.5772
+  },
+  "C_hand": {
+   "nll": 8.943,
+   "cov80": 0.4562
+  },
+  "C_all": {
+   "nll": 7.0525,
+   "cov80": 1.0
+  }
+ },
+ "behavioural_counterfactuals": {
+  "size": {
+   "n": 566,
+   "expected": "larger bet -> lower equity if size were read (L1.1 is expected to ignore size)",
+   "mean_eq_change": 0.0,
+   "share_changed": 0.0,
+   "share_lower": 0.0,
+   "share_higher": 0.0,
+   "action_changed": 0.0
+  },
+  "line": {
+   "n": 67,
+   "expected": "check-raise -> lower equity than check-call",
+   "mean_eq_change": -0.0093,
+   "share_changed": 0.403,
+   "share_lower": 0.3284,
+   "share_higher": 0.0746,
+   "action_changed": 0.0299
+  },
+  "history": {
+   "n": 566,
+   "expected": "aggressive history -> higher equity (wider betting range)",
+   "mean_eq_change": 0.1006,
+   "share_changed": 0.9576,
+   "share_lower": 0.0689,
+   "share_higher": 0.8887,
+   "action_changed": 0.1731
+  }
+ },
+ "structural": {
+  "bet_size": "L1.1's range model reads raise vs call only; bet amounts never enter its ranges or statistics",
+  "showdown_tendency": "cards shown at showdown are not read (only whether the player went to showdown)",
+  "recent_change": "statistics are cumulative counts with no recency weighting"
+ },
+ "fold_prediction": {
+  "n": 1890,
+  "fold_rate": 0.4989,
+  "mean_prediction": 0.472,
+  "brier_L1": 0.2545,
+  "brier_prior_0.45": 0.2524,
+  "brier_base_rate": 0.25,
+  "skill_vs_prior_ci": [
+   -0.0046,
+   0.0002
+  ],
+  "skill_vs_base_rate_ci": [
+   -0.0071,
+   -0.0022
+  ],
+  "calibration": {
+   "0.3": {
+    "n": 16,
+    "pred": 0.3223,
+    "actual": 0.4375
+   },
+   "0.4": {
+    "n": 788,
+    "pred": 0.433,
+    "actual": 0.5102
+   },
+   "0.5": {
+    "n": 961,
+    "pred": 0.4933,
+    "actual": 0.5057
+   },
+   "0.6": {
+    "n": 125,
+    "pred": 0.5723,
+    "actual": 0.384
+   }
+  }
+ },
+ "run_dir": "/home/user/p7runs/pub9943/changing"
+}

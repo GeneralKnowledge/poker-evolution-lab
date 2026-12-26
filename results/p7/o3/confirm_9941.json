@@ -1,0 +1,1668 @@
+{
+ "pooled": {
+  "n": 23804,
+  "n_allin": 4818,
+  "size_info_TS_minus_T_nll": [
+   -0.0417,
+   [
+    -0.0654,
+    -0.017
+   ]
+  ],
+  "TS_minus_prior_nll": [
+   -0.5175,
+   [
+    -0.5435,
+    -0.4922
+   ]
+  ],
+  "TS_minus_L1_eq_mae": [
+   -0.027,
+   [
+    -0.0306,
+    -0.0233
+   ]
+  ],
+  "TSL_minus_TS_nll": [
+   -0.0048,
+   [
+    -0.0084,
+    -0.0011
+   ]
+  ],
+  "allin_bias": {
+   "L1": [
+    0.1313,
+    [
+     0.1234,
+     0.1391
+    ]
+   ],
+   "TS": [
+    0.0285,
+    [
+     0.021,
+     0.0362
+    ]
+   ],
+   "abs_TS_minus_abs_L1": [
+    -0.1028,
+    [
+     -0.1069,
+     -0.0985
+    ]
+   ]
+  },
+  "levels": {
+   "prior": {
+    "nll": 6.9642,
+    "cov80": 1.0,
+    "eq_bias": 0.1865,
+    "eq_mae": 0.2776
+   },
+   "L1": {
+    "nll": 8.3038,
+    "cov80": 0.5387,
+    "eq_bias": 0.0366,
+    "eq_mae": 0.2073
+   },
+   "P": {
+    "nll": 6.6846,
+    "cov80": 0.8441,
+    "eq_bias": 0.1274,
+    "eq_mae": 0.2459
+   },
+   "T": {
+    "nll": 6.4884,
+    "cov80": 0.8176,
+    "eq_bias": 0.026,
+    "eq_mae": 0.2031
+   },
+   "TS": {
+    "nll": 6.4467,
+    "cov80": 0.7756,
+    "eq_bias": 0.0422,
+    "eq_mae": 0.1803
+   },
+   "TSL": {
+    "nll": 6.4419,
+    "cov80": 0.7768,
+    "eq_bias": 0.0436,
+    "eq_mae": 0.181
+   }
+  }
+ },
+ "fields": {
+  "gen_soft": {
+   "n": 1249,
+   "n_allin": 181,
+   "size_info_TS_minus_T_nll": [
+    0.0684,
+    [
+     0.0152,
+     0.1213
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.4639,
+    [
+     -0.5736,
+     -0.3519
+    ]
+   ],
+   "TS_minus_L1_eq_mae": [
+    -0.0189,
+    [
+     -0.0306,
+     -0.0078
+    ]
+   ],
+   "TSL_minus_TS_nll": [
+    -0.0111,
+    [
+     -0.0291,
+     0.0067
+    ]
+   ],
+   "allin_bias": {
+    "L1": [
+     0.0387,
+     [
+      -0.0092,
+      0.0905
+     ]
+    ],
+    "TS": [
+     -0.0799,
+     [
+      -0.128,
+      -0.0292
+     ]
+    ],
+    "abs_TS_minus_abs_L1": [
+     0.0413,
+     [
+      -0.0563,
+      0.1177
+     ]
+    ]
+   },
+   "levels": {
+    "prior": {
+     "nll": 6.956,
+     "cov80": 1.0,
+     "eq_bias": 0.2005,
+     "eq_mae": 0.3059
+    },
+    "L1": {
+     "nll": 7.6525,
+     "cov80": 0.6378,
+     "eq_bias": 0.0468,
+     "eq_mae": 0.2229
+    },
+    "P": {
+     "nll": 6.5508,
+     "cov80": 0.9155,
+     "eq_bias": 0.1376,
+     "eq_mae": 0.2701
+    },
+    "T": {
+     "nll": 6.4237,
+     "cov80": 0.7766,
+     "eq_bias": 0.015,
+     "eq_mae": 0.2246
+    },
+    "TS": {
+     "nll": 6.4921,
+     "cov80": 0.6777,
+     "eq_bias": -0.0187,
+     "eq_mae": 0.204
+    },
+    "TSL": {
+     "nll": 6.4811,
+     "cov80": 0.701,
+     "eq_bias": -0.0089,
+     "eq_mae": 0.203
+    }
+   }
+  },
+  "gen_deceptive": {
+   "n": 1506,
+   "n_allin": 248,
+   "size_info_TS_minus_T_nll": [
+    0.2185,
+    [
+     0.1588,
+     0.2765
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.5754,
+    [
+     -0.6709,
+     -0.4777
+    ]
+   ],
+   "TS_minus_L1_eq_mae": [
+    -0.0136,
+    [
+     -0.0223,
+     -0.0048
+    ]
+   ],
+   "TSL_minus_TS_nll": [
+    0.0223,
+    [
+     0.0028,
+     0.0433
+    ]
+   ],
+   "allin_bias": {
+    "L1": [
+     0.0845,
+     [
+      0.0474,
+      0.122
+     ]
+    ],
+    "TS": [
+     -0.0196,
+     [
+      -0.051,
+      0.011
+     ]
+    ],
+    "abs_TS_minus_abs_L1": [
+     -0.0649,
+     [
+      -0.1137,
+      -0.0021
+     ]
+    ]
+   },
+   "levels": {
+    "prior": {
+     "nll": 6.964,
+     "cov80": 1.0,
+     "eq_bias": 0.2189,
+     "eq_mae": 0.2832
+    },
+    "L1": {
+     "nll": 6.751,
+     "cov80": 0.7693,
+     "eq_bias": 0.0547,
+     "eq_mae": 0.1889
+    },
+    "P": {
+     "nll": 6.4012,
+     "cov80": 0.9314,
+     "eq_bias": 0.1574,
+     "eq_mae": 0.2444
+    },
+    "T": {
+     "nll": 6.1702,
+     "cov80": 0.873,
+     "eq_bias": 0.0438,
+     "eq_mae": 0.1901
+    },
+    "TS": {
+     "nll": 6.3886,
+     "cov80": 0.6974,
+     "eq_bias": -0.0172,
+     "eq_mae": 0.1754
+    },
+    "TSL": {
+     "nll": 6.411,
+     "cov80": 0.7219,
+     "eq_bias": -0.0119,
+     "eq_mae": 0.1762
+    }
+   }
+  },
+  "gen_weak_mixed": {
+   "n": 1955,
+   "n_allin": 220,
+   "size_info_TS_minus_T_nll": [
+    0.8094,
+    [
+     0.7317,
+     0.8909
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    0.1601,
+    [
+     0.0893,
+     0.2268
+    ]
+   ],
+   "TS_minus_L1_eq_mae": [
+    0.1033,
+    [
+     0.0914,
+     0.1158
+    ]
+   ],
+   "TSL_minus_TS_nll": [
+    -0.0354,
+    [
+     -0.0583,
+     -0.0134
+    ]
+   ],
+   "allin_bias": {
+    "L1": [
+     0.1175,
+     [
+      0.076,
+      0.1612
+     ]
+    ],
+    "TS": [
+     0.0307,
+     [
+      -0.0128,
+      0.0759
+     ]
+    ],
+    "abs_TS_minus_abs_L1": [
+     -0.0867,
+     [
+      -0.1064,
+      -0.061
+     ]
+    ]
+   },
+   "levels": {
+    "prior": {
+     "nll": 6.9561,
+     "cov80": 1.0,
+     "eq_bias": 0.2369,
+     "eq_mae": 0.302
+    },
+    "L1": {
+     "nll": 6.8512,
+     "cov80": 0.7882,
+     "eq_bias": 0.086,
+     "eq_mae": 0.2011
+    },
+    "P": {
+     "nll": 6.6114,
+     "cov80": 0.8563,
+     "eq_bias": 0.1973,
+     "eq_mae": 0.2746
+    },
+    "T": {
+     "nll": 6.3068,
+     "cov80": 0.8694,
+     "eq_bias": 0.0833,
+     "eq_mae": 0.2094
+    },
+    "TS": {
+     "nll": 7.1162,
+     "cov80": 0.5299,
+     "eq_bias": 0.1869,
+     "eq_mae": 0.3044
+    },
+    "TSL": {
+     "nll": 7.0808,
+     "cov80": 0.5366,
+     "eq_bias": 0.1818,
+     "eq_mae": 0.2995
+    }
+   }
+  },
+  "gen_adv_deceivers": {
+   "n": 2712,
+   "n_allin": 535,
+   "size_info_TS_minus_T_nll": [
+    0.2562,
+    [
+     0.2067,
+     0.3105
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    0.0332,
+    [
+     -0.0205,
+     0.092
+    ]
+   ],
+   "TS_minus_L1_eq_mae": [
+    0.0239,
+    [
+     0.0158,
+     0.0319
+    ]
+   ],
+   "TSL_minus_TS_nll": [
+    -0.04,
+    [
+     -0.0531,
+     -0.0275
+    ]
+   ],
+   "allin_bias": {
+    "L1": [
+     0.1101,
+     [
+      0.0865,
+      0.1338
+     ]
+    ],
+    "TS": [
+     0.0198,
+     [
+      -0.0029,
+      0.0444
+     ]
+    ],
+    "abs_TS_minus_abs_L1": [
+     -0.0903,
+     [
+      -0.1005,
+      -0.0771
+     ]
+    ]
+   },
+   "levels": {
+    "prior": {
+     "nll": 6.9635,
+     "cov80": 1.0,
+     "eq_bias": 0.1576,
+     "eq_mae": 0.2666
+    },
+    "L1": {
+     "nll": 8.7835,
+     "cov80": 0.4653,
+     "eq_bias": 0.0105,
+     "eq_mae": 0.2083
+    },
+    "P": {
+     "nll": 6.8297,
+     "cov80": 0.7933,
+     "eq_bias": 0.0976,
+     "eq_mae": 0.24
+    },
+    "T": {
+     "nll": 6.7405,
+     "cov80": 0.7549,
+     "eq_bias": -0.0031,
+     "eq_mae": 0.2049
+    },
+    "TS": {
+     "nll": 6.9967,
+     "cov80": 0.5952,
+     "eq_bias": 0.0546,
+     "eq_mae": 0.2323
+    },
+    "TSL": {
+     "nll": 6.9567,
+     "cov80": 0.6058,
+     "eq_bias": 0.0523,
+     "eq_mae": 0.2294
+    }
+   }
+  },
+  "gen_heldout_a": {
+   "n": 1893,
+   "n_allin": 294,
+   "size_info_TS_minus_T_nll": [
+    0.0221,
+    [
+     -0.0102,
+     0.0547
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.5518,
+    [
+     -0.6179,
+     -0.4829
+    ]
+   ],
+   "TS_minus_L1_eq_mae": [
+    -0.0338,
+    [
+     -0.042,
+     -0.0265
+    ]
+   ],
+   "TSL_minus_TS_nll": [
+    -0.0123,
+    [
+     -0.0264,
+     0.0044
+    ]
+   ],
+   "allin_bias": {
+    "L1": [
+     0.0926,
+     [
+      0.0564,
+      0.1238
+     ]
+    ],
+    "TS": [
+     -0.043,
+     [
+      -0.0772,
+      -0.0117
+     ]
+    ],
+    "abs_TS_minus_abs_L1": [
+     -0.0496,
+     [
+      -0.1123,
+      0.0189
+     ]
+    ]
+   },
+   "levels": {
+    "prior": {
+     "nll": 6.9645,
+     "cov80": 1.0,
+     "eq_bias": 0.1932,
+     "eq_mae": 0.273
+    },
+    "L1": {
+     "nll": 8.0805,
+     "cov80": 0.5711,
+     "eq_bias": 0.0341,
+     "eq_mae": 0.1985
+    },
+    "P": {
+     "nll": 6.5632,
+     "cov80": 0.9148,
+     "eq_bias": 0.1299,
+     "eq_mae": 0.2369
+    },
+    "T": {
+     "nll": 6.3906,
+     "cov80": 0.8417,
+     "eq_bias": 0.0171,
+     "eq_mae": 0.1849
+    },
+    "TS": {
+     "nll": 6.4127,
+     "cov80": 0.7241,
+     "eq_bias": -0.0265,
+     "eq_mae": 0.1647
+    },
+    "TSL": {
+     "nll": 6.4004,
+     "cov80": 0.7351,
+     "eq_bias": -0.019,
+     "eq_mae": 0.1673
+    }
+   }
+  },
+  "gen_heldout_b": {
+   "n": 1814,
+   "n_allin": 393,
+   "size_info_TS_minus_T_nll": [
+    -0.0578,
+    [
+     -0.1022,
+     -0.0083
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.6664,
+    [
+     -0.7231,
+     -0.606
+    ]
+   ],
+   "TS_minus_L1_eq_mae": [
+    -0.033,
+    [
+     -0.0433,
+     -0.0232
+    ]
+   ],
+   "TSL_minus_TS_nll": [
+    0.0107,
+    [
+     0.0005,
+     0.0209
+    ]
+   ],
+   "allin_bias": {
+    "L1": [
+     0.1633,
+     [
+      0.1415,
+      0.187
+     ]
+    ],
+    "TS": [
+     0.0573,
+     [
+      0.0356,
+      0.0803
+     ]
+    ],
+    "abs_TS_minus_abs_L1": [
+     -0.106,
+     [
+      -0.1205,
+      -0.0928
+     ]
+    ]
+   },
+   "levels": {
+    "prior": {
+     "nll": 6.9599,
+     "cov80": 1.0,
+     "eq_bias": 0.234,
+     "eq_mae": 0.3009
+    },
+    "L1": {
+     "nll": 8.0665,
+     "cov80": 0.5794,
+     "eq_bias": 0.0896,
+     "eq_mae": 0.212
+    },
+    "P": {
+     "nll": 6.671,
+     "cov80": 0.8603,
+     "eq_bias": 0.18,
+     "eq_mae": 0.2659
+    },
+    "T": {
+     "nll": 6.3513,
+     "cov80": 0.8696,
+     "eq_bias": 0.08,
+     "eq_mae": 0.211
+    },
+    "TS": {
+     "nll": 6.2936,
+     "cov80": 0.8386,
+     "eq_bias": 0.0849,
+     "eq_mae": 0.179
+    },
+    "TSL": {
+     "nll": 6.3042,
+     "cov80": 0.8265,
+     "eq_bias": 0.0865,
+     "eq_mae": 0.1818
+    }
+   }
+  },
+  "mirror": {
+   "n": 12675,
+   "n_allin": 2947,
+   "size_info_TS_minus_T_nll": [
+    -0.2857,
+    [
+     -0.2951,
+     -0.276
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.7118,
+    [
+     -0.7315,
+     -0.6931
+    ]
+   ],
+   "TS_minus_L1_eq_mae": [
+    -0.0586,
+    [
+     -0.0611,
+     -0.0556
+    ]
+   ],
+   "TSL_minus_TS_nll": [
+    0.0037,
+    [
+     0.0011,
+     0.0065
+    ]
+   ],
+   "allin_bias": {
+    "L1": [
+     0.1453,
+     [
+      0.1354,
+      0.1549
+     ]
+    ],
+    "TS": [
+     0.0439,
+     [
+      0.0355,
+      0.0525
+     ]
+    ],
+    "abs_TS_minus_abs_L1": [
+     -0.1014,
+     [
+      -0.1067,
+      -0.0961
+     ]
+    ]
+   },
+   "levels": {
+    "prior": {
+     "nll": 6.967,
+     "cov80": 1.0,
+     "eq_bias": 0.1719,
+     "eq_mae": 0.27
+    },
+    "L1": {
+     "nll": 8.7411,
+     "cov80": 0.4682,
+     "eq_bias": 0.0242,
+     "eq_mae": 0.2094
+    },
+    "P": {
+     "nll": 6.7318,
+     "cov80": 0.8228,
+     "eq_bias": 0.1104,
+     "eq_mae": 0.2389
+    },
+    "T": {
+     "nll": 6.5408,
+     "cov80": 0.8095,
+     "eq_bias": 0.016,
+     "eq_mae": 0.2027
+    },
+    "TS": {
+     "nll": 6.2552,
+     "cov80": 0.8698,
+     "eq_bias": 0.0344,
+     "eq_mae": 0.1508
+    },
+    "TSL": {
+     "nll": 6.2589,
+     "cov80": 0.8636,
+     "eq_bias": 0.0355,
+     "eq_mae": 0.1527
+    }
+   }
+  }
+ },
+ "personalities": {
+  "adv:adapter": {
+   "familiar": false,
+   "n_opp_instances": 607,
+   "n_heads_up": 542,
+   "size_info_TS_minus_T_nll": [
+    -0.2861,
+    [
+     -0.3291,
+     -0.2412
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.5489,
+    [
+     -0.6285,
+     -0.4681
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -2.7659,
+    [
+     -3.0231,
+     -2.5234
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0656,
+    [
+     -0.0795,
+     -0.051
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": true
+  },
+  "adv:drifter": {
+   "familiar": true,
+   "n_opp_instances": 743,
+   "n_heads_up": 673,
+   "size_info_TS_minus_T_nll": [
+    -0.2334,
+    [
+     -0.262,
+     -0.2017
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.8039,
+    [
+     -0.8898,
+     -0.7162
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -2.2081,
+    [
+     -2.4707,
+     -1.9651
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0561,
+    [
+     -0.0721,
+     -0.0417
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": true
+  },
+  "adv:feeder": {
+   "familiar": false,
+   "n_opp_instances": 429,
+   "n_heads_up": 364,
+   "size_info_TS_minus_T_nll": [
+    -0.2619,
+    [
+     -0.3211,
+     -0.2079
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.6559,
+    [
+     -0.7473,
+     -0.5568
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -2.649,
+    [
+     -2.9929,
+     -2.2987
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0536,
+    [
+     -0.072,
+     -0.035
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": true
+  },
+  "adv:mistake": {
+   "familiar": false,
+   "n_opp_instances": 619,
+   "n_heads_up": 541,
+   "size_info_TS_minus_T_nll": [
+    -0.2209,
+    [
+     -0.265,
+     -0.178
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.6153,
+    [
+     -0.6882,
+     -0.5339
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -2.3549,
+    [
+     -2.6428,
+     -2.0676
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0667,
+    [
+     -0.0821,
+     -0.0502
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": true
+  },
+  "adv:randomiser": {
+   "familiar": false,
+   "n_opp_instances": 459,
+   "n_heads_up": 308,
+   "size_info_TS_minus_T_nll": [
+    0.0112,
+    [
+     -0.1311,
+     0.1492
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    0.678,
+    [
+     0.5372,
+     0.8306
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -1.8988,
+    [
+     -2.2338,
+     -1.6174
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    0.0227,
+    [
+     0.0005,
+     0.044
+    ]
+   ],
+   "serious_regression": [
+    "worse than any two cards"
+   ],
+   "significant_size_gain": false
+  },
+  "adv:sizer": {
+   "familiar": false,
+   "n_opp_instances": 1473,
+   "n_heads_up": 1254,
+   "size_info_TS_minus_T_nll": [
+    0.7029,
+    [
+     0.6306,
+     0.7746
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    0.2743,
+    [
+     0.199,
+     0.3491
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -1.0335,
+    [
+     -1.1796,
+     -0.8649
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    0.0803,
+    [
+     0.0684,
+     0.0923
+    ]
+   ],
+   "serious_regression": [
+    "size makes its range worse",
+    "worse than any two cards",
+    "equity worse than L1.1"
+   ],
+   "significant_size_gain": false
+  },
+  "adv:tilt": {
+   "familiar": true,
+   "n_opp_instances": 618,
+   "n_heads_up": 542,
+   "size_info_TS_minus_T_nll": [
+    -0.2246,
+    [
+     -0.2636,
+     -0.1802
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.8338,
+    [
+     -0.9205,
+     -0.7398
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -2.4947,
+    [
+     -2.7561,
+     -2.2438
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0596,
+    [
+     -0.0754,
+     -0.0442
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": true
+  },
+  "aggressive": {
+   "familiar": false,
+   "n_opp_instances": 507,
+   "n_heads_up": 412,
+   "size_info_TS_minus_T_nll": [
+    0.2816,
+    [
+     0.2053,
+     0.3676
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.0048,
+    [
+     -0.1671,
+     0.1666
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -1.261,
+    [
+     -1.6065,
+     -0.9374
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    0.0001,
+    [
+     -0.0226,
+     0.0234
+    ]
+   ],
+   "serious_regression": [
+    "size makes its range worse"
+   ],
+   "significant_size_gain": false
+  },
+  "baitswitch": {
+   "familiar": false,
+   "n_opp_instances": 553,
+   "n_heads_up": 203,
+   "size_info_TS_minus_T_nll": [
+    0.0339,
+    [
+     -0.035,
+     0.1068
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.2114,
+    [
+     -0.3191,
+     -0.0993
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -2.2154,
+    [
+     -2.502,
+     -1.9295
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0549,
+    [
+     -0.0809,
+     -0.0289
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": false
+  },
+  "balanced": {
+   "familiar": false,
+   "n_opp_instances": 315,
+   "n_heads_up": 272,
+   "size_info_TS_minus_T_nll": [
+    -0.2107,
+    [
+     -0.2762,
+     -0.1312
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -1.6697,
+    [
+     -1.7725,
+     -1.5613
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -0.8196,
+    [
+     -1.1299,
+     -0.5433
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0787,
+    [
+     -0.1008,
+     -0.0557
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": true
+  },
+  "e1b_hu_sc": {
+   "familiar": false,
+   "n_opp_instances": 13289,
+   "n_heads_up": 12083,
+   "size_info_TS_minus_T_nll": [
+    -0.2795,
+    [
+     -0.2886,
+     -0.2704
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.7055,
+    [
+     -0.7253,
+     -0.6865
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -2.4396,
+    [
+     -2.4885,
+     -2.3871
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0621,
+    [
+     -0.0647,
+     -0.0591
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": true
+  },
+  "profile:bluffer": {
+   "familiar": false,
+   "n_opp_instances": 479,
+   "n_heads_up": 390,
+   "size_info_TS_minus_T_nll": [
+    0.4067,
+    [
+     0.2838,
+     0.5303
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.3243,
+    [
+     -0.5129,
+     -0.1246
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    0.6821,
+    [
+     0.4466,
+     0.9077
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    0.0106,
+    [
+     -0.0059,
+     0.027
+    ]
+   ],
+   "serious_regression": [
+    "size makes its range worse"
+   ],
+   "significant_size_gain": false
+  },
+  "profile:switch": {
+   "familiar": false,
+   "n_opp_instances": 501,
+   "n_heads_up": 401,
+   "size_info_TS_minus_T_nll": [
+    -0.1093,
+    [
+     -0.1646,
+     -0.0552
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -1.3563,
+    [
+     -1.4441,
+     -1.2616
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -0.2457,
+    [
+     -0.436,
+     -0.0521
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0502,
+    [
+     -0.0643,
+     -0.0359
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": true
+  },
+  "profile:value": {
+   "familiar": false,
+   "n_opp_instances": 670,
+   "n_heads_up": 484,
+   "size_info_TS_minus_T_nll": [
+    -0.0308,
+    [
+     -0.0855,
+     0.0283
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -1.2918,
+    [
+     -1.3665,
+     -1.2145
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -0.0849,
+    [
+     -0.2436,
+     0.0667
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.022,
+    [
+     -0.0338,
+     -0.0097
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": false
+  },
+  "random": {
+   "familiar": false,
+   "n_opp_instances": 309,
+   "n_heads_up": 162,
+   "size_info_TS_minus_T_nll": [
+    0.0781,
+    [
+     -0.047,
+     0.208
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    0.756,
+    [
+     0.6312,
+     0.8968
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -2.1503,
+    [
+     -2.4474,
+     -1.8665
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    0.0218,
+    [
+     -0.0024,
+     0.0492
+    ]
+   ],
+   "serious_regression": [
+    "worse than any two cards"
+   ],
+   "significant_size_gain": false
+  },
+  "showbluffer": {
+   "familiar": false,
+   "n_opp_instances": 967,
+   "n_heads_up": 772,
+   "size_info_TS_minus_T_nll": [
+    0.2742,
+    [
+     0.2185,
+     0.3333
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.0739,
+    [
+     -0.201,
+     0.0585
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -1.4257,
+    [
+     -1.6923,
+     -1.1971
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0117,
+    [
+     -0.0276,
+     0.0039
+    ]
+   ],
+   "serious_regression": [
+    "size makes its range worse"
+   ],
+   "significant_size_gain": false
+  },
+  "station": {
+   "familiar": false,
+   "n_opp_instances": 198,
+   "n_heads_up": 66,
+   "size_info_TS_minus_T_nll": [
+    0.118,
+    [
+     0.0214,
+     0.2297
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.1329,
+    [
+     -0.313,
+     0.0677
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -1.9457,
+    [
+     -2.3895,
+     -1.4715
+    ]
+   ],
+   "serious_regression": [
+    "size makes its range worse"
+   ],
+   "significant_size_gain": false
+  },
+  "tight": {
+   "familiar": false,
+   "n_opp_instances": 164,
+   "n_heads_up": 117,
+   "size_info_TS_minus_T_nll": [
+    -0.1424,
+    [
+     -0.2714,
+     -0.0171
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -1.5061,
+    [
+     -1.6657,
+     -1.3487
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    0.3337,
+    [
+     0.1189,
+     0.5316
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0327,
+    [
+     -0.0575,
+     -0.0076
+    ]
+   ],
+   "serious_regression": [],
+   "significant_size_gain": true
+  },
+  "weak:beginner": {
+   "familiar": false,
+   "n_opp_instances": 454,
+   "n_heads_up": 301,
+   "size_info_TS_minus_T_nll": [
+    0.2854,
+    [
+     0.1489,
+     0.4307
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.2471,
+    [
+     -0.3983,
+     -0.0968
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -0.7756,
+    [
+     -1.0908,
+     -0.4617
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    0.0182,
+    [
+     -0.0085,
+     0.0434
+    ]
+   ],
+   "serious_regression": [
+    "size makes its range worse"
+   ],
+   "significant_size_gain": false
+  },
+  "weak:fitfold": {
+   "familiar": false,
+   "n_opp_instances": 536,
+   "n_heads_up": 408,
+   "size_info_TS_minus_T_nll": [
+    1.2559,
+    [
+     1.1166,
+     1.3894
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    0.4601,
+    [
+     0.3454,
+     0.5735
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    1.1865,
+    [
+     0.9918,
+     1.3802
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    0.1702,
+    [
+     0.1485,
+     0.1909
+    ]
+   ],
+   "serious_regression": [
+    "size makes its range worse",
+    "worse than any two cards",
+    "equity worse than L1.1"
+   ],
+   "significant_size_gain": false
+  },
+  "weak:lag": {
+   "familiar": false,
+   "n_opp_instances": 1157,
+   "n_heads_up": 871,
+   "size_info_TS_minus_T_nll": [
+    0.2009,
+    [
+     0.1666,
+     0.2346
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    -0.2346,
+    [
+     -0.3147,
+     -0.1507
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    -1.0187,
+    [
+     -1.2111,
+     -0.8231
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    -0.0029,
+    [
+     -0.0145,
+     0.0083
+    ]
+   ],
+   "serious_regression": [
+    "size makes its range worse"
+   ],
+   "significant_size_gain": false
+  },
+  "weak:passive": {
+   "familiar": false,
+   "n_opp_instances": 507,
+   "n_heads_up": 322,
+   "size_info_TS_minus_T_nll": [
+    1.0309,
+    [
+     0.8841,
+     1.1636
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    0.341,
+    [
+     0.2236,
+     0.4614
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    0.9759,
+    [
+     0.7861,
+     1.1671
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    0.2028,
+    [
+     0.1769,
+     0.2288
+    ]
+   ],
+   "serious_regression": [
+    "size makes its range worse",
+    "worse than any two cards",
+    "equity worse than L1.1"
+   ],
+   "significant_size_gain": false
+  },
+  "weak:station": {
+   "familiar": false,
+   "n_opp_instances": 508,
+   "n_heads_up": 231,
+   "size_info_TS_minus_T_nll": [
+    0.9171,
+    [
+     0.7849,
+     1.0484
+    ]
+   ],
+   "TS_minus_prior_nll": [
+    0.5043,
+    [
+     0.3799,
+     0.6356
+    ]
+   ],
+   "TS_minus_L1_nll": [
+    0.245,
+    [
+     -0.0342,
+     0.4879
+    ]
+   ],
+   "TS_minus_L1_eq_mae_hu": [
+    0.2103,
+    [
+     0.1812,
+     0.2409
+    ]
+   ],
+   "serious_regression": [
+    "size makes its range worse",
+    "worse than any two cards",
+    "equity worse than L1.1"
+   ],
+   "significant_size_gain": false
+  }
+ },
+ "decision": {
+  "G1_size_pooled": true,
+  "G2_size_across_fields": false,
+  "G3_equity_vs_L1": false,
+  "G4_beats_any_two_cards": false,
+  "G5_allin_optimism_lower": true,
+  "fields_with_size_gain": 2,
+  "fields_size_significantly_worse": [
+   "gen_soft",
+   "gen_deceptive",
+   "gen_weak_mixed",
+   "gen_adv_deceivers"
+  ],
+  "personality_regressions": {
+   "adv:randomiser": [
+    "worse than any two cards"
+   ],
+   "adv:sizer": [
+    "size makes its range worse",
+    "worse than any two cards",
+    "equity worse than L1.1"
+   ],
+   "aggressive": [
+    "size makes its range worse"
+   ],
+   "profile:bluffer": [
+    "size makes its range worse"
+   ],
+   "random": [
+    "worse than any two cards"
+   ],
+   "showbluffer": [
+    "size makes its range worse"
+   ],
+   "station": [
+    "size makes its range worse"
+   ],
+   "weak:beginner": [
+    "size makes its range worse"
+   ],
+   "weak:fitfold": [
+    "size makes its range worse",
+    "worse than any two cards",
+    "equity worse than L1.1"
+   ],
+   "weak:lag": [
+    "size makes its range worse"
+   ],
+   "weak:passive": [
+    "size makes its range worse",
+    "worse than any two cards",
+    "equity worse than L1.1"
+   ],
+   "weak:station": [
+    "size makes its range worse",
+    "worse than any two cards",
+    "equity worse than L1.1"
+   ]
+  },
+  "personalities_with_significant_size_gain": [
+   "adv:adapter",
+   "adv:drifter",
+   "adv:feeder",
+   "adv:mistake",
+   "adv:tilt",
+   "balanced",
+   "e1b_hu_sc",
+   "profile:switch",
+   "tight"
+  ],
+  "personalities_without_size_gain": [
+   "adv:randomiser",
+   "adv:sizer",
+   "aggressive",
+   "baitswitch",
+   "profile:bluffer",
+   "random",
+   "showbluffer",
+   "station",
+   "weak:beginner",
+   "weak:fitfold",
+   "weak:lag",
+   "weak:passive",
+   "weak:station"
+  ],
+  "personalities_too_few_to_judge": [],
+  "outcome": "pooled improvement but individual regressions: no promotion"
+ }
+}
