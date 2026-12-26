@@ -1,0 +1,152 @@
+"""W4 learned population likelihoods: P(action | public context, hand bucket), estimated from recorded play of a
+population (opponents' actions with their hole cards, from simulated tournaments on training seeds), used in place
+of program replay inside the fair/population oracle's exact multiway posterior.
+
+Unlike w4pop2/w4bank this needs no opponent programs at decision time: only a count table. `population` selects a
+per-field table; "pooled" uses one table fitted on all fields together (the field is not known).
+
+Hand bucket: pre-flop, starting-hand percentile in 8 bands; post-flop, the hand's current strength percentile among
+all combos not blocked by the board (8 bands) plus a flush-draw flag on flop and turn. Context: street, facing a bet,
+price band, heads-up or multiway, effective stack band. Action: fold, check, call, small bet/raise (adds <= 0.6 pot),
+big bet/raise, all in. Probabilities are smoothed towards the context's action frequencies (backoff), then mixed
+with a small tremble.
+"""
+from __future__ import annotations
+
+import json
+import math
+import os
+
+from ..strategy.cards import DECK
+from ..strategy.equity import preflop_rank
+from ..strategy.fasteval import ID, ev
+from .w4_bank import FairOracleV2
+from .w4_fair import COMBOS
+
+ACTS = ("f", "k", "c", "rs", "rb", "ai")
+TABLE = os.path.join(os.path.dirname(__file__), "data", "w4_learned_v0.json")
+_RANKS = {}
+
+
+def board_ranks(board):
+    """{combo: strength percentile in [0, 1], 1 = best} over combos not blocked by the board."""
+    key = tuple(board)
+    t = _RANKS.get(key)
+    if t is None:
+        b = [ID[c] for c in board]
+        sb = set(board)
+        vals = [(ev([ID[h[0]], ID[h[1]]] + b), h) for h in COMBOS if h[0] not in sb and h[1] not in sb]
+        vals.sort(key=lambda x: -x[0])  # weakest first (phevaluator: lower rank = stronger)
+        n = len(vals)
+        t = {}
+        i = 0
+        while i < n:  # ties share their mid percentile
+            j = i
+            while j + 1 < n and vals[j + 1][0] == vals[i][0]:
+                j += 1
+            p = ((i + j) / 2 + 0.5) / n
+            for k in range(i, j + 1):
+                t[vals[k][1]] = p
+            i = j + 1
+        if len(_RANKS) > 4096:
+            _RANKS.clear()
+        _RANKS[key] = t
+    return t
+
+
+def hand_bucket(hole, board):
+    if not board:
+        return "p%d" % min(7, int(preflop_rank(list(hole)) * 8))
+    h = tuple(hole) if tuple(hole) in board_ranks(board) else (hole[1], hole[0])
+    b = min(7, int(board_ranks(board)[h] * 8))
+    fd = ""
+    if len(board) < 5:
+        suits = [c[1] for c in board]
+        if any(suits.count(c[1]) + sum(x[1] == c[1] for x in hole) == 4 for c in hole):
+            fd = "d"
+    return "s%d%s" % (b, fd)
+
+
+def context(obs):
+    price = obs.to_call / (obs.pot + obs.to_call) if obs.to_call else 0.0
+    pb = "0" if not obs.to_call else ("a" if price < 0.25 else ("b" if price < 0.4 else "c"))
+    opp = [i for i in range(obs.n_players) if i != obs.seat and obs.active[i]]
+    eff = min(obs.my_stack + obs.my_bet, max([obs.stacks[i] + obs.bets[i] for i in opp] or [0])) / obs.bb
+    eb = "s" if eff < 15 else ("m" if eff < 40 else "d")
+    return "%d%s%s%s" % (obs.street, pb, "h" if len(opp) == 1 else "m", eb)
+
+
+def action_class(obs, legal):
+    kind, amt = legal
+    if kind == "f":
+        return "f"
+    if kind == "c":
+        return "c" if obs.to_call else "k"
+    if amt >= obs.my_stack + obs.my_bet:
+        return "ai"
+    added = amt - obs.my_bet
+    return "rs" if added <= 0.6 * (obs.pot + obs.to_call) else "rb"
+
+
+class Table:
+    """Smoothed P(action | context, bucket) from counts {pop: {ctx: {bucket: {act: n}}}}."""
+
+    def __init__(self, counts, alpha=4.0, eps=0.02):
+        self.c, self.alpha, self.eps = counts, alpha, eps
+        self._memo = {}
+
+    def prob(self, pop, ctx, bucket, act):
+        k = (pop, ctx, bucket, act)
+        v = self._memo.get(k)
+        if v is None:
+            v = self._memo[k] = self._prob(pop, ctx, bucket, act)
+        return v
+
+    def _prob(self, pop, ctx, bucket, act):
+        cc = self.c.get(pop, {}).get(ctx)
+        if not cc:
+            return 1.0 / len(ACTS)
+        tot = {}
+        for b in cc.values():
+            for a, n in b.items():
+                tot[a] = tot.get(a, 0) + n
+        T = sum(tot.values())
+        base = (tot.get(act, 0) + 0.5) / (T + 0.5 * len(ACTS))
+        bb = cc.get(bucket, {})
+        nb = sum(bb.values())
+        p = (bb.get(act, 0) + self.alpha * base) / (nb + self.alpha)
+        return (1 - self.eps) * p + self.eps / len(ACTS)
+
+
+class LearnedPopOracle(FairOracleV2):
+    """Fair-oracle machinery (exact joint multiway posterior, same node, same L1.1 rules) with the per-combo
+    likelihood taken from the learned table instead of replaying programs."""
+    name = "w4learn"
+
+    def __init__(self, seed: int = 0, population: str = "pooled", node: str = "post_facing", table: str = TABLE, **kw):
+        super().__init__(seed, node=node, **kw)
+        self.pop = population
+        self.table = Table(json.load(open(table))["counts"])
+
+    def _snapshot(self, seat, agent):
+        self.snap[seat] = None  # no program copies: nothing about the opponent beyond its public actions
+
+    def _likelihoods(self, seat, dead):
+        steps = self.rec.get(seat, [])
+        key = (seat, len(steps), tuple(sorted(dead)))
+        if key in self._cache:
+            return self._cache[key]
+        feats = [(context(pub), action_class(pub, want), list(pub.board)) for pub, want in steps]
+        out = {}
+        for h in COMBOS:
+            if h[0] in dead or h[1] in dead:
+                continue
+            lp = 0.0
+            for ctx, act, board in feats:
+                if h[0] in board or h[1] in board:
+                    lp = -1e9
+                    break
+                lp += math.log(self.table.prob(self.pop, ctx, hand_bucket(h, board), act))
+            out[h] = math.exp(lp) if lp > -1e8 else 0.0
+        self._cache[key] = out
+        return out

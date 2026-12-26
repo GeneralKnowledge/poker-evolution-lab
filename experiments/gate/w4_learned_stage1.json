@@ -1,0 +1,14 @@
+{
+  "name": "w4-learned-population-likelihoods-stage1",
+  "question": "Can a count-table P(action | context, hand bucket) learned from a population's recorded play replace program replay in the population oracle, judged first offline and then on the audit's 848 states?",
+  "stage": 1,
+  "cheap_diagnostic": "Collector smoke on dev 388: 17K opponent decisions in 5 s per block of 9 fields. Offline check (held-out dev 389): action log loss with vs without the hand bucket, per field, per-field vs pooled tables.",
+  "expected_runtime_min": 25,
+  "justification": "Collection + fit + offline check ~5 min; the harness pass is the same 848 states as stage 1 (no new tournaments with oracle trajectories), learned beliefs are cheaper than pop2.",
+  "metric": "offline: hand information (nats/decision) in held-out actions; online: cross-fitted regret per decision (end-of-hand ICM buy-ins, chips apart), learn - pop2 and learn - L1.1 on identical states",
+  "min_effect_worth_detecting": 0.005,
+  "scaling_condition": "Harness pass only if the offline check shows hand information > 0 post-flop in >= 7 of 9 fields. Tournament (stage 2/3) only if the pooled learned model is within 0.005/decision of pop2 or better, with no field worse than L1.1.",
+  "stop_rules": [{"kind": "validity", "rule": "training seeds 388-389 only (audit seed 387 never used for fitting); cache mismatches 0; fold rollouts reproduce"},
+                 {"kind": "sequential", "rule": "stop before the harness if offline hand information <= 0 post-flop in 3+ fields"}],
+  "reuses": "audit rows on 387 (all other models and fold/call rollouts); plain-policy tournaments for training data (no oracles)"
+}

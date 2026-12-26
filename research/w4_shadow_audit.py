@@ -35,6 +35,7 @@ import sng.engine as engine  # noqa: E402
 from poker.agents import mathematical  # noqa: E402
 from poker.agents import w4_fair  # noqa: E402
 from poker.agents.w4_bank import BankOracleAgent, FairOracleV2, HierarchicalOracle, PopulationOracleV2  # noqa: E402
+from poker.agents.w4_learned import LearnedPopOracle  # noqa: E402
 from poker.environment.actions import CALL, FOLD, RAISE, Action  # noqa: E402
 from poker.strategy.equity import preflop_percentile_table, showdown_equity  # noqa: E402
 from research.p0_loss_map import _deck, hand_end_equity  # noqa: E402
@@ -47,7 +48,7 @@ from tournaments.opponents import make  # noqa: E402
 HERO = "e1b_hu_sc"
 _ORIG = engine.play_hand
 KIND = {"f": FOLD, "c": CALL, "r": RAISE}
-MODELS = ("fair2", "pop2", "bank", "hier", "hier_t")
+MODELS = ("fair2", "pop2", "bank", "hier", "hier_t", "learn", "learn_pool")
 
 
 class Hero:
@@ -58,7 +59,9 @@ class Hero:
         build = {"pop2": lambda: PopulationOracleV2(seed + 1, population=field),
                  "bank": lambda: BankOracleAgent(seed + 2),
                  "hier": lambda: HierarchicalOracle(seed + 3, population=field),
-                 "hier_t": lambda: HierarchicalOracle(seed + 4, population=field, temper=0.5)}
+                 "hier_t": lambda: HierarchicalOracle(seed + 4, population=field, temper=0.5),
+                 "learn": lambda: LearnedPopOracle(seed + 5, population=field),
+                 "learn_pool": lambda: LearnedPopOracle(seed + 6, population="pooled")}
         fair = FairOracleV2(seed)  # always built: it records the public actions every shadow model reads
         d.update(inner=inner, fair=fair, dec=[], secs=defaultdict(float),
                  shadows={m: fair if m == "fair2" else build[m]() for m in models})
@@ -323,7 +326,8 @@ def cmd_report(a):
             if m != "L1.1":
                 out[m]["gain_vs_l11_icm"] = _ci([_q(r, m, 1) - _q(r, "L1.1", 1) for r in rs])
                 out[m]["changed"] = round(sum(r["acts"][m] != r["acts"]["L1.1"] for r in rs) / max(1, len(rs)), 3)
-        for x, y in (("pop2", "fair2"), ("bank", "pop2"), ("hier", "pop2"), ("hier_t", "pop2"), ("hier", "bank")):
+        for x, y in (("pop2", "fair2"), ("bank", "pop2"), ("hier", "pop2"), ("hier_t", "pop2"), ("hier", "bank"),
+                     ("learn", "pop2"), ("learn_pool", "pop2"), ("learn_pool", "learn")):
             if x in present and y in present:
                 out[f"{x}_minus_{y}_icm"] = _ci([_q(r, x, 1) - _q(r, y, 1) for r in rs])
         return out

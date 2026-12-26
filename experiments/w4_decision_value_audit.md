@@ -78,3 +78,43 @@ value at this node; naming individual players does not add to it. The remaining 
 (~0.020/decision after hand 20, highest on the river and in pots >= 30 bb) is not an inference problem. The next
 inference step with room is how the population model is obtained (learned population likelihoods) rather than
 better individual identification.
+
+## Stage 1c: learned population likelihoods (same 848 decisions)
+
+Plan `experiments/gate/w4_learned_stage1.json`. `poker/agents/w4_learned.py` replaces program replay with a count
+table P(action | context, hand bucket). Context is street, facing a bet, price band, heads-up/multiway and
+effective-stack band. Actions are fold, check, call, small/big bet or raise, and all in. Buckets are pre-flop
+percentile and post-flop strength percentile, plus a flush-draw flag. The model keeps the oracle's exact multiway
+posterior and the L1.1 rules. The table (`poker/agents/data/w4_learned_v0.json`) is fitted
+(`research/w4_learned_fit.py`) on 670K opponent decisions from plain L1.1 tournaments on dev 388, 40 blocks, ~3 min;
+the audit seed 387 was never used for fitting. `learn` uses the field's own table and `learn_pool` one table for
+all fields together (the field is not known).
+
+**Offline check** (held-out dev 389, 170K decisions, `results/w4/learned_offline_389.json`): the hand bucket
+lowers action log loss in all 9 fields, both streets. Post-flop gains are +0.08 (soft) to +0.31 nats (competent,
+fitfold) with the field table, +0.06 to +0.26 pooled. The gate's offline condition is met.
+
+**On the 848 states** (45 s for both models, 0 cache mismatches, folds reproduce):
+
+| Regret, buy-ins/decision | All | Hands 1-20 | After 20 | vs pop2 |
+|---|---|---|---|---|
+| fair2 (exact programs, replay) | 0.025 | 0.032 | 0.020 | |
+| **learn (field table)** | **0.027** | 0.036 | 0.019 | +0.0018 [−0.005, +0.009] |
+| pop2 (program mixture, replay) | 0.028 | 0.039 | 0.020 | |
+| learn_pool (one table) | 0.031 | 0.034 | 0.028 | −0.0021 [−0.009, +0.005] |
+| L1.1 | 0.047 | 0.054 | 0.043 | |
+
+- The learned field table recovers as much as knowing the programs: +0.021 [+0.013, +0.028] vs L1.1 and chips
+  +0.90 bb/decision. That ties pop2 and is within 0.0014 of the exact-program oracle. It costs ~1/30 of pop2's time
+  and needs no opponent programs at decision time.
+- The pooled table (field unknown) keeps most of it: +0.017 [+0.009, +0.025] vs L1.1, −0.002 vs pop2. It is best
+  in hands 1-20 (0.034, nothing to identify yet) but worse later, in competent, station and passive (0.033 /
+  0.045 / 0.042 vs field table −0.001 / 0.023 / 0.033). Field-specific play is what the pooled table loses.
+- Scaling condition: the pooled model is within 0.005 of pop2 (met). The condition that no field is worse than
+  L1.1 is **not met**: pooled vs soft is +0.009, and the field table vs weak_lag +0.006 and deceptive +0.001.
+  fair2 also fails it vs weak_lag (+0.004), so this node gives nothing against LAG for any belief.
+
+**Reading.** A cheap learned population likelihood is as good as program replay here. The remaining gaps are between
+pooled and per-field knowledge, which is an adaptation question: a pooled prior updated towards the table's
+fields or players. These are familiar fields (the table was trained on them). Unfamiliar fields are the test of
+whether it is learning poker behaviour or memorising these programs.
