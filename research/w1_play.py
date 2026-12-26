@@ -10,6 +10,7 @@ arms, so the arms are paired per tournament block. Histories keep every card, so
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import sys
 
@@ -44,7 +45,16 @@ def main():
     ap.add_argument("--fields", default=",".join(W1_FIELDS))
     ap.add_argument("--arms", default=",".join(ARMS))
     ap.add_argument("--confirm", action="store_true", help="preregistered run on a confirmation seed (9900-9999)")
+    ap.add_argument("--plan", help="experiment cost-gate plan (research/expgate.py); required above stage-2 size")
     a = ap.parse_args()
+    big = a.confirm or a.blocks > 10
+    if big and not a.plan:
+        sys.exit("refused: runs over 10 blocks or on confirmation seeds need --plan (research/expgate.py check)")
+    if a.plan:
+        from research.expgate import check
+        errs = check(json.load(open(a.plan)))
+        if errs:
+            sys.exit("refused by the cost gate:\n" + "\n".join(errs))
     os.makedirs(a.hist, exist_ok=True)
     for field in a.fields.split(","):
         for arm in a.arms.split(","):

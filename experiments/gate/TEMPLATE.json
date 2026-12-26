@@ -1,0 +1,17 @@
+{
+  "name": "short id",
+  "question": "the one question this run answers",
+  "stage": 2,
+  "cheap_diagnostic": "what was tried first in minutes (saved histories / replay / shadow beliefs) and what it showed",
+  "expected_runtime_min": 20,
+  "justification": "only if over the stage target: why a cheaper design cannot answer it",
+  "metric": "primary measure (payout AIVAT per SNG; chips apart; or decision regret)",
+  "min_effect_worth_detecting": 0.05,
+  "scaling_condition": "what result at this stage moves it to the next stage",
+  "stop_rules": [{"kind": "validity", "rule": "leak test passes / replay reproduces / no exceptions"},
+                 {"kind": "sequential", "rule": "pre-set boundary, e.g. stop for futility if pilot effect < 0 after 10 blocks"}],
+  "reuses": "histories, scores, likelihood caches or states reused instead of regenerated",
+  "pilot_file": "needed from stage 3: output of expgate.py pilot",
+  "sample_size": "needed from stage 3: output of expgate.py size",
+  "prereg": "needed at stage 4: frozen commit + file"
+}

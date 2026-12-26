@@ -231,9 +231,24 @@ class FairOracleV2(FairOracleAgent):
     def _snapshot(self, seat, agent):
         pre = agent.__dict__.get("_w4_pre")
         if pre is None:
-            return super()._snapshot(seat, agent)
+            super()._snapshot(seat, agent)
+            # Fallback (first hand, opponent seated before the oracle): the copy is from after its start-of-hand
+            # draws. For a program that makes such draws, re-run the hand start on each copy under fresh
+            # randomness so the copy does not carry this hand's draw.
+            if self._draws_at_start(agent):
+                self._pre[id(self.snap[seat])] = (seat, self._n_players)
+            return
         self.snap[seat] = pre
         self._pre[id(pre)] = (seat, self._n_players)
+
+    def _draws_at_start(self, agent):
+        c = self._clean_copy(agent)
+        rng = getattr(c, "rng", None)
+        if rng is None:
+            return False
+        before = rng.getstate()
+        c.new_hand(0, 6)
+        return rng.getstate() != before
 
     def _fresh(self, snap, n):
         out = super()._fresh(snap, n)  # deep copies with fresh randomness
