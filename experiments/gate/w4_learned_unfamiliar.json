@@ -1,0 +1,14 @@
+{
+  "name": "w4-learned-unfamiliar-stage1",
+  "question": "Does the pooled learned table (fitted only on the 9 Level 1 fields) still help L1.1 against 6 fields of programs it never saw (M5 adversarial, human-behaviour archetypes, pros-fitted human-like, ICM/scenario players), or did it memorise its training programs?",
+  "stage": 1,
+  "cheap_diagnostic": "Offline: held-out actions (dev 391) log loss under the pooled v0 table vs a context-only table and a table fitted on the unfamiliar fields themselves (dev 390). Minutes.",
+  "expected_runtime_min": 20,
+  "justification": "Offline part ~5 min; the shadow pass (dev 392, 6 fields x 2 blocks) includes pop2 (program replay) as the known-programs reference, which dominates time.",
+  "metric": "offline nats/decision; shadow cross-fitted regret per decision (ICM buy-ins, chips apart): learn_pool vs L1.1, vs learn_u (fitted on these fields), vs pop2 (programs known)",
+  "min_effect_worth_detecting": 0.005,
+  "scaling_condition": "Pooled table generalises if it beats L1.1 by > 0.005/decision on unfamiliar fields with no field worse than L1.1 by > 0.005, and keeps >= half of learn_u's gain. Only then plan a stage-2 SNG screen (familiar + unfamiliar).",
+  "stop_rules": [{"kind": "validity", "rule": "unfamiliar programs disjoint from training programs (asserted in research/w4_fields.py); 0 cache mismatches; fold rollouts reproduce"},
+                 {"kind": "sequential", "rule": "if the pooled table's offline log loss with hand is worse than context-only on most unfamiliar fields, report without the shadow pass"}],
+  "reuses": "v0 table unchanged (no refit); plain-policy tournaments for data; rollouts shared across models within the pass"
+}

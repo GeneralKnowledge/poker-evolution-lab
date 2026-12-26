@@ -118,3 +118,41 @@ fitfold) with the field table, +0.06 to +0.26 pooled. The gate's offline conditi
 pooled and per-field knowledge, which is an adaptation question: a pooled prior updated towards the table's
 fields or players. These are familiar fields (the table was trained on them). Unfamiliar fields are the test of
 whether it is learning poker behaviour or memorising these programs.
+
+## Stage 1d: the learned table on UNFAMILIAR fields (dev 390-392)
+
+Plan `experiments/gate/w4_learned_unfamiliar.json`. Six fields in `research/w4_fields.py` share no program with the
+training fields (this is asserted): M5 adversarial mixed and deceivers, two sets of human-behaviour archetypes,
+5 × the pros-fitted human-like player, and ICM/scenario players. `learn_pool` is the v0 table, unchanged, fitted on
+the Level 1 fields only. `learn_u` is a reference table fitted on these fields themselves (dev 390, 450K
+decisions). It shows what a learned population model could reach if it knew this population; on familiar fields
+such a table tied the program-replay population oracle. pop2 was not run (program replay; the learned reference
+stands in at ~1/30 of the cost).
+
+**Offline** (dev 391, 111K actions): post-flop, the pooled table still carries hand information in 5 of 6 fields
+(+0.13 to +0.19 nats over context only), against +0.16 to +0.26 for the fitted table. Against the human-like
+pros it is **worse than ignoring the hand** (−0.13 post-flop, −0.02 pre-flop); pre-flop it also fails vs the
+adversarial deceivers.
+
+**Shadow pass** (dev 392, 6 fields × 8 blocks, 2,509 decisions, 4 min, validity: 1,463 folds reproduce, 0 mismatches):
+
+| | Regret (ICM) | Gain vs L1.1 | Chips vs L1.1 (bb) | Folds | Equity bias |
+|---|---|---|---|---|---|
+| L1.1 | 0.059 | | | 58% | +0.001 |
+| learn_pool (familiar-trained) | 0.052 | +0.007 [+0.001, +0.013] | +0.10 [−0.20, +0.40] | 71% | −0.055 |
+| learn_u (fitted on these fields) | 0.031 | +0.028 [+0.022, +0.034] | +1.08 [+0.80, +1.37] | 60% | +0.005 |
+
+By field (pooled − L1.1): adv_mixed +0.024 [+0.006, +0.041], arch_a +0.010, math +0.006, arch_b +0.006,
+deceivers +0.005, **human −0.016 [−0.033, +0.002]**. The fitted table is ≥ L1.1 in all six (human +0.001).
+
+**Reading.** The familiar-trained table generalises only weakly. It keeps a quarter of what a population-fitted
+table gets (0.007 of 0.028). It does so by becoming **pessimistic**: equity bias −0.055 and 71% folds. The Level 1
+training fields rarely bet without a hand, so the table reads bets from more balanced or bluffier opponents as
+too strong. That is the over-fold direction an attacker exploits (W2 barrel; P1's lesson). Against the
+pros-fitted human-like field it loses. The value is in the population being right, not in the table's form: fitted
+to the actual opponents, the same cheap form gets +0.028. **Gate:** the scaling condition fails (one field worse
+than L1.1 by > 0.005; keeps < half of learn_u). No SNG validation of the pooled v0 table.
+
+The next question is how to get a population-right table without being told the population. One way is to update
+from what is observable in play (actions plus shown cards at showdown), starting from a broad prior trained on
+many diverse fields, never one narrow population.

@@ -25,6 +25,7 @@ from poker.agents.w4_fair import _legal  # noqa: E402
 from poker.agents.w4_learned import ACTS, Table, action_class, context, hand_bucket  # noqa: E402
 from poker.strategy.equity import preflop_percentile_table  # noqa: E402
 from research.w1_play import W1_FIELDS  # noqa: E402
+from research.w4_fields import ALL_FIELDS  # noqa: E402
 from sng.config import PRESETS  # noqa: E402
 from sng.engine import derive  # noqa: E402
 from sng.runner import check_seed, seating_for  # noqa: E402
@@ -52,7 +53,7 @@ def _job(args):
     field, seed, t = args
     preflop_percentile_table()
     cfg = PRESETS["standard"]
-    lineup = ["e1b_hu_sc"] + W1_FIELDS[field]
+    lineup = ["e1b_hu_sc"] + ALL_FIELDS[field]
     rows = []
     for r in range(cfg.entrants):
         agents = [make(spec, derive("sng-agent/1", seed, t, r, e) % (2**31)) for e, spec in enumerate(lineup)]
@@ -64,7 +65,7 @@ def _job(args):
 
 def collect(a):
     check_seed(a.seed)
-    jobs = [(f, a.seed, t) for t in range(a.blocks) for f in FIELDS]
+    jobs = [(f, a.seed, t) for t in range(a.blocks) for f in (a.fields.split(",") if a.fields else FIELDS)]
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     n = 0
     with gzip.open(a.out, "wt") as fh, mp.get_context("fork").Pool(a.workers) as pool:
@@ -99,11 +100,12 @@ def check(a):
     The difference is how much the learned likelihood says about the hand. Then the information it gives about
     the TRUE hand: mean log posterior gain of the true combo over uniform after the whole hand (bits)."""
     T = Table(json.load(open(a.table))["counts"])
+    P = Table(json.load(open(a.pooled_table))["counts"]) if a.pooled_table else T
     agg = defaultdict(lambda: [0, 0.0, 0.0, 0.0, 0.0])
     for r in _rows(a.data):
-        for pop, tag in ((r["field"], "field"), ("pooled", "pooled")):
-            with_h = -math.log(T.prob(pop, r["ctx"], r["b"], r["act"]))
-            cc = T.c.get(pop, {}).get(r["ctx"], {})
+        for pop, tag, TT in ((r["field"], "field", T), ("pooled", "pooled", P)):
+            with_h = -math.log(TT.prob(pop, r["ctx"], r["b"], r["act"]))
+            cc = TT.c.get(pop, {}).get(r["ctx"], {})
             tot = defaultdict(int)
             for b in cc.values():
                 for k, v in b.items():
@@ -130,6 +132,7 @@ def main():
     c.add_argument("--seed", type=int, required=True)
     c.add_argument("--blocks", type=int, default=10)
     c.add_argument("--workers", type=int, default=4)
+    c.add_argument("--fields", help="default: the 9 Level 1 fields")
     c.add_argument("--out", required=True)
     f = sub.add_parser("fit")
     f.add_argument("--data", required=True)
@@ -138,6 +141,7 @@ def main():
     k.add_argument("--table", required=True)
     k.add_argument("--data", required=True)
     k.add_argument("--out")
+    k.add_argument("--pooled-table", help="take the pooled table from here (e.g. v0 fitted on familiar fields)")
     a = ap.parse_args()
     {"collect": collect, "fit": fit, "check": check}[a.cmd](a)
 

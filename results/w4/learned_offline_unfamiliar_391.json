@@ -1,0 +1,146 @@
+{
+ "u_adv_deceivers/field/post": {
+  "n": 7280,
+  "nats_with_hand": 0.8327,
+  "nats_context_only": 0.9901,
+  "hand_info_nats": 0.1574
+ },
+ "u_adv_deceivers/field/pre": {
+  "n": 10580,
+  "nats_with_hand": 0.6512,
+  "nats_context_only": 0.7822,
+  "hand_info_nats": 0.131
+ },
+ "u_adv_deceivers/pooled/post": {
+  "n": 7280,
+  "nats_with_hand": 0.941,
+  "nats_context_only": 1.0687,
+  "hand_info_nats": 0.1277
+ },
+ "u_adv_deceivers/pooled/pre": {
+  "n": 10580,
+  "nats_with_hand": 0.9297,
+  "nats_context_only": 0.9187,
+  "hand_info_nats": -0.011
+ },
+ "u_adv_mixed/field/post": {
+  "n": 7154,
+  "nats_with_hand": 0.7048,
+  "nats_context_only": 0.9466,
+  "hand_info_nats": 0.2418
+ },
+ "u_adv_mixed/field/pre": {
+  "n": 11539,
+  "nats_with_hand": 0.5133,
+  "nats_context_only": 0.692,
+  "hand_info_nats": 0.1787
+ },
+ "u_adv_mixed/pooled/post": {
+  "n": 7154,
+  "nats_with_hand": 0.8378,
+  "nats_context_only": 1.024,
+  "hand_info_nats": 0.1862
+ },
+ "u_adv_mixed/pooled/pre": {
+  "n": 11539,
+  "nats_with_hand": 0.7908,
+  "nats_context_only": 0.8697,
+  "hand_info_nats": 0.0789
+ },
+ "u_arch_a/field/post": {
+  "n": 6766,
+  "nats_with_hand": 0.6492,
+  "nats_context_only": 0.9033,
+  "hand_info_nats": 0.2541
+ },
+ "u_arch_a/field/pre": {
+  "n": 12192,
+  "nats_with_hand": 0.5065,
+  "nats_context_only": 0.701,
+  "hand_info_nats": 0.1945
+ },
+ "u_arch_a/pooled/post": {
+  "n": 6766,
+  "nats_with_hand": 0.8437,
+  "nats_context_only": 0.9955,
+  "hand_info_nats": 0.1518
+ },
+ "u_arch_a/pooled/pre": {
+  "n": 12192,
+  "nats_with_hand": 0.7613,
+  "nats_context_only": 0.8688,
+  "hand_info_nats": 0.1075
+ },
+ "u_arch_b/field/post": {
+  "n": 7314,
+  "nats_with_hand": 0.6985,
+  "nats_context_only": 0.9559,
+  "hand_info_nats": 0.2574
+ },
+ "u_arch_b/field/pre": {
+  "n": 11763,
+  "nats_with_hand": 0.5258,
+  "nats_context_only": 0.7228,
+  "hand_info_nats": 0.1971
+ },
+ "u_arch_b/pooled/post": {
+  "n": 7314,
+  "nats_with_hand": 0.8887,
+  "nats_context_only": 1.024,
+  "hand_info_nats": 0.1353
+ },
+ "u_arch_b/pooled/pre": {
+  "n": 11763,
+  "nats_with_hand": 0.7867,
+  "nats_context_only": 0.8795,
+  "hand_info_nats": 0.0927
+ },
+ "u_human/field/post": {
+  "n": 3859,
+  "nats_with_hand": 0.8607,
+  "nats_context_only": 0.8989,
+  "hand_info_nats": 0.0382
+ },
+ "u_human/field/pre": {
+  "n": 15832,
+  "nats_with_hand": 0.6816,
+  "nats_context_only": 0.8084,
+  "hand_info_nats": 0.1267
+ },
+ "u_human/pooled/post": {
+  "n": 3859,
+  "nats_with_hand": 1.1185,
+  "nats_context_only": 0.9909,
+  "hand_info_nats": -0.1275
+ },
+ "u_human/pooled/pre": {
+  "n": 15832,
+  "nats_with_hand": 0.9589,
+  "nats_context_only": 0.936,
+  "hand_info_nats": -0.0229
+ },
+ "u_math/field/post": {
+  "n": 5703,
+  "nats_with_hand": 0.7092,
+  "nats_context_only": 0.9529,
+  "hand_info_nats": 0.2437
+ },
+ "u_math/field/pre": {
+  "n": 11474,
+  "nats_with_hand": 0.5255,
+  "nats_context_only": 0.7129,
+  "hand_info_nats": 0.1874
+ },
+ "u_math/pooled/post": {
+  "n": 5703,
+  "nats_with_hand": 0.9347,
+  "nats_context_only": 1.0891,
+  "hand_info_nats": 0.1544
+ },
+ "u_math/pooled/pre": {
+  "n": 11474,
+  "nats_with_hand": 0.8387,
+  "nats_context_only": 0.9307,
+  "hand_info_nats": 0.092
+ }
+}

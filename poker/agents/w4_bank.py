@@ -170,9 +170,9 @@ class PopulationOracleV2(BankOracleAgent):
 
     def __init__(self, seed: int = 0, population: str = "competent", node: str = "post_facing", **kw):
         super().__init__(seed, node=node, **kw)
-        from research.w1_play import W1_FIELDS
+        from research.w4_fields import ALL_FIELDS
         from tournaments.opponents import make
-        specs = W1_FIELDS[population]
+        specs = ALL_FIELDS[population]
         counts = {}
         for sp in specs:
             counts[sp] = counts.get(sp, 0) + 1
@@ -284,8 +284,8 @@ class HierarchicalOracle(BankOracleAgent):
     def __init__(self, seed: int = 0, population: str = "competent", node: str = "post_facing", eps: float = 0.05,
                  temper: float = 1.0, top: int = 6, floor: float = 0.01, **kw):
         super().__init__(seed, node=node, top=top, floor=floor, **kw)
-        from research.w1_play import W1_FIELDS
-        specs = W1_FIELDS[population]
+        from research.w4_fields import ALL_FIELDS
+        specs = ALL_FIELDS[population]
         inside = {sp: specs.count(sp) / len(specs) for sp in set(specs)}
         out = [sp for sp, _ in self.bank if sp not in inside]
         self.logprior = [math.log((1 - eps) * inside[sp]) if sp in inside else math.log(eps / max(1, len(out)))
