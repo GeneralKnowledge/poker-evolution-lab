@@ -19,7 +19,7 @@ from research.level1_fields import FIELDS  # noqa: E402
 from sng.runner import run_sng  # noqa: E402
 
 T1 = "sngnet:training/checkpoints/sng_t1_icm.npz"
-ARMS = {"L1.1": "e1b_hu_sc", "T1-icm": T1,
+ARMS = {"L1.1": "e1b_hu_sc", "guard_post_facing": "w4guard:{field}", "T1-icm": T1,
         # W3 policy-swap oracles (poker/agents/w3_swap.py): L1.1 with T1-icm at one node
         **{f"swap_{k}": f"w3swap:{k}" for k in ("post_facing", "post_free", "post_all", "pre_all")},
         # W3 information oracle (poker/agents/w3_oracle.py): L1.1 rules, equity vs true cards at one node
@@ -61,7 +61,8 @@ def main():
             p = path(a.hist, a.seed, field, arm)
             if os.path.exists(p):
                 continue
-            run_sng([ARMS[arm].format(field=field)] + W1_FIELDS[field], a.seed, a.blocks, cfg="standard", workers=a.workers,
+            from research.w4_fields import ALL_FIELDS
+            run_sng([ARMS[arm].format(field=field)] + ALL_FIELDS[field], a.seed, a.blocks, cfg="standard", workers=a.workers,
                     histories=p + ".part", allow_confirm=a.confirm)
             os.replace(p + ".part", p)
             print(field, arm, "done", flush=True)

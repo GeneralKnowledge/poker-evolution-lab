@@ -291,3 +291,29 @@ class GuardedBroadOracle(AdaptiveLearnedOracle):
                 for h in live:
                     logw[h] += math.log(pa[h])
                 combos = live
+
+
+class GuardedBroadAgent(GuardedBroadOracle):
+    """Playing arm "w4guard[:<session>]": L1.1's rules, with the guarded broad table's equity when facing a
+    post-flop bet; L1.1's own ranges while the readability guard is in fallback. Learns only the guard score,
+    from public actions, across the tournaments one process plays for `session` (a field = a player pool)."""
+    name = "w4guard"
+
+    def _install(self, seat, agent):
+        from .w4_fair import FairOracleAgent
+        FairOracleAgent._install(self, seat, agent)  # public-action recorder only: no program copies
+
+    def use_oracle(self, obs):
+        return super().use_oracle(obs) and not self.fallback
+
+    def act(self, obs):
+        self._my_hole = list(obs.hole)
+        return super().act(obs)
+
+    def new_hand(self, seat, n):
+        self._my_hole = None
+        super().new_hand(seat, n)
+
+    def end_hand(self, result):
+        super().end_hand(result)
+        self.observe(result, self.rec, self._my_hole)

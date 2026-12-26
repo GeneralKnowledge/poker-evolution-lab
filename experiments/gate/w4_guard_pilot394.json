@@ -1,0 +1,13 @@
+{
+  "name": "w4-guard-tournament-pilot-394",
+  "question": "In whole tournaments, does L1.1 with the guarded broad table at the facing-a-post-flop-bet node move payout vs frozen L1.1 on familiar and unfamiliar fields, and what per-block variance would size a confirmation?",
+  "stage": 2,
+  "cheap_diagnostic": "Stage 1f on identical states: +0.022 (unfamiliar) / +0.013 (familiar) buy-ins per facing-bet decision vs L1.1; guard falls back vs human-like only. Smoke: 2 fields x 1 block x 2 arms in 18 s.",
+  "expected_runtime_min": 25,
+  "metric": "paired per-block board+deal AIVAT payout difference (buy-ins/SNG), pooled familiar (Level 1 pooling) and unfamiliar (mean of 6), chips apart; per field reported, not tested",
+  "min_effect_worth_detecting": 0.03,
+  "scaling_condition": "Pilot only (coordinator: report and stop). A later dev/confirmation run would be sized with expgate.py size from this pilot's per-block SD.",
+  "stop_rules": [{"kind": "validity", "rule": "any agent exception or replay/scoring failure stops the run; dev seed 394 only"},
+                 {"kind": "sequential", "rule": "no extension of this pilot beyond 10 blocks regardless of its intervals"}],
+  "reuses": "L1.1 arm histories are plain-policy and cheap; AIVAT scoring cached per history file"
+}

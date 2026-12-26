@@ -222,3 +222,29 @@ which agrees with their being reported as null.
 on 72 decisions. That is a borderline miss, inside the noise floor above. The guarded broad table is the first
 inference model that helps on both familiar and never-seen fields without a losing field beyond noise. The next
 funnel step would be a stage-2 tournament pilot (10 blocks, ≤ 30 min) of it as a real L1.1 arm.
+
+## Stage 2 pilot: guarded broad table in whole tournaments (dev 394, 10 blocks)
+
+Plan `experiments/gate/w4_guard_pilot394.json`; arm `guard_post_facing` = `w4guard:<field>`
+(`GuardedBroadAgent`): L1.1 with the guarded broad table's equity when facing a post-flop bet. Every one of the 15
+fields was paired with frozen L1.1 on the same deals (60 SNGs per field and arm). Runtime ~12 min (play ~8, AIVAT
+scoring ~4). Results: `results/w4/guard_pilot_394.json`.
+
+| Paired difference, buy-ins/SNG (board+deal AIVAT) | Effect | 95% CI | Chips (bb/SNG) |
+|---|---|---|---|
+| Familiar, Level 1 pooling | +0.026 | [−0.074, +0.125] | +1.4 [−6.5, +9.3] |
+| Unfamiliar (6 fields) | +0.105 | [−0.058, +0.268] | +8.9 [+1.4, +16.4] |
+| Unfamiliar without human-like | +0.108 | [−0.051, +0.267] | +9.6 [+0.5, +18.7] |
+
+Per field, everything is inside its noise, except u_math at +0.32 [+0.01, +0.63]. The largest negative is
+weak_fitfold at −0.25 [−0.54, +0.05], where stage 1 had shown +0.02.
+
+**What the pilot says.** The direction agrees with stage 1 everywhere it is measurable, and chips are up on
+unfamiliar fields. Ten blocks cannot settle payout. Per-block SD is 0.16 pooled familiar and 0.26 unfamiliar,
+higher than the oracle runs (0.11-0.16). By `expgate.py size` (80% power, conservative SD): ~380 blocks to detect
++0.03 pooled on familiar fields (~1,000 on unfamiliar), or ~90-100 blocks if the unfamiliar effect is really
+~+0.10. That is ~2 h for 100 blocks × 15 fields at the pilot's speed. The shadow proxy (~8 decisions/SNG ×
++0.013 ≈ +0.10 on familiar) overstates the familiar pilot (+0.026). That repeats the earlier lesson that
+end-of-hand ICM overstates payout.
+
+Stopped here as instructed; no extension of the pilot.

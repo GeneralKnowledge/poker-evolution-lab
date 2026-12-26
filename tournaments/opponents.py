@@ -110,6 +110,9 @@ def make(name: str, seed: int, allow_heldout: bool = False):
         from poker.agents.w2_attackers import ATTACKERS
         kind, _, kv = args.partition(":")
         return ATTACKERS[kind](seed, **_kv(kv)) if kv else ATTACKERS[kind](seed)
+    if base == "w4guard":  # W4 guarded broad learned table (poker/agents/w4_learned.py), "w4guard[:<session>]"
+        from poker.agents.w4_learned import GuardedBroadAgent
+        return GuardedBroadAgent(seed, session=args or "default")
     if base == "w4fair2":  # W4 fair oracle from the opponent's pre-hand state (poker/agents/w4_bank.py)
         from poker.agents.w4_bank import FairOracleV2
         return FairOracleV2(seed)
