@@ -48,7 +48,7 @@ Weight the bank puts on the player's true program at the oracle's decisions, by 
 | deceptive | 0.34 | 0.49 | 0.49 |
 | beginner | 0.15 | 0.16 | 0.10 |
 
-About 40-45% of the oracle's decisions fall in hands 1-20, while the bank is still guessing among 21 programs; that
+Between 40% and 60% of the oracle's decisions fall in hands 1-20, while the bank is still guessing among 21 programs; that
 is where its equity error and bias are worst (fit-fold bias +0.11 early vs +0.02 after hand 50). Some programs it
 never separates within a tournament (passive vs station-like, deceptive switchers, the beginner's per-hand modes).
 The population oracle starts every hand with the right prior; that prior is most of the value.
