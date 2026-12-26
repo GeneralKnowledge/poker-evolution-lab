@@ -65,3 +65,12 @@ Caveat: the fair oracle's copies reproduce the true competent players' recorded 
   same-decision comparison before reading the beginner field as "identity matters".
 - Pooled with the fixes (point estimates, Level 1 pooling): pop ~+0.227 vs fair ~+0.275 = ~0.82 of fair. Excluding
   the beginner field: ~0.90.
+
+### Same-decision check of the beginner gap (dev seed 386, 24 tournaments, 203 decisions; research/w4_dual_check.py)
+
+Driving with fair2 and computing pop2 on the identical states: equity error 0.169 (fair2) vs 0.167 (pop2), bias
++0.021 vs +0.031, mean |difference| 0.083; the call/fold side of the price flips in 22 of 203 decisions, fair2 right
+in 13, pop2 in 9, chip value of the calls equal (-2,345 vs -2,416). So at the same states the two beliefs are about
+equally good against beginners; the +0.29 payout gap on 9970 is not explained by belief quality there. Open: either
+the gap depends on which states each arm reaches (trajectory effect), or 24 dev tournaments are too few to see it.
+Not read as evidence that identity matters until a paired dev payout check settles it.
