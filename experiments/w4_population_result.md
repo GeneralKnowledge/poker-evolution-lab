@@ -1,0 +1,49 @@
+# W4 ladder rung 1: population-known oracle on 9970 (prereg experiments/w4_replication_prereg.md, frozen 0029adf)
+
+Arm `pop_post_facing` (w4pop:<field>), 50 blocks x 6 rotations x 10 fields, same deals as the replication.
+Reports: `results/w4/pop_9970.json` (w4_ladder_report.py), `results/w4/pop_logs_9970.json` (w4_fair_logs.py, poplog).
+
+## P1 / P3: payout per SNG vs L1.1 (board+deal AIVAT)
+
+| Field (programs) | Pop oracle | Fair oracle | fair - pop |
+|---|---|---|---|
+| soft (5) | +0.224 | +0.198 | -0.026 [-0.074, +0.023] |
+| competent (5) | +0.416 | +0.486 | **+0.070 [+0.018, +0.123]** |
+| deceptive (5) | +0.312 | +0.287 | -0.025 [-0.088, +0.038] |
+| weak_mixed (5) | +0.125 | +0.233 | **+0.108 [+0.044, +0.171]** |
+| station, passive, LAG, fit-fold (1 each) | identical to fair (stateless programs: same decisions) | | 0 |
+| t1 (1) | +0.075 | +0.074 | 0.000 |
+| weak_beginner (1) | **-0.047** | +0.376 | **+0.423 [+0.302, +0.545]** (bug, below) |
+| **Pooled** | **+0.241 [+0.206, +0.276]**, chips +13.7 | +0.288 | +0.048 [+0.029, +0.066] |
+
+P2 share of the fair oracle's gain: pooled 0.84 [0.77, 0.90]; multi-program fields 0.89 [0.80, 0.99]; single-program
+0.69 [0.58, 0.79] (all of the single-program shortfall is the beginner field).
+
+## The beginner bug (amendment in the prereg, 04:30 UTC)
+
+weak:beginner draws its mode and bet size at the start of every hand. The frozen population oracle built each
+program from the same RNG state every hand, so it modelled the beginner as ONE fixed mode (same-state bias +0.13,
+worse than L1.1's +0.07; bits on the true hand negative). The frozen fair oracle copied opponents after that draw,
+so it knew the hand's random mode: private random state the fair rules exclude. Both are fixed as `w4fair2` and
+`w4pop2` (poker/agents/w4_bank.py) and are being rerun on beginner, mixed and deceptive. Until then: the fair
+oracle's beginner +0.38 is partly privileged, and the population oracle's beginner and mixed numbers are a bug.
+Excluding the beginner field, pop recovers ~0.93 of fair.
+
+## P4: same-state diagnostics, kept by failure type
+
+| Group | Field | equity error L1.1 / fair / pop | bias L1.1 / fair / pop |
+|---|---|---|---|
+| Bias | station | 0.203 / 0.109 / 0.109 | +0.144 / +0.027 / +0.027 |
+| | passive | 0.203 / 0.115 / 0.115 | +0.145 / +0.025 / +0.025 |
+| | fit-fold | 0.180 / 0.121 / 0.121 | +0.112 / +0.010 / +0.010 |
+| Uncertainty | competent | 0.210 / 0.128 / 0.135 | +0.022 / +0.016 / +0.018 |
+| | t1 | 0.221 / 0.117 / 0.128 | +0.021 / +0.011 / +0.024 |
+| Hard to read | soft | 0.208 / 0.148 / 0.163 | +0.016 / +0.021 / +0.024 |
+| | competent | (above) | |
+| | LAG | 0.200 / 0.178 / 0.178 | -0.025 / +0.011 / +0.011 |
+
+Reading so far (user's table): in the multi-program fields, knowing only the population recovers ~90% of what
+knowing each player's exact program gives, with the clearest shortfall in **competent** (+0.07 of +0.49, error
+0.135 vs 0.128). Individual identification looks worth little outside competent; the bank-selected rung tests that.
+Caveat: the fair oracle's copies reproduce the true competent players' recorded actions only 80% of the time
+(state that changes within a hand), so "exact program" is approximate there.
