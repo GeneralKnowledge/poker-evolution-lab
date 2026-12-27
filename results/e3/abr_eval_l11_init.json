@@ -1,0 +1,16 @@
+{
+ "target": "e1b_hu_sc",
+ "exploiter": "sngnet:training/checkpoints/sng_t1_icm.npz",
+ "seed": 442,
+ "blocks": 100,
+ "payout": [
+  0.282,
+  0.17,
+  0.394
+ ],
+ "chips": [
+  14.7659,
+  9.954,
+  19.5779
+ ]
+}

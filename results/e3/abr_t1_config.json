@@ -1,0 +1,25 @@
+{
+ "init": "training/checkpoints/sng_t1_icm.npz",
+ "reward": "payout",
+ "lr": 0.0001,
+ "tournaments_per_worker": 12,
+ "workers": 2,
+ "fixtures": [
+  "random",
+  "station",
+  "tight",
+  "aggressive",
+  "balanced",
+  "mathematical",
+  "icm0",
+  "icm0_chips",
+  "style:tight",
+  "style:aggressive",
+  "style:bluffer",
+  "genome:call=-0.08,looseness=2.0"
+ ],
+ "vs": "sngnet:training/checkpoints/sng_t1_icm.npz",
+ "rscale": 1.0,
+ "torch_seed": 1,
+ "seeds": "train 21000000 + it*1000 + worker; monitor 7000 + it"
+}

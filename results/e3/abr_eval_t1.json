@@ -1,0 +1,16 @@
+{
+ "target": "sngnet:training/checkpoints/sng_t1_icm.npz",
+ "exploiter": "sngnet:/home/user/e3/abr_t1/last.npz",
+ "seed": 442,
+ "blocks": 100,
+ "payout": [
+  0.259,
+  0.1147,
+  0.4033
+ ],
+ "chips": [
+  11.0236,
+  7.4815,
+  14.5657
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "target": "e1b_hu_sc",
+ "exploiter": "sngnet:/home/user/e3/abr_l11/last.npz",
+ "seed": 442,
+ "blocks": 100,
+ "payout": [
+  0.339,
+  0.2349,
+  0.4431
+ ],
+ "chips": [
+  14.6204,
+  9.2291,
+  20.0116
+ ]
+}

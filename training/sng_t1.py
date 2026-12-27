@@ -158,7 +158,8 @@ def cmd_bc(a):
 
 
 def _actor(args):
-    weights, seed, n_tourn, history, reward = args
+    weights, seed, n_tourn, history, reward = args[:5]
+    vs = args[5] if len(args) > 5 else None
     from poker.agents.neural import load
     from poker.agents.sng_neural import SNGNeuralAgent
     from sng.config import PRESETS
@@ -173,6 +174,17 @@ def _actor(args):
     for t in range(n_tourn):
         learner = SNGNeuralAgent(seed * 100 + t, weights, record=True)
         u = rng.random()
+        if vs:  # exploiter mode: every other seat is the same frozen target (learned best response)
+            agents = [learner] + [make(vs, seed * 100 + t + 60 + i) for i in range(5)]
+            h = play_tournament(agents, seating_for(rng.randrange(6), 6), cfg, seed, t, 0)
+            stats["tournaments"] += 1
+            stats["hands"] += h["n_hands"]
+            stats["payout"] += h["payout"][0]
+            pay = h["payout"][0]
+            for x, m, a, lp, v, d, _hn in learner.buffer:
+                rows.append((x, m, a, lp, v, d if reward == "icm" else pay, d, pay))
+            stats["icm_sum"] += sum({hn: d for *_, d, hn in learner.buffer}.values())
+            continue
         if u < 0.35:
             second = SNGNeuralAgent(seed * 100 + t + 50, weights, record=True)
         elif history and u < 0.55:
@@ -234,9 +246,18 @@ def cmd_ppo(a):
         it, hands_total, history = st["it"], st["hands"], st["history"]
         print(f"resumed at iteration {it}", flush=True)
     else:
-        net.load_state_dict(torch.load(a.init))
+        if a.init.endswith(".npz"):  # warm start from a frozen policy's exported weights
+            d = np.load(a.init)
+            T = lambda k: torch.tensor(d[k])
+            sd = {"mu": T("mu"), "sd": T("sd"), "feature_samples": torch.tensor(int(d["feature_samples"]) if "feature_samples" in d.files else 0),
+                  "l1.weight": T("W1").T.contiguous(), "l1.bias": T("b1"), "l2.weight": T("W2").T.contiguous(),
+                  "l2.bias": T("b2"), "pi.weight": T("Wp").T.contiguous(), "pi.bias": T("bp"),
+                  "v.weight": T("Wv").T.contiguous(), "v.bias": T("bv")}
+            net.load_state_dict(sd)
+        else:
+            net.load_state_dict(torch.load(a.init))
         json.dump({"init": a.init, "reward": a.reward, "lr": a.lr, "tournaments_per_worker": a.tournaments,
-                   "workers": a.workers, "fixtures": FIXTURES, "rscale": 1.0, "torch_seed": a.torch_seed,
+                   "workers": a.workers, "fixtures": FIXTURES, "vs": a.vs, "rscale": 1.0, "torch_seed": a.torch_seed,
                    "seeds": f"train {TRAIN_SEED0 + 1_000_000} + it*1000 + worker; monitor {a.monitor_seed0} + it"},
                   open(run / "config.json", "w"), indent=1)
     log = open(run / "log.jsonl", "a")
@@ -246,7 +267,7 @@ def cmd_ppo(a):
         w = net.export()
         t0 = time.time()
         seed_base = TRAIN_SEED0 + 1_000_000 + it * 1000
-        jobs = [(w, seed_base + j, a.tournaments, history, a.reward) for j in range(a.workers)]
+        jobs = [(w, seed_base + j, a.tournaments, history, a.reward, a.vs) for j in range(a.workers)]
         outs = pool.map(_actor, jobs)
         t_act = time.time() - t0
         data = [np.concatenate([o[i] for o in outs]) for i in range(6)]
@@ -294,6 +315,7 @@ def main():
     p.add_argument("--tournaments", type=int, default=12, help="per worker per iteration")
     p.add_argument("--workers", type=int, default=max(1, os.cpu_count() or 1))
     p.add_argument("--lr", type=float, default=1e-4)
+    p.add_argument("--vs", default=None, help="exploiter mode: all five other seats are this frozen agent spec")
     p.add_argument("--torch-seed", type=int, default=0)
     p.add_argument("--save-every", type=int, default=5)
     p.add_argument("--monitor-every", type=int, default=10)
